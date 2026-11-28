@@ -1,0 +1,18 @@
+{
+  "checkpoint_epoch": 15,
+  "checkpoint": "last.pt",
+  "source": "real",
+  "diagnostics": {
+    "road_validation": {
+      "images": 995,
+      "mean_angle_error_deg": 14.21906722689319,
+      "median_angle_error_deg": 7.0005202293396
+    },
+    "real_validation": {
+      "images": 62,
+      "mean_angle_error_deg": 19.742434037308538,
+      "median_angle_error_deg": 9.283702850341797
+    }
+  },
+  "role": "diagnostic only; checkpoint selected on Scene18 depth shape"
+}

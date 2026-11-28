@@ -1,0 +1,64 @@
+{
+  "candidates": [
+    {
+      "family": "cached",
+      "strength": 0.5,
+      "initialize": null,
+      "angle": "student_structure_l0.5_seed{seed}_flip",
+      "plain": "student_plain_structure_l0.5_seed{seed}_flip",
+      "pilot_validation": 0.17531060660304737
+    },
+    {
+      "family": "cached",
+      "strength": 0.5,
+      "initialize": "D",
+      "angle": "student_structure_l0.5_seed{seed}_initD_flip",
+      "plain": "student_plain_structure_l0.5_seed{seed}_initB_flip",
+      "pilot_validation": 0.17408708792984784
+    },
+    {
+      "family": "cached",
+      "strength": 0.5,
+      "initialize": "B",
+      "angle": "student_structure_l0.5_seed{seed}_initB_flip",
+      "plain": "student_plain_structure_l0.5_seed{seed}_initB_flip",
+      "pilot_validation": 0.16314269273574628
+    },
+    {
+      "family": "cached",
+      "strength": 0.1,
+      "initialize": "B",
+      "angle": "student_structure_l0.1_seed{seed}_initB_flip",
+      "plain": "student_plain_structure_l0.1_seed{seed}_initB_flip",
+      "pilot_validation": 0.16168370427348505
+    },
+    {
+      "family": "online",
+      "feature": 0.1,
+      "strength": 0.5,
+      "initialize": "B",
+      "angle": "student_onlineD_f0.1_l0.5_seed{seed}_initB_flip",
+      "plain": "student_onlineB_f0.1_l0.5_seed{seed}_initB_flip",
+      "pilot_validation": 0.1732786115989014
+    },
+    {
+      "family": "warp",
+      "feature": 0.5,
+      "strength": 0.1,
+      "initialize": "B",
+      "angle": "student_warpD_f0.5_l0.1_seed{seed}_initB_flip",
+      "plain": "student_warpB_f0.5_l0.1_seed{seed}_initB_flip",
+      "pilot_validation": 0.16103517543805304
+    }
+  ],
+  "chosen": {
+    "family": "warp",
+    "feature": 0.5,
+    "strength": 0.1,
+    "initialize": "B",
+    "angle": "student_warpD_f0.5_l0.1_seed{seed}_initB_flip",
+    "plain": "student_warpB_f0.5_l0.1_seed{seed}_initB_flip",
+    "pilot_validation": 0.16103517543805304
+  },
+  "selection": "Seed-42 Scene18 validation only; recipe fixed before confirmation seeds"
+}

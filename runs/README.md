@@ -1,0 +1,32 @@
+# 实验结果索引
+
+各阶段的原始 JSON/JSONL 保持原路径和原字节，便于从总表追溯。
+
+| 目录 | 内容与当前用途 |
+|---|---|
+| `depth_baseline_v1` | ImageNet 初始化的 ResNet-18 整图深度基线及 `best.pt` |
+| `mean_offset_v1` | 弱主干共享整车距离修正模型 |
+| `angle_distill_v5` | 核心 B/D 教师、直接监督/B 蒸馏/D 蒸馏学生，三种子结果及最终权重 |
+| `angle_distill_v6` | 额外相机条件确认 |
+| `realcar_shape_v8` | 原始真实相对形状辅助训练及固定融合；论文仍使用其中对照 |
+| `canonical_shape_v9` | 真实车辆几何审计与车辆尺度信息；最终数据准备仍依赖这些记录 |
+| `height_aligned_v11` | 高度校正及 v12 复用的种子 42 匹配对照权重 |
+| `reprojected_real_v12` | 最终 RGB-D 重投影路线，三种子训练、评价和导出推理模型 |
+| `kitti_real_evaluation`、`real_shape_evaluation` | 早期真实道路诊断与扫描车辆评价 |
+| `kitti_confirmation_v13` | 新增 400 帧对应的固定车辆/激光点确认结果 |
+| `depth_anything_v14` | 官方通用深度比较、匹配细化、共享距离对照、最终报告与导出模型 |
+
+优先阅读：
+
+- `depth_anything_v14/完整报告_中文.md`
+- `reprojected_real_v12/README_reproduce_中文.md`
+- `reprojected_real_v12/实验报告_中文.md`
+- `angle_distill_v5/实验报告_中文.md`
+
+最终推理权重：
+
+- 弱主干：`reprojected_real_v12/frozen_fusion/real_seed{42,7,123}/depth_only.pt`。
+- 强主干：`depth_anything_v14/exports/studentD_seed{42,7,123}/depth_only.pt` 和 `exports/aux_real_seed{42,7,123}/depth_only.pt`；固定融合比例为 0.75/0.25。
+- 强主干共享距离修正：`depth_anything_v14/strong_prior/shared_distance/best.pt`。
+
+其他早期目录保留指标、逐轮历史及数据来源记录。未采用的旧权重、重复整批预测数组、旧论文截图已清理，详细清单见 `../docs/cleanup/`。历史 JSON 中记载的旧绝对路径与文件哈希代表当时的运行记录，未批量改写。

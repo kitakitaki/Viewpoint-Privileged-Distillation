@@ -1,0 +1,150 @@
+{
+  "complete_branches": 24,
+  "epochs_each": 15,
+  "runs": [
+    {
+      "kind": "teacherB",
+      "seed": 42,
+      "epochs": 15,
+      "best_validation_shape_mae_m": 0.2992410292277983
+    },
+    {
+      "kind": "teacherD",
+      "seed": 42,
+      "epochs": 15,
+      "best_validation_shape_mae_m": 0.30006585229731086
+    },
+    {
+      "kind": "direct",
+      "seed": 42,
+      "epochs": 15,
+      "best_validation_shape_mae_m": 0.19362229615749427
+    },
+    {
+      "kind": "studentB",
+      "seed": 42,
+      "epochs": 15,
+      "best_validation_shape_mae_m": 0.20121296611263526
+    },
+    {
+      "kind": "studentD",
+      "seed": 42,
+      "epochs": 15,
+      "best_validation_shape_mae_m": 0.1953567513718677
+    },
+    {
+      "kind": "aux_none",
+      "seed": 42,
+      "epochs": 15,
+      "best_validation_shape_mae_m": 0.19581046914634992
+    },
+    {
+      "kind": "aux_vkitti",
+      "seed": 42,
+      "epochs": 15,
+      "best_validation_shape_mae_m": 0.19357604738605683
+    },
+    {
+      "kind": "aux_real",
+      "seed": 42,
+      "epochs": 15,
+      "best_validation_shape_mae_m": 0.19767973378450426
+    },
+    {
+      "kind": "teacherB",
+      "seed": 7,
+      "epochs": 15,
+      "best_validation_shape_mae_m": 0.27274694291491003
+    },
+    {
+      "kind": "teacherD",
+      "seed": 7,
+      "epochs": 15,
+      "best_validation_shape_mae_m": 0.24442278351915542
+    },
+    {
+      "kind": "direct",
+      "seed": 7,
+      "epochs": 15,
+      "best_validation_shape_mae_m": 0.186439648278095
+    },
+    {
+      "kind": "studentB",
+      "seed": 7,
+      "epochs": 15,
+      "best_validation_shape_mae_m": 0.19217607597984263
+    },
+    {
+      "kind": "studentD",
+      "seed": 7,
+      "epochs": 15,
+      "best_validation_shape_mae_m": 0.18765168268626659
+    },
+    {
+      "kind": "aux_none",
+      "seed": 7,
+      "epochs": 15,
+      "best_validation_shape_mae_m": 0.19001867700761288
+    },
+    {
+      "kind": "aux_vkitti",
+      "seed": 7,
+      "epochs": 15,
+      "best_validation_shape_mae_m": 0.19067129108624242
+    },
+    {
+      "kind": "aux_real",
+      "seed": 7,
+      "epochs": 15,
+      "best_validation_shape_mae_m": 0.18598481884703563
+    },
+    {
+      "kind": "teacherB",
+      "seed": 123,
+      "epochs": 15,
+      "best_validation_shape_mae_m": 0.2681593471660686
+    },
+    {
+      "kind": "teacherD",
+      "seed": 123,
+      "epochs": 15,
+      "best_validation_shape_mae_m": 0.3244179760091868
+    },
+    {
+      "kind": "direct",
+      "seed": 123,
+      "epochs": 15,
+      "best_validation_shape_mae_m": 0.180370134804117
+    },
+    {
+      "kind": "studentB",
+      "seed": 123,
+      "epochs": 15,
+      "best_validation_shape_mae_m": 0.1862215248034827
+    },
+    {
+      "kind": "studentD",
+      "seed": 123,
+      "epochs": 15,
+      "best_validation_shape_mae_m": 0.18918185067086962
+    },
+    {
+      "kind": "aux_none",
+      "seed": 123,
+      "epochs": 15,
+      "best_validation_shape_mae_m": 0.18468544838865797
+    },
+    {
+      "kind": "aux_vkitti",
+      "seed": 123,
+      "epochs": 15,
+      "best_validation_shape_mae_m": 0.19438574690764873
+    },
+    {
+      "kind": "aux_real",
+      "seed": 123,
+      "epochs": 15,
+      "best_validation_shape_mae_m": 0.18473016928188765
+    }
+  ]
+}

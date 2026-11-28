@@ -1,0 +1,54 @@
+{
+  "val": {
+    "baseline": {
+      "shape_mae_m": 1.8398719548430902,
+      "absolute_mae_m": 3.217042567091507,
+      "mean_depth_error_m": 2.457435595939349,
+      "weight": 0.0
+    },
+    "ungated": {
+      "shape_mae_m": 0.9164329250986107,
+      "absolute_mae_m": 2.5535250515618584,
+      "mean_depth_error_m": 1.967974259763582,
+      "weight": 1.0
+    },
+    "gated": {
+      "shape_mae_m": 0.9164329250986107,
+      "absolute_mae_m": 2.5535250515618584,
+      "mean_depth_error_m": 1.967974259763582,
+      "weight": 1.0
+    },
+    "oracle_gate": {
+      "shape_mae_m": 0.9374897624658242,
+      "absolute_mae_m": 2.5524357502430552,
+      "mean_depth_error_m": 1.974341941179092,
+      "weight": 0.8238367821444528
+    }
+  },
+  "test": {
+    "baseline": {
+      "shape_mae_m": 3.294662284042368,
+      "absolute_mae_m": 6.932194388242223,
+      "mean_depth_error_m": 6.095208483125696,
+      "weight": 0.0
+    },
+    "ungated": {
+      "shape_mae_m": 1.4110664366377859,
+      "absolute_mae_m": 6.046015466926884,
+      "mean_depth_error_m": 5.529176665310883,
+      "weight": 1.0
+    },
+    "gated": {
+      "shape_mae_m": 1.4110664366377859,
+      "absolute_mae_m": 6.046015466926884,
+      "mean_depth_error_m": 5.529176665310883,
+      "weight": 1.0
+    },
+    "oracle_gate": {
+      "shape_mae_m": 1.416827275026184,
+      "absolute_mae_m": 5.9992347576310685,
+      "mean_depth_error_m": 5.487245078462252,
+      "weight": 0.7842141341014767
+    }
+  }
+}

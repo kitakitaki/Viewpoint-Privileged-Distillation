@@ -1,0 +1,32 @@
+{
+  "_id": "6a4f0c1d62630dc47ddc1abf",
+  "id": "xiaobiaodu/3DRealcar",
+  "author": "xiaobiaodu",
+  "sha": "eaf772d124bf21887fa57fb6195564608d18e9b0",
+  "lastModified": "2026-07-09T07:00:02.000Z",
+  "private": false,
+  "gated": false,
+  "disabled": false,
+  "tags": [
+    "license:apache-2.0",
+    "region:us"
+  ],
+  "downloads": 104,
+  "likes": 0,
+  "cardData": {
+    "license": "apache-2.0"
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes"
+    },
+    {
+      "rfilename": "README.md"
+    },
+    {
+      "rfilename": "annotation200.xlsx"
+    }
+  ],
+  "createdAt": "2026-07-09T02:49:01.000Z",
+  "usedStorage": 170680583
+}

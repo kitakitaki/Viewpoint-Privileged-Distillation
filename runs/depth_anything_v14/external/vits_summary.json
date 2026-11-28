@@ -1,0 +1,18 @@
+{
+  "cars": 627,
+  "images": 264,
+  "points": 279410,
+  "absolute_mae_m": 2.177103529813652,
+  "shape_mae_m": 1.4342334530985357,
+  "mean_distance_error_m": 1.8827068588369036,
+  "absrel": 0.12632048151230132,
+  "rmse_m": 3.1936260886513868,
+  "normalized_shape_mae": 0.6335711335789643,
+  "depth_order_accuracy": 0.7852718482094388,
+  "averaging": "vehicle-instance equal; same fixed reference pixels; raw metres without GT alignment",
+  "model": "vits",
+  "output_resolution": "original image; current refiner uses deployment PIL residual paste",
+  "test_GT_alignment": false,
+  "cohort": "runs/kitti_confirmation_v13/vehicles.json",
+  "metric_precision": "float64 per-car centering and metric calculation; original FP32 cached outputs unchanged"
+}

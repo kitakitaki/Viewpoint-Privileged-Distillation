@@ -1,0 +1,27 @@
+{
+  "seed": 123,
+  "source": "vkitti",
+  "strength": 0.1,
+  "epochs": 15,
+  "initial": "runs\\angle_distill_v5\\teacher_B_seed123\\best.pt",
+  "primary_observations": 3382,
+  "auxiliary_observations": 3382,
+  "validation_observations": 995,
+  "base_rate": 0.0003,
+  "ray_rate": 0.0001,
+  "shared": false,
+  "distill": true,
+  "rays": false,
+  "initialize": "B",
+  "angle_strength": 0.05,
+  "checkpoint_selection": "lowest Scene18 validation shape MAE, including epoch 0",
+  "baseline": {
+    "shape_mae_m": 0.23896491885297563,
+    "gradient_loss_m": 0.0283168489556937
+  },
+  "sealed_conditions": [
+    "Scene20/30-deg-right/Camera_0",
+    "Scene20/overcast/Camera_0"
+  ],
+  "confirmation_protocol": "../confirmation_protocol.json"
+}

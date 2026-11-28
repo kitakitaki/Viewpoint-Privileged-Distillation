@@ -1,0 +1,15 @@
+{"kind": "aux_vkitti", "seed": 42, "epoch": 1, "loss": 0.8264749322859746, "validation_shape_mae_m": 0.2806906438502834, "best_validation_shape_mae_m": 0.2806906438502834}
+{"kind": "aux_vkitti", "seed": 42, "epoch": 2, "loss": 0.7039834944144735, "validation_shape_mae_m": 0.28776246344474093, "best_validation_shape_mae_m": 0.2806906438502834}
+{"kind": "aux_vkitti", "seed": 42, "epoch": 3, "loss": 0.6158997138153832, "validation_shape_mae_m": 0.24056581580758693, "best_validation_shape_mae_m": 0.24056581580758693}
+{"kind": "aux_vkitti", "seed": 42, "epoch": 4, "loss": 0.5584604856821725, "validation_shape_mae_m": 0.22578702446953136, "best_validation_shape_mae_m": 0.22578702446953136}
+{"kind": "aux_vkitti", "seed": 42, "epoch": 5, "loss": 0.5500741541947959, "validation_shape_mae_m": 0.22426137056332737, "best_validation_shape_mae_m": 0.22426137056332737}
+{"kind": "aux_vkitti", "seed": 42, "epoch": 6, "loss": 0.52020104707412, "validation_shape_mae_m": 0.2285951278392394, "best_validation_shape_mae_m": 0.22426137056332737}
+{"kind": "aux_vkitti", "seed": 42, "epoch": 7, "loss": 0.47615584084447826, "validation_shape_mae_m": 0.21332787174974854, "best_validation_shape_mae_m": 0.21332787174974854}
+{"kind": "aux_vkitti", "seed": 42, "epoch": 8, "loss": 0.454352542476834, "validation_shape_mae_m": 0.2155156995034098, "best_validation_shape_mae_m": 0.21332787174974854}
+{"kind": "aux_vkitti", "seed": 42, "epoch": 9, "loss": 0.43578363898790107, "validation_shape_mae_m": 0.20173960721972, "best_validation_shape_mae_m": 0.20173960721972}
+{"kind": "aux_vkitti", "seed": 42, "epoch": 10, "loss": 0.42325358753496745, "validation_shape_mae_m": 0.2010815308845822, "best_validation_shape_mae_m": 0.2010815308845822}
+{"kind": "aux_vkitti", "seed": 42, "epoch": 11, "loss": 0.406943807764998, "validation_shape_mae_m": 0.19744729871800795, "best_validation_shape_mae_m": 0.19744729871800795}
+{"kind": "aux_vkitti", "seed": 42, "epoch": 12, "loss": 0.39904202745770506, "validation_shape_mae_m": 0.19357604738605683, "best_validation_shape_mae_m": 0.19357604738605683}
+{"kind": "aux_vkitti", "seed": 42, "epoch": 13, "loss": 0.3908104954181977, "validation_shape_mae_m": 0.20232326255072303, "best_validation_shape_mae_m": 0.19357604738605683}
+{"kind": "aux_vkitti", "seed": 42, "epoch": 14, "loss": 0.38585390923720486, "validation_shape_mae_m": 0.19834050332481537, "best_validation_shape_mae_m": 0.19357604738605683}
+{"kind": "aux_vkitti", "seed": 42, "epoch": 15, "loss": 0.3823878842423547, "validation_shape_mae_m": 0.19608310083648067, "best_validation_shape_mae_m": 0.19357604738605683}

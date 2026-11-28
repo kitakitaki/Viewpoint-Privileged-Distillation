@@ -1,0 +1,196 @@
+{
+  "teachers": {
+    "B": {
+      "train": {
+        "mean": 0.13275259284263305,
+        "std": 0.02639341295181117,
+        "seeds": [
+          0.16322510274615093,
+          0.11794277942243199,
+          0.11708989635931624
+        ]
+      },
+      "val": {
+        "mean": 0.25047709189567535,
+        "std": 0.010717560153125307,
+        "seeds": [
+          0.26016576312594675,
+          0.25230083943686293,
+          0.23896467312421632
+        ]
+      },
+      "test": {
+        "mean": 0.36655564871174867,
+        "std": 0.014966478552454187,
+        "seeds": [
+          0.3823657503634132,
+          0.3646942718169037,
+          0.352606923954929
+        ]
+      }
+    },
+    "D": {
+      "train": {
+        "mean": 0.12091680253176072,
+        "std": 0.0053344175833134255,
+        "seeds": [
+          0.12675238513216455,
+          0.11629152982944589,
+          0.11970649263367171
+        ]
+      },
+      "val": {
+        "mean": 0.1853964375016877,
+        "std": 0.001501561648515893,
+        "seeds": [
+          0.1863690439106232,
+          0.1836670675394523,
+          0.1861532010549876
+        ]
+      },
+      "test": {
+        "mean": 0.2605643003749644,
+        "std": 0.018903804886728603,
+        "seeds": [
+          0.2536960482996152,
+          0.28194206523723647,
+          0.24605478758804164
+        ]
+      }
+    }
+  },
+  "students": [
+    {
+      "model": "student_angle_l0.5_seed42",
+      "epochs": 15,
+      "best_epoch": 14,
+      "validation": 0.24381582072781557
+    },
+    {
+      "model": "student_angle_l0.5_seed42_initD",
+      "epochs": 15,
+      "best_epoch": 13,
+      "validation": 0.22619044953330078
+    },
+    {
+      "model": "student_baseline_l0_seed123_initB_flip",
+      "epochs": 15,
+      "best_epoch": 12,
+      "validation": 0.16722998038009185
+    },
+    {
+      "model": "student_baseline_l0_seed42",
+      "epochs": 15,
+      "best_epoch": 14,
+      "validation": 0.24751305570779134
+    },
+    {
+      "model": "student_baseline_l0_seed42_flip",
+      "epochs": 15,
+      "best_epoch": 6,
+      "validation": 0.20104503250825945
+    },
+    {
+      "model": "student_baseline_l0_seed42_initB",
+      "epochs": 15,
+      "best_epoch": 6,
+      "validation": 0.25120245129543933
+    },
+    {
+      "model": "student_baseline_l0_seed42_initB_flip",
+      "epochs": 15,
+      "best_epoch": 14,
+      "validation": 0.16276729317690858
+    },
+    {
+      "model": "student_baseline_l0_seed42_initD",
+      "epochs": 15,
+      "best_epoch": 13,
+      "validation": 0.2365727520093846
+    },
+    {
+      "model": "student_baseline_l0_seed7_initB_flip",
+      "epochs": 15,
+      "best_epoch": 15,
+      "validation": 0.1735145235218894
+    },
+    {
+      "model": "student_onlineB_f0.1_l0.5_seed42_initB_flip",
+      "epochs": 15,
+      "best_epoch": 14,
+      "validation": 0.21038791242256835
+    },
+    {
+      "model": "student_onlineD_f0.1_l0.5_seed42_initB_flip",
+      "epochs": 15,
+      "best_epoch": 14,
+      "validation": 0.1732786115989014
+    },
+    {
+      "model": "student_plain_l0.5_seed42",
+      "epochs": 15,
+      "best_epoch": 14,
+      "validation": 0.24449519022325775
+    },
+    {
+      "model": "student_plain_l0.5_seed42_initB",
+      "epochs": 15,
+      "best_epoch": 14,
+      "validation": 0.2470838002186624
+    },
+    {
+      "model": "student_plain_structure_l0.1_seed42_initB_flip",
+      "epochs": 15,
+      "best_epoch": 14,
+      "validation": 0.1626057437616377
+    },
+    {
+      "model": "student_plain_structure_l0.5_seed42_flip",
+      "epochs": 15,
+      "best_epoch": 15,
+      "validation": 0.18758777423794545
+    },
+    {
+      "model": "student_plain_structure_l0.5_seed42_initB_flip",
+      "epochs": 15,
+      "best_epoch": 14,
+      "validation": 0.17283553519290895
+    },
+    {
+      "model": "student_structure_l0.1_seed42_initB_flip",
+      "epochs": 15,
+      "best_epoch": 15,
+      "validation": 0.16168370427348505
+    },
+    {
+      "model": "student_structure_l0.5_seed42",
+      "epochs": 15,
+      "best_epoch": 14,
+      "validation": 0.24004216777469645
+    },
+    {
+      "model": "student_structure_l0.5_seed42_flip",
+      "epochs": 15,
+      "best_epoch": 15,
+      "validation": 0.17531060660304737
+    },
+    {
+      "model": "student_structure_l0.5_seed42_initB_flip",
+      "epochs": 15,
+      "best_epoch": 14,
+      "validation": 0.16314269273574628
+    },
+    {
+      "model": "student_structure_l0.5_seed42_initD_flip",
+      "epochs": 15,
+      "best_epoch": 14,
+      "validation": 0.17408708792984784
+    },
+    {
+      "model": "student_warpB_f0.5_l0.1_seed42_initB_flip",
+      "epochs": 11,
+      "best_epoch": 11,
+      "validation": 0.17738614998121358
+    }
+  ]
+}

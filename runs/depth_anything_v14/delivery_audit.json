@@ -1,0 +1,77 @@
+{
+  "verified": true,
+  "official_weights_unchanged": true,
+  "matched_training_branches": 24,
+  "epochs_each": 15,
+  "five_channel_exports": 18,
+  "complete_fixed_cohort_cars": 627,
+  "primary_metrics_means": {
+    "mean_only_shared_distance": {
+      "absolute_mae_m": 1.969776938750668,
+      "shape_mae_m": 1.2888194087262805
+    },
+    "direct_preserve_mean": {
+      "absolute_mae_m": 2.2023155750524266,
+      "shape_mae_m": 0.3988313630859508
+    },
+    "direct_shared_distance": {
+      "absolute_mae_m": 1.4287900522670043,
+      "shape_mae_m": 0.39882171611430595
+    },
+    "studentB_preserve_mean": {
+      "absolute_mae_m": 2.199949712398395,
+      "shape_mae_m": 0.39724127536868026
+    },
+    "studentB_shared_distance": {
+      "absolute_mae_m": 1.4272863436893004,
+      "shape_mae_m": 0.39723203450429506
+    },
+    "studentD_preserve_mean": {
+      "absolute_mae_m": 2.2003400035362337,
+      "shape_mae_m": 0.4011173394468967
+    },
+    "studentD_shared_distance": {
+      "absolute_mae_m": 1.4280999949714352,
+      "shape_mae_m": 0.40110801046345435
+    },
+    "aux_none_preserve_mean": {
+      "absolute_mae_m": 2.199417547093885,
+      "shape_mae_m": 0.4006631810172128
+    },
+    "aux_none_shared_distance": {
+      "absolute_mae_m": 1.427594946609983,
+      "shape_mae_m": 0.400653858813729
+    },
+    "aux_vkitti_preserve_mean": {
+      "absolute_mae_m": 2.19928733939051,
+      "shape_mae_m": 0.4004025402399749
+    },
+    "aux_vkitti_shared_distance": {
+      "absolute_mae_m": 1.4276731418712523,
+      "shape_mae_m": 0.40039340949143704
+    },
+    "aux_real_preserve_mean": {
+      "absolute_mae_m": 2.199081341090521,
+      "shape_mae_m": 0.3961637363198825
+    },
+    "aux_real_shared_distance": {
+      "absolute_mae_m": 1.4265248334744376,
+      "shape_mae_m": 0.39615445443452096
+    }
+  },
+  "RGB_only_inference_verified": true,
+  "shared_distance_RGB_inference_verified": true,
+  "dense_virtual_role": "in-domain GT-mask diagnostic",
+  "bilingual_equations": 14,
+  "bilingual_tables": 9,
+  "bilingual_references": 7,
+  "pages": {
+    "english": 6,
+    "chinese": 5
+  },
+  "compile_warnings": 0,
+  "rendered_page_review": true,
+  "automatic_shutdown_enabled": true,
+  "automatic_shutdown_phase": "waiting",
+  "automatic_shutdown_countdown_seconds": 120
+}

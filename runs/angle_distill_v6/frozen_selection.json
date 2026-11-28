@@ -1,0 +1,25 @@
+{
+  "date": "2026-11-25",
+  "models": {
+    "baseline": "../angle_distill_v5/student_baseline_l0_seed{seed}_initB_flip",
+    "plain": "../angle_distill_v5/student_warpB_f0.5_l0.1_seed{seed}_initB_flip",
+    "angle": "../angle_distill_v5/student_warpD_f0.5_l0.1_seed{seed}_initB_flip"
+  },
+  "extra_splits": [
+    "view15"
+  ],
+  "new_centered_recipe_selected": false,
+  "pilot_candidate": {
+    "tag": "student_centerD_f0.3_l0.1_seed42_initB_flip",
+    "mode": "D",
+    "seed": 42,
+    "initialize": "B",
+    "warped": true,
+    "centered": true,
+    "feature_strength": 0.3,
+    "strength": 0.1,
+    "best_validation_shape_mae_m": 0.16272078981651134
+  },
+  "previous_validation": 0.16103517543805304,
+  "selection": "Scene18 only; decision frozen before evaluating the 15-deg-left camera heading"
+}

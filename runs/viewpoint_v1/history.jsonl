@@ -1,0 +1,6 @@
+{"epoch": 1, "train_cosine_loss": 0.21706187552860323, "val_circular_mae_deg": 77.33295042718476}
+{"epoch": 2, "train_cosine_loss": 0.04581242621401852, "val_circular_mae_deg": 90.50662798857569}
+{"epoch": 3, "train_cosine_loss": 0.022468834834278754, "val_circular_mae_deg": 81.24312354619778}
+{"epoch": 4, "train_cosine_loss": 0.019400788330525724, "val_circular_mae_deg": 80.57108327587645}
+{"epoch": 5, "train_cosine_loss": 0.0114030719686405, "val_circular_mae_deg": 83.6290845861387}
+{"epoch": 6, "train_cosine_loss": 0.01145991296639209, "val_circular_mae_deg": 106.19232717542792}

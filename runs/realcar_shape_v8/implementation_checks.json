@@ -1,0 +1,11 @@
+{
+  "reflection": "passed: reverse ray grid and negate x",
+  "arbitrary_scanner_scale_cancellation": "passed",
+  "split_convolution_export_max_error": 1.9073486328125e-06,
+  "real_training_images": 434,
+  "real_training_vehicles": 17,
+  "road_training_images": 3382,
+  "reference_length_is_numerical_unit": true,
+  "inference_requires_known_intrinsics": true,
+  "inference_requires_observation_angle": false
+}

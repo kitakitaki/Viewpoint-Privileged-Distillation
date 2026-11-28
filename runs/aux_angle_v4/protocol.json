@@ -1,0 +1,56 @@
+{
+  "date": "2026-11-25",
+  "train_scenes": [
+    "Scene01",
+    "Scene02",
+    "Scene06"
+  ],
+  "validation": "Scene18",
+  "evaluation": "Scene20",
+  "training_observations": 3382,
+  "validation_observations": 995,
+  "masks": "ground truth for the core training experiment",
+  "initialization": "same angle-free 3DRealCar B_pretrain checkpoint for all groups",
+  "realcar_angle_labels_used": false,
+  "inference_angle_input": false,
+  "epochs": 18,
+  "batch": 24,
+  "learning_rate": 0.0003,
+  "seeds": [
+    42,
+    7,
+    123
+  ],
+  "screen": [
+    {
+      "mode": "B",
+      "strength": 0.0
+    },
+    {
+      "mode": "G",
+      "strength": 0.1
+    },
+    {
+      "mode": "S",
+      "strength": 0.1
+    },
+    {
+      "mode": "S",
+      "strength": 0.3
+    }
+  ],
+  "selection": "Select S strength using seed-42 validation shape MAE, then repeat B/G/S on seeds 7 and 123. Do not choose a seed or mode using Scene20.",
+  "metric_shape_amplitude": "global learned metric gain, independent of coarse distance",
+  "distance_offset": "frozen shared mean_offset_v1, identical for every method",
+  "gradient_projection_extension": {
+    "reason": "Training-only gradient diagnostic found 5/8 batch directions in conflict at the spatial decoder; projection experiment added before evaluating Scene20.",
+    "method": "One-sided auxiliary gradient projection at the decoder feature, independently per sample",
+    "source": "https://arxiv.org/abs/2001.06782",
+    "strength": 0.3,
+    "seeds": [
+      42,
+      7,
+      123
+    ]
+  }
+}

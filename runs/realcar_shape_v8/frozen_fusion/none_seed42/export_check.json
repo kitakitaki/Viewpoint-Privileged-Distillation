@@ -1,0 +1,13 @@
+{
+  "seed": 42,
+  "source": "none",
+  "input_channels": 5,
+  "networks": 2,
+  "angle_parameters_removed": true,
+  "ray_inputs": false,
+  "training_heads_removed": true,
+  "max_export_error_m": 0.0,
+  "max_reload_error_m": 0.0,
+  "comparison_device": "cpu",
+  "trainable_parameters": 2330562
+}

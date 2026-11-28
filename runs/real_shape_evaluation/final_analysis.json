@@ -1,0 +1,258 @@
+{
+  "results": {
+    "base": {
+      "normalized_shape_mae": {
+        "mean": 0.668350466257996,
+        "sample_std": 0.023538954237152836,
+        "seeds": {
+          "42": 0.6742607312897841,
+          "7": 0.6883710588018099,
+          "123": 0.642419608682394
+        }
+      },
+      "shape_correlation": {
+        "mean": 0.5445085488932415,
+        "sample_std": 0.024072727669731106,
+        "seeds": {
+          "42": 0.5467260843298087,
+          "7": 0.519403779009978,
+          "123": 0.5673957833399376
+        }
+      },
+      "depth_order_accuracy": {
+        "mean": 0.7853941687790086,
+        "sample_std": 0.01678204728278844,
+        "seeds": {
+          "42": 0.7765200180561825,
+          "7": 0.7749123233445606,
+          "123": 0.8047501649362825
+        }
+      },
+      "vehicles": {
+        "2024_09_23_10_30_07_anonymous _sedan": {
+          "views": 44,
+          "normalized_shape_mae": 0.6462380172628345,
+          "sample_std_across_seeds": 0.024810226760752754,
+          "seed_values": [
+            0.6459870375692844,
+            0.6711727817627516,
+            0.6215542324564673
+          ]
+        },
+        "2024_09_29_10_41_38_anonymous _suv": {
+          "views": 16,
+          "normalized_shape_mae": 0.7291597009946903,
+          "sample_std_across_seeds": 0.02670818997592353,
+          "seed_values": [
+            0.7520133890211582,
+            0.7356663206592202,
+            0.6997993933036923
+          ]
+        }
+      }
+    },
+    "none": {
+      "normalized_shape_mae": {
+        "mean": 0.6685150678786966,
+        "sample_std": 0.021808844727424687,
+        "seeds": {
+          "42": 0.6787618247171243,
+          "7": 0.6833135038614273,
+          "123": 0.6434698750575384
+        }
+      },
+      "shape_correlation": {
+        "mean": 0.5444704182601222,
+        "sample_std": 0.019156977654711284,
+        "seeds": {
+          "42": 0.5446573492760459,
+          "7": 0.525220659126838,
+          "123": 0.563533246377483
+        }
+      },
+      "depth_order_accuracy": {
+        "mean": 0.7811822169751265,
+        "sample_std": 0.020885709011206538,
+        "seeds": {
+          "42": 0.7690475363727908,
+          "7": 0.7692003194555367,
+          "123": 0.8052987950970519
+        }
+      },
+      "vehicles": {
+        "2024_09_23_10_30_07_anonymous _sedan": {
+          "views": 44,
+          "normalized_shape_mae": 0.6465160264210268,
+          "sample_std_across_seeds": 0.022918857910720822,
+          "seed_values": [
+            0.6539996307004582,
+            0.6647576452656225,
+            0.6207908032969995
+          ]
+        },
+        "2024_09_29_10_41_38_anonymous _suv": {
+          "views": 16,
+          "normalized_shape_mae": 0.7290124318872889,
+          "sample_std_across_seeds": 0.021023206991362557,
+          "seed_values": [
+            0.7468578582629561,
+            0.7343421149998903,
+            0.7058373223990202
+          ]
+        }
+      }
+    },
+    "vkitti": {
+      "normalized_shape_mae": {
+        "mean": 0.6637969426810741,
+        "sample_std": 0.025893351015058595,
+        "seeds": {
+          "42": 0.6748691198726495,
+          "7": 0.6823133133351803,
+          "123": 0.6342083948353926
+        }
+      },
+      "shape_correlation": {
+        "mean": 0.5503107034911712,
+        "sample_std": 0.02353467873313316,
+        "seeds": {
+          "42": 0.5508694763605794,
+          "7": 0.526501613855362,
+          "123": 0.5735610202575724
+        }
+      },
+      "depth_order_accuracy": {
+        "mean": 0.7805132122643147,
+        "sample_std": 0.02036622675881248,
+        "seeds": {
+          "42": 0.769033647001632,
+          "7": 0.7684780721552832,
+          "123": 0.804027917636029
+        }
+      },
+      "vehicles": {
+        "2024_09_23_10_30_07_anonymous _sedan": {
+          "views": 44,
+          "normalized_shape_mae": 0.6414245202234298,
+          "sample_std_across_seeds": 0.027316412728295113,
+          "seed_values": [
+            0.6505832289430228,
+            0.6629846942695704,
+            0.6107056374576959
+          ]
+        },
+        "2024_09_29_10_41_38_anonymous _suv": {
+          "views": 16,
+          "normalized_shape_mae": 0.7253211044395963,
+          "sample_std_across_seeds": 0.02314025959729626,
+          "seed_values": [
+            0.7416553199291229,
+            0.7354670157656074,
+            0.6988409776240587
+          ]
+        }
+      }
+    },
+    "real": {
+      "normalized_shape_mae": {
+        "mean": 0.5924111540532774,
+        "sample_std": 0.019537325337481547,
+        "seeds": {
+          "42": 0.5926867266496022,
+          "7": 0.6118092354387045,
+          "123": 0.5727375000715256
+        }
+      },
+      "shape_correlation": {
+        "mean": 0.6219047304100563,
+        "sample_std": 0.019471942218928125,
+        "seeds": {
+          "42": 0.6309695287180754,
+          "7": 0.5995529988470177,
+          "123": 0.6351916636650761
+        }
+      },
+      "depth_order_accuracy": {
+        "mean": 0.8277278146231929,
+        "sample_std": 0.014153373710035578,
+        "seeds": {
+          "42": 0.8185700892392097,
+          "7": 0.8205840480572242,
+          "123": 0.8440293065731449
+        }
+      },
+      "vehicles": {
+        "2024_09_23_10_30_07_anonymous _sedan": {
+          "views": 44,
+          "normalized_shape_mae": 0.5580436533712075,
+          "sample_std_across_seeds": 0.02208991576037606,
+          "seed_values": [
+            0.5560135705904528,
+            0.5810785369778221,
+            0.5370388525453481
+          ]
+        },
+        "2024_09_29_10_41_38_anonymous _suv": {
+          "views": 16,
+          "normalized_shape_mae": 0.6869217809289694,
+          "sample_std_across_seeds": 0.01393719031197875,
+          "seed_values": [
+            0.6935379058122635,
+            0.696318656206131,
+            0.6709087807685137
+          ]
+        }
+      }
+    }
+  },
+  "comparisons": {
+    "base": {
+      "relative_normalized_shape_reduction": 0.1136219933082303,
+      "improved_seeds": 3,
+      "per_vehicle": {
+        "2024_09_23_10_30_07_anonymous _sedan": {
+          "real_minus_control": -0.08819436389162694,
+          "views": 44
+        },
+        "2024_09_29_10_41_38_anonymous _suv": {
+          "real_minus_control": -0.04223792006572091,
+          "views": 16
+        }
+      }
+    },
+    "none": {
+      "relative_normalized_shape_reduction": 0.11384023708980706,
+      "improved_seeds": 3,
+      "per_vehicle": {
+        "2024_09_23_10_30_07_anonymous _sedan": {
+          "real_minus_control": -0.08847237304981925,
+          "views": 44
+        },
+        "2024_09_29_10_41_38_anonymous _suv": {
+          "real_minus_control": -0.04209065095831954,
+          "views": 16
+        }
+      }
+    },
+    "vkitti": {
+      "relative_normalized_shape_reduction": 0.10754160502678689,
+      "improved_seeds": 3,
+      "per_vehicle": {
+        "2024_09_23_10_30_07_anonymous _sedan": {
+          "real_minus_control": -0.08338086685222224,
+          "views": 44
+        },
+        "2024_09_29_10_41_38_anonymous _suv": {
+          "real_minus_control": -0.038399323510626915,
+          "views": 16
+        }
+      }
+    }
+  },
+  "vehicles": 2,
+  "views": 60,
+  "scope": "held-out scanner-captured passenger cars; identity-disjoint split",
+  "independent_unit": "vehicle identity; correlated frames are not independent vehicles",
+  "model_selection": "All v8 weights and .25 fusion selected on Scene18 before scanner test scoring",
+  "uncertainty": "Sample standard deviations describe training seeds; no two-car population confidence interval"
+}

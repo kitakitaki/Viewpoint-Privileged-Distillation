@@ -1,0 +1,18 @@
+[
+  {
+    "name": "HQ200/2024_09_21_09_23_17_anonymous _sedan/export.obj",
+    "size": 7056085,
+    "compressed": 1774675,
+    "offset": 3599539862,
+    "method": 8,
+    "crc": 3457992914
+  },
+  {
+    "name": "HQ200/2024_09_21_09_23_17_anonymous _sedan/textured_output.obj",
+    "size": 13806581,
+    "compressed": 3140206,
+    "offset": 3772407550,
+    "method": 8,
+    "crc": 3480888788
+  }
+]

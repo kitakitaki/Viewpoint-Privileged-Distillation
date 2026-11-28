@@ -1,0 +1,8 @@
+{
+  "mode": "D",
+  "split": "val",
+  "checkpoint_epoch": 6,
+  "vehicle_observations": 995,
+  "baseline_shape_mae_m": 1.7563307113683404,
+  "refined_shape_mae_m": 0.4952874253592898
+}

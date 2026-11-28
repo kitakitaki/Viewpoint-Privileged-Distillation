@@ -1,0 +1,8 @@
+{"epoch": 1, "loss": 0.7945672385394573, "val_shape_mae": 0.7266031070612371, "unit": "standardized"}
+{"epoch": 2, "loss": 0.8133622780442238, "val_shape_mae": 0.729326861910522, "unit": "standardized"}
+{"epoch": 3, "loss": 0.7815800122916698, "val_shape_mae": 0.7042475049383938, "unit": "standardized"}
+{"epoch": 4, "loss": 0.7553666718304157, "val_shape_mae": 0.6570547488518059, "unit": "standardized"}
+{"epoch": 5, "loss": 0.7401548363268375, "val_shape_mae": 0.6871765938121825, "unit": "standardized"}
+{"epoch": 6, "loss": 0.7594165466725826, "val_shape_mae": 0.6743968203663826, "unit": "standardized"}
+{"epoch": 7, "loss": 0.7404538951814175, "val_shape_mae": 0.6628286950290203, "unit": "standardized"}
+{"epoch": 8, "loss": 0.7564468383789062, "val_shape_mae": 0.6645166110247374, "unit": "standardized"}

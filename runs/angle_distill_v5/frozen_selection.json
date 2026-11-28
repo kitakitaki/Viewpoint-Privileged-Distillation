@@ -1,0 +1,20 @@
+{
+  "date": "2026-11-25",
+  "models": {
+    "baseline": "student_baseline_l0_seed{seed}_initB_flip",
+    "plain": "student_warpB_f0.5_l0.1_seed{seed}_initB_flip",
+    "angle": "student_warpD_f0.5_l0.1_seed{seed}_initB_flip"
+  },
+  "chosen": {
+    "family": "warp",
+    "feature": 0.5,
+    "strength": 0.1,
+    "initialize": "B",
+    "angle": "student_warpD_f0.5_l0.1_seed{seed}_initB_flip",
+    "plain": "student_warpB_f0.5_l0.1_seed{seed}_initB_flip",
+    "pilot_validation": 0.16103517543805304
+  },
+  "selection": "Scene18 only; no student test or right-camera scores used for recipe selection",
+  "recipe_frozen_before_confirmation": true,
+  "evaluation_frozen_before_test": true
+}

@@ -1,0 +1,8 @@
+{
+  "pair_shape_positive_affine_invariance": true,
+  "canonical_target_positive_affine_invariance": true,
+  "angle_reflection_consistent": true,
+  "projected_auxiliary_nonconflicting_with_primary": true,
+  "test_conflicting_cosine": -0.9486832618713379,
+  "projected_gradient_dot_primary": 0.0
+}

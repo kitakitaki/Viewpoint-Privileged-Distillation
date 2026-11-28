@@ -1,0 +1,42 @@
+{
+  "created_local": "2026-11-26",
+  "purpose": "test camera-elevation mismatch using a training-only geometric label transformation",
+  "elevation": {
+    "road_abs_vertical_projection_quantiles": [
+      5.5670061556156725e-05,
+      0.0006972588889766484,
+      0.04116590321063996
+    ],
+    "real_abs_vertical_projection_quantiles": [
+      0.18366634845733643,
+      0.2566516250371933,
+      0.33655834197998047
+    ],
+    "real_vertical_component_relative_rms": [
+      0.11221136525273323,
+      0.28513459861278534,
+      0.7842852771282196
+    ],
+    "real_training_images": 466,
+    "real_training_cars": 18,
+    "formula": "q_horizontal = center(q_camera_Z - w_up * q_object_up) / sqrt(1 - w_up^2)",
+    "scope": "training metadata only"
+  },
+  "seed": 42,
+  "cases": [
+    "none",
+    "vkitti_level",
+    "real_raw",
+    "real_level"
+  ],
+  "epochs": 15,
+  "base_learning_rate": 0.0003,
+  "relative_loss_weight": 0.1,
+  "angle_head_weight": 0.05,
+  "distillation_geometry": 0.1,
+  "distillation_affinity": 0.5,
+  "base_initialization": "same original v5 B teacher",
+  "inference": "RGB,D0/80,mask only; no elevation, angles, intrinsics, coordinates at inference",
+  "fusion": "fixed .25 with original v5 angle student, inherited v8 coefficient, no new grid",
+  "selection": "Scene18 only; KITTI and v8 views are reported diagnostic conditions; 30-deg-right and overcast remain reserved"
+}

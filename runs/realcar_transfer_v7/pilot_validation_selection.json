@@ -1,0 +1,55 @@
+{
+  "trials": [
+    {
+      "tag": "adapt_expanded_vkitti_l0.03_frame_seed42",
+      "source": "expanded",
+      "auxiliary": "vkitti",
+      "strength": 0.03,
+      "pairwise": false,
+      "initial": "runs\\angle_distill_v5\\teacher_B_seed42\\best.pt",
+      "seed": 42,
+      "best_validation_shape_mae_m": 0.16999412600943192
+    },
+    {
+      "tag": "adapt_expanded_real_l0.03_frame_seed42",
+      "source": "expanded",
+      "auxiliary": "real",
+      "strength": 0.03,
+      "pairwise": false,
+      "initial": "runs\\angle_distill_v5\\teacher_B_seed42\\best.pt",
+      "seed": 42,
+      "best_validation_shape_mae_m": 0.1674883019684547
+    },
+    {
+      "tag": "adapt_expanded_real_l0.03_pair_seed42",
+      "source": "expanded",
+      "auxiliary": "real",
+      "strength": 0.03,
+      "pairwise": true,
+      "initial": "runs\\angle_distill_v5\\teacher_B_seed42\\best.pt",
+      "seed": 42,
+      "best_validation_shape_mae_m": 0.17171755332368702
+    },
+    {
+      "tag": "adapt_expanded_vkitti_l0.03_pair_seed42",
+      "source": "expanded",
+      "auxiliary": "vkitti",
+      "strength": 0.03,
+      "pairwise": true,
+      "initial": "runs\\angle_distill_v5\\teacher_B_seed42\\best.pt",
+      "seed": 42,
+      "best_validation_shape_mae_m": 0.16955502490751706
+    }
+  ],
+  "best": {
+    "tag": "adapt_expanded_real_l0.03_frame_seed42",
+    "source": "expanded",
+    "auxiliary": "real",
+    "strength": 0.03,
+    "pairwise": false,
+    "initial": "runs\\angle_distill_v5\\teacher_B_seed42\\best.pt",
+    "seed": 42,
+    "best_validation_shape_mae_m": 0.1674883019684547
+  },
+  "selection_data": "Scene18 validation only; road test scores not computed"
+}

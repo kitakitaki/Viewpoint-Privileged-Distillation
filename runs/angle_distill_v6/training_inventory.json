@@ -1,0 +1,189 @@
+{
+  "counts": {
+    "teacher": 6,
+    "student": 30
+  },
+  "total": 36,
+  "models": [
+    {
+      "folder": "runs\\angle_distill_v5\\student_angle_l0.5_seed42",
+      "epochs": 15,
+      "role": "student"
+    },
+    {
+      "folder": "runs\\angle_distill_v5\\student_angle_l0.5_seed42_initD",
+      "epochs": 15,
+      "role": "student"
+    },
+    {
+      "folder": "runs\\angle_distill_v5\\student_baseline_l0_seed123_initB_flip",
+      "epochs": 15,
+      "role": "student"
+    },
+    {
+      "folder": "runs\\angle_distill_v5\\student_baseline_l0_seed42",
+      "epochs": 15,
+      "role": "student"
+    },
+    {
+      "folder": "runs\\angle_distill_v5\\student_baseline_l0_seed42_flip",
+      "epochs": 15,
+      "role": "student"
+    },
+    {
+      "folder": "runs\\angle_distill_v5\\student_baseline_l0_seed42_initB",
+      "epochs": 15,
+      "role": "student"
+    },
+    {
+      "folder": "runs\\angle_distill_v5\\student_baseline_l0_seed42_initB_flip",
+      "epochs": 15,
+      "role": "student"
+    },
+    {
+      "folder": "runs\\angle_distill_v5\\student_baseline_l0_seed42_initD",
+      "epochs": 15,
+      "role": "student"
+    },
+    {
+      "folder": "runs\\angle_distill_v5\\student_baseline_l0_seed7_initB_flip",
+      "epochs": 15,
+      "role": "student"
+    },
+    {
+      "folder": "runs\\angle_distill_v5\\student_onlineB_f0.1_l0.5_seed42_initB_flip",
+      "epochs": 15,
+      "role": "student"
+    },
+    {
+      "folder": "runs\\angle_distill_v5\\student_onlineD_f0.1_l0.5_seed42_initB_flip",
+      "epochs": 15,
+      "role": "student"
+    },
+    {
+      "folder": "runs\\angle_distill_v5\\student_plain_l0.5_seed42",
+      "epochs": 15,
+      "role": "student"
+    },
+    {
+      "folder": "runs\\angle_distill_v5\\student_plain_l0.5_seed42_initB",
+      "epochs": 15,
+      "role": "student"
+    },
+    {
+      "folder": "runs\\angle_distill_v5\\student_plain_structure_l0.1_seed42_initB_flip",
+      "epochs": 15,
+      "role": "student"
+    },
+    {
+      "folder": "runs\\angle_distill_v5\\student_plain_structure_l0.5_seed42_flip",
+      "epochs": 15,
+      "role": "student"
+    },
+    {
+      "folder": "runs\\angle_distill_v5\\student_plain_structure_l0.5_seed42_initB_flip",
+      "epochs": 15,
+      "role": "student"
+    },
+    {
+      "folder": "runs\\angle_distill_v5\\student_structure_l0.1_seed42_initB_flip",
+      "epochs": 15,
+      "role": "student"
+    },
+    {
+      "folder": "runs\\angle_distill_v5\\student_structure_l0.5_seed42",
+      "epochs": 15,
+      "role": "student"
+    },
+    {
+      "folder": "runs\\angle_distill_v5\\student_structure_l0.5_seed42_flip",
+      "epochs": 15,
+      "role": "student"
+    },
+    {
+      "folder": "runs\\angle_distill_v5\\student_structure_l0.5_seed42_initB_flip",
+      "epochs": 15,
+      "role": "student"
+    },
+    {
+      "folder": "runs\\angle_distill_v5\\student_structure_l0.5_seed42_initD_flip",
+      "epochs": 15,
+      "role": "student"
+    },
+    {
+      "folder": "runs\\angle_distill_v5\\student_warpB_f0.5_l0.1_seed123_initB_flip",
+      "epochs": 15,
+      "role": "student"
+    },
+    {
+      "folder": "runs\\angle_distill_v5\\student_warpB_f0.5_l0.1_seed42_initB_flip",
+      "epochs": 15,
+      "role": "student"
+    },
+    {
+      "folder": "runs\\angle_distill_v5\\student_warpB_f0.5_l0.1_seed7_initB_flip",
+      "epochs": 15,
+      "role": "student"
+    },
+    {
+      "folder": "runs\\angle_distill_v5\\student_warpD_f0.5_l0.1_seed123_initB_flip",
+      "epochs": 15,
+      "role": "student"
+    },
+    {
+      "folder": "runs\\angle_distill_v5\\student_warpD_f0.5_l0.1_seed42_initB_flip",
+      "epochs": 15,
+      "role": "student"
+    },
+    {
+      "folder": "runs\\angle_distill_v5\\student_warpD_f0.5_l0.1_seed7_initB_flip",
+      "epochs": 15,
+      "role": "student"
+    },
+    {
+      "folder": "runs\\angle_distill_v5\\teacher_B_seed123",
+      "epochs": 15,
+      "role": "teacher"
+    },
+    {
+      "folder": "runs\\angle_distill_v5\\teacher_B_seed42",
+      "epochs": 15,
+      "role": "teacher"
+    },
+    {
+      "folder": "runs\\angle_distill_v5\\teacher_B_seed7",
+      "epochs": 15,
+      "role": "teacher"
+    },
+    {
+      "folder": "runs\\angle_distill_v5\\teacher_D_seed123",
+      "epochs": 15,
+      "role": "teacher"
+    },
+    {
+      "folder": "runs\\angle_distill_v5\\teacher_D_seed42",
+      "epochs": 15,
+      "role": "teacher"
+    },
+    {
+      "folder": "runs\\angle_distill_v5\\teacher_D_seed7",
+      "epochs": 15,
+      "role": "teacher"
+    },
+    {
+      "folder": "runs\\angle_distill_v6\\student_centerB_f0.3_l0.1_seed42_initB_flip",
+      "epochs": 15,
+      "role": "student"
+    },
+    {
+      "folder": "runs\\angle_distill_v6\\student_centerD_f0.1_l0.1_seed42_initB_flip",
+      "epochs": 15,
+      "role": "student"
+    },
+    {
+      "folder": "runs\\angle_distill_v6\\student_centerD_f0.3_l0.1_seed42_initB_flip",
+      "epochs": 15,
+      "role": "student"
+    }
+  ]
+}

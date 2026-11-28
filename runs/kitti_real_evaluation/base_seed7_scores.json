@@ -1,0 +1,14 @@
+{
+  "seed": 7,
+  "source": "base",
+  "cars": 119,
+  "frames": 53,
+  "laser_points": 50250,
+  "shape_mae_m": 0.35090186791259703,
+  "normalized_shape_mae": 0.4905307903384962,
+  "shape_correlation": 0.6924721599251282,
+  "depth_order_accuracy": 0.8115217380401912,
+  "model_selection": "frozen v8 before KITTI access",
+  "inference_angles": false,
+  "gt_input_to_refiner": false
+}

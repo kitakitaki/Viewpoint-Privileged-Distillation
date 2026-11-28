@@ -1,0 +1,44 @@
+{
+  "stage": "frozen v8 joint view/shape + output blending confirmation",
+  "pilot_seed": 42,
+  "confirmation_seeds": [
+    7,
+    123
+  ],
+  "all_reported_seeds": [
+    42,
+    7,
+    123
+  ],
+  "sources": [
+    "none",
+    "real",
+    "vkitti"
+  ],
+  "initialize": "same v5 B teacher per seed",
+  "road_teacher": "same frozen v5 D teacher per seed",
+  "epochs": 15,
+  "primary_batch": 16,
+  "auxiliary_batch": 8,
+  "learning_rate": 0.0003,
+  "auxiliary_head_learning_rate": 0.0001,
+  "schedule": "cosine to 0",
+  "relative_shape_weight": 0.1,
+  "angle_loss_weight_main_and_aux": 0.05,
+  "geometry_distillation_weight": 0.1,
+  "affinity_weight": 0.5,
+  "inference_inputs": "RGB,D0,mask; no rays or angles",
+  "fusion": {
+    "type": "output",
+    "base_weight": 0.75,
+    "auxiliary_weight": 0.25,
+    "base": "original v5 D-distilled student of same seed",
+    "networks": 2
+  },
+  "selection": "per-run lowest Scene18 shape MAE checkpoint; same coefficient .25 for all sources and confirmation seeds; no coefficient selection on confirmation",
+  "holdout": "all Scene20 scores including 15-deg-right remain unused",
+  "training_source_sha256": "6dbc936c3015429ef1e4d485d0a5e9c3c9ae4a46a31d33bc474a8730ffdf7908",
+  "evidence": "interpolation_seed42/results.json",
+  "data": "fixed v8 17 training vehicles / 434 crops; new downloads excluded",
+  "success": "real fusion beats original and matched none/VK fusion on repeated seeds; inspect final road/view generalization"
+}

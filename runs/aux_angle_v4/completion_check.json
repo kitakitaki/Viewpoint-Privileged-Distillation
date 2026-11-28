@@ -1,0 +1,9 @@
+{
+  "completed_training_runs": 13,
+  "epochs_per_run": 18,
+  "depth_only_exports": 12,
+  "angle_parameters_in_exports": 0,
+  "raw_rgb_inference_executed": true,
+  "selected_by_mean_validation": "B",
+  "english_manuscript_build_issues": []
+}

@@ -1,0 +1,37 @@
+{
+  "Scene01": {
+    "left_camera_tracks": 93,
+    "tracks_with_at_least_3_frames": 93,
+    "span_at_least_30_deg": 80,
+    "span_at_least_60_deg": 17,
+    "max_span_deg": 110.5
+  },
+  "Scene02": {
+    "left_camera_tracks": 17,
+    "tracks_with_at_least_3_frames": 17,
+    "span_at_least_30_deg": 8,
+    "span_at_least_60_deg": 3,
+    "max_span_deg": 196.76
+  },
+  "Scene06": {
+    "left_camera_tracks": 15,
+    "tracks_with_at_least_3_frames": 15,
+    "span_at_least_30_deg": 12,
+    "span_at_least_60_deg": 5,
+    "max_span_deg": 88.61
+  },
+  "Scene18": {
+    "left_camera_tracks": 21,
+    "tracks_with_at_least_3_frames": 21,
+    "span_at_least_30_deg": 11,
+    "span_at_least_60_deg": 0,
+    "max_span_deg": 39.96
+  },
+  "Scene20": {
+    "left_camera_tracks": 127,
+    "tracks_with_at_least_3_frames": 127,
+    "span_at_least_30_deg": 87,
+    "span_at_least_60_deg": 5,
+    "max_span_deg": 143.25
+  }
+}

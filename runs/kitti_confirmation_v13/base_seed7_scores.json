@@ -1,0 +1,14 @@
+{
+  "seed": 7,
+  "source": "base",
+  "cars": 627,
+  "frames": 264,
+  "laser_points": 279410,
+  "shape_mae_m": 0.32139268549578043,
+  "normalized_shape_mae": 0.47871370359280846,
+  "shape_correlation": 0.7201604200879845,
+  "depth_order_accuracy": 0.8203742060303603,
+  "model_selection": "Frozen v12 before prospectively sampled 400-frame confirmation; no training or tuning",
+  "inference_angles": false,
+  "gt_input_to_refiner": false
+}

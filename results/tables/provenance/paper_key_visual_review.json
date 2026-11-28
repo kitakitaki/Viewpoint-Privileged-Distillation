@@ -1,0 +1,6 @@
+{
+  "passed": true,
+  "xlsx_sha256": "8969d2dce7671e4f8b0fa11a2bd99ffc4a7bd6aff0366b751e4d531e50e67bbe",
+  "rows": 41,
+  "review": "Header and first10 comparison rows visually checked after final reorder; fitted row heights, numeric types and complete saved-cell checks passed for all41 configurations."
+}

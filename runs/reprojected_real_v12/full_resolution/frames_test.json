@@ -1,0 +1,68 @@
+{
+  "A": {
+    "frames": 837,
+    "observations": 3942,
+    "full_absrel": 0.27788030182467943,
+    "full_rmse_m": 8.779296048237759,
+    "mean_depth_mae_m": 5.8990269478500545,
+    "shape_mae_m": 2.97974050516271,
+    "difference8_mae_m": 1.9095892599414805,
+    "gradient_mae_m": 0.3193922487122041,
+    "absolute_mae_m": 6.50353655906869
+  },
+  "Flat": {
+    "frames": 837,
+    "observations": 3942,
+    "full_absrel": 0.2776829265722231,
+    "full_rmse_m": 8.54920552911941,
+    "mean_depth_mae_m": 5.07154575269502,
+    "shape_mae_m": 0.554246879913967,
+    "difference8_mae_m": 0.19901214922740035,
+    "gradient_mae_m": 0.037650587314334405,
+    "absolute_mae_m": 5.111049852305996
+  },
+  "base": {
+    "frames": 837,
+    "observations": 3942,
+    "full_absrel": 0.274929979231613,
+    "full_rmse_m": 8.54334114574169,
+    "mean_depth_mae_m": 5.0715276409557735,
+    "shape_mae_m": 0.3201844032805343,
+    "difference8_mae_m": 0.15228088504579512,
+    "gradient_mae_m": 0.03881527461219751,
+    "absolute_mae_m": 5.084834198040664
+  },
+  "none": {
+    "frames": 837,
+    "observations": 3942,
+    "full_absrel": 0.27494463773024064,
+    "full_rmse_m": 8.543335106083541,
+    "mean_depth_mae_m": 5.071528309265012,
+    "shape_mae_m": 0.3180922671203714,
+    "difference8_mae_m": 0.1513659094943689,
+    "gradient_mae_m": 0.03867389763082188,
+    "absolute_mae_m": 5.084772988266692
+  },
+  "real": {
+    "frames": 837,
+    "observations": 3942,
+    "full_absrel": 0.2749705035618553,
+    "full_rmse_m": 8.54336572569425,
+    "mean_depth_mae_m": 5.071528066350701,
+    "shape_mae_m": 0.317181742863644,
+    "difference8_mae_m": 0.15099831193379343,
+    "gradient_mae_m": 0.03867357146414965,
+    "absolute_mae_m": 5.084633509470768
+  },
+  "vkitti": {
+    "frames": 837,
+    "observations": 3942,
+    "full_absrel": 0.27494199500398214,
+    "full_rmse_m": 8.543337582080815,
+    "mean_depth_mae_m": 5.071530265776469,
+    "shape_mae_m": 0.31774107935903956,
+    "difference8_mae_m": 0.1511856101629079,
+    "gradient_mae_m": 0.03861925178876063,
+    "absolute_mae_m": 5.084764332000074
+  }
+}

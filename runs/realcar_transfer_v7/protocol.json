@@ -1,0 +1,59 @@
+{
+  "created_local": "2026-11-25",
+  "question": "Can real vehicle relative-shape supervision improve the angle-free road student, and does it combine with angle-teacher distillation?",
+  "road_splits": {
+    "train": [
+      "Scene01",
+      "Scene02",
+      "Scene06"
+    ],
+    "validation": "Scene18 clone Camera0",
+    "reported_test": "Scene20 clone Camera0",
+    "confirmation": "Scene20 15-deg-right Camera0, newly reserved"
+  },
+  "real_split_policy": "Vehicle identities, preserve previously held-out passenger vehicles, planned 75/10/10 HQ200 passenger vehicles",
+  "real_depth": "Scanner Z-depth PNG decoded /1000 for geometry audit; remove masked mean and scale during relative supervision; confidence == 2",
+  "real_angles": "Do not use unverified absolute pseudoangles. Camera poses define relative view separation only.",
+  "selection": "All recipe and checkpoint choices use Scene18 validation. RealCar val vehicles assess shape transfer. No road test scores until recipe freeze.",
+  "controls": [
+    "v5 direct supervision and angle-student frozen references",
+    "same initialization, road data order, primary optimizer steps, auxiliary image count and loss; replace RealCar auxiliary images with extra VKITTI images",
+    "real pretraining arms require a same-step synthetic pretraining control"
+  ],
+  "candidate_sequence": [
+    "small preliminary mixed metric/relative pilot",
+    "expanded passenger-vehicle cache and depth/view QA",
+    "relative per-frame or paired-scale losses, strength chosen on Scene18",
+    "real shape pretraining then road adaptation if joint training is insufficient",
+    "repeat frozen recipe with seeds 42, 7, 123 and matched no-angle/angle distillation controls"
+  ],
+  "final_reporting": [
+    "all pilot results",
+    "three-seed mean and individual values",
+    "vehicle-track paired bootstrap confidence intervals",
+    "road shape MAE and local depth difference errors",
+    "real held-out relative shape and view bins",
+    "automatic predicted-mask inference example"
+  ],
+  "success_interpretation": "Repeatable mean improvement over matched no-real controls, inspect seed consistency and both existing/new camera conditions; report exact effect sizes rather than an arbitrary conference acceptance threshold.",
+  "expanded_training_precision": "bfloat16 convolutions, float32 geometry loss and validation; all expanded matched controls use same precision",
+  "auxiliary_batch": "4 pairs = 8 images, drop_last=True, dedicated RNG; primary 16 road images; identical primary optimizer steps and flip RNG across real and synthetic controls",
+  "small_pilot_note": "Exploratory old 24-car cache only, FP32 and variable final auxiliary batch; not used as matched confirmation.",
+  "next_validation_candidates": {
+    "strong_initialization": "Frozen v5 angle-distilled student, shared between real and extra-road controls",
+    "reference_only_normalization": "Pairwise normalized measured shape times 0.5 m; stable direct metric-output gradient, auxiliary weight .1",
+    "relative_view": "Train-only 128-to-2 head, road absolute angles and negative camera-orbit angle differences on same-car real pairs; weights 0 and .05, 12 epochs, 5e-5 cosine decay",
+    "gradient_diagnostic": "Measure first-epoch auxiliary/main gradient cosine; candidate asymmetric projection only if conflict warrants a trial"
+  },
+  "cascade": {
+    "pretrain_normalization": "one median depth spread per vehicle/track, shared over its views",
+    "pretrain_steps": 560,
+    "pretrain_images_per_epoch": 446,
+    "pretrain_epochs": 20,
+    "checkpoint": "fixed final epoch 20 for both sources",
+    "teacher": "B and D each 15 road epochs, full FP32, same relative-pretrained initialization",
+    "student": "15 additional road epochs, B initialization, D transported geometry .1 and affinity .5, same frozen v5 recipe",
+    "control": "replace real pretraining with equal-step road-relative pretraining",
+    "selection": "Scene18 teacher/student validation only"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "frozen_utc": "2026-11-26T01:46:22.917109+00:00",
+  "pilot_seed": 42,
+  "confirmation_seeds": [
+    7,
+    123
+  ],
+  "sources": [
+    "none",
+    "vkitti",
+    "real"
+  ],
+  "epochs": 15,
+  "fusion_coefficient": 0.25,
+  "source_hashes": {
+    "confirm_reprojected_real_v12.py": "6e95cf3d8301a8b618f19b9521ff6212d045d1b3bb0360a8a9c4e774c457ae59",
+    "train_reprojected_real_v12.py": "a4a1900e9fe0d28c26d7c4e75adeaa258f994797b0d06d827648bd9ddfc3764b",
+    "prepare_reprojected_real_v12.py": "f7d5f2556e0fec100b30d1b9c18c29cf43df3cd79130c3f2857a51de4cd0112f",
+    "ray_shape_v8.py": "6dbc936c3015429ef1e4d485d0a5e9c3c9ae4a46a31d33bc474a8730ffdf7908",
+    "height_aligned_real_v11.py": "3abc4e4342330cb90927dc1e05a1ba9a8e535193867a96467a65165b72ff262d"
+  },
+  "training_cudnn_tf32": true,
+  "selection": "Best per-arm Scene18 checkpoint, inherited fixed output fusion; no new hyperparameter search",
+  "matched": "Same B initialization by seed, frozen D teacher, primary road order, flips, steps, optimizer, main and auxiliary batch counts; real dataset maintains all 466 source labels in original order",
+  "auxiliary": "No auxiliary loss / height-aligned extra road / jointly reprojected real RGB and depth",
+  "fresh_conditions": [
+    "Scene20/30-deg-right/Camera_0",
+    "Scene20/overcast/Camera_0"
+  ],
+  "prior_diagnostics": [
+    "Scene20 clone left and right",
+    "Scene20 15-deg-left and right",
+    "held-out scanner cars",
+    "KITTI laser audit"
+  ],
+  "next_gate": "Compare three-seed validation means against both matched controls before opening fresh conditions"
+}

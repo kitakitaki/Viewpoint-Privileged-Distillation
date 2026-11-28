@@ -1,0 +1,241 @@
+{
+  "results": {
+    "base": {
+      "mean_shape_mae_m": 0.34838231838717854,
+      "std_shape_mae_m": 0.002197441323117809,
+      "normalized_shape_mae": 0.4947295468561455,
+      "depth_order_accuracy": 0.8098140894797815,
+      "seeds": {
+        "42": {
+          "seed": 42,
+          "source": "base",
+          "cars": 119,
+          "frames": 53,
+          "laser_points": 50250,
+          "shape_mae_m": 0.34738264170263994,
+          "normalized_shape_mae": 0.5036656602966685,
+          "shape_correlation": 0.68365560323313,
+          "depth_order_accuracy": 0.8038761867029093,
+          "model_selection": "frozen v8 before KITTI access",
+          "inference_angles": false,
+          "gt_input_to_refiner": false
+        },
+        "7": {
+          "seed": 7,
+          "source": "base",
+          "cars": 119,
+          "frames": 53,
+          "laser_points": 50250,
+          "shape_mae_m": 0.35090186791259703,
+          "normalized_shape_mae": 0.4905307903384962,
+          "shape_correlation": 0.6924721599251282,
+          "depth_order_accuracy": 0.8115217380401912,
+          "model_selection": "frozen v8 before KITTI access",
+          "inference_angles": false,
+          "gt_input_to_refiner": false
+        },
+        "123": {
+          "seed": 123,
+          "source": "base",
+          "cars": 119,
+          "frames": 53,
+          "laser_points": 50250,
+          "shape_mae_m": 0.34686244554629847,
+          "normalized_shape_mae": 0.489992189933272,
+          "shape_correlation": 0.6947854823988526,
+          "depth_order_accuracy": 0.8140443436962441,
+          "model_selection": "frozen v8 before KITTI access",
+          "inference_angles": false,
+          "gt_input_to_refiner": false
+        }
+      }
+    },
+    "none": {
+      "mean_shape_mae_m": 0.3471942407911231,
+      "std_shape_mae_m": 0.002822036360032305,
+      "normalized_shape_mae": 0.4906006749479377,
+      "depth_order_accuracy": 0.812396040729466,
+      "seeds": {
+        "42": {
+          "seed": 42,
+          "source": "none",
+          "cars": 119,
+          "frames": 53,
+          "laser_points": 50250,
+          "shape_mae_m": 0.3443975316501465,
+          "normalized_shape_mae": 0.494926319340197,
+          "shape_correlation": 0.6894874337810177,
+          "depth_order_accuracy": 0.8090242079870811,
+          "model_selection": "frozen v8 before KITTI access",
+          "inference_angles": false,
+          "gt_input_to_refiner": false
+        },
+        "7": {
+          "seed": 7,
+          "source": "none",
+          "cars": 119,
+          "frames": 53,
+          "laser_points": 50250,
+          "shape_mae_m": 0.3500409401765391,
+          "normalized_shape_mae": 0.4872901728298484,
+          "shape_correlation": 0.6954872801101634,
+          "depth_order_accuracy": 0.8132068185579522,
+          "model_selection": "frozen v8 before KITTI access",
+          "inference_angles": false,
+          "gt_input_to_refiner": false
+        },
+        "123": {
+          "seed": 123,
+          "source": "none",
+          "cars": 119,
+          "frames": 53,
+          "laser_points": 50250,
+          "shape_mae_m": 0.3471442505466838,
+          "normalized_shape_mae": 0.48958553267376764,
+          "shape_correlation": 0.6936983863378977,
+          "depth_order_accuracy": 0.8149570956433647,
+          "model_selection": "frozen v8 before KITTI access",
+          "inference_angles": false,
+          "gt_input_to_refiner": false
+        }
+      }
+    },
+    "vkitti": {
+      "mean_shape_mae_m": 0.3463710821351083,
+      "std_shape_mae_m": 0.002440709327141149,
+      "normalized_shape_mae": 0.489607338790967,
+      "depth_order_accuracy": 0.8128540884098893,
+      "seeds": {
+        "42": {
+          "seed": 42,
+          "source": "vkitti",
+          "cars": 119,
+          "frames": 53,
+          "laser_points": 50250,
+          "shape_mae_m": 0.34394901308442366,
+          "normalized_shape_mae": 0.4945542868696341,
+          "shape_correlation": 0.6900412037248621,
+          "depth_order_accuracy": 0.8097288324297758,
+          "model_selection": "frozen v8 before KITTI access",
+          "inference_angles": false,
+          "gt_input_to_refiner": false
+        },
+        "7": {
+          "seed": 7,
+          "source": "vkitti",
+          "cars": 119,
+          "frames": 53,
+          "laser_points": 50250,
+          "shape_mae_m": 0.3488300141541898,
+          "normalized_shape_mae": 0.48617811651289966,
+          "shape_correlation": 0.6965073096065023,
+          "depth_order_accuracy": 0.8137384213403411,
+          "model_selection": "frozen v8 before KITTI access",
+          "inference_angles": false,
+          "gt_input_to_refiner": false
+        },
+        "123": {
+          "seed": 123,
+          "source": "vkitti",
+          "cars": 119,
+          "frames": 53,
+          "laser_points": 50250,
+          "shape_mae_m": 0.3463342191667116,
+          "normalized_shape_mae": 0.4880896129903673,
+          "shape_correlation": 0.6943436873560193,
+          "depth_order_accuracy": 0.8150950114595505,
+          "model_selection": "frozen v8 before KITTI access",
+          "inference_angles": false,
+          "gt_input_to_refiner": false
+        }
+      }
+    },
+    "real": {
+      "mean_shape_mae_m": 0.3479063344978485,
+      "std_shape_mae_m": 0.0025154250359881243,
+      "normalized_shape_mae": 0.4938143380299336,
+      "depth_order_accuracy": 0.811104647177908,
+      "seeds": {
+        "42": {
+          "seed": 42,
+          "source": "real",
+          "cars": 119,
+          "frames": 53,
+          "laser_points": 50250,
+          "shape_mae_m": 0.34610702842473984,
+          "normalized_shape_mae": 0.49972372627308387,
+          "shape_correlation": 0.6862700631012436,
+          "depth_order_accuracy": 0.8064263755221994,
+          "model_selection": "frozen v8 before KITTI access",
+          "inference_angles": false,
+          "gt_input_to_refiner": false
+        },
+        "7": {
+          "seed": 7,
+          "source": "real",
+          "cars": 119,
+          "frames": 53,
+          "laser_points": 50250,
+          "shape_mae_m": 0.350780635946939,
+          "normalized_shape_mae": 0.4906478735829602,
+          "shape_correlation": 0.6921617870352098,
+          "depth_order_accuracy": 0.8123893539020146,
+          "model_selection": "frozen v8 before KITTI access",
+          "inference_angles": false,
+          "gt_input_to_refiner": false
+        },
+        "123": {
+          "seed": 123,
+          "source": "real",
+          "cars": 119,
+          "frames": 53,
+          "laser_points": 50250,
+          "shape_mae_m": 0.34683133912186664,
+          "normalized_shape_mae": 0.49107141423375666,
+          "shape_correlation": 0.6929690492879442,
+          "depth_order_accuracy": 0.8144982121095101,
+          "model_selection": "frozen v8 before KITTI access",
+          "inference_angles": false,
+          "gt_input_to_refiner": false
+        }
+      }
+    }
+  },
+  "comparisons": {
+    "base": {
+      "real_minus_control_shape_mae_m": -0.00047598388933000187,
+      "image_cluster_interval_95_m": [
+        -0.004322950596185794,
+        0.0031473441028037788
+      ],
+      "frames": 53,
+      "improved_images": 31,
+      "relative_shape_reduction": 0.0013662687920947825,
+      "real_improved_seeds": 3
+    },
+    "none": {
+      "real_minus_control_shape_mae_m": 0.0007120937067253582,
+      "image_cluster_interval_95_m": [
+        -0.0031073565827078303,
+        0.0042945625477533445
+      ],
+      "frames": 53,
+      "improved_images": 27,
+      "relative_shape_reduction": -0.0020509951579348318,
+      "real_improved_seeds": 1
+    },
+    "vkitti": {
+      "real_minus_control_shape_mae_m": 0.0015352523627401395,
+      "image_cluster_interval_95_m": [
+        -0.0017666850800902639,
+        0.004636141369683914
+      ],
+      "frames": 53,
+      "improved_images": 27,
+      "relative_shape_reduction": -0.004432391853490092,
+      "real_improved_seeds": 0
+    }
+  },
+  "role": "external real-road audit only; no fine-tuning or model selection",
+  "reference": "measured sparse laser points within labeled cars and predicted masks; not dense ground truth"
+}

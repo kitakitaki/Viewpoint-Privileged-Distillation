@@ -1,0 +1,17 @@
+{
+  "verified": true,
+  "authoring_engine": "openpyxl fallback after artifact engine stalled",
+  "worksheets": 1,
+  "excel_tables": 1,
+  "metric_rows": 18376,
+  "source_files": 667,
+  "all_saved_cells_match_extracted_data": true,
+  "all_numbers_typed": true,
+  "formulas": 0,
+  "formula_errors": 0,
+  "freeze_panes": "C6",
+  "filter_range": "A5:W18381",
+  "first_and_last_rows_checked": true,
+  "output_name": "全部实验总表_补全版.xlsx",
+  "xlsx_sha256": "22a8fafab777624230e4224896907312520e32c6abb9f920ed286c4ef2c8c4b6"
+}

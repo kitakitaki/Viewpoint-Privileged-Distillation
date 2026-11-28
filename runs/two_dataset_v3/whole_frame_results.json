@@ -1,0 +1,138 @@
+{
+  "val": {
+    "A": {
+      "frames": 80,
+      "vehicle_observations": 237,
+      "full_absrel": 0.21298254886573972,
+      "full_rmse_m": 8.865667642561778,
+      "shape_mae_m": 1.7967604856387245,
+      "absolute_mae_m": 3.21491116748298,
+      "gradient_mae_m": 0.1965836774290614,
+      "difference8_mae_m": 1.1146140546235355,
+      "mean_depth_mae_m": 2.8403027702581927
+    },
+    "B": {
+      "frames": 80,
+      "vehicle_observations": 237,
+      "full_absrel": 0.21224255405635287,
+      "full_rmse_m": 8.855928418346739,
+      "shape_mae_m": 0.6829089092198813,
+      "absolute_mae_m": 2.5950825492086724,
+      "gradient_mae_m": 0.1265776673339716,
+      "difference8_mae_m": 0.4335065358613111,
+      "mean_depth_mae_m": 2.459210876774581
+    },
+    "C": {
+      "frames": 80,
+      "vehicle_observations": 237,
+      "full_absrel": 0.21337296814816462,
+      "full_rmse_m": 8.856139010258161,
+      "shape_mae_m": 0.7733775604648955,
+      "absolute_mae_m": 2.5962336016192946,
+      "gradient_mae_m": 0.13367218102175224,
+      "difference8_mae_m": 0.48983973965740407,
+      "mean_depth_mae_m": 2.454935763617007
+    },
+    "D": {
+      "frames": 80,
+      "vehicle_observations": 237,
+      "full_absrel": 0.21347349199783294,
+      "full_rmse_m": 8.855946181829854,
+      "shape_mae_m": 0.7955319302730957,
+      "absolute_mae_m": 2.513286478611463,
+      "gradient_mae_m": 0.13733291953707796,
+      "difference8_mae_m": 0.5036003749644706,
+      "mean_depth_mae_m": 2.359454091468391
+    },
+    "C_gated": {
+      "frames": 80,
+      "vehicle_observations": 237,
+      "full_absrel": 0.21292340812470506,
+      "full_rmse_m": 8.855016905856216,
+      "shape_mae_m": 1.1290418802562037,
+      "absolute_mae_m": 2.77581054319194,
+      "gradient_mae_m": 0.15232519220702256,
+      "difference8_mae_m": 0.7007793855818012,
+      "mean_depth_mae_m": 2.5912446746760343
+    },
+    "C_scratch": {
+      "frames": 80,
+      "vehicle_observations": 237,
+      "full_absrel": 0.21255330079232065,
+      "full_rmse_m": 8.854833159292246,
+      "shape_mae_m": 0.7589699924347683,
+      "absolute_mae_m": 2.5205541973006085,
+      "gradient_mae_m": 0.1344173476492931,
+      "difference8_mae_m": 0.4903843027189814,
+      "mean_depth_mae_m": 2.3778555143431555
+    }
+  },
+  "test": {
+    "A": {
+      "frames": 120,
+      "vehicle_observations": 565,
+      "full_absrel": 0.2787416832165439,
+      "full_rmse_m": 8.784109764366553,
+      "shape_mae_m": 3.0204998466642268,
+      "absolute_mae_m": 6.587507683568148,
+      "gradient_mae_m": 0.32511129379602133,
+      "difference8_mae_m": 1.9423297970168358,
+      "mean_depth_mae_m": 5.989033945300548
+    },
+    "B": {
+      "frames": 120,
+      "vehicle_observations": 565,
+      "full_absrel": 0.2794718115805876,
+      "full_rmse_m": 8.600216803956448,
+      "shape_mae_m": 1.0127871842368736,
+      "absolute_mae_m": 5.632637508461675,
+      "gradient_mae_m": 0.179144597261221,
+      "difference8_mae_m": 0.6729502671324046,
+      "mean_depth_mae_m": 5.393880840875327
+    },
+    "C": {
+      "frames": 120,
+      "vehicle_observations": 565,
+      "full_absrel": 0.2816524407941444,
+      "full_rmse_m": 8.608926490696902,
+      "shape_mae_m": 1.115862356425221,
+      "absolute_mae_m": 5.756749099683031,
+      "gradient_mae_m": 0.1870504580207367,
+      "difference8_mae_m": 0.744540678749306,
+      "mean_depth_mae_m": 5.515201108661875
+    },
+    "D": {
+      "frames": 120,
+      "vehicle_observations": 565,
+      "full_absrel": 0.2809179024192882,
+      "full_rmse_m": 8.601016326168368,
+      "shape_mae_m": 1.1730693336544633,
+      "absolute_mae_m": 5.653541169303944,
+      "gradient_mae_m": 0.19209405875113686,
+      "difference8_mae_m": 0.7625348181125865,
+      "mean_depth_mae_m": 5.3967079643391145
+    },
+    "C_gated": {
+      "frames": 120,
+      "vehicle_observations": 565,
+      "full_absrel": 0.2793539366168375,
+      "full_rmse_m": 8.66142189078219,
+      "shape_mae_m": 1.7940263028814643,
+      "absolute_mae_m": 6.008678794111931,
+      "gradient_mae_m": 0.2308694086243621,
+      "difference8_mae_m": 1.1682683810987304,
+      "mean_depth_mae_m": 5.687515327912107
+    },
+    "C_scratch": {
+      "frames": 120,
+      "vehicle_observations": 565,
+      "full_absrel": 0.2802523711910342,
+      "full_rmse_m": 8.602948977689818,
+      "shape_mae_m": 1.1474766104095284,
+      "absolute_mae_m": 5.710991414517917,
+      "gradient_mae_m": 0.1903664610620621,
+      "difference8_mae_m": 0.7666131823134106,
+      "mean_depth_mae_m": 5.46672200369407
+    }
+  }
+}

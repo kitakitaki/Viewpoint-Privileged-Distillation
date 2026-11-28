@@ -1,0 +1,29 @@
+[
+  {
+    "tag": "relativehead_none_l0_seed42_balanced",
+    "source": "none",
+    "seed": 42,
+    "strength": 0,
+    "balanced": true,
+    "initial_validation_shape_mae_m": 0.16103517543805304,
+    "best_validation_shape_mae_m": 0.16103517543805304
+  },
+  {
+    "tag": "relativehead_real_l0.05_seed42_balanced",
+    "source": "real",
+    "seed": 42,
+    "strength": 0.05,
+    "balanced": true,
+    "initial_validation_shape_mae_m": 0.16103517543805304,
+    "best_validation_shape_mae_m": 0.16103517543805304
+  },
+  {
+    "tag": "relativehead_vkitti_l0.05_seed42_balanced",
+    "source": "vkitti",
+    "seed": 42,
+    "strength": 0.05,
+    "balanced": true,
+    "initial_validation_shape_mae_m": 0.16103517543805304,
+    "best_validation_shape_mae_m": 0.16103517543805304
+  }
+]

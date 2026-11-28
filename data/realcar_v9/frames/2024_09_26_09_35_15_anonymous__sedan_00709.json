@@ -1,0 +1,24 @@
+{
+  "car": "2024_09_26_09_35_15_anonymous _sedan",
+  "split": "train",
+  "frame": "00709",
+  "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_35_15_anonymous _sedan\\frame_00709.jpg",
+  "accepted": true,
+  "file": "data\\realcar_v9\\frames\\2024_09_26_09_35_15_anonymous__sedan_00709.npz",
+  "box": [
+    -222,
+    -559,
+    2121,
+    1784
+  ],
+  "score": 0.9970179796218872,
+  "valid_pixels": 1815,
+  "mask_pixels": 2759,
+  "depth_mean": 2.921083450317383,
+  "depth_std": 0.1821504384279251,
+  "camera_position": [
+    3.5379366874694824,
+    0.977992057800293,
+    -0.8525983095169067
+  ]
+}

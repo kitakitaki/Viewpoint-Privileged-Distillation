@@ -1,0 +1,1005 @@
+[
+  {
+    "index": 0,
+    "car": "2024_09_21_09_23_17_anonymous _sedan",
+    "split": "train",
+    "views": 32,
+    "unsigned_world_axis": [
+      0.0716611339495346,
+      0.0,
+      0.9974290360126212
+    ],
+    "world_center": [
+      -0.0952724031563488,
+      0.16564188565148003,
+      -0.4224005494575537
+    ],
+    "horizontal_extent": [
+      3.934998329718317,
+      1.4891391879016602
+    ],
+    "anisotropy": 5.195067402599148,
+    "even_odd_axis_disagreement_deg": 1.2723262116621041,
+    "pitch_quantiles_deg": [
+      8.6817132405479,
+      12.632814668701032,
+      13.828737697999516,
+      14.931239984620392,
+      18.087874192117777
+    ],
+    "plus_frame": "00000",
+    "minus_frame": "01388",
+    "author": {
+      "number": "13",
+      "folder": "2024_09_21_09_23_17_anonymous _sedan",
+      "brand": "比亚迪",
+      "model": "海豹",
+      "lighting": "standard",
+      "type": "Sedan（轿车）",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    "front_sign": null
+  },
+  {
+    "index": 1,
+    "car": "2024_09_21_09_48_30_anonymous_SUV",
+    "split": "val",
+    "views": 32,
+    "unsigned_world_axis": [
+      -0.039197967198391186,
+      0.0,
+      0.9992314643602421
+    ],
+    "world_center": [
+      -0.013573996345797232,
+      -0.37364437750903756,
+      0.15004186263439737
+    ],
+    "horizontal_extent": [
+      4.226099696107483,
+      1.8276478170145614
+    ],
+    "anisotropy": 3.5371557425328137,
+    "even_odd_axis_disagreement_deg": 0.6430923853520132,
+    "pitch_quantiles_deg": [
+      10.570739988737722,
+      14.100050221753225,
+      16.180955890002124,
+      18.286724202959082,
+      26.95719069963871
+    ],
+    "plus_frame": "00000",
+    "minus_frame": "00809",
+    "author": {
+      "number": "17",
+      "folder": "2024_09_21_09_48_30_anonymous_tricycle",
+      "brand": "本田",
+      "model": "CR-V",
+      "lighting": "standard",
+      "type": "Sedan（轿车）",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    "front_sign": null
+  },
+  {
+    "index": 2,
+    "car": "2024_09_21_10_39_58_anonymous _sedan",
+    "split": "train",
+    "views": 32,
+    "unsigned_world_axis": [
+      -0.2020459184902229,
+      0.0,
+      0.9793760497487378
+    ],
+    "world_center": [
+      -0.3437508490524819,
+      0.23905594714424705,
+      -0.27034395787704313
+    ],
+    "horizontal_extent": [
+      3.97117908388772,
+      1.7736498247165782
+    ],
+    "anisotropy": 3.198253625774878,
+    "even_odd_axis_disagreement_deg": 0.599184247502818,
+    "pitch_quantiles_deg": [
+      0.7640983022789698,
+      11.203221236865584,
+      13.644923196675801,
+      15.124764767447228,
+      17.19614683195549
+    ],
+    "plus_frame": "01101",
+    "minus_frame": "00923",
+    "author": null,
+    "front_sign": null
+  },
+  {
+    "index": 3,
+    "car": "2024_09_21_10_42_52_anonymous _sedan",
+    "split": "train",
+    "views": 32,
+    "unsigned_world_axis": [
+      -0.030373262854799927,
+      0.0,
+      0.9995386260188015
+    ],
+    "world_center": [
+      0.12161105452746415,
+      0.18676323090019165,
+      -0.22906317875782986
+    ],
+    "horizontal_extent": [
+      4.351752888720531,
+      1.7639996890395901
+    ],
+    "anisotropy": 4.077176175137518,
+    "even_odd_axis_disagreement_deg": 3.3484605145467854,
+    "pitch_quantiles_deg": [
+      12.929528814303154,
+      16.062434521978123,
+      18.79132381345301,
+      20.905828301002234,
+      24.65382472402171
+    ],
+    "plus_frame": "00000",
+    "minus_frame": "00573",
+    "author": null,
+    "front_sign": null
+  },
+  {
+    "index": 4,
+    "car": "2024_09_21_10_46_50_anonymous _SUV",
+    "split": "train",
+    "views": 32,
+    "unsigned_world_axis": [
+      -0.12312697688627298,
+      0.0,
+      0.9923909247684841
+    ],
+    "world_center": [
+      0.14178694370808764,
+      0.22653326985611835,
+      -0.29985061523910417
+    ],
+    "horizontal_extent": [
+      4.189388161423673,
+      1.8790160556513904
+    ],
+    "anisotropy": 3.1988713204723447,
+    "even_odd_axis_disagreement_deg": 0.12980748110770965,
+    "pitch_quantiles_deg": [
+      6.844572404604098,
+      10.901386827512798,
+      13.253448212864237,
+      15.134639905473293,
+      17.63942958443497
+    ],
+    "plus_frame": "01154",
+    "minus_frame": "00976",
+    "author": null,
+    "front_sign": null
+  },
+  {
+    "index": 5,
+    "car": "2024_09_21_10_51_21_anonymous _SUV",
+    "split": "train",
+    "views": 30,
+    "unsigned_world_axis": [
+      -0.12878364650088134,
+      0.0,
+      0.9916727143538518
+    ],
+    "world_center": [
+      0.1924919696517284,
+      0.23698582565742882,
+      -0.06393607397380795
+    ],
+    "horizontal_extent": [
+      3.885708329220332,
+      1.733743193223479
+    ],
+    "anisotropy": 3.257974716274373,
+    "even_odd_axis_disagreement_deg": 1.9378192257826428,
+    "pitch_quantiles_deg": [
+      6.125341407324422,
+      9.212393012598557,
+      11.371956680585155,
+      14.630023389602291,
+      17.00681834300981
+    ],
+    "plus_frame": "00000",
+    "minus_frame": "00858",
+    "author": null,
+    "front_sign": null
+  },
+  {
+    "index": 6,
+    "car": "2024_09_21_10_56_00_anonymous _SUV",
+    "split": "train",
+    "views": 31,
+    "unsigned_world_axis": [
+      0.2670527742589849,
+      0.0,
+      0.9636819059007904
+    ],
+    "world_center": [
+      0.09826843899486407,
+      0.1355109843746546,
+      0.2320461606101195
+    ],
+    "horizontal_extent": [
+      4.5253455966568845,
+      1.9408138358273908
+    ],
+    "anisotropy": 3.7188507299533136,
+    "even_odd_axis_disagreement_deg": 1.5008540244802453,
+    "pitch_quantiles_deg": [
+      12.87787741567593,
+      15.624215704674649,
+      17.60905229019875,
+      19.091952269309413,
+      27.85714592198003
+    ],
+    "plus_frame": "01226",
+    "minus_frame": "00198",
+    "author": null,
+    "front_sign": null
+  },
+  {
+    "index": 7,
+    "car": "2024_09_21_14_03_06_anonymous _sedan",
+    "split": "val",
+    "views": 6,
+    "unsigned_world_axis": [
+      0.08835337659277598,
+      0.0,
+      0.9960891932174826
+    ],
+    "world_center": [
+      0.19088826954691698,
+      -0.004743936357611833,
+      0.16646564715347778
+    ],
+    "horizontal_extent": [
+      4.962436618874408,
+      1.813065527439497
+    ],
+    "anisotropy": 17.03671864234699,
+    "even_odd_axis_disagreement_deg": 83.7553688645298,
+    "pitch_quantiles_deg": [
+      9.12133237878474,
+      10.962306163663545,
+      13.438505628700742,
+      15.4221742776026,
+      18.96698622373552
+    ],
+    "plus_frame": "00942",
+    "minus_frame": "00498",
+    "author": null,
+    "front_sign": null
+  },
+  {
+    "index": 8,
+    "car": "2024_09_23_10_30_07_anonymous _sedan",
+    "split": "test",
+    "views": 44,
+    "unsigned_world_axis": [
+      -0.21587110314347,
+      0.0,
+      0.9764218692899198
+    ],
+    "world_center": [
+      -0.05527312980416756,
+      0.1797064948524132,
+      0.2833709082952348
+    ],
+    "horizontal_extent": [
+      4.0210798800918575,
+      1.9887987708140988
+    ],
+    "anisotropy": 3.1409081906322114,
+    "even_odd_axis_disagreement_deg": 4.424287965975611,
+    "pitch_quantiles_deg": [
+      11.30646975797151,
+      15.5612133429658,
+      17.733854654852916,
+      18.83762774715096,
+      21.53530806052802
+    ],
+    "plus_frame": "01098",
+    "minus_frame": "00919",
+    "author": {
+      "number": "43",
+      "folder": "2024_09_23_10_30_07_anonymous _sedan",
+      "brand": "比亚迪",
+      "model": "海豚",
+      "lighting": "standard",
+      "type": "Sedan（轿车）",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    "front_sign": null
+  },
+  {
+    "index": 9,
+    "car": "2024_09_23_10_45_08_anonymous _sedan",
+    "split": "val",
+    "views": 14,
+    "unsigned_world_axis": [
+      0.312804584007012,
+      0.0,
+      0.9498175046945598
+    ],
+    "world_center": [
+      -0.14031760736840404,
+      0.06913034123543715,
+      0.16058287794899317
+    ],
+    "horizontal_extent": [
+      4.356932953876608,
+      1.7186259302489089
+    ],
+    "anisotropy": 5.1940904163174,
+    "even_odd_axis_disagreement_deg": 1.503571596504232,
+    "pitch_quantiles_deg": [
+      13.841761334711972,
+      16.25423832388876,
+      18.47938356486644,
+      20.66635109932405,
+      21.82100223729415
+    ],
+    "plus_frame": "00000",
+    "minus_frame": "00224",
+    "author": {
+      "number": "46",
+      "folder": "2024_09_23_10_45_08_anonymous _sedan",
+      "brand": "别克",
+      "model": "君威",
+      "lighting": "standard",
+      "type": "Sedan（轿车）",
+      "color": "咖色",
+      "capture_laps": "3"
+    },
+    "front_sign": null
+  },
+  {
+    "index": 10,
+    "car": "2024_09_25_09_33_57_anonymous _mpv",
+    "split": "train",
+    "views": 15,
+    "unsigned_world_axis": [
+      0.38719509111530753,
+      0.0,
+      0.9219978098760369
+    ],
+    "world_center": [
+      0.010967644666028162,
+      -0.7022402561099671,
+      0.08535897897013978
+    ],
+    "horizontal_extent": [
+      3.7989057597969618,
+      1.6556464457919375
+    ],
+    "anisotropy": 3.8861159698130274,
+    "even_odd_axis_disagreement_deg": 9.527055343590572,
+    "pitch_quantiles_deg": [
+      9.95388187433104,
+      12.279853085630398,
+      12.858620135701813,
+      13.706071230186243,
+      16.45587903354527
+    ],
+    "plus_frame": "00000",
+    "minus_frame": "00223",
+    "author": {
+      "number": "65",
+      "folder": "2024_09_25_09_33_57_anonymous _mpv",
+      "brand": "长安",
+      "model": "凌轩",
+      "lighting": "standard",
+      "type": "MPV（商务）",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    "front_sign": null
+  },
+  {
+    "index": 11,
+    "car": "2024_09_25_09_55_07_anonymous _sedan",
+    "split": "train",
+    "views": 4,
+    "unsigned_world_axis": [
+      -0.9735868656842569,
+      0.0,
+      -0.22831691782937322
+    ],
+    "world_center": [
+      -0.13500421355098224,
+      0.01992403062246595,
+      1.9932664577588002
+    ],
+    "horizontal_extent": [
+      0.9258250906838572,
+      0.435373796255474
+    ],
+    "anisotropy": 4.391300965978139,
+    "even_odd_axis_disagreement_deg": 16.344308565637004,
+    "pitch_quantiles_deg": [
+      17.24030389030325,
+      19.67728326722716,
+      22.690253452940382,
+      25.317465899284276,
+      26.597172058100195
+    ],
+    "plus_frame": "00960",
+    "minus_frame": "00000",
+    "author": {
+      "number": "67",
+      "folder": "2024_09_25_09_55_07_anonymous _sedan",
+      "brand": "五菱",
+      "model": "宝骏610",
+      "lighting": "standard",
+      "type": "Sedan（轿车）",
+      "color": "黑色",
+      "capture_laps": "3"
+    },
+    "front_sign": null
+  },
+  {
+    "index": 12,
+    "car": "2024_09_25_15_13_47_anonymous _sedan",
+    "split": "train",
+    "views": 1,
+    "status": "insufficient_views"
+  },
+  {
+    "index": 13,
+    "car": "2024_09_26_09_10_53_anonymous _suv",
+    "split": "train",
+    "views": 32,
+    "unsigned_world_axis": [
+      0.06404304622925071,
+      0.0,
+      0.9979471369915733
+    ],
+    "world_center": [
+      -0.06662356130096382,
+      0.13434972756691793,
+      0.3571938167369983
+    ],
+    "horizontal_extent": [
+      4.162995632703646,
+      1.9068435542262785
+    ],
+    "anisotropy": 3.320213529535799,
+    "even_odd_axis_disagreement_deg": 6.46048799300766,
+    "pitch_quantiles_deg": [
+      13.10016850950357,
+      14.091489377808374,
+      15.156659288017217,
+      16.45920109247152,
+      19.075627289030457
+    ],
+    "plus_frame": "00626",
+    "minus_frame": "00780",
+    "author": {
+      "number": "80",
+      "folder": "2024_09_26_09_10_53_anonymous _suv",
+      "brand": "本田",
+      "model": "缤智",
+      "lighting": "standard",
+      "type": "  SUV（越野车）  ",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    "front_sign": null
+  },
+  {
+    "index": 14,
+    "car": "2024_09_26_09_14_41_anonymous _sedan",
+    "split": "train",
+    "views": 10,
+    "unsigned_world_axis": [
+      0.3138024912479456,
+      0.0,
+      0.9494882813845482
+    ],
+    "world_center": [
+      -0.5438187036333588,
+      -0.12342132473552092,
+      0.7033373412707805
+    ],
+    "horizontal_extent": [
+      4.436182833141897,
+      1.3146080404071034
+    ],
+    "anisotropy": 18.762102622548223,
+    "even_odd_axis_disagreement_deg": 8.747408313637553,
+    "pitch_quantiles_deg": [
+      12.654641403549766,
+      15.084439036737797,
+      16.177108776393663,
+      16.9420490065573,
+      20.210562416407754
+    ],
+    "plus_frame": "00419",
+    "minus_frame": "00225",
+    "author": {
+      "number": "81",
+      "folder": "2024_09_26_09_14_41_anonymous _sedan",
+      "brand": "宝马",
+      "model": "5系",
+      "lighting": "reflective",
+      "type": "Sedan（轿车）",
+      "color": "黑色",
+      "capture_laps": "3"
+    },
+    "front_sign": null
+  },
+  {
+    "index": 15,
+    "car": "2024_09_26_09_18_35_anonymous _sedan",
+    "split": "train",
+    "views": 32,
+    "unsigned_world_axis": [
+      -0.16367736104827796,
+      0.0,
+      0.9865139236119638
+    ],
+    "world_center": [
+      -0.05401599092934145,
+      0.0966701217317969,
+      0.25765701936982843
+    ],
+    "horizontal_extent": [
+      4.778316851176687,
+      2.0505929147432753
+    ],
+    "anisotropy": 4.238898857809128,
+    "even_odd_axis_disagreement_deg": 1.4801616112870364,
+    "pitch_quantiles_deg": [
+      13.065310004575933,
+      14.108279058273297,
+      15.06241488268878,
+      16.499280022811945,
+      17.701024055477646
+    ],
+    "plus_frame": "00925",
+    "minus_frame": "00771",
+    "author": {
+      "number": "82",
+      "folder": "2024_09_26_09_18_35_anonymous _sedan",
+      "brand": "北京现代",
+      "model": "名图",
+      "lighting": "standard",
+      "type": "Sedan（轿车）",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    "front_sign": null
+  },
+  {
+    "index": 16,
+    "car": "2024_09_26_09_25_50_anonymous _suv",
+    "split": "train",
+    "views": 22,
+    "unsigned_world_axis": [
+      0.2665805452964007,
+      0.0,
+      0.9638126440701397
+    ],
+    "world_center": [
+      0.27249222661347866,
+      0.0631508905954592,
+      0.15866866113282346
+    ],
+    "horizontal_extent": [
+      4.128186848412411,
+      1.7354514718301006
+    ],
+    "anisotropy": 4.489481356014775,
+    "even_odd_axis_disagreement_deg": 10.61563507191686,
+    "pitch_quantiles_deg": [
+      8.77006065355563,
+      12.098456465814037,
+      15.166508407076064,
+      16.782893638722076,
+      18.550808615206584
+    ],
+    "plus_frame": "01133",
+    "minus_frame": "00229",
+    "author": {
+      "number": "83",
+      "folder": "2024_09_26_09_25_50_anonymous _suv",
+      "brand": "北京现代",
+      "model": "盛达经典",
+      "lighting": "standard",
+      "type": "  SUV（越野车）  ",
+      "color": "咖色",
+      "capture_laps": "3"
+    },
+    "front_sign": null
+  },
+  {
+    "index": 17,
+    "car": "2024_09_26_09_35_15_anonymous _sedan",
+    "split": "train",
+    "views": 32,
+    "unsigned_world_axis": [
+      0.04499929913007044,
+      0.0,
+      0.9989870184731143
+    ],
+    "world_center": [
+      -0.04682534167187606,
+      0.14348140577475832,
+      0.08090730351595939
+    ],
+    "horizontal_extent": [
+      4.700630222240443,
+      1.9001227201902575
+    ],
+    "anisotropy": 4.326482148284274,
+    "even_odd_axis_disagreement_deg": 0.6224738486704741,
+    "pitch_quantiles_deg": [
+      11.007725320524514,
+      14.009475914172336,
+      15.248504354981133,
+      17.560756355898594,
+      21.131186476452932
+    ],
+    "plus_frame": "00000",
+    "minus_frame": "00198",
+    "author": {
+      "number": "84",
+      "folder": "2024_09_26_09_35_15_anonymous _sedan",
+      "brand": "别克",
+      "model": "君威",
+      "lighting": "standard",
+      "type": "Sedan（轿车）",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    "front_sign": null
+  },
+  {
+    "index": 18,
+    "car": "2024_09_26_09_42_48_anonymous _sedan",
+    "split": "train",
+    "views": 32,
+    "unsigned_world_axis": [
+      0.0073794856610409874,
+      0.0,
+      0.9999727712249861
+    ],
+    "world_center": [
+      0.15464271612385647,
+      0.15067707622533472,
+      -0.11168695025008518
+    ],
+    "horizontal_extent": [
+      4.343333844467054,
+      1.7139235118691412
+    ],
+    "anisotropy": 5.241737333046736,
+    "even_odd_axis_disagreement_deg": 0.13303793359228291,
+    "pitch_quantiles_deg": [
+      10.406890732685053,
+      14.985739767097668,
+      18.2458941359747,
+      20.84728941207674,
+      28.646756108214905
+    ],
+    "plus_frame": "00845",
+    "minus_frame": "00649",
+    "author": {
+      "number": "85",
+      "folder": "2024_09_26_09_42_48_anonymous _sedan",
+      "brand": "吉利",
+      "model": "帝豪",
+      "lighting": "standard",
+      "type": "Sedan（轿车）",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    "front_sign": null
+  },
+  {
+    "index": 19,
+    "car": "2024_09_26_09_52_41_anonymous _suv",
+    "split": "train",
+    "views": 31,
+    "unsigned_world_axis": [
+      0.01959004674460604,
+      0.0,
+      0.9998080966208186
+    ],
+    "world_center": [
+      0.06530899151080038,
+      0.0009652092432977932,
+      0.12795356988476578
+    ],
+    "horizontal_extent": [
+      4.397510094130167,
+      1.7796039849713816
+    ],
+    "anisotropy": 4.246531310227112,
+    "even_odd_axis_disagreement_deg": 4.935429311413498,
+    "pitch_quantiles_deg": [
+      8.183970148421512,
+      10.533347042086342,
+      12.22567952853933,
+      13.536845019061868,
+      19.671679863453402
+    ],
+    "plus_frame": "01041",
+    "minus_frame": "00528",
+    "author": {
+      "number": "86",
+      "folder": "2024_09_26_09_52_41_anonymous _suv",
+      "brand": "比亚迪",
+      "model": "宋plus",
+      "lighting": "standard",
+      "type": "  SUV（越野车）  ",
+      "color": "灰色",
+      "capture_laps": "3"
+    },
+    "front_sign": null
+  },
+  {
+    "index": 20,
+    "car": "2024_09_27_11_25_36_anonymous _sedan",
+    "split": "val",
+    "views": 6,
+    "unsigned_world_axis": [
+      -0.014918820951486361,
+      0.0,
+      0.9998887081977762
+    ],
+    "world_center": [
+      0.10378352537667042,
+      0.12486858506539117,
+      0.09349042481525038
+    ],
+    "horizontal_extent": [
+      4.706543717241654,
+      1.6378342312925491
+    ],
+    "anisotropy": 14.019970256767708,
+    "even_odd_axis_disagreement_deg": 67.49054766036535,
+    "pitch_quantiles_deg": [
+      13.42906348486737,
+      16.011633703349617,
+      18.071631190150157,
+      19.328516270977822,
+      21.985587129230893
+    ],
+    "plus_frame": "00000",
+    "minus_frame": "00156",
+    "author": {
+      "number": "102",
+      "folder": "2024_09_27_11_25_36_anonymous _sedan",
+      "brand": "丰田",
+      "model": "凯美瑞",
+      "lighting": "standard",
+      "type": "Sedan（轿车）",
+      "color": "黑色",
+      "capture_laps": "3"
+    },
+    "front_sign": null
+  },
+  {
+    "index": 21,
+    "car": "2024_09_27_13_53_28_anonymous _sedan",
+    "split": "train",
+    "views": 16,
+    "unsigned_world_axis": [
+      0.1522505434774995,
+      0.0,
+      0.9883419307156842
+    ],
+    "world_center": [
+      -0.04728571164406589,
+      -0.6568285504074746,
+      0.04820921329829244
+    ],
+    "horizontal_extent": [
+      4.432460795319901,
+      1.7356225895771717
+    ],
+    "anisotropy": 5.0678108284602565,
+    "even_odd_axis_disagreement_deg": 2.258418397692929,
+    "pitch_quantiles_deg": [
+      15.606020996719003,
+      18.995450050713174,
+      20.709554225801522,
+      22.325982175684576,
+      26.507569000170996
+    ],
+    "plus_frame": "00000",
+    "minus_frame": "00763",
+    "author": {
+      "number": "112",
+      "folder": "2024_09_27_13_53_28_anonymous _sedan",
+      "brand": "丰田",
+      "model": "思域",
+      "lighting": "standard",
+      "type": "Sedan（轿车）",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    "front_sign": null
+  },
+  {
+    "index": 22,
+    "car": "2024_09_29_10_35_37_anonymous _suv",
+    "split": "train",
+    "views": 16,
+    "unsigned_world_axis": [
+      0.17930574036662728,
+      0.0,
+      0.9837933987741407
+    ],
+    "world_center": [
+      0.026999535547835504,
+      -0.05580501872549348,
+      0.029162296779019086
+    ],
+    "horizontal_extent": [
+      4.613130538488241,
+      2.0838784093471925
+    ],
+    "anisotropy": 3.4388800237246984,
+    "even_odd_axis_disagreement_deg": 2.345104833865181,
+    "pitch_quantiles_deg": [
+      13.6805667386638,
+      16.122366414508416,
+      17.79281148049545,
+      18.27262607179057,
+      21.431476040979884
+    ],
+    "plus_frame": "00000",
+    "minus_frame": "01028",
+    "author": {
+      "number": "122",
+      "folder": "2024_09_29_10_35_37_anonymous _suv",
+      "brand": "大众",
+      "model": "途观L",
+      "lighting": "standard",
+      "type": "  SUV（越野车）  ",
+      "color": "黑色",
+      "capture_laps": "3"
+    },
+    "front_sign": null
+  },
+  {
+    "index": 23,
+    "car": "2024_09_29_10_41_38_anonymous _suv",
+    "split": "test",
+    "views": 16,
+    "unsigned_world_axis": [
+      0.3286700573117024,
+      0.0,
+      0.9444448069774761
+    ],
+    "world_center": [
+      0.12693164613225139,
+      -0.41690150514906077,
+      0.0037512663443728805
+    ],
+    "horizontal_extent": [
+      4.111963574778581,
+      1.8236829526377518
+    ],
+    "anisotropy": 3.5249818685611487,
+    "even_odd_axis_disagreement_deg": 0.7093077305041725,
+    "pitch_quantiles_deg": [
+      13.356340412597199,
+      15.056512808883683,
+      15.760510744505034,
+      16.490518050569083,
+      18.67926144579389
+    ],
+    "plus_frame": "00752",
+    "minus_frame": "00231",
+    "author": {
+      "number": "127",
+      "folder": "2024_09_29_10_41_38_anonymous _suv",
+      "brand": "吉利",
+      "model": "缤越",
+      "lighting": "standard",
+      "type": "  SUV（越野车）  ",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    "front_sign": null
+  },
+  {
+    "index": 24,
+    "car": "2024_10_04_09_16_53_anonymous _sedan",
+    "split": "train",
+    "views": 14,
+    "unsigned_world_axis": [
+      0.20895693966454915,
+      0.0,
+      0.9779248423912883
+    ],
+    "world_center": [
+      0.049578179272897725,
+      -0.22292640041437672,
+      -0.012053502998440718
+    ],
+    "horizontal_extent": [
+      2.746930552954231,
+      1.4157430313187493
+    ],
+    "anisotropy": 2.779266080871823,
+    "even_odd_axis_disagreement_deg": 20.063093214650912,
+    "pitch_quantiles_deg": [
+      16.87704230145188,
+      17.52458697770632,
+      17.994628671500227,
+      20.839614355035085,
+      24.917844822150528
+    ],
+    "plus_frame": "00000",
+    "minus_frame": "01003",
+    "author": {
+      "number": "129",
+      "folder": "2024_10_04_09_16_53_anonymous _sedan",
+      "brand": "五菱宏光",
+      "model": "miniev",
+      "lighting": "standard",
+      "type": "Sedan（轿车）",
+      "color": "蓝色",
+      "capture_laps": "3"
+    },
+    "front_sign": null
+  },
+  {
+    "index": 25,
+    "car": "2024_10_04_09_44_13_anonymous _sedan",
+    "split": "val",
+    "views": 16,
+    "unsigned_world_axis": [
+      -0.017908867363182705,
+      0.0,
+      0.999839623374553
+    ],
+    "world_center": [
+      0.04234748718696836,
+      -0.30425067532361927,
+      -0.03782696090641126
+    ],
+    "horizontal_extent": [
+      4.434672883748503,
+      1.7988772509217723
+    ],
+    "anisotropy": 4.497874076791168,
+    "even_odd_axis_disagreement_deg": 3.2788456004355933,
+    "pitch_quantiles_deg": [
+      15.498139560239013,
+      18.168981349209123,
+      20.652521421158013,
+      21.529554536767094,
+      25.675118759768278
+    ],
+    "plus_frame": "00000",
+    "minus_frame": "00718",
+    "author": {
+      "number": "131",
+      "folder": "2024_10_04_09_44_13_anonymous _sedan",
+      "brand": "长安",
+      "model": "逸动",
+      "lighting": "standard",
+      "type": "Sedan（轿车）",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    "front_sign": null
+  }
+]

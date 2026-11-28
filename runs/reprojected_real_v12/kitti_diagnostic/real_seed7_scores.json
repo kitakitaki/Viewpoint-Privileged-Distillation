@@ -1,0 +1,14 @@
+{
+  "seed": 7,
+  "source": "real",
+  "cars": 119,
+  "frames": 53,
+  "laser_points": 50250,
+  "shape_mae_m": 0.3449677019184377,
+  "normalized_shape_mae": 0.48261344088476243,
+  "shape_correlation": 0.6986608722906544,
+  "depth_order_accuracy": 0.8154360396595736,
+  "model_selection": "Frozen v12; previously reported KITTI diagnostic; no KITTI training or selection",
+  "inference_angles": false,
+  "gt_input_to_refiner": false
+}

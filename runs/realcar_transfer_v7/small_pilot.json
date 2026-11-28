@@ -1,0 +1,32 @@
+[
+  {
+    "tag": "adapt_small_vkitti_l0.1_frame_seed42",
+    "source": "small",
+    "auxiliary": "vkitti",
+    "strength": 0.1,
+    "pairwise": false,
+    "initial": "runs\\angle_distill_v5\\teacher_B_seed42\\best.pt",
+    "seed": 42,
+    "best_validation_shape_mae_m": 0.16588265338734764
+  },
+  {
+    "tag": "adapt_small_real_l0.1_frame_seed42",
+    "source": "small",
+    "auxiliary": "real",
+    "strength": 0.1,
+    "pairwise": false,
+    "initial": "runs\\angle_distill_v5\\teacher_B_seed42\\best.pt",
+    "seed": 42,
+    "best_validation_shape_mae_m": 0.1718375792642634
+  },
+  {
+    "tag": "adapt_small_real_l0.1_pair_seed42",
+    "source": "small",
+    "auxiliary": "real",
+    "strength": 0.1,
+    "pairwise": true,
+    "initial": "runs\\angle_distill_v5\\teacher_B_seed42\\best.pt",
+    "seed": 42,
+    "best_validation_shape_mae_m": 0.17290040840530516
+  }
+]

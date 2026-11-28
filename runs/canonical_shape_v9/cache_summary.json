@@ -1,0 +1,16 @@
+{
+  "accepted": 639,
+  "rejected": 122,
+  "split_crops": {
+    "train": 484,
+    "val": 95,
+    "test": 60
+  },
+  "split_cars": {
+    "train": 21,
+    "val": 5,
+    "test": 2
+  },
+  "depth_policy": "scanner PNG/1000, high confidence 2; shape losses normalize away scale",
+  "angle_labels_used": false
+}

@@ -1,0 +1,56 @@
+[
+  {
+    "seed": 42,
+    "source": "none",
+    "final_epoch": 15,
+    "training_source_sha256": "6dbc936c3015429ef1e4d485d0a5e9c3c9ae4a46a31d33bc474a8730ffdf7908"
+  },
+  {
+    "seed": 42,
+    "source": "real",
+    "final_epoch": 15,
+    "training_source_sha256": "6dbc936c3015429ef1e4d485d0a5e9c3c9ae4a46a31d33bc474a8730ffdf7908"
+  },
+  {
+    "seed": 42,
+    "source": "vkitti",
+    "final_epoch": 15,
+    "training_source_sha256": "6dbc936c3015429ef1e4d485d0a5e9c3c9ae4a46a31d33bc474a8730ffdf7908"
+  },
+  {
+    "seed": 7,
+    "source": "none",
+    "final_epoch": 15,
+    "training_source_sha256": "6dbc936c3015429ef1e4d485d0a5e9c3c9ae4a46a31d33bc474a8730ffdf7908"
+  },
+  {
+    "seed": 7,
+    "source": "real",
+    "final_epoch": 15,
+    "training_source_sha256": "6dbc936c3015429ef1e4d485d0a5e9c3c9ae4a46a31d33bc474a8730ffdf7908"
+  },
+  {
+    "seed": 7,
+    "source": "vkitti",
+    "final_epoch": 15,
+    "training_source_sha256": "6dbc936c3015429ef1e4d485d0a5e9c3c9ae4a46a31d33bc474a8730ffdf7908"
+  },
+  {
+    "seed": 123,
+    "source": "none",
+    "final_epoch": 15,
+    "training_source_sha256": "6dbc936c3015429ef1e4d485d0a5e9c3c9ae4a46a31d33bc474a8730ffdf7908"
+  },
+  {
+    "seed": 123,
+    "source": "real",
+    "final_epoch": 15,
+    "training_source_sha256": "6dbc936c3015429ef1e4d485d0a5e9c3c9ae4a46a31d33bc474a8730ffdf7908"
+  },
+  {
+    "seed": 123,
+    "source": "vkitti",
+    "final_epoch": 15,
+    "training_source_sha256": "6dbc936c3015429ef1e4d485d0a5e9c3c9ae4a46a31d33bc474a8730ffdf7908"
+  }
+]

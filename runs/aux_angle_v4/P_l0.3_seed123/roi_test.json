@@ -1,0 +1,8 @@
+{
+  "observations": 3942,
+  "tracks": 123,
+  "checkpoint_epoch": 16,
+  "shape_mae_m": 0.46242824931194765,
+  "flat_shape_mae_m": 0.5543124559985115,
+  "difference8_mae_m": 0.19281696346987706
+}

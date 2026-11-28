@@ -1,0 +1,118 @@
+[
+  {
+    "source": "real",
+    "suffix": "",
+    "model": "B",
+    "epoch": 8,
+    "val": 0.2152269574528064
+  },
+  {
+    "source": "real",
+    "suffix": "",
+    "model": "D",
+    "epoch": 15,
+    "val": 0.20221695113721205
+  },
+  {
+    "source": "real",
+    "suffix": "",
+    "model": "student_warpB_f0_l0_seed42_initB_flip",
+    "epoch": 10,
+    "val": {
+      "shape_mae_m": 0.18571489742727734,
+      "gradient_loss_m": 0.027495485981778492
+    }
+  },
+  {
+    "source": "real",
+    "suffix": "",
+    "model": "student_warpD_f0.5_l0.1_seed42_initB_flip",
+    "epoch": 13,
+    "val": {
+      "shape_mae_m": 0.17442681988205144,
+      "gradient_loss_m": 0.027596707381899396
+    }
+  },
+  {
+    "source": "real",
+    "suffix": "_zeroangle",
+    "model": "B",
+    "epoch": 8,
+    "val": 0.2152269574528064
+  },
+  {
+    "source": "real",
+    "suffix": "_zeroangle",
+    "model": "D",
+    "epoch": 15,
+    "val": 0.2668992633009376
+  },
+  {
+    "source": "real",
+    "suffix": "_zeroangle",
+    "model": "student_warpD_f0.5_l0.1_seed42_initB_flip",
+    "epoch": 10,
+    "val": {
+      "shape_mae_m": 0.17672644422281927,
+      "gradient_loss_m": 0.028014373625554735
+    }
+  },
+  {
+    "source": "vkitti",
+    "suffix": "",
+    "model": "B",
+    "epoch": 15,
+    "val": 0.21294692040388308
+  },
+  {
+    "source": "vkitti",
+    "suffix": "",
+    "model": "D",
+    "epoch": 15,
+    "val": 0.18947400959517488
+  },
+  {
+    "source": "vkitti",
+    "suffix": "",
+    "model": "student_warpB_f0_l0_seed42_initB_flip",
+    "epoch": 14,
+    "val": {
+      "shape_mae_m": 0.16041911595580566,
+      "gradient_loss_m": 0.027583981819805644
+    }
+  },
+  {
+    "source": "vkitti",
+    "suffix": "",
+    "model": "student_warpD_f0.5_l0.1_seed42_initB_flip",
+    "epoch": 13,
+    "val": {
+      "shape_mae_m": 0.1611652143786301,
+      "gradient_loss_m": 0.027368925955323947
+    }
+  },
+  {
+    "source": "vkitti",
+    "suffix": "_zeroangle",
+    "model": "B",
+    "epoch": 15,
+    "val": 0.21294692040388308
+  },
+  {
+    "source": "vkitti",
+    "suffix": "_zeroangle",
+    "model": "D",
+    "epoch": 12,
+    "val": 0.1785172913541746
+  },
+  {
+    "source": "vkitti",
+    "suffix": "_zeroangle",
+    "model": "student_warpD_f0.5_l0.1_seed42_initB_flip",
+    "epoch": 14,
+    "val": {
+      "shape_mae_m": 0.16003093946369448,
+      "gradient_loss_m": 0.02714149381906267
+    }
+  }
+]

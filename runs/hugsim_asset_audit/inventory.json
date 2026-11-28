@@ -1,0 +1,45 @@
+{
+  "repository": "https://github.com/hyzhou404/HUGSIM",
+  "dataset": "https://huggingface.co/datasets/XDimLab/HUGSIM/tree/main/3DRealCar",
+  "folders_in_first_page": 110,
+  "pagination_link": null,
+  "first_asset": [
+    {
+      "type": "file",
+      "oid": "1c3339be481008492e89b242805b31519eeea460",
+      "size": 166696589,
+      "lfs": {
+        "oid": "f38bff52f681beb3ef17575144a502b436116688275cea8c9edd8cc909d4ccf5",
+        "size": 166696589,
+        "pointerSize": 134
+      },
+      "xetHash": "3dbd03e4987c748c6ab24d8fc7e84df93bb3f72f2a2dd4805c6e666a97573801",
+      "path": "3DRealCar/2024_04_22_10_35_34/gs.pth"
+    },
+    {
+      "type": "file",
+      "oid": "f008c55fc0643bd9c3de460e06a45bc863440ef6",
+      "size": 67,
+      "path": "3DRealCar/2024_04_22_10_35_34/wlh.json"
+    }
+  ],
+  "source_files": [
+    {
+      "path": "README.md",
+      "url": "https://raw.githubusercontent.com/hyzhou404/HUGSIM/main/README.md",
+      "bytes": 7137
+    },
+    {
+      "path": "eval_render/convert_vehicles.py",
+      "url": "https://raw.githubusercontent.com/hyzhou404/HUGSIM/main/eval_render/convert_vehicles.py",
+      "bytes": 1110
+    },
+    {
+      "path": "scene/gaussian_model.py",
+      "url": "https://raw.githubusercontent.com/hyzhou404/HUGSIM/main/scene/gaussian_model.py",
+      "bytes": 30346
+    }
+  ],
+  "raw_rgbd_mirror_verified": false,
+  "role": "candidate reconstructed vehicle assets; not yet accepted as measured scanner labels"
+}

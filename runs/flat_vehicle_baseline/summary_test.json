@@ -1,0 +1,7 @@
+{
+  "split": "test",
+  "observations": 3942,
+  "flat_shape_mae_m": 0.554132915993577,
+  "flat_gradient_mae_m": 0.037644832343040745,
+  "flat_difference8_mae_m": 0.19897144718094714
+}

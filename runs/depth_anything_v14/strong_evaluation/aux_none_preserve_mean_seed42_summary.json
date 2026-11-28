@@ -1,0 +1,13 @@
+{
+  "cars": 627,
+  "images": 264,
+  "points": 279410,
+  "absolute_mae_m": 2.199830145947749,
+  "shape_mae_m": 0.39241427858816536,
+  "mean_distance_error_m": 2.1435594898586507,
+  "absrel": 0.13113336170320256,
+  "rmse_m": 2.341023510334796,
+  "normalized_shape_mae": 0.5198728271440788,
+  "depth_order_accuracy": 0.8103140231675993,
+  "averaging": "vehicle-instance equal; same fixed reference pixels; raw metres without GT alignment"
+}

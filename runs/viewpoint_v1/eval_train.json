@@ -1,0 +1,8 @@
+{
+  "split": "train",
+  "checkpoint_epoch": 1,
+  "vehicle_observations": 3382,
+  "circular_mae_deg": 12.593881438608236,
+  "median_error_deg": 7.9155363985047025,
+  "p90_error_deg": 25.712989996142955
+}

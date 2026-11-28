@@ -1,0 +1,42 @@
+{
+  "metric_source_hashes_unchanged": 667,
+  "paper_text_and_classes_unchanged": [
+    "manuscript/paper.tex",
+    "manuscript/chinese/paper_zh.tex",
+    "manuscript/cccconf.cls",
+    "manuscript/chinese/cccconf.cls",
+    "manuscript/paper_zh.md",
+    "manuscript/中文概述.md"
+  ],
+  "moved_workbooks_unchanged": {
+    "全部实验总表_补全版.xlsx": "22a8fafab777624230e4224896907312520e32c6abb9f920ed286c4ef2c8c4b6",
+    "论文关键对比.xlsx": "8969d2dce7671e4f8b0fa11a2bd99ffc4a7bd6aff0366b751e4d531e50e67bbe"
+  },
+  "retained_final_and_matched_checkpoints": 71,
+  "active_python_files_parsed": 136,
+  "active_imports_of_archived_modules": 0,
+  "old_root_and_session_output_folder_removed": true,
+  "entry_point_links_valid": true,
+  "passed": true,
+  "actual_rgb_inference": {
+    "passed": true,
+    "vehicles": 1,
+    "background_unchanged": true,
+    "ground_truth_read": false,
+    "angle_input": false,
+    "output_outside_project": "D:\\projects3\\科研\\tmp\\ccc_cleanup_20261128\\strong_prior_smoke"
+  },
+  "weak_final_export_loads_passed": 3,
+  "bilingual_compile": {
+    "english_pages": 6,
+    "chinese_pages": 5,
+    "warnings": [],
+    "rendered_pages_checked": [
+      "Chinese 1,5",
+      "English 1,6"
+    ]
+  },
+  "current_project_bytes": 37017214148,
+  "current_project_files": 41361,
+  "reparse_points_remaining": []
+}

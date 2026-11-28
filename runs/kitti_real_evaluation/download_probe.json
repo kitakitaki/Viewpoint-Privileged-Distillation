@@ -1,0 +1,26 @@
+[
+  {
+    "archive": "data_object_image_2.zip",
+    "status": 206,
+    "content_range": "bytes 12569880021-12569945556/12569945557",
+    "content_type": "application/zip"
+  },
+  {
+    "archive": "data_object_velodyne.zip",
+    "status": 206,
+    "content_range": "bytes 28750645276-28750710811/28750710812",
+    "content_type": "application/zip"
+  },
+  {
+    "archive": "data_object_calib.zip",
+    "status": 206,
+    "content_range": "bytes 26789275-26854810/26854811",
+    "content_type": "application/zip"
+  },
+  {
+    "archive": "data_object_label_2.zip",
+    "status": 206,
+    "content_range": "bytes 5535677-5601212/5601213",
+    "content_type": "application/zip"
+  }
+]

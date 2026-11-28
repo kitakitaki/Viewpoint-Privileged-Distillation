@@ -1,0 +1,140 @@
+{
+  "image": "data/vkitti2_selected/Scene20/clone/frames/rgb/Camera_0/rgb_00000.jpg",
+  "dataset": "Virtual KITTI 2; Scene20 clone frame 00000",
+  "seed": 42,
+  "mean_mode": "preserve_mean",
+  "vehicle_id": 4,
+  "vehicle_box": [
+    680,
+    188,
+    824,
+    333
+  ],
+  "shape_range_m": [
+    -1.7100810527801518,
+    1.7100810527801518
+  ],
+  "depth_range_m": [
+    0,
+    80
+  ],
+  "detail_residual_range_m": [
+    -6.657658462524414,
+    6.657658462524414
+  ],
+  "fusion": [
+    0.75,
+    0.25
+  ],
+  "original_inference": {
+    "image": "data/vkitti2_selected/Scene20/clone/frames/rgb/Camera_0/rgb_00000.jpg",
+    "seed": 42,
+    "mean_mode": "preserve_mean",
+    "vehicles": [
+      {
+        "id": 1,
+        "class_name": "car",
+        "score": 0.9985526204109192,
+        "box": [
+          -24,
+          127,
+          224,
+          375
+        ],
+        "mean_offset_m": 0.0
+      },
+      {
+        "id": 2,
+        "class_name": "car",
+        "score": 0.9971082806587219,
+        "box": [
+          290,
+          165,
+          393,
+          269
+        ],
+        "mean_offset_m": 0.0
+      },
+      {
+        "id": 3,
+        "class_name": "car",
+        "score": 0.9958816766738892,
+        "box": [
+          342,
+          158,
+          506,
+          321
+        ],
+        "mean_offset_m": 0.0
+      },
+      {
+        "id": 4,
+        "class_name": "car",
+        "score": 0.9836745262145996,
+        "box": [
+          680,
+          188,
+          824,
+          333
+        ],
+        "mean_offset_m": 0.0
+      },
+      {
+        "id": 5,
+        "class_name": "car",
+        "score": 0.978657066822052,
+        "box": [
+          465,
+          171,
+          552,
+          259
+        ],
+        "mean_offset_m": 0.0
+      },
+      {
+        "id": 6,
+        "class_name": "car",
+        "score": 0.9685118198394775,
+        "box": [
+          672,
+          192,
+          734,
+          254
+        ],
+        "mean_offset_m": 0.0
+      }
+    ],
+    "shape_checkpoints": [
+      {
+        "path": "runs\\depth_anything_v14\\exports\\studentD_seed42\\depth_only.pt",
+        "sha256": "d83df93999927b3dba0615fed7591b82eb08863457af3f6328357aeb40e2581a"
+      },
+      {
+        "path": "runs\\depth_anything_v14\\exports\\aux_real_seed42\\depth_only.pt",
+        "sha256": "1842387bbbc8452ea194c13c21ae873612e607fc14d4639ddc3de1b76945d1e2"
+      }
+    ],
+    "coefficient": 0.25,
+    "input_channels": 5,
+    "ground_truth_read": false,
+    "angle_network": false,
+    "angle_input": false,
+    "camera_intrinsics_input": false,
+    "background_unchanged": true,
+    "native_predicted_mask_centering": true
+  },
+  "symbolic_elements": "Feature tensors, network modules and training arrows are schematic.",
+  "hashes": {
+    "data\\vkitti2_selected\\Scene20\\clone\\frames\\rgb\\Camera_0\\rgb_00000.jpg": "436cb0cc69e0bbb9a63bfa6daa822ea04f4b126be82f4fce9c20530b87a64d8a",
+    "results\\network_architecture\\evidence\\vehicle_01.npz": "687b184f874ca473f1939eb77c1b64a073df0138a7039470b5687a36cd83859e",
+    "results\\network_architecture\\evidence\\vehicle_02.npz": "64619237751a7325a54cd8ce782933093c3268fd9404f6eadd8209279a99543a",
+    "results\\network_architecture\\evidence\\vehicle_03.npz": "e4e67b188321b7c26faa1cc1d8f07e1a670b1da98d55ef209776efc7e9e31c77",
+    "results\\network_architecture\\evidence\\vehicle_04.npz": "06496dd6cd5fe283b5c2d3711c980e57820d0f504b1a389c98f5cbc5a84a793f",
+    "results\\network_architecture\\evidence\\vehicle_05.npz": "9a73a0f9691f4b794674fc50d77a4f2792cc10ecd96c75244c61be1405b04627",
+    "results\\network_architecture\\evidence\\vehicle_06.npz": "106b99f1a1f83bc7b17754b515f767c96540769444d9d721893ee8cdbe1d6792",
+    "results\\network_architecture\\evidence\\final_depth_m.npy": "06fc77c822a8ef1bd9ffb0e6115e1b0f7792d14214cabf4c72b73586c057a17b",
+    "results\\network_architecture\\evidence\\native_vehicle_masks.npy": "6bfcbc711ad4916e27d19de0385a477db2ef3f552cb7a12dc12513f1d9e408be",
+    "results\\network_architecture\\evidence\\prior_depth_m.npy": "fb36a44f2f9a65d0e8a047a3b3d6e53e9e0c02af2351379c1b25bcd7eb7d3d6a",
+    "results\\network_architecture\\evidence\\inference.json": "dd5a36c5adf724c7faafef96e11efbb6d6feb1a8bcc0eb70d241ae3d88798c2f"
+  }
+}

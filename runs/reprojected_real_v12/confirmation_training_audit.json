@@ -1,0 +1,110 @@
+[
+  {
+    "seed": 42,
+    "source": "none",
+    "folder": "runs\\height_aligned_v11\\level\\rays_none_l0.1_base0.0003_seed42_kdD_norays_initB_view0.05",
+    "final_epoch": 15,
+    "selected_epoch": 11,
+    "validation": {
+      "shape_mae_m": 0.16567248374822752,
+      "gradient_loss_m": 0.02737577957293344
+    },
+    "best_sha256": "dfa677f96b8d587f219d1a9eb3d5c8b0e36f3a3094dcf181648b94af56ec31fe"
+  },
+  {
+    "seed": 42,
+    "source": "vkitti",
+    "folder": "runs\\height_aligned_v11\\level\\rays_vkitti_l0.1_base0.0003_seed42_kdD_norays_initB_view0.05",
+    "final_epoch": 15,
+    "selected_epoch": 11,
+    "validation": {
+      "shape_mae_m": 0.16915488292523964,
+      "gradient_loss_m": 0.027422086912251654
+    },
+    "best_sha256": "33506bcf96bda8cc24fe56241c5ed6e7a99b3c28cd9fe9d0260e416510227707"
+  },
+  {
+    "seed": 42,
+    "source": "real",
+    "folder": "runs\\reprojected_real_v12\\rays_real_l0.1_base0.0003_seed42_kdD_norays_initB_view0.05",
+    "final_epoch": 15,
+    "selected_epoch": 11,
+    "validation": {
+      "shape_mae_m": 0.16477772502144378,
+      "gradient_loss_m": 0.027344792726494017
+    },
+    "best_sha256": "93fc9d1fda7115839a52ac5af979d33c68062c533716cc1f54bfd904c859c28e"
+  },
+  {
+    "seed": 7,
+    "source": "none",
+    "folder": "runs\\reprojected_real_v12\\rays_none_l0.1_base0.0003_seed7_kdD_norays_initB_view0.05",
+    "final_epoch": 15,
+    "selected_epoch": 8,
+    "validation": {
+      "shape_mae_m": 0.1770099465534016,
+      "gradient_loss_m": 0.02687207633067691
+    },
+    "best_sha256": "96fad056faea3ec6ad13af1d50c0c1a38a31d60658ef5508b037903965b9645a"
+  },
+  {
+    "seed": 7,
+    "source": "vkitti",
+    "folder": "runs\\reprojected_real_v12\\rays_vkitti_l0.1_base0.0003_seed7_kdD_norays_initB_view0.05",
+    "final_epoch": 15,
+    "selected_epoch": 12,
+    "validation": {
+      "shape_mae_m": 0.17544010899698914,
+      "gradient_loss_m": 0.02736457392928146
+    },
+    "best_sha256": "d03235d33b404ed824c31550f6cdda8dcd271bb951f6abb1d8bbbbb2a5782071"
+  },
+  {
+    "seed": 7,
+    "source": "real",
+    "folder": "runs\\reprojected_real_v12\\rays_real_l0.1_base0.0003_seed7_kdD_norays_initB_view0.05",
+    "final_epoch": 15,
+    "selected_epoch": 12,
+    "validation": {
+      "shape_mae_m": 0.17193586324252674,
+      "gradient_loss_m": 0.027447363243453086
+    },
+    "best_sha256": "b708d4132f0c32b6e75fab3618bb3430487b6085aa2138c1d2403c8392c18baa"
+  },
+  {
+    "seed": 123,
+    "source": "none",
+    "folder": "runs\\reprojected_real_v12\\rays_none_l0.1_base0.0003_seed123_kdD_norays_initB_view0.05",
+    "final_epoch": 15,
+    "selected_epoch": 7,
+    "validation": {
+      "shape_mae_m": 0.1718145243673768,
+      "gradient_loss_m": 0.02680419817093819
+    },
+    "best_sha256": "74b2a2f9702bf960e16c33f536df3b92a8144f20ab5deaa0a0b20298262e7079"
+  },
+  {
+    "seed": 123,
+    "source": "vkitti",
+    "folder": "runs\\reprojected_real_v12\\rays_vkitti_l0.1_base0.0003_seed123_kdD_norays_initB_view0.05",
+    "final_epoch": 15,
+    "selected_epoch": 10,
+    "validation": {
+      "shape_mae_m": 0.17462433512935685,
+      "gradient_loss_m": 0.026906581861632212
+    },
+    "best_sha256": "6570dafaed4e68d587e82dc4c8855143c2275ef353ef112c551c9f6f860644ff"
+  },
+  {
+    "seed": 123,
+    "source": "real",
+    "folder": "runs\\reprojected_real_v12\\rays_real_l0.1_base0.0003_seed123_kdD_norays_initB_view0.05",
+    "final_epoch": 15,
+    "selected_epoch": 7,
+    "validation": {
+      "shape_mae_m": 0.17418182462678483,
+      "gradient_loss_m": 0.027628869527862185
+    },
+    "best_sha256": "b6d715419539803ab2d20a94509630e218014418a11a2c35236a09cc6f719f6b"
+  }
+]

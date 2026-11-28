@@ -1,0 +1,15 @@
+{
+  "python": "3.10.21 | packaged by conda-forge | (main, Aug 21 2026, 22:38:44) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26100-SP0",
+  "packages": {
+    "torch": "2.5.1",
+    "torchvision": "0.20.1",
+    "numpy": "2.2.6",
+    "Pillow": "10.4.0",
+    "matplotlib": "3.10.9",
+    "opencv-python-headless": "4.10.0.84",
+    "pypdf": "7.1.1"
+  },
+  "torch_cuda": "12.1",
+  "official_model_inference": "518 input; 80m output bound; torch attention fallback without xFormers"
+}

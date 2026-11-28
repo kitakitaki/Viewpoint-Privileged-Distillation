@@ -1,0 +1,24 @@
+{
+  "purpose": "align RGB, measured geometry and frozen RGB depth prior with road camera height",
+  "seed": 42,
+  "real_training_cars": 18,
+  "auxiliary_images": 466,
+  "controls": "reuse completed v11 none, extra-road and raw-real arms with identical training recipe, seed, primary order, auxiliary sampler length, view labels, initial weights and .25 fusion",
+  "renderer": "six neighboring train captures per car/view; nearest-depth splats; filled geometry carries RGB only; measured confidence-2 points alone supervise relative depth",
+  "compositing": "training road backgrounds; old-car pixels replaced by nearest background; projected scene depth determines foreground occlusion",
+  "geometry": "reference car length taken from training road placement; horizontal camera optical axis; original real alpha distribution retained",
+  "training": "unchanged ray_shape_v8.train, primary16+aux8, B initialization, D geometry .1 and affinity .5, shape auxiliary .1, view cosine .05, 15 epochs cosine LR .0003/head .0001",
+  "selection": "Scene18 only; all previously scored road/scanner/KITTI conditions are diagnostics; 30-deg-right and overcast remain unscored",
+  "inference_inputs": [
+    "RGB",
+    "D0/80",
+    "mask"
+  ],
+  "inference_renderer": false,
+  "source_hashes": {
+    "D:\\projects3\\\u79d1\u7814\\ccc2027_sdc_depth\\scripts\\train_reprojected_real_v12.py": "a4a1900e9fe0d28c26d7c4e75adeaa258f994797b0d06d827648bd9ddfc3764b",
+    "scripts\\ray_shape_v8.py": "6dbc936c3015429ef1e4d485d0a5e9c3c9ae4a46a31d33bc474a8730ffdf7908",
+    "scripts\\prepare_reprojected_real_v12.py": "f7d5f2556e0fec100b30d1b9c18c29cf43df3cd79130c3f2857a51de4cd0112f",
+    "scripts\\height_aligned_real_v11.py": "3abc4e4342330cb90927dc1e05a1ba9a8e535193867a96467a65165b72ff262d"
+  }
+}

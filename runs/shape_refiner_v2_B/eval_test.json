@@ -1,0 +1,9 @@
+{
+  "mode": "B",
+  "version": 2,
+  "split": "test",
+  "checkpoint_epoch": 13,
+  "vehicle_observations": 3942,
+  "baseline_shape_mae_m": 2.9899729125575933,
+  "refined_shape_mae_m": 0.3526311129858913
+}

@@ -1,0 +1,50 @@
+{
+  "trials": [
+    {
+      "tag": "student_baseline_l0_seed42",
+      "kind": "baseline",
+      "strength": 0.0,
+      "seed": 42,
+      "warm_start": false,
+      "initialize": null,
+      "best_validation_shape_mae_m": 0.24751305570779134
+    },
+    {
+      "tag": "student_plain_l0.5_seed42",
+      "kind": "plain",
+      "strength": 0.5,
+      "seed": 42,
+      "warm_start": false,
+      "initialize": null,
+      "best_validation_shape_mae_m": 0.24449519022325775
+    },
+    {
+      "tag": "student_angle_l0.5_seed42",
+      "kind": "angle",
+      "strength": 0.5,
+      "seed": 42,
+      "warm_start": false,
+      "initialize": null,
+      "best_validation_shape_mae_m": 0.24381582072781557
+    },
+    {
+      "tag": "student_structure_l0.5_seed42",
+      "kind": "structure",
+      "strength": 0.5,
+      "seed": 42,
+      "warm_start": false,
+      "initialize": null,
+      "best_validation_shape_mae_m": 0.24004216777469645
+    }
+  ],
+  "selected": {
+    "tag": "student_structure_l0.5_seed42",
+    "kind": "structure",
+    "strength": 0.5,
+    "seed": 42,
+    "warm_start": false,
+    "initialize": null,
+    "best_validation_shape_mae_m": 0.24004216777469645
+  },
+  "selection": "Scene18 validation only"
+}

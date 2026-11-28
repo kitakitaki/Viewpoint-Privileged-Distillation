@@ -1,0 +1,16 @@
+{
+  "stage": "v8",
+  "source": "vkitti",
+  "seed": 42,
+  "split": "test",
+  "vehicles": 2,
+  "views": 60,
+  "normalized_shape_mae": 0.6748691198726495,
+  "shape_correlation": 0.5508694763605794,
+  "depth_order_accuracy": 0.769033647001632,
+  "ordered_pairs": 143995,
+  "depth_order_policy": "8-pixel pairs, confident valid pixels, true difference >1% of reconstructed length; ties half credit",
+  "normalization": "prediction and scanner depth independently centered and RMS-normalized on confident pixels",
+  "selection": "diagnostic; weights selected only by road validation",
+  "device": "cuda"
+}

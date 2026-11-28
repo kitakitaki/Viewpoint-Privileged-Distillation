@@ -1,0 +1,34 @@
+[
+  {
+    "variant": "level",
+    "tag": "rays_none_l0.1_base0.0003_seed42_kdD_norays_initB_view0.05",
+    "seed": 42,
+    "source": "none",
+    "initial_shape_mae_m": 0.26016544240278816,
+    "best_shape_mae_m": 0.16567248374822752
+  },
+  {
+    "variant": "level",
+    "tag": "rays_vkitti_l0.1_base0.0003_seed42_kdD_norays_initB_view0.05",
+    "seed": 42,
+    "source": "vkitti",
+    "initial_shape_mae_m": 0.26016544240278816,
+    "best_shape_mae_m": 0.16915488292523964
+  },
+  {
+    "variant": "raw",
+    "tag": "rays_real_l0.1_base0.0003_seed42_kdD_norays_initB_view0.05",
+    "seed": 42,
+    "source": "real",
+    "initial_shape_mae_m": 0.26016544240278816,
+    "best_shape_mae_m": 0.16699925679432687
+  },
+  {
+    "variant": "level",
+    "tag": "rays_real_l0.1_base0.0003_seed42_kdD_norays_initB_view0.05",
+    "seed": 42,
+    "source": "real",
+    "initial_shape_mae_m": 0.26016544240278816,
+    "best_shape_mae_m": 0.16694708005267772
+  }
+]

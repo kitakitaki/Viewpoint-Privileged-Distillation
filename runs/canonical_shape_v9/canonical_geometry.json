@@ -1,0 +1,1529 @@
+{
+  "objects": {
+    "2024_09_21_09_23_17_anonymous _sedan": {
+      "eligible": true,
+      "views": 32,
+      "width": 1.5580530733930167,
+      "height": 0.9472962531692343,
+      "length": 4.115917877615001,
+      "world_reference_origin": [
+        -0.0952724031563488,
+        0.0,
+        -0.4224005494575537
+      ],
+      "center_local": [
+        0.03044170822380482,
+        0.1590124654583422,
+        0.06666448241729206
+      ],
+      "floor_y": -0.4120940136336328,
+      "first_frame": "00000",
+      "first_rgb": "data\\3drealcar_sample\\HQ200\\2024_09_21_09_23_17_anonymous _sedan\\frame_00000.jpg",
+      "forward_sign_policy": "axis positive world Z; visually audit every eligible object's axis views before training",
+      "basis_left_up_forward": [
+        [
+          0.9974290360126212,
+          0.0,
+          0.0716611339495346
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          -0.0716611339495346,
+          0.0,
+          0.9974290360126212
+        ]
+      ]
+    },
+    "2024_09_21_09_48_30_anonymous_SUV": {
+      "eligible": true,
+      "views": 32,
+      "width": 1.8171857827252733,
+      "height": 1.163194214618255,
+      "length": 4.463162903131462,
+      "world_reference_origin": [
+        -0.013573996345797232,
+        0.0,
+        0.15004186263439737
+      ],
+      "center_local": [
+        -0.0008758927541125394,
+        -0.3342960792440183,
+        0.07536222028170103
+      ],
+      "floor_y": -1.0232372744205793,
+      "first_frame": "00000",
+      "first_rgb": "data\\3drealcar_sample\\HQ200\\2024_09_21_09_48_30_anonymous_SUV\\frame_00000.jpg",
+      "forward_sign_policy": "axis positive world Z; visually audit every eligible object's axis views before training",
+      "basis_left_up_forward": [
+        [
+          0.9992314643602421,
+          0.0,
+          -0.039197967198391186
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.039197967198391186,
+          0.0,
+          0.9992314643602421
+        ]
+      ]
+    },
+    "2024_09_21_10_39_58_anonymous _sedan": {
+      "eligible": true,
+      "views": 32,
+      "width": 1.7628216200765885,
+      "height": 1.1155417588739138,
+      "length": 4.158165778102507,
+      "world_reference_origin": [
+        -0.3437508490524819,
+        0.0,
+        -0.27034395787704313
+      ],
+      "center_local": [
+        0.006346427764502005,
+        0.24765018310808778,
+        0.06582231423351659
+      ],
+      "floor_y": -0.404133357130299,
+      "first_frame": "00000",
+      "first_rgb": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_39_58_anonymous _sedan\\frame_00000.jpg",
+      "forward_sign_policy": "axis positive world Z; visually audit every eligible object's axis views before training",
+      "basis_left_up_forward": [
+        [
+          0.9793760497487378,
+          0.0,
+          -0.2020459184902229
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.2020459184902229,
+          0.0,
+          0.9793760497487378
+        ]
+      ]
+    },
+    "2024_09_21_10_42_52_anonymous _sedan": {
+      "eligible": true,
+      "views": 32,
+      "width": 1.7690771012256319,
+      "height": 1.0575545459230713,
+      "length": 4.536198026799202,
+      "world_reference_origin": [
+        0.12161105452746415,
+        0.0,
+        -0.22906317875782986
+      ],
+      "center_local": [
+        -0.005072084975860869,
+        0.1853801211075235,
+        0.042365454098954425
+      ],
+      "floor_y": -0.4385276759653643,
+      "first_frame": "00000",
+      "first_rgb": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_42_52_anonymous _sedan\\frame_00000.jpg",
+      "forward_sign_policy": "axis positive world Z; visually audit every eligible object's axis views before training",
+      "basis_left_up_forward": [
+        [
+          0.9995386260188015,
+          0.0,
+          -0.030373262854799927
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.030373262854799927,
+          0.0,
+          0.9995386260188015
+        ]
+      ]
+    },
+    "2024_09_21_10_46_50_anonymous _SUV": {
+      "eligible": true,
+      "views": 32,
+      "width": 1.89143908489336,
+      "height": 1.1830454774472416,
+      "length": 4.454157604279585,
+      "world_reference_origin": [
+        0.14178694370808764,
+        0.0,
+        -0.29985061523910417
+      ],
+      "center_local": [
+        0.0015305892117817854,
+        0.23525137262749873,
+        0.09335966862347012
+      ],
+      "floor_y": -0.45514863758401636,
+      "first_frame": "00000",
+      "first_rgb": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_46_50_anonymous _SUV\\frame_00000.jpg",
+      "forward_sign_policy": "axis positive world Z; visually audit every eligible object's axis views before training",
+      "basis_left_up_forward": [
+        [
+          0.9923909247684841,
+          0.0,
+          -0.12312697688627298
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.12312697688627298,
+          0.0,
+          0.9923909247684841
+        ]
+      ]
+    },
+    "2024_09_21_10_51_21_anonymous _SUV": {
+      "eligible": true,
+      "views": 30,
+      "width": 1.7621821416689993,
+      "height": 1.2757174794040749,
+      "length": 4.255314093150202,
+      "world_reference_origin": [
+        0.1924919696517284,
+        0.0,
+        -0.06393607397380795
+      ],
+      "center_local": [
+        -0.0033647934770897336,
+        0.24109613388710985,
+        0.14581644468902366
+      ],
+      "floor_y": -0.5023863684329835,
+      "first_frame": "00000",
+      "first_rgb": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_51_21_anonymous _SUV\\frame_00000.jpg",
+      "forward_sign_policy": "axis positive world Z; visually audit every eligible object's axis views before training",
+      "basis_left_up_forward": [
+        [
+          0.9916727143538518,
+          0.0,
+          -0.12878364650088134
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.12878364650088134,
+          0.0,
+          0.9916727143538518
+        ]
+      ]
+    },
+    "2024_09_21_10_56_00_anonymous _SUV": {
+      "eligible": true,
+      "views": 31,
+      "width": 1.9388747538895157,
+      "height": 1.1087389962716268,
+      "length": 4.726982313541294,
+      "world_reference_origin": [
+        0.09826843899486407,
+        0.0,
+        0.2320461606101195
+      ],
+      "center_local": [
+        -0.002580576958895686,
+        0.16183024906724464,
+        0.07989881798435494
+      ],
+      "floor_y": -0.48800583429516425,
+      "first_frame": "00036",
+      "first_rgb": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_56_00_anonymous _SUV\\frame_00036.jpg",
+      "forward_sign_policy": "axis positive world Z; visually audit every eligible object's axis views before training",
+      "basis_left_up_forward": [
+        [
+          0.9636819059007904,
+          0.0,
+          0.2670527742589849
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          -0.2670527742589849,
+          0.0,
+          0.9636819059007904
+        ]
+      ]
+    },
+    "2024_09_21_10_59_31_anonymous _SUV": {
+      "eligible": false,
+      "views": 6
+    },
+    "2024_09_21_11_05_04_anonymous _sedan": {
+      "eligible": true,
+      "views": 32,
+      "width": 1.4573239846121562,
+      "height": 1.0522895444569131,
+      "length": 2.89352156411858,
+      "world_reference_origin": [
+        0.06061957380029741,
+        0.0,
+        0.14122422919028865
+      ],
+      "center_local": [
+        0.009178565836478358,
+        0.13395175046938698,
+        0.031347395609268025
+      ],
+      "floor_y": -0.4944266148538929,
+      "first_frame": "00000",
+      "first_rgb": "data\\3drealcar_sample\\HQ200\\2024_09_21_11_05_04_anonymous _sedan\\frame_00000.jpg",
+      "forward_sign_policy": "axis positive world Z; visually audit every eligible object's axis views before training",
+      "basis_left_up_forward": [
+        [
+          0.9741847524342686,
+          0.0,
+          0.22575222728598407
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          -0.22575222728598407,
+          0.0,
+          0.9741847524342686
+        ]
+      ]
+    },
+    "2024_09_21_14_03_06_anonymous _sedan": {
+      "eligible": false,
+      "views": 6
+    },
+    "2024_09_23_10_30_07_anonymous _sedan": {
+      "eligible": true,
+      "views": 44,
+      "width": 2.0364516133613058,
+      "height": 1.0655733137464252,
+      "length": 4.092242793659544,
+      "world_reference_origin": [
+        -0.05527312980416756,
+        0.0,
+        0.2833709082952348
+      ],
+      "center_local": [
+        0.021252499389289026,
+        0.21436054633737422,
+        0.023854055761854065
+      ],
+      "floor_y": -0.41577964440653203,
+      "first_frame": "00000",
+      "first_rgb": "data\\3drealcar_sample\\HQ200\\2024_09_23_10_30_07_anonymous _sedan\\frame_00000.jpg",
+      "forward_sign_policy": "axis positive world Z; visually audit every eligible object's axis views before training",
+      "basis_left_up_forward": [
+        [
+          0.9764218692899198,
+          0.0,
+          -0.21587110314347
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.21587110314347,
+          0.0,
+          0.9764218692899198
+        ]
+      ]
+    },
+    "2024_09_23_10_45_08_anonymous _sedan": {
+      "eligible": true,
+      "views": 35,
+      "width": 1.6513222214362158,
+      "height": 0.783988200937988,
+      "length": 4.518700728034048,
+      "world_reference_origin": [
+        -0.07986657414346997,
+        0.0,
+        0.10069634859290758
+      ],
+      "center_local": [
+        -0.007305180534772027,
+        0.07705572054504184,
+        0.057126000536016575
+      ],
+      "floor_y": -0.41895768671667455,
+      "first_frame": "00000",
+      "first_rgb": "data\\3drealcar_sample\\HQ200\\2024_09_23_10_45_08_anonymous _sedan\\frame_00000.jpg",
+      "forward_sign_policy": "axis positive world Z; visually audit every eligible object's axis views before training",
+      "basis_left_up_forward": [
+        [
+          0.9207859071696202,
+          0.0,
+          0.39006834421395914
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          -0.39006834421395914,
+          0.0,
+          0.9207859071696202
+        ]
+      ]
+    },
+    "2024_09_25_09_33_57_anonymous _mpv": {
+      "eligible": true,
+      "views": 15,
+      "width": 1.6438822556742394,
+      "height": 1.4229924719534106,
+      "length": 3.936604124858879,
+      "world_reference_origin": [
+        0.010967644666028162,
+        0.0,
+        0.08535897897013978
+      ],
+      "center_local": [
+        0.012734300330578985,
+        -0.55260276962204,
+        0.0462407622494766
+      ],
+      "floor_y": -1.3820365451934191,
+      "first_frame": "00000",
+      "first_rgb": "data\\3drealcar_sample\\HQ200\\2024_09_25_09_33_57_anonymous _mpv\\frame_00000.jpg",
+      "forward_sign_policy": "axis positive world Z; visually audit every eligible object's axis views before training",
+      "basis_left_up_forward": [
+        [
+          0.9219978098760369,
+          0.0,
+          0.38719509111530753
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          -0.38719509111530753,
+          0.0,
+          0.9219978098760369
+        ]
+      ]
+    },
+    "2024_09_25_09_55_07_anonymous _sedan": {
+      "eligible": false,
+      "views": 4
+    },
+    "2024_09_25_15_13_47_anonymous _sedan": {
+      "eligible": false,
+      "views": 1
+    },
+    "2024_09_26_09_10_53_anonymous _suv": {
+      "eligible": true,
+      "views": 32,
+      "width": 1.9092294516241406,
+      "height": 1.0552425341150462,
+      "length": 4.311926737799493,
+      "world_reference_origin": [
+        -0.06662356130096382,
+        0.0,
+        0.3571938167369983
+      ],
+      "center_local": [
+        0.0005984130161657553,
+        0.12993574482911735,
+        0.06006733300199141
+      ],
+      "floor_y": -0.5093889388028234,
+      "first_frame": "00000",
+      "first_rgb": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_10_53_anonymous _suv\\frame_00000.jpg",
+      "forward_sign_policy": "axis positive world Z; visually audit every eligible object's axis views before training",
+      "basis_left_up_forward": [
+        [
+          0.9979471369915733,
+          0.0,
+          0.06404304622925071
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          -0.06404304622925071,
+          0.0,
+          0.9979471369915733
+        ]
+      ]
+    },
+    "2024_09_26_09_14_41_anonymous _sedan": {
+      "eligible": true,
+      "views": 10,
+      "width": 1.8211921576184182,
+      "height": 0.629073118269333,
+      "length": 5.1024017669102335,
+      "world_reference_origin": [
+        -0.5438187036333588,
+        0.0,
+        0.7033373412707805
+      ],
+      "center_local": [
+        0.25578314386306594,
+        -0.10821744269541525,
+        -0.23605943790222295
+      ],
+      "floor_y": -0.5243766017916549,
+      "first_frame": "00000",
+      "first_rgb": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_14_41_anonymous _sedan\\frame_00000.jpg",
+      "forward_sign_policy": "axis positive world Z; visually audit every eligible object's axis views before training",
+      "basis_left_up_forward": [
+        [
+          0.9494882813845482,
+          0.0,
+          0.3138024912479456
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          -0.3138024912479456,
+          0.0,
+          0.9494882813845482
+        ]
+      ]
+    },
+    "2024_09_26_09_18_35_anonymous _sedan": {
+      "eligible": true,
+      "views": 32,
+      "width": 2.0612576316734463,
+      "height": 0.934107921566057,
+      "length": 4.986215043135987,
+      "world_reference_origin": [
+        -0.05401599092934145,
+        0.0,
+        0.25765701936982843
+      ],
+      "center_local": [
+        -0.0028104363906857888,
+        0.1132066916130158,
+        -0.04545023479507404
+      ],
+      "floor_y": -0.4457800583521154,
+      "first_frame": "00000",
+      "first_rgb": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_18_35_anonymous _sedan\\frame_00000.jpg",
+      "forward_sign_policy": "axis positive world Z; visually audit every eligible object's axis views before training",
+      "basis_left_up_forward": [
+        [
+          0.9865139236119638,
+          0.0,
+          -0.16367736104827796
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.16367736104827796,
+          0.0,
+          0.9865139236119638
+        ]
+      ]
+    },
+    "2024_09_26_09_25_50_anonymous _suv": {
+      "eligible": true,
+      "views": 22,
+      "width": 1.7745630810306463,
+      "height": 0.9984588546195672,
+      "length": 4.265288934962866,
+      "world_reference_origin": [
+        0.27249222661347866,
+        0.0,
+        0.15866866113282346
+      ],
+      "center_local": [
+        -0.008503911499440853,
+        0.04442441180426224,
+        0.0509752011871496
+      ],
+      "floor_y": -0.5714951605645838,
+      "first_frame": "00000",
+      "first_rgb": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_25_50_anonymous _suv\\frame_00000.jpg",
+      "forward_sign_policy": "axis positive world Z; visually audit every eligible object's axis views before training",
+      "basis_left_up_forward": [
+        [
+          0.9638126440701397,
+          0.0,
+          0.2665805452964007
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          -0.2665805452964007,
+          0.0,
+          0.9638126440701397
+        ]
+      ]
+    },
+    "2024_09_26_09_35_15_anonymous _sedan": {
+      "eligible": true,
+      "views": 32,
+      "width": 1.9009931903897854,
+      "height": 0.8983665782315116,
+      "length": 4.941438494858255,
+      "world_reference_origin": [
+        -0.04682534167187606,
+        0.0,
+        0.08090730351595939
+      ],
+      "center_local": [
+        0.005357647434050539,
+        0.1132581316743787,
+        0.09632112623919609
+      ],
+      "floor_y": -0.43390935092034666,
+      "first_frame": "00000",
+      "first_rgb": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_35_15_anonymous _sedan\\frame_00000.jpg",
+      "forward_sign_policy": "axis positive world Z; visually audit every eligible object's axis views before training",
+      "basis_left_up_forward": [
+        [
+          0.9989870184731143,
+          0.0,
+          0.04499929913007044
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          -0.04499929913007044,
+          0.0,
+          0.9989870184731143
+        ]
+      ]
+    },
+    "2024_09_26_09_42_48_anonymous _sedan": {
+      "eligible": true,
+      "views": 32,
+      "width": 1.697960352939968,
+      "height": 0.839483900360926,
+      "length": 4.505497101236719,
+      "world_reference_origin": [
+        0.15464271612385647,
+        0.0,
+        -0.11168695025008518
+      ],
+      "center_local": [
+        0.0029507918325212823,
+        0.15136359008382835,
+        0.01603685851317782
+      ],
+      "floor_y": -0.36857490328185605,
+      "first_frame": "00000",
+      "first_rgb": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_42_48_anonymous _sedan\\frame_00000.jpg",
+      "forward_sign_policy": "axis positive world Z; visually audit every eligible object's axis views before training",
+      "basis_left_up_forward": [
+        [
+          0.9999727712249861,
+          0.0,
+          0.0073794856610409874
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          -0.0073794856610409874,
+          0.0,
+          0.9999727712249861
+        ]
+      ]
+    },
+    "2024_09_26_09_52_41_anonymous _suv": {
+      "eligible": true,
+      "views": 31,
+      "width": 1.785401178171981,
+      "height": 0.894505596348071,
+      "length": 4.4902383243629025,
+      "world_reference_origin": [
+        0.06530899151080038,
+        0.0,
+        0.12795356988476578
+      ],
+      "center_local": [
+        0.002652777237898307,
+        0.0018400928973436315,
+        -0.011290877556671797
+      ],
+      "floor_y": -0.5522201727381653,
+      "first_frame": "00000",
+      "first_rgb": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_52_41_anonymous _suv\\frame_00000.jpg",
+      "forward_sign_policy": "axis positive world Z; visually audit every eligible object's axis views before training",
+      "basis_left_up_forward": [
+        [
+          0.9998080966208186,
+          0.0,
+          0.01959004674460604
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          -0.01959004674460604,
+          0.0,
+          0.9998080966208186
+        ]
+      ]
+    },
+    "2024_09_27_11_25_36_anonymous _sedan": {
+      "eligible": false,
+      "views": 6
+    },
+    "2024_09_27_13_53_28_anonymous _sedan": {
+      "eligible": true,
+      "views": 16,
+      "width": 1.7435128901016594,
+      "height": 0.9242653938521344,
+      "length": 4.595599824197188,
+      "world_reference_origin": [
+        -0.04728571164406589,
+        0.0,
+        0.04820921329829244
+      ],
+      "center_local": [
+        0.002223804634636839,
+        -0.6804561575533395,
+        0.02889193513673538
+      ],
+      "floor_y": -1.2387034508228407,
+      "first_frame": "00000",
+      "first_rgb": "data\\3drealcar_sample\\HQ200\\2024_09_27_13_53_28_anonymous _sedan\\frame_00000.jpg",
+      "forward_sign_policy": "axis positive world Z; visually audit every eligible object's axis views before training",
+      "basis_left_up_forward": [
+        [
+          0.9883419307156842,
+          0.0,
+          0.1522505434774995
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          -0.1522505434774995,
+          0.0,
+          0.9883419307156842
+        ]
+      ]
+    },
+    "2024_09_29_10_35_37_anonymous _suv": {
+      "eligible": true,
+      "views": 16,
+      "width": 2.1099758455715603,
+      "height": 1.220329641295638,
+      "length": 4.760280792750983,
+      "world_reference_origin": [
+        0.026999535547835504,
+        0.0,
+        0.029162296779019086
+      ],
+      "center_local": [
+        0.004819565922233204,
+        0.09640923182850591,
+        0.013858558477447769
+      ],
+      "floor_y": -0.6473314492087985,
+      "first_frame": "00000",
+      "first_rgb": "data\\3drealcar_sample\\HQ200\\2024_09_29_10_35_37_anonymous _suv\\frame_00000.jpg",
+      "forward_sign_policy": "axis positive world Z; visually audit every eligible object's axis views before training",
+      "basis_left_up_forward": [
+        [
+          0.9837933987741407,
+          0.0,
+          0.17930574036662728
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          -0.17930574036662728,
+          0.0,
+          0.9837933987741407
+        ]
+      ]
+    },
+    "2024_09_29_10_41_38_anonymous _suv": {
+      "eligible": true,
+      "views": 16,
+      "width": 1.8222252231574263,
+      "height": 1.0579075405529383,
+      "length": 4.301981278437122,
+      "world_reference_origin": [
+        0.12693164613225139,
+        0.0,
+        0.0037512663443728805
+      ],
+      "center_local": [
+        0.00028408796516227186,
+        -0.41186959651495897,
+        0.06875190449948954
+      ],
+      "floor_y": -1.0423182500829105,
+      "first_frame": "00000",
+      "first_rgb": "data\\3drealcar_sample\\HQ200\\2024_09_29_10_41_38_anonymous _suv\\frame_00000.jpg",
+      "forward_sign_policy": "axis positive world Z; visually audit every eligible object's axis views before training",
+      "basis_left_up_forward": [
+        [
+          0.9444448069774761,
+          0.0,
+          0.3286700573117024
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          -0.3286700573117024,
+          0.0,
+          0.9444448069774761
+        ]
+      ]
+    },
+    "2024_10_04_09_16_53_anonymous _sedan": {
+      "eligible": true,
+      "views": 14,
+      "width": 1.4219050802543716,
+      "height": 1.17365919561447,
+      "length": 2.818037397134071,
+      "world_reference_origin": [
+        0.049578179272897725,
+        0.0,
+        -0.012053502998440718
+      ],
+      "center_local": [
+        -0.003926141950306938,
+        -0.13857544743961944,
+        0.031565362705481936
+      ],
+      "floor_y": -0.8246580470807572,
+      "first_frame": "00000",
+      "first_rgb": "data\\3drealcar_sample\\HQ200\\2024_10_04_09_16_53_anonymous _sedan\\frame_00000.jpg",
+      "forward_sign_policy": "axis positive world Z; visually audit every eligible object's axis views before training",
+      "basis_left_up_forward": [
+        [
+          0.9779248423912883,
+          0.0,
+          0.20895693966454915
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          -0.20895693966454915,
+          0.0,
+          0.9779248423912883
+        ]
+      ]
+    },
+    "2024_10_04_09_44_13_anonymous _sedan": {
+      "eligible": true,
+      "views": 16,
+      "width": 1.807065913050557,
+      "height": 1.0424085674491415,
+      "length": 4.637904721954644,
+      "world_reference_origin": [
+        0.04234748718696836,
+        0.0,
+        -0.03782696090641126
+      ],
+      "center_local": [
+        -0.004056674858631537,
+        -0.3028792932887698,
+        0.019142577764983848
+      ],
+      "floor_y": -0.9194453217899946,
+      "first_frame": "00000",
+      "first_rgb": "data\\3drealcar_sample\\HQ200\\2024_10_04_09_44_13_anonymous _sedan\\frame_00000.jpg",
+      "forward_sign_policy": "axis positive world Z; visually audit every eligible object's axis views before training",
+      "basis_left_up_forward": [
+        [
+          0.999839623374553,
+          0.0,
+          -0.017908867363182705
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.017908867363182705,
+          0.0,
+          0.999839623374553
+        ]
+      ]
+    }
+  },
+  "selected_indices": {
+    "train": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159,
+      160,
+      161,
+      162,
+      163,
+      164,
+      165,
+      166,
+      167,
+      168,
+      169,
+      170,
+      171,
+      172,
+      173,
+      174,
+      175,
+      176,
+      177,
+      178,
+      179,
+      180,
+      181,
+      182,
+      183,
+      184,
+      185,
+      186,
+      187,
+      188,
+      195,
+      196,
+      197,
+      198,
+      199,
+      200,
+      201,
+      202,
+      203,
+      204,
+      205,
+      206,
+      207,
+      208,
+      209,
+      210,
+      211,
+      212,
+      213,
+      214,
+      215,
+      216,
+      217,
+      218,
+      219,
+      220,
+      221,
+      222,
+      223,
+      224,
+      225,
+      226,
+      227,
+      228,
+      229,
+      230,
+      231,
+      232,
+      233,
+      234,
+      235,
+      236,
+      237,
+      238,
+      239,
+      240,
+      241,
+      247,
+      248,
+      249,
+      250,
+      251,
+      252,
+      253,
+      254,
+      255,
+      256,
+      257,
+      258,
+      259,
+      260,
+      261,
+      262,
+      263,
+      264,
+      265,
+      266,
+      267,
+      268,
+      269,
+      270,
+      271,
+      272,
+      273,
+      274,
+      275,
+      276,
+      277,
+      278,
+      279,
+      281,
+      282,
+      284,
+      285,
+      286,
+      287,
+      288,
+      289,
+      290,
+      291,
+      292,
+      293,
+      294,
+      295,
+      296,
+      297,
+      298,
+      299,
+      300,
+      301,
+      302,
+      303,
+      304,
+      305,
+      306,
+      307,
+      308,
+      309,
+      310,
+      311,
+      312,
+      313,
+      314,
+      315,
+      316,
+      317,
+      318,
+      319,
+      320,
+      321,
+      322,
+      324,
+      326,
+      327,
+      328,
+      329,
+      330,
+      331,
+      332,
+      333,
+      334,
+      335,
+      336,
+      337,
+      338,
+      339,
+      340,
+      342,
+      343,
+      344,
+      345,
+      346,
+      347,
+      348,
+      349,
+      350,
+      351,
+      352,
+      353,
+      354,
+      355,
+      356,
+      357,
+      358,
+      359,
+      360,
+      361,
+      362,
+      363,
+      364,
+      365,
+      366,
+      367,
+      368,
+      369,
+      370,
+      371,
+      372,
+      373,
+      374,
+      375,
+      376,
+      377,
+      378,
+      379,
+      380,
+      381,
+      382,
+      383,
+      384,
+      385,
+      386,
+      387,
+      388,
+      389,
+      390,
+      391,
+      392,
+      393,
+      394,
+      395,
+      396,
+      397,
+      398,
+      399,
+      400,
+      401,
+      402,
+      403,
+      404,
+      405,
+      406,
+      407,
+      408,
+      409,
+      410,
+      411,
+      412,
+      413,
+      414,
+      415,
+      416,
+      417,
+      418,
+      419,
+      420,
+      421,
+      422,
+      423,
+      424,
+      425,
+      426,
+      427,
+      428,
+      429,
+      430,
+      431,
+      432,
+      433,
+      434,
+      435,
+      436,
+      437,
+      438,
+      439,
+      440,
+      441,
+      442,
+      443,
+      444,
+      445,
+      446,
+      447,
+      448,
+      449,
+      450,
+      451,
+      452,
+      453,
+      454,
+      456,
+      457,
+      458,
+      459,
+      460,
+      461,
+      462,
+      463,
+      464,
+      465,
+      466,
+      467,
+      468,
+      469,
+      470,
+      471,
+      472,
+      473,
+      474,
+      475,
+      476,
+      477,
+      478,
+      479,
+      480,
+      481,
+      482,
+      483
+    ],
+    "val": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94
+    ],
+    "test": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59
+    ]
+  },
+  "real_cache": "data\\realcar_v9",
+  "canonical_axes": [
+    "left",
+    "up",
+    "forward"
+  ],
+  "reference_length": 4.5,
+  "front_sign_verified": true,
+  "policy": "three coordinates divided by reconstructed length, training labels only; no coordinates or poses at inference",
+  "front_sign_evidence": {
+    "previous": "runs/realcar_shape_v8/geometric_angles.json",
+    "new": "runs/canonical_shape_v9/new_axis_signs.png",
+    "new_observation": "plus-axis image 00630 shows front; minus-axis image 00477 shows rear"
+  }
+}

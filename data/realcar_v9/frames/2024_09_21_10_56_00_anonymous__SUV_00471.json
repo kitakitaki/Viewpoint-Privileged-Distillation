@@ -1,0 +1,24 @@
+{
+  "car": "2024_09_21_10_56_00_anonymous _SUV",
+  "split": "train",
+  "frame": "00471",
+  "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_56_00_anonymous _SUV\\frame_00471.jpg",
+  "accepted": true,
+  "file": "data\\realcar_v9\\frames\\2024_09_21_10_56_00_anonymous__SUV_00471.npz",
+  "box": [
+    -5,
+    -341,
+    2089,
+    1753
+  ],
+  "score": 0.9597877264022827,
+  "valid_pixels": 1731,
+  "mask_pixels": 3887,
+  "depth_mean": 2.637202262878418,
+  "depth_std": 0.4289849102497101,
+  "camera_position": [
+    3.6123509407043457,
+    0.7322079539299011,
+    1.5985323190689087
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "mode": "D",
+  "seed": 7,
+  "split": "train",
+  "checkpoint_epoch": 15,
+  "observations": 3382,
+  "shape_mae_m": 0.11629152982944589,
+  "flat_shape_mae_m": 0.5657050334410615,
+  "mean_mask_fraction_excluded_by_depth_validity": 6.880761846505647e-07
+}

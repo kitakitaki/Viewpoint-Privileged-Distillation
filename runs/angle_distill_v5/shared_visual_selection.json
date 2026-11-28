@@ -1,0 +1,45 @@
+{
+  "trials": [
+    {
+      "tag": "student_structure_l0.5_seed42_initB_flip",
+      "kind": "structure",
+      "strength": 0.5,
+      "seed": 42,
+      "warm_start": false,
+      "initialize": "B",
+      "augment": true,
+      "best_validation_shape_mae_m": 0.16314269273574628
+    },
+    {
+      "tag": "student_plain_structure_l0.1_seed42_initB_flip",
+      "kind": "plain_structure",
+      "strength": 0.1,
+      "seed": 42,
+      "warm_start": false,
+      "initialize": "B",
+      "augment": true,
+      "best_validation_shape_mae_m": 0.1626057437616377
+    },
+    {
+      "tag": "student_structure_l0.1_seed42_initB_flip",
+      "kind": "structure",
+      "strength": 0.1,
+      "seed": 42,
+      "warm_start": false,
+      "initialize": "B",
+      "augment": true,
+      "best_validation_shape_mae_m": 0.16168370427348505
+    }
+  ],
+  "selection": "Scene18 only; same B visual initialization, paired reflections, KD strengths 0.5 and 0.1",
+  "selected": {
+    "tag": "student_structure_l0.1_seed42_initB_flip",
+    "kind": "structure",
+    "strength": 0.1,
+    "seed": 42,
+    "warm_start": false,
+    "initialize": "B",
+    "augment": true,
+    "best_validation_shape_mae_m": 0.16168370427348505
+  }
+}

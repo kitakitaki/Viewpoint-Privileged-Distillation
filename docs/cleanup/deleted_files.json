@@ -1,0 +1,2152 @@
+{
+  "removed_files": 429,
+  "freed_bytes": 25910636290,
+  "deleted": [
+    {
+      "path": "CCC-LaTeX-v2.1.zip",
+      "bytes": 563019,
+      "reason": "Duplicate template distribution; immutable template seed and working classes retained"
+    },
+    {
+      "path": "data/vkitti_2.0.3_depth.tar",
+      "bytes": 8145715200,
+      "reason": "Downloaded archive; selected raw RGB/depth/masks/labels already extracted"
+    },
+    {
+      "path": "data/vkitti_2.0.3_instanceSegmentation.tar",
+      "bytes": 172298240,
+      "reason": "Downloaded archive; selected raw RGB/depth/masks/labels already extracted"
+    },
+    {
+      "path": "data/vkitti_2.0.3_rgb.tar",
+      "bytes": 7532472320,
+      "reason": "Downloaded archive; selected raw RGB/depth/masks/labels already extracted"
+    },
+    {
+      "path": "data/vkitti_2.0.3_textgt.tar.gz",
+      "bytes": 24451078,
+      "reason": "Downloaded archive; selected raw RGB/depth/masks/labels already extracted"
+    },
+    {
+      "path": "manuscript/build/compile-1.txt",
+      "bytes": 10468,
+      "reason": "Rebuildable LaTeX compilation intermediate or old preview screenshot"
+    },
+    {
+      "path": "manuscript/build/compile-2.txt",
+      "bytes": 9818,
+      "reason": "Rebuildable LaTeX compilation intermediate or old preview screenshot"
+    },
+    {
+      "path": "manuscript/build/compile-final-1.txt",
+      "bytes": 9886,
+      "reason": "Rebuildable LaTeX compilation intermediate or old preview screenshot"
+    },
+    {
+      "path": "manuscript/build/compile-final-2.txt",
+      "bytes": 9654,
+      "reason": "Rebuildable LaTeX compilation intermediate or old preview screenshot"
+    },
+    {
+      "path": "manuscript/build/final-reviewed-1.png",
+      "bytes": 333667,
+      "reason": "Rebuildable LaTeX compilation intermediate or old preview screenshot"
+    },
+    {
+      "path": "manuscript/build/final-reviewed-2.png",
+      "bytes": 402845,
+      "reason": "Rebuildable LaTeX compilation intermediate or old preview screenshot"
+    },
+    {
+      "path": "manuscript/build/final-reviewed-3.png",
+      "bytes": 304848,
+      "reason": "Rebuildable LaTeX compilation intermediate or old preview screenshot"
+    },
+    {
+      "path": "manuscript/build/page1.png",
+      "bytes": 418044,
+      "reason": "Rebuildable LaTeX compilation intermediate or old preview screenshot"
+    },
+    {
+      "path": "manuscript/build/page2.png",
+      "bytes": 485806,
+      "reason": "Rebuildable LaTeX compilation intermediate or old preview screenshot"
+    },
+    {
+      "path": "manuscript/build/paper.aux",
+      "bytes": 1174,
+      "reason": "Rebuildable LaTeX compilation intermediate or old preview screenshot"
+    },
+    {
+      "path": "manuscript/build/paper.log",
+      "bytes": 12341,
+      "reason": "Rebuildable LaTeX compilation intermediate or old preview screenshot"
+    },
+    {
+      "path": "manuscript/build/v5-final-1.png",
+      "bytes": 409276,
+      "reason": "Rebuildable LaTeX compilation intermediate or old preview screenshot"
+    },
+    {
+      "path": "manuscript/build/v5-final-2.png",
+      "bytes": 510589,
+      "reason": "Rebuildable LaTeX compilation intermediate or old preview screenshot"
+    },
+    {
+      "path": "manuscript/build/v5-final-3.png",
+      "bytes": 134402,
+      "reason": "Rebuildable LaTeX compilation intermediate or old preview screenshot"
+    },
+    {
+      "path": "manuscript/build/v5-preview-1.png",
+      "bytes": 412511,
+      "reason": "Rebuildable LaTeX compilation intermediate or old preview screenshot"
+    },
+    {
+      "path": "manuscript/build/v5-preview-2.png",
+      "bytes": 331182,
+      "reason": "Rebuildable LaTeX compilation intermediate or old preview screenshot"
+    },
+    {
+      "path": "manuscript/build/v7_en_preview-1.png",
+      "bytes": 323269,
+      "reason": "Rebuildable LaTeX compilation intermediate or old preview screenshot"
+    },
+    {
+      "path": "manuscript/build/v7_en_preview-2.png",
+      "bytes": 391491,
+      "reason": "Rebuildable LaTeX compilation intermediate or old preview screenshot"
+    },
+    {
+      "path": "manuscript/build/v7_en_preview-3.png",
+      "bytes": 365657,
+      "reason": "Rebuildable LaTeX compilation intermediate or old preview screenshot"
+    },
+    {
+      "path": "manuscript/build/v7_en_preview-4.png",
+      "bytes": 11965,
+      "reason": "Rebuildable LaTeX compilation intermediate or old preview screenshot"
+    },
+    {
+      "path": "manuscript/build/v8_current-1.png",
+      "bytes": 257915,
+      "reason": "Rebuildable LaTeX compilation intermediate or old preview screenshot"
+    },
+    {
+      "path": "manuscript/build/v8_current-2.png",
+      "bytes": 314328,
+      "reason": "Rebuildable LaTeX compilation intermediate or old preview screenshot"
+    },
+    {
+      "path": "manuscript/build/v8_current-3.png",
+      "bytes": 338740,
+      "reason": "Rebuildable LaTeX compilation intermediate or old preview screenshot"
+    },
+    {
+      "path": "manuscript/build/v8_current-4.png",
+      "bytes": 283380,
+      "reason": "Rebuildable LaTeX compilation intermediate or old preview screenshot"
+    },
+    {
+      "path": "manuscript/build/v8_preview-1.png",
+      "bytes": 257915,
+      "reason": "Rebuildable LaTeX compilation intermediate or old preview screenshot"
+    },
+    {
+      "path": "manuscript/build/v8_preview-2.png",
+      "bytes": 317642,
+      "reason": "Rebuildable LaTeX compilation intermediate or old preview screenshot"
+    },
+    {
+      "path": "manuscript/build/v8_preview-3.png",
+      "bytes": 338875,
+      "reason": "Rebuildable LaTeX compilation intermediate or old preview screenshot"
+    },
+    {
+      "path": "manuscript/build/v8_preview-4.png",
+      "bytes": 115844,
+      "reason": "Rebuildable LaTeX compilation intermediate or old preview screenshot"
+    },
+    {
+      "path": "manuscript/chinese/build/paper_zh.log",
+      "bytes": 19700,
+      "reason": "Rebuildable LaTeX compilation intermediate or old preview screenshot"
+    },
+    {
+      "path": "manuscript/chinese/build/preview-1.png",
+      "bytes": 578436,
+      "reason": "Rebuildable LaTeX compilation intermediate or old preview screenshot"
+    },
+    {
+      "path": "manuscript/chinese/build/preview-2.png",
+      "bytes": 710148,
+      "reason": "Rebuildable LaTeX compilation intermediate or old preview screenshot"
+    },
+    {
+      "path": "manuscript/chinese/build/preview-3.png",
+      "bytes": 400263,
+      "reason": "Rebuildable LaTeX compilation intermediate or old preview screenshot"
+    },
+    {
+      "path": "manuscript/chinese/build/v7_preview-1.png",
+      "bytes": 457796,
+      "reason": "Rebuildable LaTeX compilation intermediate or old preview screenshot"
+    },
+    {
+      "path": "manuscript/chinese/build/v7_preview-2.png",
+      "bytes": 529185,
+      "reason": "Rebuildable LaTeX compilation intermediate or old preview screenshot"
+    },
+    {
+      "path": "manuscript/chinese/build/v7_preview-3.png",
+      "bytes": 464145,
+      "reason": "Rebuildable LaTeX compilation intermediate or old preview screenshot"
+    },
+    {
+      "path": "manuscript/chinese/build/v8_current-1.png",
+      "bytes": 391485,
+      "reason": "Rebuildable LaTeX compilation intermediate or old preview screenshot"
+    },
+    {
+      "path": "manuscript/chinese/build/v8_current-2.png",
+      "bytes": 455909,
+      "reason": "Rebuildable LaTeX compilation intermediate or old preview screenshot"
+    },
+    {
+      "path": "manuscript/chinese/build/v8_current-3.png",
+      "bytes": 492225,
+      "reason": "Rebuildable LaTeX compilation intermediate or old preview screenshot"
+    },
+    {
+      "path": "manuscript/chinese/build/v8_current-4.png",
+      "bytes": 276588,
+      "reason": "Rebuildable LaTeX compilation intermediate or old preview screenshot"
+    },
+    {
+      "path": "manuscript/chinese/build/v8_preview-1.png",
+      "bytes": 391485,
+      "reason": "Rebuildable LaTeX compilation intermediate or old preview screenshot"
+    },
+    {
+      "path": "manuscript/chinese/build/v8_preview-2.png",
+      "bytes": 477932,
+      "reason": "Rebuildable LaTeX compilation intermediate or old preview screenshot"
+    },
+    {
+      "path": "manuscript/chinese/build/v8_preview-3.png",
+      "bytes": 487026,
+      "reason": "Rebuildable LaTeX compilation intermediate or old preview screenshot"
+    },
+    {
+      "path": "manuscript/chinese/build/v8_preview-4.png",
+      "bytes": 80575,
+      "reason": "Rebuildable LaTeX compilation intermediate or old preview screenshot"
+    },
+    {
+      "path": "manuscript/chinese/build/zh-final-1.png",
+      "bytes": 622267,
+      "reason": "Rebuildable LaTeX compilation intermediate or old preview screenshot"
+    },
+    {
+      "path": "manuscript/chinese/build/zh-final-2.png",
+      "bytes": 765776,
+      "reason": "Rebuildable LaTeX compilation intermediate or old preview screenshot"
+    },
+    {
+      "path": "manuscript/chinese/build/zh-final-3.png",
+      "bytes": 432843,
+      "reason": "Rebuildable LaTeX compilation intermediate or old preview screenshot"
+    },
+    {
+      "path": "manuscript/chinese/build/zh-reviewed-1.png",
+      "bytes": 555313,
+      "reason": "Rebuildable LaTeX compilation intermediate or old preview screenshot"
+    },
+    {
+      "path": "manuscript/chinese/build/zh-reviewed-2.png",
+      "bytes": 677903,
+      "reason": "Rebuildable LaTeX compilation intermediate or old preview screenshot"
+    },
+    {
+      "path": "manuscript/chinese/build/zh-reviewed-3.png",
+      "bytes": 381140,
+      "reason": "Rebuildable LaTeX compilation intermediate or old preview screenshot"
+    },
+    {
+      "path": "manuscript/paper.aux",
+      "bytes": 1174,
+      "reason": "Obsolete initial draft output or unused v3 TeX fragment"
+    },
+    {
+      "path": "manuscript/paper.log",
+      "bytes": 11610,
+      "reason": "Obsolete initial draft output or unused v3 TeX fragment"
+    },
+    {
+      "path": "manuscript/paper.pdf",
+      "bytes": 156768,
+      "reason": "Obsolete initial draft output or unused v3 TeX fragment"
+    },
+    {
+      "path": "manuscript/paper.synctex.gz",
+      "bytes": 38422,
+      "reason": "Obsolete initial draft output or unused v3 TeX fragment"
+    },
+    {
+      "path": "manuscript/tmp/paper_zh_before_full_translation.md",
+      "bytes": 4671,
+      "reason": "Obsolete translation intermediate or draft PDF screenshot"
+    },
+    {
+      "path": "manuscript/tmp/paper_zh_body_for_markdown.tex",
+      "bytes": 22930,
+      "reason": "Obsolete translation intermediate or draft PDF screenshot"
+    },
+    {
+      "path": "manuscript/tmp/pdfs/paper-page1.png",
+      "bytes": 82315,
+      "reason": "Obsolete translation intermediate or draft PDF screenshot"
+    },
+    {
+      "path": "manuscript/tmp/pdfs/paper-review-1.png",
+      "bytes": 348923,
+      "reason": "Obsolete translation intermediate or draft PDF screenshot"
+    },
+    {
+      "path": "manuscript/tmp/pdfs/paper-review-2.png",
+      "bytes": 101016,
+      "reason": "Obsolete translation intermediate or draft PDF screenshot"
+    },
+    {
+      "path": "manuscript/tmp/pdfs/paper-review-final-1.png",
+      "bytes": 324670,
+      "reason": "Obsolete translation intermediate or draft PDF screenshot"
+    },
+    {
+      "path": "manuscript/tmp/pdfs/paper-review-final-2.png",
+      "bytes": 109797,
+      "reason": "Obsolete translation intermediate or draft PDF screenshot"
+    },
+    {
+      "path": "manuscript/two_dataset_v3_results.tex",
+      "bytes": 4775,
+      "reason": "Obsolete initial draft output or unused v3 TeX fragment"
+    },
+    {
+      "path": "official-template-v2.1/CCC-LaTeX-v2.1/cccconf.cls",
+      "bytes": 11095,
+      "reason": "Duplicate template distribution; immutable template seed and working classes retained"
+    },
+    {
+      "path": "official-template-v2.1/CCC-LaTeX-v2.1/fig1.eps",
+      "bytes": 34833,
+      "reason": "Duplicate template distribution; immutable template seed and working classes retained"
+    },
+    {
+      "path": "official-template-v2.1/CCC-LaTeX-v2.1/sample_chinese.pdf",
+      "bytes": 484692,
+      "reason": "Duplicate template distribution; immutable template seed and working classes retained"
+    },
+    {
+      "path": "official-template-v2.1/CCC-LaTeX-v2.1/sample_chinese.tex",
+      "bytes": 9186,
+      "reason": "Duplicate template distribution; immutable template seed and working classes retained"
+    },
+    {
+      "path": "official-template-v2.1/CCC-LaTeX-v2.1/sample_english.pdf",
+      "bytes": 152132,
+      "reason": "Duplicate template distribution; immutable template seed and working classes retained"
+    },
+    {
+      "path": "official-template-v2.1/CCC-LaTeX-v2.1/sample_english.tex",
+      "bytes": 10803,
+      "reason": "Duplicate template distribution; immutable template seed and working classes retained"
+    },
+    {
+      "path": "outputs/01a1d7df-707b-74a1-9f14-5d075f138d55/support/build.log",
+      "bytes": 0,
+      "reason": "Abandoned table builder, temporary log or rendering preview"
+    },
+    {
+      "path": "outputs/01a1d7df-707b-74a1-9f14-5d075f138d55/support/build_corrected.log",
+      "bytes": 1052,
+      "reason": "Abandoned table builder, temporary log or rendering preview"
+    },
+    {
+      "path": "outputs/01a1d7df-707b-74a1-9f14-5d075f138d55/support/build_fallback.log",
+      "bytes": 3104,
+      "reason": "Abandoned table builder, temporary log or rendering preview"
+    },
+    {
+      "path": "outputs/01a1d7df-707b-74a1-9f14-5d075f138d55/support/context_preview.png",
+      "bytes": 70108,
+      "reason": "Abandoned table builder, temporary log or rendering preview"
+    },
+    {
+      "path": "outputs/01a1d7df-707b-74a1-9f14-5d075f138d55/support/create_master.mjs",
+      "bytes": 5741,
+      "reason": "Abandoned table builder, temporary log or rendering preview"
+    },
+    {
+      "path": "outputs/01a1d7df-707b-74a1-9f14-5d075f138d55/support/extraction.log",
+      "bytes": 1728,
+      "reason": "Abandoned table builder, temporary log or rendering preview"
+    },
+    {
+      "path": "outputs/01a1d7df-707b-74a1-9f14-5d075f138d55/support/history_preview.png",
+      "bytes": 126918,
+      "reason": "Abandoned table builder, temporary log or rendering preview"
+    },
+    {
+      "path": "outputs/01a1d7df-707b-74a1-9f14-5d075f138d55/support/main_preview.png",
+      "bytes": 165021,
+      "reason": "Abandoned table builder, temporary log or rendering preview"
+    },
+    {
+      "path": "outputs/01a1d7df-707b-74a1-9f14-5d075f138d55/support/paper_key_preview.png",
+      "bytes": 136461,
+      "reason": "Abandoned table builder, temporary log or rendering preview"
+    },
+    {
+      "path": "outputs/01a1d7df-707b-74a1-9f14-5d075f138d55/support/source_preview.png",
+      "bytes": 89536,
+      "reason": "Abandoned table builder, temporary log or rendering preview"
+    },
+    {
+      "path": "outputs/01a1d7df-707b-74a1-9f14-5d075f138d55/support/workbook_checks.ndjson",
+      "bytes": 1851,
+      "reason": "Abandoned table builder, temporary log or rendering preview"
+    },
+    {
+      "path": "runs/angle_distill_v5/manuscript_before/paper.tex",
+      "bytes": 9372,
+      "reason": "Download probe page, ZIP tail, superseded paper snapshot or layout screenshot"
+    },
+    {
+      "path": "runs/angle_distill_v5/manuscript_before/paper_zh.md",
+      "bytes": 6056,
+      "reason": "Download probe page, ZIP tail, superseded paper snapshot or layout screenshot"
+    },
+    {
+      "path": "runs/angle_distill_v5/manuscript_before/中文概述.md",
+      "bytes": 3481,
+      "reason": "Download probe page, ZIP tail, superseded paper snapshot or layout screenshot"
+    },
+    {
+      "path": "runs/angle_distill_v5/student_angle_l0.5_seed42/best.pt",
+      "bytes": 4673894,
+      "reason": "Unselected distillation pilot checkpoint; final matched branches retained"
+    },
+    {
+      "path": "runs/angle_distill_v5/student_angle_l0.5_seed42_initD/best.pt",
+      "bytes": 4673894,
+      "reason": "Unselected distillation pilot checkpoint; final matched branches retained"
+    },
+    {
+      "path": "runs/angle_distill_v5/student_baseline_l0_seed42/best.pt",
+      "bytes": 4673894,
+      "reason": "Unselected distillation pilot checkpoint; final matched branches retained"
+    },
+    {
+      "path": "runs/angle_distill_v5/student_baseline_l0_seed42_flip/best.pt",
+      "bytes": 4673894,
+      "reason": "Unselected distillation pilot checkpoint; final matched branches retained"
+    },
+    {
+      "path": "runs/angle_distill_v5/student_baseline_l0_seed42_initB/best.pt",
+      "bytes": 4673894,
+      "reason": "Unselected distillation pilot checkpoint; final matched branches retained"
+    },
+    {
+      "path": "runs/angle_distill_v5/student_baseline_l0_seed42_initD/best.pt",
+      "bytes": 4673894,
+      "reason": "Unselected distillation pilot checkpoint; final matched branches retained"
+    },
+    {
+      "path": "runs/angle_distill_v5/student_onlineB_f0.1_l0.5_seed42_initB_flip/best.pt",
+      "bytes": 4776986,
+      "reason": "Unselected distillation pilot checkpoint; final matched branches retained"
+    },
+    {
+      "path": "runs/angle_distill_v5/student_onlineD_f0.1_l0.5_seed42_initB_flip/best.pt",
+      "bytes": 4776986,
+      "reason": "Unselected distillation pilot checkpoint; final matched branches retained"
+    },
+    {
+      "path": "runs/angle_distill_v5/student_plain_l0.5_seed42/best.pt",
+      "bytes": 4673894,
+      "reason": "Unselected distillation pilot checkpoint; final matched branches retained"
+    },
+    {
+      "path": "runs/angle_distill_v5/student_plain_l0.5_seed42_initB/best.pt",
+      "bytes": 4673894,
+      "reason": "Unselected distillation pilot checkpoint; final matched branches retained"
+    },
+    {
+      "path": "runs/angle_distill_v5/student_plain_structure_l0.1_seed42_initB_flip/best.pt",
+      "bytes": 4673894,
+      "reason": "Unselected distillation pilot checkpoint; final matched branches retained"
+    },
+    {
+      "path": "runs/angle_distill_v5/student_plain_structure_l0.5_seed42_flip/best.pt",
+      "bytes": 4673894,
+      "reason": "Unselected distillation pilot checkpoint; final matched branches retained"
+    },
+    {
+      "path": "runs/angle_distill_v5/student_plain_structure_l0.5_seed42_initB_flip/best.pt",
+      "bytes": 4673894,
+      "reason": "Unselected distillation pilot checkpoint; final matched branches retained"
+    },
+    {
+      "path": "runs/angle_distill_v5/student_structure_l0.1_seed42_initB_flip/best.pt",
+      "bytes": 4673894,
+      "reason": "Unselected distillation pilot checkpoint; final matched branches retained"
+    },
+    {
+      "path": "runs/angle_distill_v5/student_structure_l0.5_seed42/best.pt",
+      "bytes": 4673894,
+      "reason": "Unselected distillation pilot checkpoint; final matched branches retained"
+    },
+    {
+      "path": "runs/angle_distill_v5/student_structure_l0.5_seed42_flip/best.pt",
+      "bytes": 4673894,
+      "reason": "Unselected distillation pilot checkpoint; final matched branches retained"
+    },
+    {
+      "path": "runs/angle_distill_v5/student_structure_l0.5_seed42_initB_flip/best.pt",
+      "bytes": 4673894,
+      "reason": "Unselected distillation pilot checkpoint; final matched branches retained"
+    },
+    {
+      "path": "runs/angle_distill_v5/student_structure_l0.5_seed42_initD_flip/best.pt",
+      "bytes": 4673894,
+      "reason": "Unselected distillation pilot checkpoint; final matched branches retained"
+    },
+    {
+      "path": "runs/angle_distill_v5/teacher_B_seed123/shape_test.npy",
+      "bytes": 258343040,
+      "reason": "Rebuildable batch predictions; checkpoints and numerical scores retained"
+    },
+    {
+      "path": "runs/angle_distill_v5/teacher_B_seed123/shape_val.npy",
+      "bytes": 65208448,
+      "reason": "Rebuildable batch predictions; checkpoints and numerical scores retained"
+    },
+    {
+      "path": "runs/angle_distill_v5/teacher_B_seed42/shape_val.npy",
+      "bytes": 65208448,
+      "reason": "Rebuildable batch predictions; checkpoints and numerical scores retained"
+    },
+    {
+      "path": "runs/angle_distill_v5/teacher_B_seed7/shape_test.npy",
+      "bytes": 258343040,
+      "reason": "Rebuildable batch predictions; checkpoints and numerical scores retained"
+    },
+    {
+      "path": "runs/angle_distill_v5/teacher_B_seed7/shape_val.npy",
+      "bytes": 65208448,
+      "reason": "Rebuildable batch predictions; checkpoints and numerical scores retained"
+    },
+    {
+      "path": "runs/angle_distill_v5/teacher_D_seed123/shape_test.npy",
+      "bytes": 258343040,
+      "reason": "Rebuildable batch predictions; checkpoints and numerical scores retained"
+    },
+    {
+      "path": "runs/angle_distill_v5/teacher_D_seed123/shape_val.npy",
+      "bytes": 65208448,
+      "reason": "Rebuildable batch predictions; checkpoints and numerical scores retained"
+    },
+    {
+      "path": "runs/angle_distill_v5/teacher_D_seed42/shape_val.npy",
+      "bytes": 65208448,
+      "reason": "Rebuildable batch predictions; checkpoints and numerical scores retained"
+    },
+    {
+      "path": "runs/angle_distill_v5/teacher_D_seed7/shape_test.npy",
+      "bytes": 258343040,
+      "reason": "Rebuildable batch predictions; checkpoints and numerical scores retained"
+    },
+    {
+      "path": "runs/angle_distill_v5/teacher_D_seed7/shape_val.npy",
+      "bytes": 65208448,
+      "reason": "Rebuildable batch predictions; checkpoints and numerical scores retained"
+    },
+    {
+      "path": "runs/automatic_shutdown/active_goal_v14.json",
+      "bytes": 556,
+      "reason": "Completed one-off shutdown state"
+    },
+    {
+      "path": "runs/automatic_shutdown/archive_before_v14_20261127_230909/completed_goal.json",
+      "bytes": 1047,
+      "reason": "Completed one-off shutdown state"
+    },
+    {
+      "path": "runs/automatic_shutdown/archive_before_v14_20261127_230909/completion_evidence.json",
+      "bytes": 913,
+      "reason": "Completed one-off shutdown state"
+    },
+    {
+      "path": "runs/automatic_shutdown/archive_before_v14_20261127_230909/config.json",
+      "bytes": 589,
+      "reason": "Completed one-off shutdown state"
+    },
+    {
+      "path": "runs/automatic_shutdown/archive_before_v14_20261127_230909/monitor.stderr.log",
+      "bytes": 0,
+      "reason": "Completed one-off shutdown state"
+    },
+    {
+      "path": "runs/automatic_shutdown/archive_before_v14_20261127_230909/monitor.stdout.log",
+      "bytes": 0,
+      "reason": "Completed one-off shutdown state"
+    },
+    {
+      "path": "runs/automatic_shutdown/archive_before_v14_20261127_230909/state.json",
+      "bytes": 112,
+      "reason": "Completed one-off shutdown state"
+    },
+    {
+      "path": "runs/automatic_shutdown/completed_goal.json",
+      "bytes": 1019,
+      "reason": "Completed one-off shutdown state"
+    },
+    {
+      "path": "runs/automatic_shutdown/completion_evidence.json",
+      "bytes": 885,
+      "reason": "Completed one-off shutdown state"
+    },
+    {
+      "path": "runs/automatic_shutdown/config.json",
+      "bytes": 596,
+      "reason": "Completed one-off shutdown state"
+    },
+    {
+      "path": "runs/automatic_shutdown/monitor.stderr.log",
+      "bytes": 0,
+      "reason": "Completed one-off shutdown state"
+    },
+    {
+      "path": "runs/automatic_shutdown/monitor.stdout.log",
+      "bytes": 0,
+      "reason": "Completed one-off shutdown state"
+    },
+    {
+      "path": "runs/automatic_shutdown/state.json",
+      "bytes": 121,
+      "reason": "Completed one-off shutdown state"
+    },
+    {
+      "path": "runs/aux_angle_v4/B_l0_seed123/best.pt",
+      "bytes": 1619872,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/aux_angle_v4/B_l0_seed123/depth_only.pt",
+      "bytes": 1556642,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/aux_angle_v4/B_l0_seed123/shape_test.npy",
+      "bytes": 258343040,
+      "reason": "Rebuildable batch predictions; checkpoints and numerical scores retained"
+    },
+    {
+      "path": "runs/aux_angle_v4/B_l0_seed123/shape_val.npy",
+      "bytes": 65208448,
+      "reason": "Rebuildable batch predictions; checkpoints and numerical scores retained"
+    },
+    {
+      "path": "runs/aux_angle_v4/B_l0_seed42/best.pt",
+      "bytes": 1619872,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/aux_angle_v4/B_l0_seed42/depth_only.pt",
+      "bytes": 1556642,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/aux_angle_v4/B_l0_seed42/shape_test.npy",
+      "bytes": 258343040,
+      "reason": "Rebuildable batch predictions; checkpoints and numerical scores retained"
+    },
+    {
+      "path": "runs/aux_angle_v4/B_l0_seed42/shape_val.npy",
+      "bytes": 65208448,
+      "reason": "Rebuildable batch predictions; checkpoints and numerical scores retained"
+    },
+    {
+      "path": "runs/aux_angle_v4/B_l0_seed7/best.pt",
+      "bytes": 1619872,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/aux_angle_v4/B_l0_seed7/depth_only.pt",
+      "bytes": 1556642,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/aux_angle_v4/B_l0_seed7/shape_test.npy",
+      "bytes": 258343040,
+      "reason": "Rebuildable batch predictions; checkpoints and numerical scores retained"
+    },
+    {
+      "path": "runs/aux_angle_v4/B_l0_seed7/shape_val.npy",
+      "bytes": 65208448,
+      "reason": "Rebuildable batch predictions; checkpoints and numerical scores retained"
+    },
+    {
+      "path": "runs/aux_angle_v4/G_l0.1_seed123/best.pt",
+      "bytes": 1619872,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/aux_angle_v4/G_l0.1_seed123/depth_only.pt",
+      "bytes": 1556642,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/aux_angle_v4/G_l0.1_seed123/shape_test.npy",
+      "bytes": 258343040,
+      "reason": "Rebuildable batch predictions; checkpoints and numerical scores retained"
+    },
+    {
+      "path": "runs/aux_angle_v4/G_l0.1_seed123/shape_val.npy",
+      "bytes": 65208448,
+      "reason": "Rebuildable batch predictions; checkpoints and numerical scores retained"
+    },
+    {
+      "path": "runs/aux_angle_v4/G_l0.1_seed42/best.pt",
+      "bytes": 1619872,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/aux_angle_v4/G_l0.1_seed42/depth_only.pt",
+      "bytes": 1556642,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/aux_angle_v4/G_l0.1_seed42/shape_test.npy",
+      "bytes": 258343040,
+      "reason": "Rebuildable batch predictions; checkpoints and numerical scores retained"
+    },
+    {
+      "path": "runs/aux_angle_v4/G_l0.1_seed42/shape_val.npy",
+      "bytes": 65208448,
+      "reason": "Rebuildable batch predictions; checkpoints and numerical scores retained"
+    },
+    {
+      "path": "runs/aux_angle_v4/G_l0.1_seed7/best.pt",
+      "bytes": 1619872,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/aux_angle_v4/G_l0.1_seed7/depth_only.pt",
+      "bytes": 1556642,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/aux_angle_v4/G_l0.1_seed7/shape_test.npy",
+      "bytes": 258343040,
+      "reason": "Rebuildable batch predictions; checkpoints and numerical scores retained"
+    },
+    {
+      "path": "runs/aux_angle_v4/G_l0.1_seed7/shape_val.npy",
+      "bytes": 65208448,
+      "reason": "Rebuildable batch predictions; checkpoints and numerical scores retained"
+    },
+    {
+      "path": "runs/aux_angle_v4/paper-1.png",
+      "bytes": 384368,
+      "reason": "Download probe page, ZIP tail, superseded paper snapshot or layout screenshot"
+    },
+    {
+      "path": "runs/aux_angle_v4/paper-2.png",
+      "bytes": 312481,
+      "reason": "Download probe page, ZIP tail, superseded paper snapshot or layout screenshot"
+    },
+    {
+      "path": "runs/aux_angle_v4/paper_before_v4.tex",
+      "bytes": 12674,
+      "reason": "Download probe page, ZIP tail, superseded paper snapshot or layout screenshot"
+    },
+    {
+      "path": "runs/aux_angle_v4/paper_zh_before_v4.md",
+      "bytes": 11995,
+      "reason": "Download probe page, ZIP tail, superseded paper snapshot or layout screenshot"
+    },
+    {
+      "path": "runs/aux_angle_v4/P_l0.3_seed123/best.pt",
+      "bytes": 1619872,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/aux_angle_v4/P_l0.3_seed123/depth_only.pt",
+      "bytes": 1556642,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/aux_angle_v4/P_l0.3_seed123/shape_test.npy",
+      "bytes": 258343040,
+      "reason": "Rebuildable batch predictions; checkpoints and numerical scores retained"
+    },
+    {
+      "path": "runs/aux_angle_v4/P_l0.3_seed123/shape_val.npy",
+      "bytes": 65208448,
+      "reason": "Rebuildable batch predictions; checkpoints and numerical scores retained"
+    },
+    {
+      "path": "runs/aux_angle_v4/P_l0.3_seed42/best.pt",
+      "bytes": 1619872,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/aux_angle_v4/P_l0.3_seed42/depth_only.pt",
+      "bytes": 1556642,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/aux_angle_v4/P_l0.3_seed42/shape_test.npy",
+      "bytes": 258343040,
+      "reason": "Rebuildable batch predictions; checkpoints and numerical scores retained"
+    },
+    {
+      "path": "runs/aux_angle_v4/P_l0.3_seed42/shape_val.npy",
+      "bytes": 65208448,
+      "reason": "Rebuildable batch predictions; checkpoints and numerical scores retained"
+    },
+    {
+      "path": "runs/aux_angle_v4/P_l0.3_seed7/best.pt",
+      "bytes": 1619872,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/aux_angle_v4/P_l0.3_seed7/depth_only.pt",
+      "bytes": 1556642,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/aux_angle_v4/P_l0.3_seed7/shape_test.npy",
+      "bytes": 258343040,
+      "reason": "Rebuildable batch predictions; checkpoints and numerical scores retained"
+    },
+    {
+      "path": "runs/aux_angle_v4/P_l0.3_seed7/shape_val.npy",
+      "bytes": 65208448,
+      "reason": "Rebuildable batch predictions; checkpoints and numerical scores retained"
+    },
+    {
+      "path": "runs/aux_angle_v4/S_l0.1_seed42/best.pt",
+      "bytes": 1619872,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/aux_angle_v4/S_l0.3_seed123/best.pt",
+      "bytes": 1619872,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/aux_angle_v4/S_l0.3_seed123/depth_only.pt",
+      "bytes": 1556642,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/aux_angle_v4/S_l0.3_seed123/shape_test.npy",
+      "bytes": 258343040,
+      "reason": "Rebuildable batch predictions; checkpoints and numerical scores retained"
+    },
+    {
+      "path": "runs/aux_angle_v4/S_l0.3_seed123/shape_val.npy",
+      "bytes": 65208448,
+      "reason": "Rebuildable batch predictions; checkpoints and numerical scores retained"
+    },
+    {
+      "path": "runs/aux_angle_v4/S_l0.3_seed42/best.pt",
+      "bytes": 1619872,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/aux_angle_v4/S_l0.3_seed42/depth_only.pt",
+      "bytes": 1556642,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/aux_angle_v4/S_l0.3_seed42/shape_test.npy",
+      "bytes": 258343040,
+      "reason": "Rebuildable batch predictions; checkpoints and numerical scores retained"
+    },
+    {
+      "path": "runs/aux_angle_v4/S_l0.3_seed42/shape_val.npy",
+      "bytes": 65208448,
+      "reason": "Rebuildable batch predictions; checkpoints and numerical scores retained"
+    },
+    {
+      "path": "runs/aux_angle_v4/S_l0.3_seed7/best.pt",
+      "bytes": 1619872,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/aux_angle_v4/S_l0.3_seed7/depth_only.pt",
+      "bytes": 1556642,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/aux_angle_v4/S_l0.3_seed7/shape_test.npy",
+      "bytes": 258343040,
+      "reason": "Rebuildable batch predictions; checkpoints and numerical scores retained"
+    },
+    {
+      "path": "runs/aux_angle_v4/S_l0.3_seed7/shape_val.npy",
+      "bytes": 65208448,
+      "reason": "Rebuildable batch predictions; checkpoints and numerical scores retained"
+    },
+    {
+      "path": "runs/canonical_shape_v9/canonical_none_l0.1_seed42/best.pt",
+      "bytes": 4675482,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/canonical_shape_v9/canonical_none_l0.1_seed42/last.pt",
+      "bytes": 4675482,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/canonical_shape_v9/canonical_real_l0.1_seed42/best.pt",
+      "bytes": 4675482,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/canonical_shape_v9/canonical_real_l0.1_seed42/last.pt",
+      "bytes": 4675482,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/canonical_shape_v9/canonical_vkitti_l0.1_seed42/best.pt",
+      "bytes": 4675482,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/canonical_shape_v9/canonical_vkitti_l0.1_seed42/last.pt",
+      "bytes": 4675482,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/depth_anything_v14/paper_before_v14/build/paper.build.json",
+      "bytes": 2042,
+      "reason": "Download probe page, ZIP tail, superseded paper snapshot or layout screenshot"
+    },
+    {
+      "path": "runs/depth_anything_v14/paper_before_v14/build/paper.pdf",
+      "bytes": 285837,
+      "reason": "Download probe page, ZIP tail, superseded paper snapshot or layout screenshot"
+    },
+    {
+      "path": "runs/depth_anything_v14/paper_before_v14/chinese/paper_zh.tex",
+      "bytes": 28266,
+      "reason": "Download probe page, ZIP tail, superseded paper snapshot or layout screenshot"
+    },
+    {
+      "path": "runs/depth_anything_v14/paper_before_v14/chinese/translation_check.json",
+      "bytes": 649,
+      "reason": "Download probe page, ZIP tail, superseded paper snapshot or layout screenshot"
+    },
+    {
+      "path": "runs/depth_anything_v14/paper_before_v14/manifest.json",
+      "bytes": 887,
+      "reason": "Download probe page, ZIP tail, superseded paper snapshot or layout screenshot"
+    },
+    {
+      "path": "runs/depth_anything_v14/paper_before_v14/paper.tex",
+      "bytes": 30146,
+      "reason": "Download probe page, ZIP tail, superseded paper snapshot or layout screenshot"
+    },
+    {
+      "path": "runs/depth_anything_v14/paper_before_v14/paper_zh.md",
+      "bytes": 25430,
+      "reason": "Download probe page, ZIP tail, superseded paper snapshot or layout screenshot"
+    },
+    {
+      "path": "runs/depth_anything_v14/paper_before_v14/中文概述.md",
+      "bytes": 2589,
+      "reason": "Download probe page, ZIP tail, superseded paper snapshot or layout screenshot"
+    },
+    {
+      "path": "runs/depth_anything_v14/paper_before_v14/论文中文版.build.json",
+      "bytes": 2171,
+      "reason": "Download probe page, ZIP tail, superseded paper snapshot or layout screenshot"
+    },
+    {
+      "path": "runs/depth_anything_v14/paper_before_v14/论文中文版.pdf",
+      "bytes": 333710,
+      "reason": "Download probe page, ZIP tail, superseded paper snapshot or layout screenshot"
+    },
+    {
+      "path": "runs/depth_anything_v14/paper_review/en-1.png",
+      "bytes": 272985,
+      "reason": "Download probe page, ZIP tail, superseded paper snapshot or layout screenshot"
+    },
+    {
+      "path": "runs/depth_anything_v14/paper_review/en-2.png",
+      "bytes": 310971,
+      "reason": "Download probe page, ZIP tail, superseded paper snapshot or layout screenshot"
+    },
+    {
+      "path": "runs/depth_anything_v14/paper_review/en-3.png",
+      "bytes": 345499,
+      "reason": "Download probe page, ZIP tail, superseded paper snapshot or layout screenshot"
+    },
+    {
+      "path": "runs/depth_anything_v14/paper_review/en-4.png",
+      "bytes": 307791,
+      "reason": "Download probe page, ZIP tail, superseded paper snapshot or layout screenshot"
+    },
+    {
+      "path": "runs/depth_anything_v14/paper_review/en-5.png",
+      "bytes": 336361,
+      "reason": "Download probe page, ZIP tail, superseded paper snapshot or layout screenshot"
+    },
+    {
+      "path": "runs/depth_anything_v14/paper_review/en-6.png",
+      "bytes": 232544,
+      "reason": "Download probe page, ZIP tail, superseded paper snapshot or layout screenshot"
+    },
+    {
+      "path": "runs/depth_anything_v14/paper_review/pre_balance_english_hashes.json",
+      "bytes": 501,
+      "reason": "Download probe page, ZIP tail, superseded paper snapshot or layout screenshot"
+    },
+    {
+      "path": "runs/depth_anything_v14/paper_review/visual_review.json",
+      "bytes": 1711,
+      "reason": "Download probe page, ZIP tail, superseded paper snapshot or layout screenshot"
+    },
+    {
+      "path": "runs/depth_anything_v14/paper_review/zh-1.png",
+      "bytes": 433879,
+      "reason": "Download probe page, ZIP tail, superseded paper snapshot or layout screenshot"
+    },
+    {
+      "path": "runs/depth_anything_v14/paper_review/zh-2.png",
+      "bytes": 496135,
+      "reason": "Download probe page, ZIP tail, superseded paper snapshot or layout screenshot"
+    },
+    {
+      "path": "runs/depth_anything_v14/paper_review/zh-3.png",
+      "bytes": 508619,
+      "reason": "Download probe page, ZIP tail, superseded paper snapshot or layout screenshot"
+    },
+    {
+      "path": "runs/depth_anything_v14/paper_review/zh-4.png",
+      "bytes": 416561,
+      "reason": "Download probe page, ZIP tail, superseded paper snapshot or layout screenshot"
+    },
+    {
+      "path": "runs/depth_anything_v14/paper_review/zh-5.png",
+      "bytes": 428675,
+      "reason": "Download probe page, ZIP tail, superseded paper snapshot or layout screenshot"
+    },
+    {
+      "path": "runs/depth_baseline_smoke/best.pt",
+      "bytes": 57377738,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/kitti_confirmation_v13/paper_review/en-1.png",
+      "bytes": 264554,
+      "reason": "Download probe page, ZIP tail, superseded paper snapshot or layout screenshot"
+    },
+    {
+      "path": "runs/kitti_confirmation_v13/paper_review/en-2.png",
+      "bytes": 307099,
+      "reason": "Download probe page, ZIP tail, superseded paper snapshot or layout screenshot"
+    },
+    {
+      "path": "runs/kitti_confirmation_v13/paper_review/en-3.png",
+      "bytes": 365233,
+      "reason": "Download probe page, ZIP tail, superseded paper snapshot or layout screenshot"
+    },
+    {
+      "path": "runs/kitti_confirmation_v13/paper_review/en-4.png",
+      "bytes": 315781,
+      "reason": "Download probe page, ZIP tail, superseded paper snapshot or layout screenshot"
+    },
+    {
+      "path": "runs/kitti_confirmation_v13/paper_review/en-5.png",
+      "bytes": 348505,
+      "reason": "Download probe page, ZIP tail, superseded paper snapshot or layout screenshot"
+    },
+    {
+      "path": "runs/kitti_confirmation_v13/paper_review/en-6.png",
+      "bytes": 49469,
+      "reason": "Download probe page, ZIP tail, superseded paper snapshot or layout screenshot"
+    },
+    {
+      "path": "runs/kitti_confirmation_v13/paper_review/final-en-1.png",
+      "bytes": 264554,
+      "reason": "Download probe page, ZIP tail, superseded paper snapshot or layout screenshot"
+    },
+    {
+      "path": "runs/kitti_confirmation_v13/paper_review/final-en-2.png",
+      "bytes": 307099,
+      "reason": "Download probe page, ZIP tail, superseded paper snapshot or layout screenshot"
+    },
+    {
+      "path": "runs/kitti_confirmation_v13/paper_review/final-en-3.png",
+      "bytes": 365233,
+      "reason": "Download probe page, ZIP tail, superseded paper snapshot or layout screenshot"
+    },
+    {
+      "path": "runs/kitti_confirmation_v13/paper_review/final-en-4.png",
+      "bytes": 302967,
+      "reason": "Download probe page, ZIP tail, superseded paper snapshot or layout screenshot"
+    },
+    {
+      "path": "runs/kitti_confirmation_v13/paper_review/final-en-5.png",
+      "bytes": 316623,
+      "reason": "Download probe page, ZIP tail, superseded paper snapshot or layout screenshot"
+    },
+    {
+      "path": "runs/kitti_confirmation_v13/paper_review/final-zh-1.png",
+      "bytes": 419367,
+      "reason": "Download probe page, ZIP tail, superseded paper snapshot or layout screenshot"
+    },
+    {
+      "path": "runs/kitti_confirmation_v13/paper_review/final-zh-2.png",
+      "bytes": 487743,
+      "reason": "Download probe page, ZIP tail, superseded paper snapshot or layout screenshot"
+    },
+    {
+      "path": "runs/kitti_confirmation_v13/paper_review/final-zh-3.png",
+      "bytes": 497022,
+      "reason": "Download probe page, ZIP tail, superseded paper snapshot or layout screenshot"
+    },
+    {
+      "path": "runs/kitti_confirmation_v13/paper_review/final-zh-4.png",
+      "bytes": 403110,
+      "reason": "Download probe page, ZIP tail, superseded paper snapshot or layout screenshot"
+    },
+    {
+      "path": "runs/kitti_confirmation_v13/paper_review/final-zh-5.png",
+      "bytes": 208955,
+      "reason": "Download probe page, ZIP tail, superseded paper snapshot or layout screenshot"
+    },
+    {
+      "path": "runs/kitti_confirmation_v13/paper_review/visual_review.json",
+      "bytes": 1563,
+      "reason": "Download probe page, ZIP tail, superseded paper snapshot or layout screenshot"
+    },
+    {
+      "path": "runs/kitti_confirmation_v13/paper_review/zh-1.png",
+      "bytes": 419367,
+      "reason": "Download probe page, ZIP tail, superseded paper snapshot or layout screenshot"
+    },
+    {
+      "path": "runs/kitti_confirmation_v13/paper_review/zh-2.png",
+      "bytes": 487743,
+      "reason": "Download probe page, ZIP tail, superseded paper snapshot or layout screenshot"
+    },
+    {
+      "path": "runs/kitti_confirmation_v13/paper_review/zh-3.png",
+      "bytes": 498251,
+      "reason": "Download probe page, ZIP tail, superseded paper snapshot or layout screenshot"
+    },
+    {
+      "path": "runs/kitti_confirmation_v13/paper_review/zh-4.png",
+      "bytes": 422765,
+      "reason": "Download probe page, ZIP tail, superseded paper snapshot or layout screenshot"
+    },
+    {
+      "path": "runs/kitti_confirmation_v13/paper_review/zh-5.png",
+      "bytes": 296129,
+      "reason": "Download probe page, ZIP tail, superseded paper snapshot or layout screenshot"
+    },
+    {
+      "path": "runs/pretrained_geometry_v10/residual_none_l0.1_seed42/best.pt",
+      "bytes": 56713028,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/pretrained_geometry_v10/residual_none_l0.1_seed42/last.pt",
+      "bytes": 56713028,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/pretrained_geometry_v10/residual_real_l0.1_seed42/best.pt",
+      "bytes": 56713028,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/pretrained_geometry_v10/residual_real_l0.1_seed42/last.pt",
+      "bytes": 56713028,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/pretrained_geometry_v10/residual_vkitti_l0.1_seed42/best.pt",
+      "bytes": 56713028,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/pretrained_geometry_v10/residual_vkitti_l0.1_seed42/last.pt",
+      "bytes": 56713028,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/realcar_shape_v8/drive_folder_public.html",
+      "bytes": 486281,
+      "reason": "Download probe page, ZIP tail, superseded paper snapshot or layout screenshot"
+    },
+    {
+      "path": "runs/realcar_shape_v8/frozen_fusion/base_seed42/shape_test.npy",
+      "bytes": 258343040,
+      "reason": "Rebuildable batch predictions; checkpoints and numerical scores retained"
+    },
+    {
+      "path": "runs/realcar_shape_v8/frozen_fusion/none_seed42/shape_test.npy",
+      "bytes": 258343040,
+      "reason": "Rebuildable batch predictions; checkpoints and numerical scores retained"
+    },
+    {
+      "path": "runs/realcar_shape_v8/frozen_fusion/real_seed42/shape_test.npy",
+      "bytes": 258343040,
+      "reason": "Rebuildable batch predictions; checkpoints and numerical scores retained"
+    },
+    {
+      "path": "runs/realcar_shape_v8/frozen_fusion/vkitti_seed42/shape_test.npy",
+      "bytes": 258343040,
+      "reason": "Rebuildable batch predictions; checkpoints and numerical scores retained"
+    },
+    {
+      "path": "runs/realcar_transfer_v7/adapt_expanded_real_l0.03_frame_seed42/best.pt",
+      "bytes": 4674086,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/realcar_transfer_v7/adapt_expanded_real_l0.03_frame_seed42_kdD_lr0.0001_zeroprior_cosine/best.pt",
+      "bytes": 4674150,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/realcar_transfer_v7/adapt_expanded_real_l0.03_frame_seed42_lr0.0001_zeroprior_cosine/best.pt",
+      "bytes": 4674150,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/realcar_transfer_v7/adapt_expanded_real_l0.03_pair_seed42/best.pt",
+      "bytes": 4674086,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/realcar_transfer_v7/adapt_expanded_vkitti_l0.03_frame_seed42/best.pt",
+      "bytes": 4674086,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/realcar_transfer_v7/adapt_expanded_vkitti_l0.03_frame_seed42_kdD_lr0.0001_zeroprior_cosine/best.pt",
+      "bytes": 4674150,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/realcar_transfer_v7/adapt_expanded_vkitti_l0.03_frame_seed42_lr0.0001_zeroprior_cosine/best.pt",
+      "bytes": 4674150,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/realcar_transfer_v7/adapt_expanded_vkitti_l0.03_pair_seed42/best.pt",
+      "bytes": 4674086,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/realcar_transfer_v7/adapt_small_real_l0.1_frame_seed42/best.pt",
+      "bytes": 4674022,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/realcar_transfer_v7/adapt_small_real_l0.1_pair_seed42/best.pt",
+      "bytes": 4674022,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/realcar_transfer_v7/adapt_small_vkitti_l0.1_frame_seed42/best.pt",
+      "bytes": 4674022,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/realcar_transfer_v7/cascade_car_real/student_warpB_f0_l0_seed42_initB_flip/best.pt",
+      "bytes": 4777050,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/realcar_transfer_v7/cascade_car_real/student_warpD_f0.5_l0.1_seed42_initB_flip/best.pt",
+      "bytes": 4777050,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/realcar_transfer_v7/cascade_car_real/teacher_B_seed42/best.pt",
+      "bytes": 4673830,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/realcar_transfer_v7/cascade_car_real/teacher_D_seed42/best.pt",
+      "bytes": 4673830,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/realcar_transfer_v7/cascade_car_real_zeroangle/student_warpD_f0.5_l0.1_seed42_initB_flip/best.pt",
+      "bytes": 4777050,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/realcar_transfer_v7/cascade_car_real_zeroangle/teacher_B_seed42/best.pt",
+      "bytes": 4673446,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/realcar_transfer_v7/cascade_car_real_zeroangle/teacher_D_seed42/best.pt",
+      "bytes": 4673894,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/realcar_transfer_v7/cascade_car_vkitti/student_warpB_f0_l0_seed42_initB_flip/best.pt",
+      "bytes": 4777050,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/realcar_transfer_v7/cascade_car_vkitti/student_warpD_f0.5_l0.1_seed42_initB_flip/best.pt",
+      "bytes": 4777050,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/realcar_transfer_v7/cascade_car_vkitti/teacher_B_seed42/best.pt",
+      "bytes": 4673894,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/realcar_transfer_v7/cascade_car_vkitti/teacher_D_seed42/best.pt",
+      "bytes": 4673894,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/realcar_transfer_v7/cascade_car_vkitti_zeroangle/student_warpD_f0.5_l0.1_seed42_initB_flip/best.pt",
+      "bytes": 4777050,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/realcar_transfer_v7/cascade_car_vkitti_zeroangle/teacher_B_seed42/best.pt",
+      "bytes": 4673446,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/realcar_transfer_v7/cascade_car_vkitti_zeroangle/teacher_D_seed42/best.pt",
+      "bytes": 4673894,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/realcar_transfer_v7/featurereplay_real_b0.05_center_seed42/best.pt",
+      "bytes": 4674214,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/realcar_transfer_v7/featurereplay_vkitti_b0.05_center_seed42/best.pt",
+      "bytes": 4674214,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/realcar_transfer_v7/official_folder.html",
+      "bytes": 486377,
+      "reason": "Download probe page, ZIP tail, superseded paper snapshot or layout screenshot"
+    },
+    {
+      "path": "runs/realcar_transfer_v7/pretrain_expanded_car_seed42/best.pt",
+      "bytes": 4673830,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/realcar_transfer_v7/pretrain_expanded_car_seed42/last.pt",
+      "bytes": 4673830,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/realcar_transfer_v7/pretrain_expanded_car_seed42_vkitticontrol/best.pt",
+      "bytes": 4673894,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/realcar_transfer_v7/pretrain_expanded_car_seed42_vkitticontrol/last.pt",
+      "bytes": 4673894,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/realcar_transfer_v7/pretrain_expanded_frame_seed42/best.pt",
+      "bytes": 4673830,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/realcar_transfer_v7/relativehead_none_l0_seed42/best.pt",
+      "bytes": 4674970,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/realcar_transfer_v7/relativehead_none_l0_seed42_balanced/best.pt",
+      "bytes": 4675034,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/realcar_transfer_v7/relativehead_none_l0_seed42_balanced/last.pt",
+      "bytes": 4675034,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/realcar_transfer_v7/relativehead_real_l0.05_seed42/best.pt",
+      "bytes": 4674970,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/realcar_transfer_v7/relativehead_real_l0.05_seed42_balanced/best.pt",
+      "bytes": 4675034,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/realcar_transfer_v7/relativehead_real_l0.05_seed42_balanced/last.pt",
+      "bytes": 4675034,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/realcar_transfer_v7/relativehead_vkitti_l0.05_seed42/best.pt",
+      "bytes": 4674970,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/realcar_transfer_v7/relativehead_vkitti_l0.05_seed42_balanced/best.pt",
+      "bytes": 4675034,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/realcar_transfer_v7/relativehead_vkitti_l0.05_seed42_balanced/last.pt",
+      "bytes": 4675098,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/realcar_transfer_v7/relativeview_vkitti_v0_seed42_initangle/best.pt",
+      "bytes": 4675802,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/reprojected_real_v12/frozen_fusion/base_seed42/shape_test.npy",
+      "bytes": 258343040,
+      "reason": "Rebuildable batch predictions; checkpoints and numerical scores retained"
+    },
+    {
+      "path": "runs/reprojected_real_v12/frozen_fusion/none_seed42/shape_test.npy",
+      "bytes": 258343040,
+      "reason": "Rebuildable batch predictions; checkpoints and numerical scores retained"
+    },
+    {
+      "path": "runs/reprojected_real_v12/frozen_fusion/real_seed42/shape_test.npy",
+      "bytes": 258343040,
+      "reason": "Rebuildable batch predictions; checkpoints and numerical scores retained"
+    },
+    {
+      "path": "runs/reprojected_real_v12/frozen_fusion/vkitti_seed42/shape_test.npy",
+      "bytes": 258343040,
+      "reason": "Rebuildable batch predictions; checkpoints and numerical scores retained"
+    },
+    {
+      "path": "runs/reprojected_real_v12/paper_review/chinese-1.png",
+      "bytes": 421036,
+      "reason": "Download probe page, ZIP tail, superseded paper snapshot or layout screenshot"
+    },
+    {
+      "path": "runs/reprojected_real_v12/paper_review/chinese-2.png",
+      "bytes": 484182,
+      "reason": "Download probe page, ZIP tail, superseded paper snapshot or layout screenshot"
+    },
+    {
+      "path": "runs/reprojected_real_v12/paper_review/chinese-3.png",
+      "bytes": 494927,
+      "reason": "Download probe page, ZIP tail, superseded paper snapshot or layout screenshot"
+    },
+    {
+      "path": "runs/reprojected_real_v12/paper_review/chinese-4.png",
+      "bytes": 416230,
+      "reason": "Download probe page, ZIP tail, superseded paper snapshot or layout screenshot"
+    },
+    {
+      "path": "runs/reprojected_real_v12/paper_review/chinese-5.png",
+      "bytes": 237921,
+      "reason": "Download probe page, ZIP tail, superseded paper snapshot or layout screenshot"
+    },
+    {
+      "path": "runs/reprojected_real_v12/paper_review/english-1.png",
+      "bytes": 269966,
+      "reason": "Download probe page, ZIP tail, superseded paper snapshot or layout screenshot"
+    },
+    {
+      "path": "runs/reprojected_real_v12/paper_review/english-2.png",
+      "bytes": 307099,
+      "reason": "Download probe page, ZIP tail, superseded paper snapshot or layout screenshot"
+    },
+    {
+      "path": "runs/reprojected_real_v12/paper_review/english-3.png",
+      "bytes": 360388,
+      "reason": "Download probe page, ZIP tail, superseded paper snapshot or layout screenshot"
+    },
+    {
+      "path": "runs/reprojected_real_v12/paper_review/english-4.png",
+      "bytes": 319439,
+      "reason": "Download probe page, ZIP tail, superseded paper snapshot or layout screenshot"
+    },
+    {
+      "path": "runs/reprojected_real_v12/paper_review/english-5.png",
+      "bytes": 315077,
+      "reason": "Download probe page, ZIP tail, superseded paper snapshot or layout screenshot"
+    },
+    {
+      "path": "runs/reprojected_real_v12/paper_review/english-6.png",
+      "bytes": 25055,
+      "reason": "Download probe page, ZIP tail, superseded paper snapshot or layout screenshot"
+    },
+    {
+      "path": "runs/reprojected_real_v12/paper_review/visual_review.json",
+      "bytes": 810,
+      "reason": "Download probe page, ZIP tail, superseded paper snapshot or layout screenshot"
+    },
+    {
+      "path": "runs/shape_refiner_B/best.pt",
+      "bytes": 122702,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/shape_refiner_B_seed123/best.pt",
+      "bytes": 122702,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/shape_refiner_B_seed7/best.pt",
+      "bytes": 122702,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/shape_refiner_C/best.pt",
+      "bytes": 122702,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/shape_refiner_C_seed123/best.pt",
+      "bytes": 122702,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/shape_refiner_C_seed7/best.pt",
+      "bytes": 122702,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/shape_refiner_D/best.pt",
+      "bytes": 122702,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/shape_refiner_D_seed123/best.pt",
+      "bytes": 122702,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/shape_refiner_D_seed7/best.pt",
+      "bytes": 122702,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/shape_refiner_E/best.pt",
+      "bytes": 122702,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/shape_refiner_v2_B/best.pt",
+      "bytes": 4673766,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/shape_refiner_v2_C/best.pt",
+      "bytes": 4673766,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/shape_refiner_v2_D/best.pt",
+      "bytes": 4673766,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "runs/two_dataset_v3/angle.pt",
+      "bytes": 44877954,
+      "reason": "Superseded explicit-angle checkpoint; retain shared pretraining dependency"
+    },
+    {
+      "path": "runs/two_dataset_v3/baidu.html",
+      "bytes": 15460,
+      "reason": "Download probe page, ZIP tail, superseded paper snapshot or layout screenshot"
+    },
+    {
+      "path": "runs/two_dataset_v3/B_metric.pt",
+      "bytes": 1571412,
+      "reason": "Superseded explicit-angle checkpoint; retain shared pretraining dependency"
+    },
+    {
+      "path": "runs/two_dataset_v3/B_predictions_test.pt",
+      "bytes": 314031184,
+      "reason": "Superseded explicit-angle pipeline batch prediction cache"
+    },
+    {
+      "path": "runs/two_dataset_v3/B_predictions_val.pt",
+      "bytes": 125715317,
+      "reason": "Superseded explicit-angle pipeline batch prediction cache"
+    },
+    {
+      "path": "runs/two_dataset_v3/C_metric.pt",
+      "bytes": 1571412,
+      "reason": "Superseded explicit-angle checkpoint; retain shared pretraining dependency"
+    },
+    {
+      "path": "runs/two_dataset_v3/C_predictions_test.pt",
+      "bytes": 314031184,
+      "reason": "Superseded explicit-angle pipeline batch prediction cache"
+    },
+    {
+      "path": "runs/two_dataset_v3/C_predictions_val.pt",
+      "bytes": 125715317,
+      "reason": "Superseded explicit-angle pipeline batch prediction cache"
+    },
+    {
+      "path": "runs/two_dataset_v3/C_pretrain.pt",
+      "bytes": 1571490,
+      "reason": "Superseded explicit-angle checkpoint; retain shared pretraining dependency"
+    },
+    {
+      "path": "runs/two_dataset_v3/C_scratch_metric.pt",
+      "bytes": 1571724,
+      "reason": "Superseded explicit-angle checkpoint; retain shared pretraining dependency"
+    },
+    {
+      "path": "runs/two_dataset_v3/C_scratch_predictions_test.pt",
+      "bytes": 314087480,
+      "reason": "Superseded explicit-angle pipeline batch prediction cache"
+    },
+    {
+      "path": "runs/two_dataset_v3/C_scratch_predictions_val.pt",
+      "bytes": 125726445,
+      "reason": "Superseded explicit-angle pipeline batch prediction cache"
+    },
+    {
+      "path": "runs/two_dataset_v3/D_metric.pt",
+      "bytes": 1571412,
+      "reason": "Superseded explicit-angle checkpoint; retain shared pretraining dependency"
+    },
+    {
+      "path": "runs/two_dataset_v3/D_predictions_test.pt",
+      "bytes": 314031184,
+      "reason": "Superseded explicit-angle pipeline batch prediction cache"
+    },
+    {
+      "path": "runs/two_dataset_v3/D_predictions_val.pt",
+      "bytes": 125715317,
+      "reason": "Superseded explicit-angle pipeline batch prediction cache"
+    },
+    {
+      "path": "runs/two_dataset_v3/D_pretrain.pt",
+      "bytes": 1571490,
+      "reason": "Superseded explicit-angle checkpoint; retain shared pretraining dependency"
+    },
+    {
+      "path": "runs/two_dataset_v3/gate.pt",
+      "bytes": 3384,
+      "reason": "Superseded explicit-angle checkpoint; retain shared pretraining dependency"
+    },
+    {
+      "path": "runs/two_dataset_v3/google.html",
+      "bytes": 8069,
+      "reason": "Download probe page, ZIP tail, superseded paper snapshot or layout screenshot"
+    },
+    {
+      "path": "runs/two_dataset_v3/google_folder.html",
+      "bytes": 486482,
+      "reason": "Download probe page, ZIP tail, superseded paper snapshot or layout screenshot"
+    },
+    {
+      "path": "runs/two_dataset_v3/hq200_download.html",
+      "bytes": 2456,
+      "reason": "Download probe page, ZIP tail, superseded paper snapshot or layout screenshot"
+    },
+    {
+      "path": "runs/two_dataset_v3/hq200_tail.bin",
+      "bytes": 131072,
+      "reason": "Download probe page, ZIP tail, superseded paper snapshot or layout screenshot"
+    },
+    {
+      "path": "runs/two_dataset_v3/onedrive.html",
+      "bytes": 141880,
+      "reason": "Download probe page, ZIP tail, superseded paper snapshot or layout screenshot"
+    },
+    {
+      "path": "runs/two_dataset_v3/paper_page2.png",
+      "bytes": 501148,
+      "reason": "Download probe page, ZIP tail, superseded paper snapshot or layout screenshot"
+    },
+    {
+      "path": "runs/two_dataset_v3/paper_page3.png",
+      "bytes": 438327,
+      "reason": "Download probe page, ZIP tail, superseded paper snapshot or layout screenshot"
+    },
+    {
+      "path": "runs/two_dataset_v3/rgb_only_demo/intermediates/index.html",
+      "bytes": 5694,
+      "reason": "Download probe page, ZIP tail, superseded paper snapshot or layout screenshot"
+    },
+    {
+      "path": "runs/viewpoint_v2/best.pt",
+      "bytes": 44783812,
+      "reason": "Superseded exploratory checkpoint; original metrics/history retained"
+    },
+    {
+      "path": "scripts/task_shutdown.ps1",
+      "bytes": 5051,
+      "reason": "Completed one-off shutdown automation"
+    },
+    {
+      "path": "scripts/__pycache__/analyze_angle_distill_v5.cpython-310.pyc",
+      "bytes": 4754,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "path": "scripts/__pycache__/analyze_reprojected_real_v12.cpython-310.pyc",
+      "bytes": 3519,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "path": "scripts/__pycache__/angle_distill_v5.cpython-310.pyc",
+      "bytes": 13270,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "path": "scripts/__pycache__/audit_3drealcar_depth.cpython-310.pyc",
+      "bytes": 3916,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "path": "scripts/__pycache__/audit_canonical_geometry_v9.cpython-310.pyc",
+      "bytes": 5853,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "path": "scripts/__pycache__/audit_delivery_v14.cpython-310.pyc",
+      "bytes": 5711,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "path": "scripts/__pycache__/audit_realcar_geometry_v7.cpython-310.pyc",
+      "bytes": 8369,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "path": "scripts/__pycache__/audit_vkitti_textgt.cpython-313.pyc",
+      "bytes": 8030,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "path": "scripts/__pycache__/build_bilingual_paper.cpython-310.pyc",
+      "bytes": 1978,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "path": "scripts/__pycache__/cache_fixed_kitti_masks_v14.cpython-310.pyc",
+      "bytes": 2341,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "path": "scripts/__pycache__/cache_v3_priors.cpython-310.pyc",
+      "bytes": 8016,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "path": "scripts/__pycache__/cascade_realcar_v7.cpython-310.pyc",
+      "bytes": 3829,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "path": "scripts/__pycache__/confirm_centered_affinity_v6.cpython-310.pyc",
+      "bytes": 2207,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "path": "scripts/__pycache__/depth_anything_v14.cpython-310.pyc",
+      "bytes": 4337,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "path": "scripts/__pycache__/evaluate_angle_distill_v5.cpython-310.pyc",
+      "bytes": 5408,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "path": "scripts/__pycache__/evaluate_aux_angle_v4.cpython-310.pyc",
+      "bytes": 13418,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "path": "scripts/__pycache__/evaluate_dense_strong_v14.cpython-310.pyc",
+      "bytes": 6451,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "path": "scripts/__pycache__/evaluate_full_v12.cpython-310.pyc",
+      "bytes": 401,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "path": "scripts/__pycache__/evaluate_fused_refinement.cpython-310.pyc",
+      "bytes": 7930,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "path": "scripts/__pycache__/evaluate_fusion_full_v8.cpython-310.pyc",
+      "bytes": 1719,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "path": "scripts/__pycache__/evaluate_fusion_v8.cpython-310.pyc",
+      "bytes": 4086,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "path": "scripts/__pycache__/evaluate_kitti_real_transfer.cpython-310.pyc",
+      "bytes": 7231,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "path": "scripts/__pycache__/evaluate_kitti_v12.cpython-310.pyc",
+      "bytes": 900,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "path": "scripts/__pycache__/evaluate_real_shape.cpython-310.pyc",
+      "bytes": 6522,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "path": "scripts/__pycache__/evaluate_real_shape_v12.cpython-310.pyc",
+      "bytes": 1099,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "path": "scripts/__pycache__/evaluate_reprojected_real_v12.cpython-310.pyc",
+      "bytes": 5177,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "path": "scripts/__pycache__/evaluate_strong_prior_v14.cpython-310.pyc",
+      "bytes": 10661,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "path": "scripts/__pycache__/evaluate_two_dataset_v3.cpython-310.pyc",
+      "bytes": 5241,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "path": "scripts/__pycache__/export_fusion_v8.cpython-310.pyc",
+      "bytes": 2678,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "path": "scripts/__pycache__/fetch_3drealcar_sample.cpython-310.pyc",
+      "bytes": 6289,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "path": "scripts/__pycache__/fetch_kitti_real_evaluation.cpython-310.pyc",
+      "bytes": 6303,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "path": "scripts/__pycache__/fusion_student_v12.cpython-310.pyc",
+      "bytes": 1634,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "path": "scripts/__pycache__/fusion_student_v8.cpython-310.pyc",
+      "bytes": 2501,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "path": "scripts/__pycache__/height_aligned_real_v11.cpython-310.pyc",
+      "bytes": 7757,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "path": "scripts/__pycache__/inspect_hugsim_assets.cpython-310.pyc",
+      "bytes": 2354,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "path": "scripts/__pycache__/inspect_track_viewpoints.cpython-313.pyc",
+      "bytes": 4977,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "path": "scripts/__pycache__/make_vkitti_manifests.cpython-310.pyc",
+      "bytes": 5725,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "path": "scripts/__pycache__/pilot_centered_affinity_v6.cpython-310.pyc",
+      "bytes": 1957,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "path": "scripts/__pycache__/pilot_replay_v7.cpython-310.pyc",
+      "bytes": 1792,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "path": "scripts/__pycache__/predict_angle_student_v5.cpython-310.pyc",
+      "bytes": 6341,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "path": "scripts/__pycache__/predict_aux_angle_v4.cpython-310.pyc",
+      "bytes": 6979,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "path": "scripts/__pycache__/predict_fusion_v8.cpython-310.pyc",
+      "bytes": 6064,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "path": "scripts/__pycache__/predict_strong_prior_v14.cpython-310.pyc",
+      "bytes": 5569,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "path": "scripts/__pycache__/predict_two_dataset_v3.cpython-310.pyc",
+      "bytes": 4078,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "path": "scripts/__pycache__/prepare_canonical_shape_v9.cpython-310.pyc",
+      "bytes": 6155,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "path": "scripts/__pycache__/prepare_depth_anything_v14.cpython-310.pyc",
+      "bytes": 4783,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "path": "scripts/__pycache__/prepare_kitti_real_evaluation.cpython-310.pyc",
+      "bytes": 8096,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "path": "scripts/__pycache__/prepare_reprojected_real_v12.cpython-310.pyc",
+      "bytes": 12624,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "path": "scripts/__pycache__/pretrained_geometry_residual_v10.cpython-310.pyc",
+      "bytes": 9025,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "path": "scripts/__pycache__/ray_shape_v8.cpython-310.pyc",
+      "bytes": 15347,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "path": "scripts/__pycache__/realcar_transfer_v7.cpython-310.pyc",
+      "bytes": 15238,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "path": "scripts/__pycache__/render_intermediates_v14.cpython-310.pyc",
+      "bytes": 3096,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "path": "scripts/__pycache__/report_aux_angle_v4.cpython-310.pyc",
+      "bytes": 22783,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "path": "scripts/__pycache__/report_kitti_confirmation_v13.cpython-310.pyc",
+      "bytes": 11957,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "path": "scripts/__pycache__/report_strong_prior_v14.cpython-310.pyc",
+      "bytes": 28856,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "path": "scripts/__pycache__/report_two_dataset_v3.cpython-310.pyc",
+      "bytes": 17812,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "path": "scripts/__pycache__/strong_prior_network_v14.cpython-310.pyc",
+      "bytes": 1236,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "path": "scripts/__pycache__/train_aux_angle_v4.cpython-310.pyc",
+      "bytes": 12195,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "path": "scripts/__pycache__/train_canonical_shape_v9.cpython-310.pyc",
+      "bytes": 10201,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "path": "scripts/__pycache__/train_depth_baseline.cpython-310.pyc",
+      "bytes": 7435,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "path": "scripts/__pycache__/train_feature_distill_v5.cpython-310.pyc",
+      "bytes": 6660,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "path": "scripts/__pycache__/train_mean_offset.cpython-310.pyc",
+      "bytes": 5539,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "path": "scripts/__pycache__/train_relative_head_v7.cpython-310.pyc",
+      "bytes": 4719,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "path": "scripts/__pycache__/train_relative_view_v7.cpython-310.pyc",
+      "bytes": 8347,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "path": "scripts/__pycache__/train_reprojected_real_v12.cpython-310.pyc",
+      "bytes": 5525,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "path": "scripts/__pycache__/train_shape_refiner.cpython-310.pyc",
+      "bytes": 8419,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "path": "scripts/__pycache__/train_shape_refiner_v2.cpython-310.pyc",
+      "bytes": 5665,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "path": "scripts/__pycache__/train_strong_prior_v14.cpython-310.pyc",
+      "bytes": 14297,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "path": "scripts/__pycache__/train_two_dataset_v3.cpython-310.pyc",
+      "bytes": 19661,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "path": "scripts/__pycache__/train_viewpoint.cpython-310.pyc",
+      "bytes": 5345,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "path": "scripts/__pycache__/train_viewpoint_v2.cpython-310.pyc",
+      "bytes": 6444,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "path": "scripts/__pycache__/transfer_geometry_features_v7.cpython-310.pyc",
+      "bytes": 5570,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "path": "scripts/__pycache__/vehicle_metrics.cpython-310.pyc",
+      "bytes": 2078,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "path": "third_party/depth_anything_v2/metric_depth/depth_anything_v2/dinov2_layers/__pycache__/attention.cpython-310.pyc",
+      "bytes": 2430,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "path": "third_party/depth_anything_v2/metric_depth/depth_anything_v2/dinov2_layers/__pycache__/block.cpython-310.pyc",
+      "bytes": 8036,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "path": "third_party/depth_anything_v2/metric_depth/depth_anything_v2/dinov2_layers/__pycache__/drop_path.cpython-310.pyc",
+      "bytes": 1263,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "path": "third_party/depth_anything_v2/metric_depth/depth_anything_v2/dinov2_layers/__pycache__/layer_scale.cpython-310.pyc",
+      "bytes": 1066,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "path": "third_party/depth_anything_v2/metric_depth/depth_anything_v2/dinov2_layers/__pycache__/mlp.cpython-310.pyc",
+      "bytes": 1254,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "path": "third_party/depth_anything_v2/metric_depth/depth_anything_v2/dinov2_layers/__pycache__/patch_embed.cpython-310.pyc",
+      "bytes": 2704,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "path": "third_party/depth_anything_v2/metric_depth/depth_anything_v2/dinov2_layers/__pycache__/swiglu_ffn.cpython-310.pyc",
+      "bytes": 2056,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "path": "third_party/depth_anything_v2/metric_depth/depth_anything_v2/dinov2_layers/__pycache__/__init__.cpython-310.pyc",
+      "bytes": 462,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "path": "third_party/depth_anything_v2/metric_depth/depth_anything_v2/util/__pycache__/blocks.cpython-310.pyc",
+      "bytes": 3327,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "path": "third_party/depth_anything_v2/metric_depth/depth_anything_v2/util/__pycache__/transform.cpython-310.pyc",
+      "bytes": 4766,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "path": "third_party/depth_anything_v2/metric_depth/depth_anything_v2/__pycache__/dinov2.cpython-310.pyc",
+      "bytes": 12227,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "path": "third_party/depth_anything_v2/metric_depth/depth_anything_v2/__pycache__/dpt.cpython-310.pyc",
+      "bytes": 6027,
+      "reason": "Python bytecode cache"
+    },
+    {
+      "path": "取消自动关机.cmd",
+      "bytes": 120,
+      "reason": "Completed one-off shutdown automation"
+    },
+    {
+      "path": "outputs/01a1d7df-707b-74a1-9f14-5d075f138d55/全部实验总表.xlsx",
+      "bytes": 1947330,
+      "reason": "Unedited incomplete table superseded by the corrected complete version"
+    }
+  ],
+  "external_junction_removed": true
+}

@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-11-26T05:49:28.159565+00:00",
+  "passed": true,
+  "main_tex": "paper_zh.tex",
+  "project_root": "D:\\projects3\\科研\\ccc2027_sdc_depth\\manuscript\\chinese",
+  "source_sha256": "3ccbe8f038c3edd607d32f1128b61c739627fefc7b06e3fe0b39a0d2ac95e380",
+  "compiled_source_sha256": "3ccbe8f038c3edd607d32f1128b61c739627fefc7b06e3fe0b39a0d2ac95e380",
+  "post_build_source_sha256": "3ccbe8f038c3edd607d32f1128b61c739627fefc7b06e3fe0b39a0d2ac95e380",
+  "pdf_sha256": "aa6a63d458dad02efd0ff5fe067fb738e1e0baeae06a026f2f144266f762a484",
+  "project_manifest_sha256": "cf6af0819519fcc7196f0b0e3cae9d69acaa85c02a2b7ed691065ef54feeedb3",
+  "engine": "xelatex",
+  "tools": {
+    "latexmk": {
+      "path": "C:\\Users\\ASUS\\AppData\\Local\\Programs\\MiKTeX\\miktex\\bin\\x64\\latexmk.EXE",
+      "version": "Latexmk, John Collins, 9 March 2026. Version 4.88"
+    },
+    "xelatex": {
+      "path": "C:\\Users\\ASUS\\AppData\\Local\\Programs\\MiKTeX\\miktex\\bin\\x64\\xelatex.EXE",
+      "version": "MiKTeX-XeTeX 4.16 (MiKTeX 25.12)"
+    }
+  },
+  "commands": [
+    {
+      "command": [
+        "C:\\Users\\ASUS\\AppData\\Local\\Programs\\MiKTeX\\miktex\\bin\\x64\\latexmk.EXE",
+        "-norc",
+        "-gg",
+        "-xelatex",
+        "-e",
+        "$xelatex = 'xelatex -no-shell-escape %O %S'",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-file-line-error",
+        "-outdir=build",
+        "paper_zh.tex"
+      ],
+      "cwd": "D:\\projects3\\科研\\ccc2027_sdc_depth\\manuscript\\chinese",
+      "returncode": 0,
+      "duration_seconds": 5.312
+    }
+  ],
+  "warnings": [],
+  "allowed_warnings": [],
+  "warning_override": {
+    "patterns": [],
+    "reason": null
+  },
+  "issues": [],
+  "reproduce": "D:\\Ananconda\\envs\\sdc-depth\\python.exe C:\\Users\\ASUS\\.codex\\skills\\math-modeling-skill.disabled\\tools\\latex\\scripts\\latex_paper.py build D:\\projects3\\科研\\ccc2027_sdc_depth\\manuscript\\chinese\\paper_zh.tex --engine xelatex --timeout 180 --publish D:\\projects3\\科研\\ccc2027_sdc_depth\\manuscript\\论文中文版.pdf --overwrite"
+}

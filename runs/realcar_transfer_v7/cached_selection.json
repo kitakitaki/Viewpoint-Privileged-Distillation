@@ -1,0 +1,4039 @@
+{
+  "vehicles": 95,
+  "frames": 3040,
+  "split_cars": {
+    "train": 75,
+    "val": 10,
+    "test": 10
+  },
+  "source": "Official HQ200.zip, cached central directory",
+  "views_per_vehicle": 32,
+  "frames_manifest": [
+    {
+      "car": "2024_09_21_09_23_17_anonymous _sedan",
+      "split": "train",
+      "frame": "00000",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_09_23_17_anonymous _sedan\\frame_00000.jpg"
+    },
+    {
+      "car": "2024_09_21_09_23_17_anonymous _sedan",
+      "split": "train",
+      "frame": "00042",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_09_23_17_anonymous _sedan\\frame_00042.jpg"
+    },
+    {
+      "car": "2024_09_21_09_23_17_anonymous _sedan",
+      "split": "train",
+      "frame": "00093",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_09_23_17_anonymous _sedan\\frame_00093.jpg"
+    },
+    {
+      "car": "2024_09_21_09_23_17_anonymous _sedan",
+      "split": "train",
+      "frame": "00146",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_09_23_17_anonymous _sedan\\frame_00146.jpg"
+    },
+    {
+      "car": "2024_09_21_09_23_17_anonymous _sedan",
+      "split": "train",
+      "frame": "00197",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_09_23_17_anonymous _sedan\\frame_00197.jpg"
+    },
+    {
+      "car": "2024_09_21_09_23_17_anonymous _sedan",
+      "split": "train",
+      "frame": "00246",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_09_23_17_anonymous _sedan\\frame_00246.jpg"
+    },
+    {
+      "car": "2024_09_21_09_23_17_anonymous _sedan",
+      "split": "train",
+      "frame": "00293",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_09_23_17_anonymous _sedan\\frame_00293.jpg"
+    },
+    {
+      "car": "2024_09_21_09_23_17_anonymous _sedan",
+      "split": "train",
+      "frame": "00343",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_09_23_17_anonymous _sedan\\frame_00343.jpg"
+    },
+    {
+      "car": "2024_09_21_09_23_17_anonymous _sedan",
+      "split": "train",
+      "frame": "00393",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_09_23_17_anonymous _sedan\\frame_00393.jpg"
+    },
+    {
+      "car": "2024_09_21_09_23_17_anonymous _sedan",
+      "split": "train",
+      "frame": "00444",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_09_23_17_anonymous _sedan\\frame_00444.jpg"
+    },
+    {
+      "car": "2024_09_21_09_23_17_anonymous _sedan",
+      "split": "train",
+      "frame": "00493",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_09_23_17_anonymous _sedan\\frame_00493.jpg"
+    },
+    {
+      "car": "2024_09_21_09_23_17_anonymous _sedan",
+      "split": "train",
+      "frame": "00542",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_09_23_17_anonymous _sedan\\frame_00542.jpg"
+    },
+    {
+      "car": "2024_09_21_09_23_17_anonymous _sedan",
+      "split": "train",
+      "frame": "00592",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_09_23_17_anonymous _sedan\\frame_00592.jpg"
+    },
+    {
+      "car": "2024_09_21_09_23_17_anonymous _sedan",
+      "split": "train",
+      "frame": "00642",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_09_23_17_anonymous _sedan\\frame_00642.jpg"
+    },
+    {
+      "car": "2024_09_21_09_23_17_anonymous _sedan",
+      "split": "train",
+      "frame": "00694",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_09_23_17_anonymous _sedan\\frame_00694.jpg"
+    },
+    {
+      "car": "2024_09_21_09_23_17_anonymous _sedan",
+      "split": "train",
+      "frame": "00745",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_09_23_17_anonymous _sedan\\frame_00745.jpg"
+    },
+    {
+      "car": "2024_09_21_09_23_17_anonymous _sedan",
+      "split": "train",
+      "frame": "00792",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_09_23_17_anonymous _sedan\\frame_00792.jpg"
+    },
+    {
+      "car": "2024_09_21_09_23_17_anonymous _sedan",
+      "split": "train",
+      "frame": "00845",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_09_23_17_anonymous _sedan\\frame_00845.jpg"
+    },
+    {
+      "car": "2024_09_21_09_23_17_anonymous _sedan",
+      "split": "train",
+      "frame": "00896",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_09_23_17_anonymous _sedan\\frame_00896.jpg"
+    },
+    {
+      "car": "2024_09_21_09_23_17_anonymous _sedan",
+      "split": "train",
+      "frame": "00948",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_09_23_17_anonymous _sedan\\frame_00948.jpg"
+    },
+    {
+      "car": "2024_09_21_09_23_17_anonymous _sedan",
+      "split": "train",
+      "frame": "01023",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_09_23_17_anonymous _sedan\\frame_01023.jpg"
+    },
+    {
+      "car": "2024_09_21_09_23_17_anonymous _sedan",
+      "split": "train",
+      "frame": "01077",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_09_23_17_anonymous _sedan\\frame_01077.jpg"
+    },
+    {
+      "car": "2024_09_21_09_23_17_anonymous _sedan",
+      "split": "train",
+      "frame": "01130",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_09_23_17_anonymous _sedan\\frame_01130.jpg"
+    },
+    {
+      "car": "2024_09_21_09_23_17_anonymous _sedan",
+      "split": "train",
+      "frame": "01185",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_09_23_17_anonymous _sedan\\frame_01185.jpg"
+    },
+    {
+      "car": "2024_09_21_09_23_17_anonymous _sedan",
+      "split": "train",
+      "frame": "01236",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_09_23_17_anonymous _sedan\\frame_01236.jpg"
+    },
+    {
+      "car": "2024_09_21_09_23_17_anonymous _sedan",
+      "split": "train",
+      "frame": "01287",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_09_23_17_anonymous _sedan\\frame_01287.jpg"
+    },
+    {
+      "car": "2024_09_21_09_23_17_anonymous _sedan",
+      "split": "train",
+      "frame": "01336",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_09_23_17_anonymous _sedan\\frame_01336.jpg"
+    },
+    {
+      "car": "2024_09_21_09_23_17_anonymous _sedan",
+      "split": "train",
+      "frame": "01388",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_09_23_17_anonymous _sedan\\frame_01388.jpg"
+    },
+    {
+      "car": "2024_09_21_09_23_17_anonymous _sedan",
+      "split": "train",
+      "frame": "01439",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_09_23_17_anonymous _sedan\\frame_01439.jpg"
+    },
+    {
+      "car": "2024_09_21_09_23_17_anonymous _sedan",
+      "split": "train",
+      "frame": "01503",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_09_23_17_anonymous _sedan\\frame_01503.jpg"
+    },
+    {
+      "car": "2024_09_21_09_23_17_anonymous _sedan",
+      "split": "train",
+      "frame": "01558",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_09_23_17_anonymous _sedan\\frame_01558.jpg"
+    },
+    {
+      "car": "2024_09_21_09_23_17_anonymous _sedan",
+      "split": "train",
+      "frame": "01607",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_09_23_17_anonymous _sedan\\frame_01607.jpg"
+    },
+    {
+      "car": "2024_09_21_09_48_30_anonymous_SUV",
+      "split": "val",
+      "frame": "00000",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_09_48_30_anonymous_SUV\\frame_00000.jpg"
+    },
+    {
+      "car": "2024_09_21_09_48_30_anonymous_SUV",
+      "split": "val",
+      "frame": "00041",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_09_48_30_anonymous_SUV\\frame_00041.jpg"
+    },
+    {
+      "car": "2024_09_21_09_48_30_anonymous_SUV",
+      "split": "val",
+      "frame": "00083",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_09_48_30_anonymous_SUV\\frame_00083.jpg"
+    },
+    {
+      "car": "2024_09_21_09_48_30_anonymous_SUV",
+      "split": "val",
+      "frame": "00124",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_09_48_30_anonymous_SUV\\frame_00124.jpg"
+    },
+    {
+      "car": "2024_09_21_09_48_30_anonymous_SUV",
+      "split": "val",
+      "frame": "00172",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_09_48_30_anonymous_SUV\\frame_00172.jpg"
+    },
+    {
+      "car": "2024_09_21_09_48_30_anonymous_SUV",
+      "split": "val",
+      "frame": "00213",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_09_48_30_anonymous_SUV\\frame_00213.jpg"
+    },
+    {
+      "car": "2024_09_21_09_48_30_anonymous_SUV",
+      "split": "val",
+      "frame": "00255",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_09_48_30_anonymous_SUV\\frame_00255.jpg"
+    },
+    {
+      "car": "2024_09_21_09_48_30_anonymous_SUV",
+      "split": "val",
+      "frame": "00304",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_09_48_30_anonymous_SUV\\frame_00304.jpg"
+    },
+    {
+      "car": "2024_09_21_09_48_30_anonymous_SUV",
+      "split": "val",
+      "frame": "00349",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_09_48_30_anonymous_SUV\\frame_00349.jpg"
+    },
+    {
+      "car": "2024_09_21_09_48_30_anonymous_SUV",
+      "split": "val",
+      "frame": "00432",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_09_48_30_anonymous_SUV\\frame_00432.jpg"
+    },
+    {
+      "car": "2024_09_21_09_48_30_anonymous_SUV",
+      "split": "val",
+      "frame": "00490",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_09_48_30_anonymous_SUV\\frame_00490.jpg"
+    },
+    {
+      "car": "2024_09_21_09_48_30_anonymous_SUV",
+      "split": "val",
+      "frame": "00573",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_09_48_30_anonymous_SUV\\frame_00573.jpg"
+    },
+    {
+      "car": "2024_09_21_09_48_30_anonymous_SUV",
+      "split": "val",
+      "frame": "00617",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_09_48_30_anonymous_SUV\\frame_00617.jpg"
+    },
+    {
+      "car": "2024_09_21_09_48_30_anonymous_SUV",
+      "split": "val",
+      "frame": "00670",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_09_48_30_anonymous_SUV\\frame_00670.jpg"
+    },
+    {
+      "car": "2024_09_21_09_48_30_anonymous_SUV",
+      "split": "val",
+      "frame": "00716",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_09_48_30_anonymous_SUV\\frame_00716.jpg"
+    },
+    {
+      "car": "2024_09_21_09_48_30_anonymous_SUV",
+      "split": "val",
+      "frame": "00758",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_09_48_30_anonymous_SUV\\frame_00758.jpg"
+    },
+    {
+      "car": "2024_09_21_09_48_30_anonymous_SUV",
+      "split": "val",
+      "frame": "00809",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_09_48_30_anonymous_SUV\\frame_00809.jpg"
+    },
+    {
+      "car": "2024_09_21_09_48_30_anonymous_SUV",
+      "split": "val",
+      "frame": "00850",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_09_48_30_anonymous_SUV\\frame_00850.jpg"
+    },
+    {
+      "car": "2024_09_21_09_48_30_anonymous_SUV",
+      "split": "val",
+      "frame": "00892",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_09_48_30_anonymous_SUV\\frame_00892.jpg"
+    },
+    {
+      "car": "2024_09_21_09_48_30_anonymous_SUV",
+      "split": "val",
+      "frame": "00944",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_09_48_30_anonymous_SUV\\frame_00944.jpg"
+    },
+    {
+      "car": "2024_09_21_09_48_30_anonymous_SUV",
+      "split": "val",
+      "frame": "01034",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_09_48_30_anonymous_SUV\\frame_01034.jpg"
+    },
+    {
+      "car": "2024_09_21_09_48_30_anonymous_SUV",
+      "split": "val",
+      "frame": "01077",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_09_48_30_anonymous_SUV\\frame_01077.jpg"
+    },
+    {
+      "car": "2024_09_21_09_48_30_anonymous_SUV",
+      "split": "val",
+      "frame": "01126",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_09_48_30_anonymous_SUV\\frame_01126.jpg"
+    },
+    {
+      "car": "2024_09_21_09_48_30_anonymous_SUV",
+      "split": "val",
+      "frame": "01167",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_09_48_30_anonymous_SUV\\frame_01167.jpg"
+    },
+    {
+      "car": "2024_09_21_09_48_30_anonymous_SUV",
+      "split": "val",
+      "frame": "01208",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_09_48_30_anonymous_SUV\\frame_01208.jpg"
+    },
+    {
+      "car": "2024_09_21_09_48_30_anonymous_SUV",
+      "split": "val",
+      "frame": "01255",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_09_48_30_anonymous_SUV\\frame_01255.jpg"
+    },
+    {
+      "car": "2024_09_21_09_48_30_anonymous_SUV",
+      "split": "val",
+      "frame": "01299",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_09_48_30_anonymous_SUV\\frame_01299.jpg"
+    },
+    {
+      "car": "2024_09_21_09_48_30_anonymous_SUV",
+      "split": "val",
+      "frame": "01341",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_09_48_30_anonymous_SUV\\frame_01341.jpg"
+    },
+    {
+      "car": "2024_09_21_09_48_30_anonymous_SUV",
+      "split": "val",
+      "frame": "01389",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_09_48_30_anonymous_SUV\\frame_01389.jpg"
+    },
+    {
+      "car": "2024_09_21_09_48_30_anonymous_SUV",
+      "split": "val",
+      "frame": "01445",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_09_48_30_anonymous_SUV\\frame_01445.jpg"
+    },
+    {
+      "car": "2024_09_21_09_48_30_anonymous_SUV",
+      "split": "val",
+      "frame": "01509",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_09_48_30_anonymous_SUV\\frame_01509.jpg"
+    },
+    {
+      "car": "2024_09_21_09_48_30_anonymous_SUV",
+      "split": "val",
+      "frame": "01558",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_09_48_30_anonymous_SUV\\frame_01558.jpg"
+    },
+    {
+      "car": "2024_09_21_10_39_58_anonymous _sedan",
+      "split": "train",
+      "frame": "00000",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_39_58_anonymous _sedan\\frame_00000.jpg"
+    },
+    {
+      "car": "2024_09_21_10_39_58_anonymous _sedan",
+      "split": "train",
+      "frame": "00031",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_39_58_anonymous _sedan\\frame_00031.jpg"
+    },
+    {
+      "car": "2024_09_21_10_39_58_anonymous _sedan",
+      "split": "train",
+      "frame": "00070",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_39_58_anonymous _sedan\\frame_00070.jpg"
+    },
+    {
+      "car": "2024_09_21_10_39_58_anonymous _sedan",
+      "split": "train",
+      "frame": "00107",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_39_58_anonymous _sedan\\frame_00107.jpg"
+    },
+    {
+      "car": "2024_09_21_10_39_58_anonymous _sedan",
+      "split": "train",
+      "frame": "00141",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_39_58_anonymous _sedan\\frame_00141.jpg"
+    },
+    {
+      "car": "2024_09_21_10_39_58_anonymous _sedan",
+      "split": "train",
+      "frame": "00179",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_39_58_anonymous _sedan\\frame_00179.jpg"
+    },
+    {
+      "car": "2024_09_21_10_39_58_anonymous _sedan",
+      "split": "train",
+      "frame": "00217",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_39_58_anonymous _sedan\\frame_00217.jpg"
+    },
+    {
+      "car": "2024_09_21_10_39_58_anonymous _sedan",
+      "split": "train",
+      "frame": "00249",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_39_58_anonymous _sedan\\frame_00249.jpg"
+    },
+    {
+      "car": "2024_09_21_10_39_58_anonymous _sedan",
+      "split": "train",
+      "frame": "00287",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_39_58_anonymous _sedan\\frame_00287.jpg"
+    },
+    {
+      "car": "2024_09_21_10_39_58_anonymous _sedan",
+      "split": "train",
+      "frame": "00326",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_39_58_anonymous _sedan\\frame_00326.jpg"
+    },
+    {
+      "car": "2024_09_21_10_39_58_anonymous _sedan",
+      "split": "train",
+      "frame": "00359",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_39_58_anonymous _sedan\\frame_00359.jpg"
+    },
+    {
+      "car": "2024_09_21_10_39_58_anonymous _sedan",
+      "split": "train",
+      "frame": "00399",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_39_58_anonymous _sedan\\frame_00399.jpg"
+    },
+    {
+      "car": "2024_09_21_10_39_58_anonymous _sedan",
+      "split": "train",
+      "frame": "00439",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_39_58_anonymous _sedan\\frame_00439.jpg"
+    },
+    {
+      "car": "2024_09_21_10_39_58_anonymous _sedan",
+      "split": "train",
+      "frame": "00469",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_39_58_anonymous _sedan\\frame_00469.jpg"
+    },
+    {
+      "car": "2024_09_21_10_39_58_anonymous _sedan",
+      "split": "train",
+      "frame": "00504",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_39_58_anonymous _sedan\\frame_00504.jpg"
+    },
+    {
+      "car": "2024_09_21_10_39_58_anonymous _sedan",
+      "split": "train",
+      "frame": "00540",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_39_58_anonymous _sedan\\frame_00540.jpg"
+    },
+    {
+      "car": "2024_09_21_10_39_58_anonymous _sedan",
+      "split": "train",
+      "frame": "00569",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_39_58_anonymous _sedan\\frame_00569.jpg"
+    },
+    {
+      "car": "2024_09_21_10_39_58_anonymous _sedan",
+      "split": "train",
+      "frame": "00606",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_39_58_anonymous _sedan\\frame_00606.jpg"
+    },
+    {
+      "car": "2024_09_21_10_39_58_anonymous _sedan",
+      "split": "train",
+      "frame": "00642",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_39_58_anonymous _sedan\\frame_00642.jpg"
+    },
+    {
+      "car": "2024_09_21_10_39_58_anonymous _sedan",
+      "split": "train",
+      "frame": "00673",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_39_58_anonymous _sedan\\frame_00673.jpg"
+    },
+    {
+      "car": "2024_09_21_10_39_58_anonymous _sedan",
+      "split": "train",
+      "frame": "00711",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_39_58_anonymous _sedan\\frame_00711.jpg"
+    },
+    {
+      "car": "2024_09_21_10_39_58_anonymous _sedan",
+      "split": "train",
+      "frame": "00749",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_39_58_anonymous _sedan\\frame_00749.jpg"
+    },
+    {
+      "car": "2024_09_21_10_39_58_anonymous _sedan",
+      "split": "train",
+      "frame": "00781",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_39_58_anonymous _sedan\\frame_00781.jpg"
+    },
+    {
+      "car": "2024_09_21_10_39_58_anonymous _sedan",
+      "split": "train",
+      "frame": "00819",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_39_58_anonymous _sedan\\frame_00819.jpg"
+    },
+    {
+      "car": "2024_09_21_10_39_58_anonymous _sedan",
+      "split": "train",
+      "frame": "00854",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_39_58_anonymous _sedan\\frame_00854.jpg"
+    },
+    {
+      "car": "2024_09_21_10_39_58_anonymous _sedan",
+      "split": "train",
+      "frame": "00886",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_39_58_anonymous _sedan\\frame_00886.jpg"
+    },
+    {
+      "car": "2024_09_21_10_39_58_anonymous _sedan",
+      "split": "train",
+      "frame": "00923",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_39_58_anonymous _sedan\\frame_00923.jpg"
+    },
+    {
+      "car": "2024_09_21_10_39_58_anonymous _sedan",
+      "split": "train",
+      "frame": "00960",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_39_58_anonymous _sedan\\frame_00960.jpg"
+    },
+    {
+      "car": "2024_09_21_10_39_58_anonymous _sedan",
+      "split": "train",
+      "frame": "00991",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_39_58_anonymous _sedan\\frame_00991.jpg"
+    },
+    {
+      "car": "2024_09_21_10_39_58_anonymous _sedan",
+      "split": "train",
+      "frame": "01028",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_39_58_anonymous _sedan\\frame_01028.jpg"
+    },
+    {
+      "car": "2024_09_21_10_39_58_anonymous _sedan",
+      "split": "train",
+      "frame": "01064",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_39_58_anonymous _sedan\\frame_01064.jpg"
+    },
+    {
+      "car": "2024_09_21_10_39_58_anonymous _sedan",
+      "split": "train",
+      "frame": "01101",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_39_58_anonymous _sedan\\frame_01101.jpg"
+    },
+    {
+      "car": "2024_09_21_10_42_52_anonymous _sedan",
+      "split": "train",
+      "frame": "00000",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_42_52_anonymous _sedan\\frame_00000.jpg"
+    },
+    {
+      "car": "2024_09_21_10_42_52_anonymous _sedan",
+      "split": "train",
+      "frame": "00034",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_42_52_anonymous _sedan\\frame_00034.jpg"
+    },
+    {
+      "car": "2024_09_21_10_42_52_anonymous _sedan",
+      "split": "train",
+      "frame": "00065",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_42_52_anonymous _sedan\\frame_00065.jpg"
+    },
+    {
+      "car": "2024_09_21_10_42_52_anonymous _sedan",
+      "split": "train",
+      "frame": "00110",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_42_52_anonymous _sedan\\frame_00110.jpg"
+    },
+    {
+      "car": "2024_09_21_10_42_52_anonymous _sedan",
+      "split": "train",
+      "frame": "00142",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_42_52_anonymous _sedan\\frame_00142.jpg"
+    },
+    {
+      "car": "2024_09_21_10_42_52_anonymous _sedan",
+      "split": "train",
+      "frame": "00181",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_42_52_anonymous _sedan\\frame_00181.jpg"
+    },
+    {
+      "car": "2024_09_21_10_42_52_anonymous _sedan",
+      "split": "train",
+      "frame": "00211",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_42_52_anonymous _sedan\\frame_00211.jpg"
+    },
+    {
+      "car": "2024_09_21_10_42_52_anonymous _sedan",
+      "split": "train",
+      "frame": "00250",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_42_52_anonymous _sedan\\frame_00250.jpg"
+    },
+    {
+      "car": "2024_09_21_10_42_52_anonymous _sedan",
+      "split": "train",
+      "frame": "00288",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_42_52_anonymous _sedan\\frame_00288.jpg"
+    },
+    {
+      "car": "2024_09_21_10_42_52_anonymous _sedan",
+      "split": "train",
+      "frame": "00326",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_42_52_anonymous _sedan\\frame_00326.jpg"
+    },
+    {
+      "car": "2024_09_21_10_42_52_anonymous _sedan",
+      "split": "train",
+      "frame": "00365",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_42_52_anonymous _sedan\\frame_00365.jpg"
+    },
+    {
+      "car": "2024_09_21_10_42_52_anonymous _sedan",
+      "split": "train",
+      "frame": "00396",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_42_52_anonymous _sedan\\frame_00396.jpg"
+    },
+    {
+      "car": "2024_09_21_10_42_52_anonymous _sedan",
+      "split": "train",
+      "frame": "00435",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_42_52_anonymous _sedan\\frame_00435.jpg"
+    },
+    {
+      "car": "2024_09_21_10_42_52_anonymous _sedan",
+      "split": "train",
+      "frame": "00468",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_42_52_anonymous _sedan\\frame_00468.jpg"
+    },
+    {
+      "car": "2024_09_21_10_42_52_anonymous _sedan",
+      "split": "train",
+      "frame": "00499",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_42_52_anonymous _sedan\\frame_00499.jpg"
+    },
+    {
+      "car": "2024_09_21_10_42_52_anonymous _sedan",
+      "split": "train",
+      "frame": "00539",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_42_52_anonymous _sedan\\frame_00539.jpg"
+    },
+    {
+      "car": "2024_09_21_10_42_52_anonymous _sedan",
+      "split": "train",
+      "frame": "00573",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_42_52_anonymous _sedan\\frame_00573.jpg"
+    },
+    {
+      "car": "2024_09_21_10_42_52_anonymous _sedan",
+      "split": "train",
+      "frame": "00619",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_42_52_anonymous _sedan\\frame_00619.jpg"
+    },
+    {
+      "car": "2024_09_21_10_42_52_anonymous _sedan",
+      "split": "train",
+      "frame": "00651",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_42_52_anonymous _sedan\\frame_00651.jpg"
+    },
+    {
+      "car": "2024_09_21_10_42_52_anonymous _sedan",
+      "split": "train",
+      "frame": "00684",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_42_52_anonymous _sedan\\frame_00684.jpg"
+    },
+    {
+      "car": "2024_09_21_10_42_52_anonymous _sedan",
+      "split": "train",
+      "frame": "00724",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_42_52_anonymous _sedan\\frame_00724.jpg"
+    },
+    {
+      "car": "2024_09_21_10_42_52_anonymous _sedan",
+      "split": "train",
+      "frame": "00757",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_42_52_anonymous _sedan\\frame_00757.jpg"
+    },
+    {
+      "car": "2024_09_21_10_42_52_anonymous _sedan",
+      "split": "train",
+      "frame": "00795",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_42_52_anonymous _sedan\\frame_00795.jpg"
+    },
+    {
+      "car": "2024_09_21_10_42_52_anonymous _sedan",
+      "split": "train",
+      "frame": "00832",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_42_52_anonymous _sedan\\frame_00832.jpg"
+    },
+    {
+      "car": "2024_09_21_10_42_52_anonymous _sedan",
+      "split": "train",
+      "frame": "00873",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_42_52_anonymous _sedan\\frame_00873.jpg"
+    },
+    {
+      "car": "2024_09_21_10_42_52_anonymous _sedan",
+      "split": "train",
+      "frame": "00903",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_42_52_anonymous _sedan\\frame_00903.jpg"
+    },
+    {
+      "car": "2024_09_21_10_42_52_anonymous _sedan",
+      "split": "train",
+      "frame": "00933",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_42_52_anonymous _sedan\\frame_00933.jpg"
+    },
+    {
+      "car": "2024_09_21_10_42_52_anonymous _sedan",
+      "split": "train",
+      "frame": "00969",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_42_52_anonymous _sedan\\frame_00969.jpg"
+    },
+    {
+      "car": "2024_09_21_10_42_52_anonymous _sedan",
+      "split": "train",
+      "frame": "00998",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_42_52_anonymous _sedan\\frame_00998.jpg"
+    },
+    {
+      "car": "2024_09_21_10_42_52_anonymous _sedan",
+      "split": "train",
+      "frame": "01033",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_42_52_anonymous _sedan\\frame_01033.jpg"
+    },
+    {
+      "car": "2024_09_21_10_42_52_anonymous _sedan",
+      "split": "train",
+      "frame": "01063",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_42_52_anonymous _sedan\\frame_01063.jpg"
+    },
+    {
+      "car": "2024_09_21_10_42_52_anonymous _sedan",
+      "split": "train",
+      "frame": "01100",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_42_52_anonymous _sedan\\frame_01100.jpg"
+    },
+    {
+      "car": "2024_09_21_10_46_50_anonymous _SUV",
+      "split": "train",
+      "frame": "00000",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_46_50_anonymous _SUV\\frame_00000.jpg"
+    },
+    {
+      "car": "2024_09_21_10_46_50_anonymous _SUV",
+      "split": "train",
+      "frame": "00031",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_46_50_anonymous _SUV\\frame_00031.jpg"
+    },
+    {
+      "car": "2024_09_21_10_46_50_anonymous _SUV",
+      "split": "train",
+      "frame": "00071",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_46_50_anonymous _SUV\\frame_00071.jpg"
+    },
+    {
+      "car": "2024_09_21_10_46_50_anonymous _SUV",
+      "split": "train",
+      "frame": "00104",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_46_50_anonymous _SUV\\frame_00104.jpg"
+    },
+    {
+      "car": "2024_09_21_10_46_50_anonymous _SUV",
+      "split": "train",
+      "frame": "00148",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_46_50_anonymous _SUV\\frame_00148.jpg"
+    },
+    {
+      "car": "2024_09_21_10_46_50_anonymous _SUV",
+      "split": "train",
+      "frame": "00184",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_46_50_anonymous _SUV\\frame_00184.jpg"
+    },
+    {
+      "car": "2024_09_21_10_46_50_anonymous _SUV",
+      "split": "train",
+      "frame": "00214",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_46_50_anonymous _SUV\\frame_00214.jpg"
+    },
+    {
+      "car": "2024_09_21_10_46_50_anonymous _SUV",
+      "split": "train",
+      "frame": "00253",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_46_50_anonymous _SUV\\frame_00253.jpg"
+    },
+    {
+      "car": "2024_09_21_10_46_50_anonymous _SUV",
+      "split": "train",
+      "frame": "00290",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_46_50_anonymous _SUV\\frame_00290.jpg"
+    },
+    {
+      "car": "2024_09_21_10_46_50_anonymous _SUV",
+      "split": "train",
+      "frame": "00323",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_46_50_anonymous _SUV\\frame_00323.jpg"
+    },
+    {
+      "car": "2024_09_21_10_46_50_anonymous _SUV",
+      "split": "train",
+      "frame": "00363",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_46_50_anonymous _SUV\\frame_00363.jpg"
+    },
+    {
+      "car": "2024_09_21_10_46_50_anonymous _SUV",
+      "split": "train",
+      "frame": "00404",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_46_50_anonymous _SUV\\frame_00404.jpg"
+    },
+    {
+      "car": "2024_09_21_10_46_50_anonymous _SUV",
+      "split": "train",
+      "frame": "00438",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_46_50_anonymous _SUV\\frame_00438.jpg"
+    },
+    {
+      "car": "2024_09_21_10_46_50_anonymous _SUV",
+      "split": "train",
+      "frame": "00494",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_46_50_anonymous _SUV\\frame_00494.jpg"
+    },
+    {
+      "car": "2024_09_21_10_46_50_anonymous _SUV",
+      "split": "train",
+      "frame": "00540",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_46_50_anonymous _SUV\\frame_00540.jpg"
+    },
+    {
+      "car": "2024_09_21_10_46_50_anonymous _SUV",
+      "split": "train",
+      "frame": "00574",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_46_50_anonymous _SUV\\frame_00574.jpg"
+    },
+    {
+      "car": "2024_09_21_10_46_50_anonymous _SUV",
+      "split": "train",
+      "frame": "00620",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_46_50_anonymous _SUV\\frame_00620.jpg"
+    },
+    {
+      "car": "2024_09_21_10_46_50_anonymous _SUV",
+      "split": "train",
+      "frame": "00654",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_46_50_anonymous _SUV\\frame_00654.jpg"
+    },
+    {
+      "car": "2024_09_21_10_46_50_anonymous _SUV",
+      "split": "train",
+      "frame": "00695",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_46_50_anonymous _SUV\\frame_00695.jpg"
+    },
+    {
+      "car": "2024_09_21_10_46_50_anonymous _SUV",
+      "split": "train",
+      "frame": "00731",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_46_50_anonymous _SUV\\frame_00731.jpg"
+    },
+    {
+      "car": "2024_09_21_10_46_50_anonymous _SUV",
+      "split": "train",
+      "frame": "00762",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_46_50_anonymous _SUV\\frame_00762.jpg"
+    },
+    {
+      "car": "2024_09_21_10_46_50_anonymous _SUV",
+      "split": "train",
+      "frame": "00800",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_46_50_anonymous _SUV\\frame_00800.jpg"
+    },
+    {
+      "car": "2024_09_21_10_46_50_anonymous _SUV",
+      "split": "train",
+      "frame": "00836",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_46_50_anonymous _SUV\\frame_00836.jpg"
+    },
+    {
+      "car": "2024_09_21_10_46_50_anonymous _SUV",
+      "split": "train",
+      "frame": "00866",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_46_50_anonymous _SUV\\frame_00866.jpg"
+    },
+    {
+      "car": "2024_09_21_10_46_50_anonymous _SUV",
+      "split": "train",
+      "frame": "00903",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_46_50_anonymous _SUV\\frame_00903.jpg"
+    },
+    {
+      "car": "2024_09_21_10_46_50_anonymous _SUV",
+      "split": "train",
+      "frame": "00943",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_46_50_anonymous _SUV\\frame_00943.jpg"
+    },
+    {
+      "car": "2024_09_21_10_46_50_anonymous _SUV",
+      "split": "train",
+      "frame": "00976",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_46_50_anonymous _SUV\\frame_00976.jpg"
+    },
+    {
+      "car": "2024_09_21_10_46_50_anonymous _SUV",
+      "split": "train",
+      "frame": "01012",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_46_50_anonymous _SUV\\frame_01012.jpg"
+    },
+    {
+      "car": "2024_09_21_10_46_50_anonymous _SUV",
+      "split": "train",
+      "frame": "01048",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_46_50_anonymous _SUV\\frame_01048.jpg"
+    },
+    {
+      "car": "2024_09_21_10_46_50_anonymous _SUV",
+      "split": "train",
+      "frame": "01079",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_46_50_anonymous _SUV\\frame_01079.jpg"
+    },
+    {
+      "car": "2024_09_21_10_46_50_anonymous _SUV",
+      "split": "train",
+      "frame": "01116",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_46_50_anonymous _SUV\\frame_01116.jpg"
+    },
+    {
+      "car": "2024_09_21_10_46_50_anonymous _SUV",
+      "split": "train",
+      "frame": "01154",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_46_50_anonymous _SUV\\frame_01154.jpg"
+    },
+    {
+      "car": "2024_09_21_10_51_21_anonymous _SUV",
+      "split": "train",
+      "frame": "00000",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_51_21_anonymous _SUV\\frame_00000.jpg"
+    },
+    {
+      "car": "2024_09_21_10_51_21_anonymous _SUV",
+      "split": "train",
+      "frame": "00043",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_51_21_anonymous _SUV\\frame_00043.jpg"
+    },
+    {
+      "car": "2024_09_21_10_51_21_anonymous _SUV",
+      "split": "train",
+      "frame": "00087",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_51_21_anonymous _SUV\\frame_00087.jpg"
+    },
+    {
+      "car": "2024_09_21_10_51_21_anonymous _SUV",
+      "split": "train",
+      "frame": "00135",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_51_21_anonymous _SUV\\frame_00135.jpg"
+    },
+    {
+      "car": "2024_09_21_10_51_21_anonymous _SUV",
+      "split": "train",
+      "frame": "00176",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_51_21_anonymous _SUV\\frame_00176.jpg"
+    },
+    {
+      "car": "2024_09_21_10_51_21_anonymous _SUV",
+      "split": "train",
+      "frame": "00226",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_51_21_anonymous _SUV\\frame_00226.jpg"
+    },
+    {
+      "car": "2024_09_21_10_51_21_anonymous _SUV",
+      "split": "train",
+      "frame": "00274",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_51_21_anonymous _SUV\\frame_00274.jpg"
+    },
+    {
+      "car": "2024_09_21_10_51_21_anonymous _SUV",
+      "split": "train",
+      "frame": "00327",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_51_21_anonymous _SUV\\frame_00327.jpg"
+    },
+    {
+      "car": "2024_09_21_10_51_21_anonymous _SUV",
+      "split": "train",
+      "frame": "00373",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_51_21_anonymous _SUV\\frame_00373.jpg"
+    },
+    {
+      "car": "2024_09_21_10_51_21_anonymous _SUV",
+      "split": "train",
+      "frame": "00426",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_51_21_anonymous _SUV\\frame_00426.jpg"
+    },
+    {
+      "car": "2024_09_21_10_51_21_anonymous _SUV",
+      "split": "train",
+      "frame": "00484",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_51_21_anonymous _SUV\\frame_00484.jpg"
+    },
+    {
+      "car": "2024_09_21_10_51_21_anonymous _SUV",
+      "split": "train",
+      "frame": "00527",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_51_21_anonymous _SUV\\frame_00527.jpg"
+    },
+    {
+      "car": "2024_09_21_10_51_21_anonymous _SUV",
+      "split": "train",
+      "frame": "00576",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_51_21_anonymous _SUV\\frame_00576.jpg"
+    },
+    {
+      "car": "2024_09_21_10_51_21_anonymous _SUV",
+      "split": "train",
+      "frame": "00620",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_51_21_anonymous _SUV\\frame_00620.jpg"
+    },
+    {
+      "car": "2024_09_21_10_51_21_anonymous _SUV",
+      "split": "train",
+      "frame": "00670",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_51_21_anonymous _SUV\\frame_00670.jpg"
+    },
+    {
+      "car": "2024_09_21_10_51_21_anonymous _SUV",
+      "split": "train",
+      "frame": "00714",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_51_21_anonymous _SUV\\frame_00714.jpg"
+    },
+    {
+      "car": "2024_09_21_10_51_21_anonymous _SUV",
+      "split": "train",
+      "frame": "00762",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_51_21_anonymous _SUV\\frame_00762.jpg"
+    },
+    {
+      "car": "2024_09_21_10_51_21_anonymous _SUV",
+      "split": "train",
+      "frame": "00807",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_51_21_anonymous _SUV\\frame_00807.jpg"
+    },
+    {
+      "car": "2024_09_21_10_51_21_anonymous _SUV",
+      "split": "train",
+      "frame": "00858",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_51_21_anonymous _SUV\\frame_00858.jpg"
+    },
+    {
+      "car": "2024_09_21_10_51_21_anonymous _SUV",
+      "split": "train",
+      "frame": "00904",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_51_21_anonymous _SUV\\frame_00904.jpg"
+    },
+    {
+      "car": "2024_09_21_10_51_21_anonymous _SUV",
+      "split": "train",
+      "frame": "00970",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_51_21_anonymous _SUV\\frame_00970.jpg"
+    },
+    {
+      "car": "2024_09_21_10_51_21_anonymous _SUV",
+      "split": "train",
+      "frame": "01022",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_51_21_anonymous _SUV\\frame_01022.jpg"
+    },
+    {
+      "car": "2024_09_21_10_51_21_anonymous _SUV",
+      "split": "train",
+      "frame": "01067",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_51_21_anonymous _SUV\\frame_01067.jpg"
+    },
+    {
+      "car": "2024_09_21_10_51_21_anonymous _SUV",
+      "split": "train",
+      "frame": "01114",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_51_21_anonymous _SUV\\frame_01114.jpg"
+    },
+    {
+      "car": "2024_09_21_10_51_21_anonymous _SUV",
+      "split": "train",
+      "frame": "01159",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_51_21_anonymous _SUV\\frame_01159.jpg"
+    },
+    {
+      "car": "2024_09_21_10_51_21_anonymous _SUV",
+      "split": "train",
+      "frame": "01205",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_51_21_anonymous _SUV\\frame_01205.jpg"
+    },
+    {
+      "car": "2024_09_21_10_51_21_anonymous _SUV",
+      "split": "train",
+      "frame": "01247",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_51_21_anonymous _SUV\\frame_01247.jpg"
+    },
+    {
+      "car": "2024_09_21_10_51_21_anonymous _SUV",
+      "split": "train",
+      "frame": "01294",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_51_21_anonymous _SUV\\frame_01294.jpg"
+    },
+    {
+      "car": "2024_09_21_10_51_21_anonymous _SUV",
+      "split": "train",
+      "frame": "01336",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_51_21_anonymous _SUV\\frame_01336.jpg"
+    },
+    {
+      "car": "2024_09_21_10_51_21_anonymous _SUV",
+      "split": "train",
+      "frame": "01396",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_51_21_anonymous _SUV\\frame_01396.jpg"
+    },
+    {
+      "car": "2024_09_21_10_51_21_anonymous _SUV",
+      "split": "train",
+      "frame": "01438",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_51_21_anonymous _SUV\\frame_01438.jpg"
+    },
+    {
+      "car": "2024_09_21_10_51_21_anonymous _SUV",
+      "split": "train",
+      "frame": "01487",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_51_21_anonymous _SUV\\frame_01487.jpg"
+    },
+    {
+      "car": "2024_09_21_10_56_00_anonymous _SUV",
+      "split": "train",
+      "frame": "00000",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_56_00_anonymous _SUV\\frame_00000.jpg"
+    },
+    {
+      "car": "2024_09_21_10_56_00_anonymous _SUV",
+      "split": "train",
+      "frame": "00036",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_56_00_anonymous _SUV\\frame_00036.jpg"
+    },
+    {
+      "car": "2024_09_21_10_56_00_anonymous _SUV",
+      "split": "train",
+      "frame": "00076",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_56_00_anonymous _SUV\\frame_00076.jpg"
+    },
+    {
+      "car": "2024_09_21_10_56_00_anonymous _SUV",
+      "split": "train",
+      "frame": "00116",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_56_00_anonymous _SUV\\frame_00116.jpg"
+    },
+    {
+      "car": "2024_09_21_10_56_00_anonymous _SUV",
+      "split": "train",
+      "frame": "00161",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_56_00_anonymous _SUV\\frame_00161.jpg"
+    },
+    {
+      "car": "2024_09_21_10_56_00_anonymous _SUV",
+      "split": "train",
+      "frame": "00198",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_56_00_anonymous _SUV\\frame_00198.jpg"
+    },
+    {
+      "car": "2024_09_21_10_56_00_anonymous _SUV",
+      "split": "train",
+      "frame": "00234",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_56_00_anonymous _SUV\\frame_00234.jpg"
+    },
+    {
+      "car": "2024_09_21_10_56_00_anonymous _SUV",
+      "split": "train",
+      "frame": "00272",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_56_00_anonymous _SUV\\frame_00272.jpg"
+    },
+    {
+      "car": "2024_09_21_10_56_00_anonymous _SUV",
+      "split": "train",
+      "frame": "00321",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_56_00_anonymous _SUV\\frame_00321.jpg"
+    },
+    {
+      "car": "2024_09_21_10_56_00_anonymous _SUV",
+      "split": "train",
+      "frame": "00358",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_56_00_anonymous _SUV\\frame_00358.jpg"
+    },
+    {
+      "car": "2024_09_21_10_56_00_anonymous _SUV",
+      "split": "train",
+      "frame": "00396",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_56_00_anonymous _SUV\\frame_00396.jpg"
+    },
+    {
+      "car": "2024_09_21_10_56_00_anonymous _SUV",
+      "split": "train",
+      "frame": "00434",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_56_00_anonymous _SUV\\frame_00434.jpg"
+    },
+    {
+      "car": "2024_09_21_10_56_00_anonymous _SUV",
+      "split": "train",
+      "frame": "00471",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_56_00_anonymous _SUV\\frame_00471.jpg"
+    },
+    {
+      "car": "2024_09_21_10_56_00_anonymous _SUV",
+      "split": "train",
+      "frame": "00509",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_56_00_anonymous _SUV\\frame_00509.jpg"
+    },
+    {
+      "car": "2024_09_21_10_56_00_anonymous _SUV",
+      "split": "train",
+      "frame": "00545",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_56_00_anonymous _SUV\\frame_00545.jpg"
+    },
+    {
+      "car": "2024_09_21_10_56_00_anonymous _SUV",
+      "split": "train",
+      "frame": "00583",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_56_00_anonymous _SUV\\frame_00583.jpg"
+    },
+    {
+      "car": "2024_09_21_10_56_00_anonymous _SUV",
+      "split": "train",
+      "frame": "00625",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_56_00_anonymous _SUV\\frame_00625.jpg"
+    },
+    {
+      "car": "2024_09_21_10_56_00_anonymous _SUV",
+      "split": "train",
+      "frame": "00664",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_56_00_anonymous _SUV\\frame_00664.jpg"
+    },
+    {
+      "car": "2024_09_21_10_56_00_anonymous _SUV",
+      "split": "train",
+      "frame": "00700",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_56_00_anonymous _SUV\\frame_00700.jpg"
+    },
+    {
+      "car": "2024_09_21_10_56_00_anonymous _SUV",
+      "split": "train",
+      "frame": "00738",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_56_00_anonymous _SUV\\frame_00738.jpg"
+    },
+    {
+      "car": "2024_09_21_10_56_00_anonymous _SUV",
+      "split": "train",
+      "frame": "00775",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_56_00_anonymous _SUV\\frame_00775.jpg"
+    },
+    {
+      "car": "2024_09_21_10_56_00_anonymous _SUV",
+      "split": "train",
+      "frame": "00812",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_56_00_anonymous _SUV\\frame_00812.jpg"
+    },
+    {
+      "car": "2024_09_21_10_56_00_anonymous _SUV",
+      "split": "train",
+      "frame": "00852",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_56_00_anonymous _SUV\\frame_00852.jpg"
+    },
+    {
+      "car": "2024_09_21_10_56_00_anonymous _SUV",
+      "split": "train",
+      "frame": "00895",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_56_00_anonymous _SUV\\frame_00895.jpg"
+    },
+    {
+      "car": "2024_09_21_10_56_00_anonymous _SUV",
+      "split": "train",
+      "frame": "00938",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_56_00_anonymous _SUV\\frame_00938.jpg"
+    },
+    {
+      "car": "2024_09_21_10_56_00_anonymous _SUV",
+      "split": "train",
+      "frame": "00977",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_56_00_anonymous _SUV\\frame_00977.jpg"
+    },
+    {
+      "car": "2024_09_21_10_56_00_anonymous _SUV",
+      "split": "train",
+      "frame": "01014",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_56_00_anonymous _SUV\\frame_01014.jpg"
+    },
+    {
+      "car": "2024_09_21_10_56_00_anonymous _SUV",
+      "split": "train",
+      "frame": "01056",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_56_00_anonymous _SUV\\frame_01056.jpg"
+    },
+    {
+      "car": "2024_09_21_10_56_00_anonymous _SUV",
+      "split": "train",
+      "frame": "01102",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_56_00_anonymous _SUV\\frame_01102.jpg"
+    },
+    {
+      "car": "2024_09_21_10_56_00_anonymous _SUV",
+      "split": "train",
+      "frame": "01142",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_56_00_anonymous _SUV\\frame_01142.jpg"
+    },
+    {
+      "car": "2024_09_21_10_56_00_anonymous _SUV",
+      "split": "train",
+      "frame": "01181",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_56_00_anonymous _SUV\\frame_01181.jpg"
+    },
+    {
+      "car": "2024_09_21_10_56_00_anonymous _SUV",
+      "split": "train",
+      "frame": "01226",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_10_56_00_anonymous _SUV\\frame_01226.jpg"
+    },
+    {
+      "car": "2024_09_21_14_03_06_anonymous _sedan",
+      "split": "val",
+      "frame": "00000",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_14_03_06_anonymous _sedan\\frame_00000.jpg"
+    },
+    {
+      "car": "2024_09_21_14_03_06_anonymous _sedan",
+      "split": "val",
+      "frame": "00065",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_14_03_06_anonymous _sedan\\frame_00065.jpg"
+    },
+    {
+      "car": "2024_09_21_14_03_06_anonymous _sedan",
+      "split": "val",
+      "frame": "00134",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_14_03_06_anonymous _sedan\\frame_00134.jpg"
+    },
+    {
+      "car": "2024_09_21_14_03_06_anonymous _sedan",
+      "split": "val",
+      "frame": "00199",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_14_03_06_anonymous _sedan\\frame_00199.jpg"
+    },
+    {
+      "car": "2024_09_21_14_03_06_anonymous _sedan",
+      "split": "val",
+      "frame": "00259",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_14_03_06_anonymous _sedan\\frame_00259.jpg"
+    },
+    {
+      "car": "2024_09_21_14_03_06_anonymous _sedan",
+      "split": "val",
+      "frame": "00315",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_14_03_06_anonymous _sedan\\frame_00315.jpg"
+    },
+    {
+      "car": "2024_09_21_14_03_06_anonymous _sedan",
+      "split": "val",
+      "frame": "00378",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_14_03_06_anonymous _sedan\\frame_00378.jpg"
+    },
+    {
+      "car": "2024_09_21_14_03_06_anonymous _sedan",
+      "split": "val",
+      "frame": "00442",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_14_03_06_anonymous _sedan\\frame_00442.jpg"
+    },
+    {
+      "car": "2024_09_21_14_03_06_anonymous _sedan",
+      "split": "val",
+      "frame": "00498",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_14_03_06_anonymous _sedan\\frame_00498.jpg"
+    },
+    {
+      "car": "2024_09_21_14_03_06_anonymous _sedan",
+      "split": "val",
+      "frame": "00560",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_14_03_06_anonymous _sedan\\frame_00560.jpg"
+    },
+    {
+      "car": "2024_09_21_14_03_06_anonymous _sedan",
+      "split": "val",
+      "frame": "00621",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_14_03_06_anonymous _sedan\\frame_00621.jpg"
+    },
+    {
+      "car": "2024_09_21_14_03_06_anonymous _sedan",
+      "split": "val",
+      "frame": "00676",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_14_03_06_anonymous _sedan\\frame_00676.jpg"
+    },
+    {
+      "car": "2024_09_21_14_03_06_anonymous _sedan",
+      "split": "val",
+      "frame": "00762",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_14_03_06_anonymous _sedan\\frame_00762.jpg"
+    },
+    {
+      "car": "2024_09_21_14_03_06_anonymous _sedan",
+      "split": "val",
+      "frame": "00824",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_14_03_06_anonymous _sedan\\frame_00824.jpg"
+    },
+    {
+      "car": "2024_09_21_14_03_06_anonymous _sedan",
+      "split": "val",
+      "frame": "00881",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_14_03_06_anonymous _sedan\\frame_00881.jpg"
+    },
+    {
+      "car": "2024_09_21_14_03_06_anonymous _sedan",
+      "split": "val",
+      "frame": "00942",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_21_14_03_06_anonymous _sedan\\frame_00942.jpg"
+    },
+    {
+      "car": "2024_09_23_10_30_07_anonymous _sedan",
+      "split": "test",
+      "frame": "00000",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_23_10_30_07_anonymous _sedan\\frame_00000.jpg"
+    },
+    {
+      "car": "2024_09_23_10_30_07_anonymous _sedan",
+      "split": "test",
+      "frame": "00033",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_23_10_30_07_anonymous _sedan\\frame_00033.jpg"
+    },
+    {
+      "car": "2024_09_23_10_30_07_anonymous _sedan",
+      "split": "test",
+      "frame": "00064",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_23_10_30_07_anonymous _sedan\\frame_00064.jpg"
+    },
+    {
+      "car": "2024_09_23_10_30_07_anonymous _sedan",
+      "split": "test",
+      "frame": "00070",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_23_10_30_07_anonymous _sedan\\frame_00070.jpg"
+    },
+    {
+      "car": "2024_09_23_10_30_07_anonymous _sedan",
+      "split": "test",
+      "frame": "00102",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_23_10_30_07_anonymous _sedan\\frame_00102.jpg"
+    },
+    {
+      "car": "2024_09_23_10_30_07_anonymous _sedan",
+      "split": "test",
+      "frame": "00135",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_23_10_30_07_anonymous _sedan\\frame_00135.jpg"
+    },
+    {
+      "car": "2024_09_23_10_30_07_anonymous _sedan",
+      "split": "test",
+      "frame": "00142",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_23_10_30_07_anonymous _sedan\\frame_00142.jpg"
+    },
+    {
+      "car": "2024_09_23_10_30_07_anonymous _sedan",
+      "split": "test",
+      "frame": "00176",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_23_10_30_07_anonymous _sedan\\frame_00176.jpg"
+    },
+    {
+      "car": "2024_09_23_10_30_07_anonymous _sedan",
+      "split": "test",
+      "frame": "00209",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_23_10_30_07_anonymous _sedan\\frame_00209.jpg"
+    },
+    {
+      "car": "2024_09_23_10_30_07_anonymous _sedan",
+      "split": "test",
+      "frame": "00223",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_23_10_30_07_anonymous _sedan\\frame_00223.jpg"
+    },
+    {
+      "car": "2024_09_23_10_30_07_anonymous _sedan",
+      "split": "test",
+      "frame": "00242",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_23_10_30_07_anonymous _sedan\\frame_00242.jpg"
+    },
+    {
+      "car": "2024_09_23_10_30_07_anonymous _sedan",
+      "split": "test",
+      "frame": "00280",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_23_10_30_07_anonymous _sedan\\frame_00280.jpg"
+    },
+    {
+      "car": "2024_09_23_10_30_07_anonymous _sedan",
+      "split": "test",
+      "frame": "00300",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_23_10_30_07_anonymous _sedan\\frame_00300.jpg"
+    },
+    {
+      "car": "2024_09_23_10_30_07_anonymous _sedan",
+      "split": "test",
+      "frame": "00319",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_23_10_30_07_anonymous _sedan\\frame_00319.jpg"
+    },
+    {
+      "car": "2024_09_23_10_30_07_anonymous _sedan",
+      "split": "test",
+      "frame": "00365",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_23_10_30_07_anonymous _sedan\\frame_00365.jpg"
+    },
+    {
+      "car": "2024_09_23_10_30_07_anonymous _sedan",
+      "split": "test",
+      "frame": "00377",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_23_10_30_07_anonymous _sedan\\frame_00377.jpg"
+    },
+    {
+      "car": "2024_09_23_10_30_07_anonymous _sedan",
+      "split": "test",
+      "frame": "00397",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_23_10_30_07_anonymous _sedan\\frame_00397.jpg"
+    },
+    {
+      "car": "2024_09_23_10_30_07_anonymous _sedan",
+      "split": "test",
+      "frame": "00436",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_23_10_30_07_anonymous _sedan\\frame_00436.jpg"
+    },
+    {
+      "car": "2024_09_23_10_30_07_anonymous _sedan",
+      "split": "test",
+      "frame": "00448",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_23_10_30_07_anonymous _sedan\\frame_00448.jpg"
+    },
+    {
+      "car": "2024_09_23_10_30_07_anonymous _sedan",
+      "split": "test",
+      "frame": "00466",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_23_10_30_07_anonymous _sedan\\frame_00466.jpg"
+    },
+    {
+      "car": "2024_09_23_10_30_07_anonymous _sedan",
+      "split": "test",
+      "frame": "00498",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_23_10_30_07_anonymous _sedan\\frame_00498.jpg"
+    },
+    {
+      "car": "2024_09_23_10_30_07_anonymous _sedan",
+      "split": "test",
+      "frame": "00518",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_23_10_30_07_anonymous _sedan\\frame_00518.jpg"
+    },
+    {
+      "car": "2024_09_23_10_30_07_anonymous _sedan",
+      "split": "test",
+      "frame": "00537",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_23_10_30_07_anonymous _sedan\\frame_00537.jpg"
+    },
+    {
+      "car": "2024_09_23_10_30_07_anonymous _sedan",
+      "split": "test",
+      "frame": "00570",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_23_10_30_07_anonymous _sedan\\frame_00570.jpg"
+    },
+    {
+      "car": "2024_09_23_10_30_07_anonymous _sedan",
+      "split": "test",
+      "frame": "00597",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_23_10_30_07_anonymous _sedan\\frame_00597.jpg"
+    },
+    {
+      "car": "2024_09_23_10_30_07_anonymous _sedan",
+      "split": "test",
+      "frame": "00610",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_23_10_30_07_anonymous _sedan\\frame_00610.jpg"
+    },
+    {
+      "car": "2024_09_23_10_30_07_anonymous _sedan",
+      "split": "test",
+      "frame": "00643",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_23_10_30_07_anonymous _sedan\\frame_00643.jpg"
+    },
+    {
+      "car": "2024_09_23_10_30_07_anonymous _sedan",
+      "split": "test",
+      "frame": "00669",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_23_10_30_07_anonymous _sedan\\frame_00669.jpg"
+    },
+    {
+      "car": "2024_09_23_10_30_07_anonymous _sedan",
+      "split": "test",
+      "frame": "00675",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_23_10_30_07_anonymous _sedan\\frame_00675.jpg"
+    },
+    {
+      "car": "2024_09_23_10_30_07_anonymous _sedan",
+      "split": "test",
+      "frame": "00715",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_23_10_30_07_anonymous _sedan\\frame_00715.jpg"
+    },
+    {
+      "car": "2024_09_23_10_30_07_anonymous _sedan",
+      "split": "test",
+      "frame": "00741",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_23_10_30_07_anonymous _sedan\\frame_00741.jpg"
+    },
+    {
+      "car": "2024_09_23_10_30_07_anonymous _sedan",
+      "split": "test",
+      "frame": "00747",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_23_10_30_07_anonymous _sedan\\frame_00747.jpg"
+    },
+    {
+      "car": "2024_09_23_10_30_07_anonymous _sedan",
+      "split": "test",
+      "frame": "00785",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_23_10_30_07_anonymous _sedan\\frame_00785.jpg"
+    },
+    {
+      "car": "2024_09_23_10_30_07_anonymous _sedan",
+      "split": "test",
+      "frame": "00810",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_23_10_30_07_anonymous _sedan\\frame_00810.jpg"
+    },
+    {
+      "car": "2024_09_23_10_30_07_anonymous _sedan",
+      "split": "test",
+      "frame": "00817",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_23_10_30_07_anonymous _sedan\\frame_00817.jpg"
+    },
+    {
+      "car": "2024_09_23_10_30_07_anonymous _sedan",
+      "split": "test",
+      "frame": "00857",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_23_10_30_07_anonymous _sedan\\frame_00857.jpg"
+    },
+    {
+      "car": "2024_09_23_10_30_07_anonymous _sedan",
+      "split": "test",
+      "frame": "00882",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_23_10_30_07_anonymous _sedan\\frame_00882.jpg"
+    },
+    {
+      "car": "2024_09_23_10_30_07_anonymous _sedan",
+      "split": "test",
+      "frame": "00889",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_23_10_30_07_anonymous _sedan\\frame_00889.jpg"
+    },
+    {
+      "car": "2024_09_23_10_30_07_anonymous _sedan",
+      "split": "test",
+      "frame": "00919",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_23_10_30_07_anonymous _sedan\\frame_00919.jpg"
+    },
+    {
+      "car": "2024_09_23_10_30_07_anonymous _sedan",
+      "split": "test",
+      "frame": "00957",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_23_10_30_07_anonymous _sedan\\frame_00957.jpg"
+    },
+    {
+      "car": "2024_09_23_10_30_07_anonymous _sedan",
+      "split": "test",
+      "frame": "00989",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_23_10_30_07_anonymous _sedan\\frame_00989.jpg"
+    },
+    {
+      "car": "2024_09_23_10_30_07_anonymous _sedan",
+      "split": "test",
+      "frame": "01027",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_23_10_30_07_anonymous _sedan\\frame_01027.jpg"
+    },
+    {
+      "car": "2024_09_23_10_30_07_anonymous _sedan",
+      "split": "test",
+      "frame": "01060",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_23_10_30_07_anonymous _sedan\\frame_01060.jpg"
+    },
+    {
+      "car": "2024_09_23_10_30_07_anonymous _sedan",
+      "split": "test",
+      "frame": "01098",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_23_10_30_07_anonymous _sedan\\frame_01098.jpg"
+    },
+    {
+      "car": "2024_09_23_10_45_08_anonymous _sedan",
+      "split": "val",
+      "frame": "00000",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_23_10_45_08_anonymous _sedan\\frame_00000.jpg"
+    },
+    {
+      "car": "2024_09_23_10_45_08_anonymous _sedan",
+      "split": "val",
+      "frame": "00076",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_23_10_45_08_anonymous _sedan\\frame_00076.jpg"
+    },
+    {
+      "car": "2024_09_23_10_45_08_anonymous _sedan",
+      "split": "val",
+      "frame": "00143",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_23_10_45_08_anonymous _sedan\\frame_00143.jpg"
+    },
+    {
+      "car": "2024_09_23_10_45_08_anonymous _sedan",
+      "split": "val",
+      "frame": "00148",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_23_10_45_08_anonymous _sedan\\frame_00148.jpg"
+    },
+    {
+      "car": "2024_09_23_10_45_08_anonymous _sedan",
+      "split": "val",
+      "frame": "00224",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_23_10_45_08_anonymous _sedan\\frame_00224.jpg"
+    },
+    {
+      "car": "2024_09_23_10_45_08_anonymous _sedan",
+      "split": "val",
+      "frame": "00300",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_23_10_45_08_anonymous _sedan\\frame_00300.jpg"
+    },
+    {
+      "car": "2024_09_23_10_45_08_anonymous _sedan",
+      "split": "val",
+      "frame": "00375",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_23_10_45_08_anonymous _sedan\\frame_00375.jpg"
+    },
+    {
+      "car": "2024_09_23_10_45_08_anonymous _sedan",
+      "split": "val",
+      "frame": "00393",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_23_10_45_08_anonymous _sedan\\frame_00393.jpg"
+    },
+    {
+      "car": "2024_09_23_10_45_08_anonymous _sedan",
+      "split": "val",
+      "frame": "00447",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_23_10_45_08_anonymous _sedan\\frame_00447.jpg"
+    },
+    {
+      "car": "2024_09_23_10_45_08_anonymous _sedan",
+      "split": "val",
+      "frame": "00520",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_23_10_45_08_anonymous _sedan\\frame_00520.jpg"
+    },
+    {
+      "car": "2024_09_23_10_45_08_anonymous _sedan",
+      "split": "val",
+      "frame": "00593",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_23_10_45_08_anonymous _sedan\\frame_00593.jpg"
+    },
+    {
+      "car": "2024_09_23_10_45_08_anonymous _sedan",
+      "split": "val",
+      "frame": "00669",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_23_10_45_08_anonymous _sedan\\frame_00669.jpg"
+    },
+    {
+      "car": "2024_09_23_10_45_08_anonymous _sedan",
+      "split": "val",
+      "frame": "00748",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_23_10_45_08_anonymous _sedan\\frame_00748.jpg"
+    },
+    {
+      "car": "2024_09_23_10_45_08_anonymous _sedan",
+      "split": "val",
+      "frame": "00823",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_23_10_45_08_anonymous _sedan\\frame_00823.jpg"
+    },
+    {
+      "car": "2024_09_23_10_45_08_anonymous _sedan",
+      "split": "val",
+      "frame": "00896",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_23_10_45_08_anonymous _sedan\\frame_00896.jpg"
+    },
+    {
+      "car": "2024_09_23_10_45_08_anonymous _sedan",
+      "split": "val",
+      "frame": "00969",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_23_10_45_08_anonymous _sedan\\frame_00969.jpg"
+    },
+    {
+      "car": "2024_09_23_10_45_08_anonymous _sedan",
+      "split": "val",
+      "frame": "01049",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_23_10_45_08_anonymous _sedan\\frame_01049.jpg"
+    },
+    {
+      "car": "2024_09_23_10_45_08_anonymous _sedan",
+      "split": "val",
+      "frame": "01124",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_23_10_45_08_anonymous _sedan\\frame_01124.jpg"
+    },
+    {
+      "car": "2024_09_25_09_33_57_anonymous _mpv",
+      "split": "train",
+      "frame": "00000",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_25_09_33_57_anonymous _mpv\\frame_00000.jpg"
+    },
+    {
+      "car": "2024_09_25_09_33_57_anonymous _mpv",
+      "split": "train",
+      "frame": "00075",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_25_09_33_57_anonymous _mpv\\frame_00075.jpg"
+    },
+    {
+      "car": "2024_09_25_09_33_57_anonymous _mpv",
+      "split": "train",
+      "frame": "00145",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_25_09_33_57_anonymous _mpv\\frame_00145.jpg"
+    },
+    {
+      "car": "2024_09_25_09_33_57_anonymous _mpv",
+      "split": "train",
+      "frame": "00223",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_25_09_33_57_anonymous _mpv\\frame_00223.jpg"
+    },
+    {
+      "car": "2024_09_25_09_33_57_anonymous _mpv",
+      "split": "train",
+      "frame": "00291",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_25_09_33_57_anonymous _mpv\\frame_00291.jpg"
+    },
+    {
+      "car": "2024_09_25_09_33_57_anonymous _mpv",
+      "split": "train",
+      "frame": "00366",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_25_09_33_57_anonymous _mpv\\frame_00366.jpg"
+    },
+    {
+      "car": "2024_09_25_09_33_57_anonymous _mpv",
+      "split": "train",
+      "frame": "00439",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_25_09_33_57_anonymous _mpv\\frame_00439.jpg"
+    },
+    {
+      "car": "2024_09_25_09_33_57_anonymous _mpv",
+      "split": "train",
+      "frame": "00506",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_25_09_33_57_anonymous _mpv\\frame_00506.jpg"
+    },
+    {
+      "car": "2024_09_25_09_33_57_anonymous _mpv",
+      "split": "train",
+      "frame": "00585",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_25_09_33_57_anonymous _mpv\\frame_00585.jpg"
+    },
+    {
+      "car": "2024_09_25_09_33_57_anonymous _mpv",
+      "split": "train",
+      "frame": "00655",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_25_09_33_57_anonymous _mpv\\frame_00655.jpg"
+    },
+    {
+      "car": "2024_09_25_09_33_57_anonymous _mpv",
+      "split": "train",
+      "frame": "00729",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_25_09_33_57_anonymous _mpv\\frame_00729.jpg"
+    },
+    {
+      "car": "2024_09_25_09_33_57_anonymous _mpv",
+      "split": "train",
+      "frame": "00803",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_25_09_33_57_anonymous _mpv\\frame_00803.jpg"
+    },
+    {
+      "car": "2024_09_25_09_33_57_anonymous _mpv",
+      "split": "train",
+      "frame": "00871",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_25_09_33_57_anonymous _mpv\\frame_00871.jpg"
+    },
+    {
+      "car": "2024_09_25_09_33_57_anonymous _mpv",
+      "split": "train",
+      "frame": "00944",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_25_09_33_57_anonymous _mpv\\frame_00944.jpg"
+    },
+    {
+      "car": "2024_09_25_09_33_57_anonymous _mpv",
+      "split": "train",
+      "frame": "01010",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_25_09_33_57_anonymous _mpv\\frame_01010.jpg"
+    },
+    {
+      "car": "2024_09_25_09_33_57_anonymous _mpv",
+      "split": "train",
+      "frame": "01084",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_25_09_33_57_anonymous _mpv\\frame_01084.jpg"
+    },
+    {
+      "car": "2024_09_25_09_55_07_anonymous _sedan",
+      "split": "train",
+      "frame": "00000",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_25_09_55_07_anonymous _sedan\\frame_00000.jpg"
+    },
+    {
+      "car": "2024_09_25_09_55_07_anonymous _sedan",
+      "split": "train",
+      "frame": "00103",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_25_09_55_07_anonymous _sedan\\frame_00103.jpg"
+    },
+    {
+      "car": "2024_09_25_09_55_07_anonymous _sedan",
+      "split": "train",
+      "frame": "00200",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_25_09_55_07_anonymous _sedan\\frame_00200.jpg"
+    },
+    {
+      "car": "2024_09_25_09_55_07_anonymous _sedan",
+      "split": "train",
+      "frame": "00294",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_25_09_55_07_anonymous _sedan\\frame_00294.jpg"
+    },
+    {
+      "car": "2024_09_25_09_55_07_anonymous _sedan",
+      "split": "train",
+      "frame": "00390",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_25_09_55_07_anonymous _sedan\\frame_00390.jpg"
+    },
+    {
+      "car": "2024_09_25_09_55_07_anonymous _sedan",
+      "split": "train",
+      "frame": "00488",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_25_09_55_07_anonymous _sedan\\frame_00488.jpg"
+    },
+    {
+      "car": "2024_09_25_09_55_07_anonymous _sedan",
+      "split": "train",
+      "frame": "00578",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_25_09_55_07_anonymous _sedan\\frame_00578.jpg"
+    },
+    {
+      "car": "2024_09_25_09_55_07_anonymous _sedan",
+      "split": "train",
+      "frame": "00675",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_25_09_55_07_anonymous _sedan\\frame_00675.jpg"
+    },
+    {
+      "car": "2024_09_25_09_55_07_anonymous _sedan",
+      "split": "train",
+      "frame": "00721",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_25_09_55_07_anonymous _sedan\\frame_00721.jpg"
+    },
+    {
+      "car": "2024_09_25_09_55_07_anonymous _sedan",
+      "split": "train",
+      "frame": "00771",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_25_09_55_07_anonymous _sedan\\frame_00771.jpg"
+    },
+    {
+      "car": "2024_09_25_09_55_07_anonymous _sedan",
+      "split": "train",
+      "frame": "00864",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_25_09_55_07_anonymous _sedan\\frame_00864.jpg"
+    },
+    {
+      "car": "2024_09_25_09_55_07_anonymous _sedan",
+      "split": "train",
+      "frame": "00960",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_25_09_55_07_anonymous _sedan\\frame_00960.jpg"
+    },
+    {
+      "car": "2024_09_25_09_55_07_anonymous _sedan",
+      "split": "train",
+      "frame": "01055",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_25_09_55_07_anonymous _sedan\\frame_01055.jpg"
+    },
+    {
+      "car": "2024_09_25_09_55_07_anonymous _sedan",
+      "split": "train",
+      "frame": "01153",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_25_09_55_07_anonymous _sedan\\frame_01153.jpg"
+    },
+    {
+      "car": "2024_09_25_09_55_07_anonymous _sedan",
+      "split": "train",
+      "frame": "01250",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_25_09_55_07_anonymous _sedan\\frame_01250.jpg"
+    },
+    {
+      "car": "2024_09_25_09_55_07_anonymous _sedan",
+      "split": "train",
+      "frame": "01345",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_25_09_55_07_anonymous _sedan\\frame_01345.jpg"
+    },
+    {
+      "car": "2024_09_25_09_55_07_anonymous _sedan",
+      "split": "train",
+      "frame": "01440",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_25_09_55_07_anonymous _sedan\\frame_01440.jpg"
+    },
+    {
+      "car": "2024_09_25_15_13_47_anonymous _sedan",
+      "split": "train",
+      "frame": "00000",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_25_15_13_47_anonymous _sedan\\frame_00000.jpg"
+    },
+    {
+      "car": "2024_09_25_15_13_47_anonymous _sedan",
+      "split": "train",
+      "frame": "00060",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_25_15_13_47_anonymous _sedan\\frame_00060.jpg"
+    },
+    {
+      "car": "2024_09_25_15_13_47_anonymous _sedan",
+      "split": "train",
+      "frame": "00120",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_25_15_13_47_anonymous _sedan\\frame_00120.jpg"
+    },
+    {
+      "car": "2024_09_25_15_13_47_anonymous _sedan",
+      "split": "train",
+      "frame": "00182",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_25_15_13_47_anonymous _sedan\\frame_00182.jpg"
+    },
+    {
+      "car": "2024_09_25_15_13_47_anonymous _sedan",
+      "split": "train",
+      "frame": "00246",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_25_15_13_47_anonymous _sedan\\frame_00246.jpg"
+    },
+    {
+      "car": "2024_09_25_15_13_47_anonymous _sedan",
+      "split": "train",
+      "frame": "00349",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_25_15_13_47_anonymous _sedan\\frame_00349.jpg"
+    },
+    {
+      "car": "2024_09_25_15_13_47_anonymous _sedan",
+      "split": "train",
+      "frame": "00414",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_25_15_13_47_anonymous _sedan\\frame_00414.jpg"
+    },
+    {
+      "car": "2024_09_25_15_13_47_anonymous _sedan",
+      "split": "train",
+      "frame": "00479",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_25_15_13_47_anonymous _sedan\\frame_00479.jpg"
+    },
+    {
+      "car": "2024_09_25_15_13_47_anonymous _sedan",
+      "split": "train",
+      "frame": "00548",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_25_15_13_47_anonymous _sedan\\frame_00548.jpg"
+    },
+    {
+      "car": "2024_09_25_15_13_47_anonymous _sedan",
+      "split": "train",
+      "frame": "00643",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_25_15_13_47_anonymous _sedan\\frame_00643.jpg"
+    },
+    {
+      "car": "2024_09_25_15_13_47_anonymous _sedan",
+      "split": "train",
+      "frame": "00708",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_25_15_13_47_anonymous _sedan\\frame_00708.jpg"
+    },
+    {
+      "car": "2024_09_25_15_13_47_anonymous _sedan",
+      "split": "train",
+      "frame": "00770",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_25_15_13_47_anonymous _sedan\\frame_00770.jpg"
+    },
+    {
+      "car": "2024_09_25_15_13_47_anonymous _sedan",
+      "split": "train",
+      "frame": "00831",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_25_15_13_47_anonymous _sedan\\frame_00831.jpg"
+    },
+    {
+      "car": "2024_09_25_15_13_47_anonymous _sedan",
+      "split": "train",
+      "frame": "00897",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_25_15_13_47_anonymous _sedan\\frame_00897.jpg"
+    },
+    {
+      "car": "2024_09_25_15_13_47_anonymous _sedan",
+      "split": "train",
+      "frame": "00976",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_25_15_13_47_anonymous _sedan\\frame_00976.jpg"
+    },
+    {
+      "car": "2024_09_25_15_13_47_anonymous _sedan",
+      "split": "train",
+      "frame": "01039",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_25_15_13_47_anonymous _sedan\\frame_01039.jpg"
+    },
+    {
+      "car": "2024_09_26_09_10_53_anonymous _suv",
+      "split": "train",
+      "frame": "00000",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_10_53_anonymous _suv\\frame_00000.jpg"
+    },
+    {
+      "car": "2024_09_26_09_10_53_anonymous _suv",
+      "split": "train",
+      "frame": "00024",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_10_53_anonymous _suv\\frame_00024.jpg"
+    },
+    {
+      "car": "2024_09_26_09_10_53_anonymous _suv",
+      "split": "train",
+      "frame": "00057",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_10_53_anonymous _suv\\frame_00057.jpg"
+    },
+    {
+      "car": "2024_09_26_09_10_53_anonymous _suv",
+      "split": "train",
+      "frame": "00090",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_10_53_anonymous _suv\\frame_00090.jpg"
+    },
+    {
+      "car": "2024_09_26_09_10_53_anonymous _suv",
+      "split": "train",
+      "frame": "00123",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_10_53_anonymous _suv\\frame_00123.jpg"
+    },
+    {
+      "car": "2024_09_26_09_10_53_anonymous _suv",
+      "split": "train",
+      "frame": "00148",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_10_53_anonymous _suv\\frame_00148.jpg"
+    },
+    {
+      "car": "2024_09_26_09_10_53_anonymous _suv",
+      "split": "train",
+      "frame": "00177",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_10_53_anonymous _suv\\frame_00177.jpg"
+    },
+    {
+      "car": "2024_09_26_09_10_53_anonymous _suv",
+      "split": "train",
+      "frame": "00208",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_10_53_anonymous _suv\\frame_00208.jpg"
+    },
+    {
+      "car": "2024_09_26_09_10_53_anonymous _suv",
+      "split": "train",
+      "frame": "00239",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_10_53_anonymous _suv\\frame_00239.jpg"
+    },
+    {
+      "car": "2024_09_26_09_10_53_anonymous _suv",
+      "split": "train",
+      "frame": "00265",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_10_53_anonymous _suv\\frame_00265.jpg"
+    },
+    {
+      "car": "2024_09_26_09_10_53_anonymous _suv",
+      "split": "train",
+      "frame": "00298",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_10_53_anonymous _suv\\frame_00298.jpg"
+    },
+    {
+      "car": "2024_09_26_09_10_53_anonymous _suv",
+      "split": "train",
+      "frame": "00330",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_10_53_anonymous _suv\\frame_00330.jpg"
+    },
+    {
+      "car": "2024_09_26_09_10_53_anonymous _suv",
+      "split": "train",
+      "frame": "00362",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_10_53_anonymous _suv\\frame_00362.jpg"
+    },
+    {
+      "car": "2024_09_26_09_10_53_anonymous _suv",
+      "split": "train",
+      "frame": "00395",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_10_53_anonymous _suv\\frame_00395.jpg"
+    },
+    {
+      "car": "2024_09_26_09_10_53_anonymous _suv",
+      "split": "train",
+      "frame": "00419",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_10_53_anonymous _suv\\frame_00419.jpg"
+    },
+    {
+      "car": "2024_09_26_09_10_53_anonymous _suv",
+      "split": "train",
+      "frame": "00449",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_10_53_anonymous _suv\\frame_00449.jpg"
+    },
+    {
+      "car": "2024_09_26_09_10_53_anonymous _suv",
+      "split": "train",
+      "frame": "00479",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_10_53_anonymous _suv\\frame_00479.jpg"
+    },
+    {
+      "car": "2024_09_26_09_10_53_anonymous _suv",
+      "split": "train",
+      "frame": "00509",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_10_53_anonymous _suv\\frame_00509.jpg"
+    },
+    {
+      "car": "2024_09_26_09_10_53_anonymous _suv",
+      "split": "train",
+      "frame": "00535",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_10_53_anonymous _suv\\frame_00535.jpg"
+    },
+    {
+      "car": "2024_09_26_09_10_53_anonymous _suv",
+      "split": "train",
+      "frame": "00567",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_10_53_anonymous _suv\\frame_00567.jpg"
+    },
+    {
+      "car": "2024_09_26_09_10_53_anonymous _suv",
+      "split": "train",
+      "frame": "00596",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_10_53_anonymous _suv\\frame_00596.jpg"
+    },
+    {
+      "car": "2024_09_26_09_10_53_anonymous _suv",
+      "split": "train",
+      "frame": "00626",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_10_53_anonymous _suv\\frame_00626.jpg"
+    },
+    {
+      "car": "2024_09_26_09_10_53_anonymous _suv",
+      "split": "train",
+      "frame": "00656",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_10_53_anonymous _suv\\frame_00656.jpg"
+    },
+    {
+      "car": "2024_09_26_09_10_53_anonymous _suv",
+      "split": "train",
+      "frame": "00682",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_10_53_anonymous _suv\\frame_00682.jpg"
+    },
+    {
+      "car": "2024_09_26_09_10_53_anonymous _suv",
+      "split": "train",
+      "frame": "00716",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_10_53_anonymous _suv\\frame_00716.jpg"
+    },
+    {
+      "car": "2024_09_26_09_10_53_anonymous _suv",
+      "split": "train",
+      "frame": "00748",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_10_53_anonymous _suv\\frame_00748.jpg"
+    },
+    {
+      "car": "2024_09_26_09_10_53_anonymous _suv",
+      "split": "train",
+      "frame": "00780",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_10_53_anonymous _suv\\frame_00780.jpg"
+    },
+    {
+      "car": "2024_09_26_09_10_53_anonymous _suv",
+      "split": "train",
+      "frame": "00806",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_10_53_anonymous _suv\\frame_00806.jpg"
+    },
+    {
+      "car": "2024_09_26_09_10_53_anonymous _suv",
+      "split": "train",
+      "frame": "00836",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_10_53_anonymous _suv\\frame_00836.jpg"
+    },
+    {
+      "car": "2024_09_26_09_10_53_anonymous _suv",
+      "split": "train",
+      "frame": "00867",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_10_53_anonymous _suv\\frame_00867.jpg"
+    },
+    {
+      "car": "2024_09_26_09_10_53_anonymous _suv",
+      "split": "train",
+      "frame": "00900",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_10_53_anonymous _suv\\frame_00900.jpg"
+    },
+    {
+      "car": "2024_09_26_09_10_53_anonymous _suv",
+      "split": "train",
+      "frame": "00932",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_10_53_anonymous _suv\\frame_00932.jpg"
+    },
+    {
+      "car": "2024_09_26_09_14_41_anonymous _sedan",
+      "split": "train",
+      "frame": "00000",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_14_41_anonymous _sedan\\frame_00000.jpg"
+    },
+    {
+      "car": "2024_09_26_09_14_41_anonymous _sedan",
+      "split": "train",
+      "frame": "00031",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_14_41_anonymous _sedan\\frame_00031.jpg"
+    },
+    {
+      "car": "2024_09_26_09_14_41_anonymous _sedan",
+      "split": "train",
+      "frame": "00064",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_14_41_anonymous _sedan\\frame_00064.jpg"
+    },
+    {
+      "car": "2024_09_26_09_14_41_anonymous _sedan",
+      "split": "train",
+      "frame": "00095",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_14_41_anonymous _sedan\\frame_00095.jpg"
+    },
+    {
+      "car": "2024_09_26_09_14_41_anonymous _sedan",
+      "split": "train",
+      "frame": "00130",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_14_41_anonymous _sedan\\frame_00130.jpg"
+    },
+    {
+      "car": "2024_09_26_09_14_41_anonymous _sedan",
+      "split": "train",
+      "frame": "00162",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_14_41_anonymous _sedan\\frame_00162.jpg"
+    },
+    {
+      "car": "2024_09_26_09_14_41_anonymous _sedan",
+      "split": "train",
+      "frame": "00193",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_14_41_anonymous _sedan\\frame_00193.jpg"
+    },
+    {
+      "car": "2024_09_26_09_14_41_anonymous _sedan",
+      "split": "train",
+      "frame": "00225",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_14_41_anonymous _sedan\\frame_00225.jpg"
+    },
+    {
+      "car": "2024_09_26_09_14_41_anonymous _sedan",
+      "split": "train",
+      "frame": "00261",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_14_41_anonymous _sedan\\frame_00261.jpg"
+    },
+    {
+      "car": "2024_09_26_09_14_41_anonymous _sedan",
+      "split": "train",
+      "frame": "00329",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_14_41_anonymous _sedan\\frame_00329.jpg"
+    },
+    {
+      "car": "2024_09_26_09_14_41_anonymous _sedan",
+      "split": "train",
+      "frame": "00359",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_14_41_anonymous _sedan\\frame_00359.jpg"
+    },
+    {
+      "car": "2024_09_26_09_14_41_anonymous _sedan",
+      "split": "train",
+      "frame": "00389",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_14_41_anonymous _sedan\\frame_00389.jpg"
+    },
+    {
+      "car": "2024_09_26_09_14_41_anonymous _sedan",
+      "split": "train",
+      "frame": "00419",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_14_41_anonymous _sedan\\frame_00419.jpg"
+    },
+    {
+      "car": "2024_09_26_09_14_41_anonymous _sedan",
+      "split": "train",
+      "frame": "00449",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_14_41_anonymous _sedan\\frame_00449.jpg"
+    },
+    {
+      "car": "2024_09_26_09_14_41_anonymous _sedan",
+      "split": "train",
+      "frame": "00480",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_14_41_anonymous _sedan\\frame_00480.jpg"
+    },
+    {
+      "car": "2024_09_26_09_14_41_anonymous _sedan",
+      "split": "train",
+      "frame": "00511",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_14_41_anonymous _sedan\\frame_00511.jpg"
+    },
+    {
+      "car": "2024_09_26_09_14_41_anonymous _sedan",
+      "split": "train",
+      "frame": "00547",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_14_41_anonymous _sedan\\frame_00547.jpg"
+    },
+    {
+      "car": "2024_09_26_09_14_41_anonymous _sedan",
+      "split": "train",
+      "frame": "00578",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_14_41_anonymous _sedan\\frame_00578.jpg"
+    },
+    {
+      "car": "2024_09_26_09_14_41_anonymous _sedan",
+      "split": "train",
+      "frame": "00609",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_14_41_anonymous _sedan\\frame_00609.jpg"
+    },
+    {
+      "car": "2024_09_26_09_14_41_anonymous _sedan",
+      "split": "train",
+      "frame": "00639",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_14_41_anonymous _sedan\\frame_00639.jpg"
+    },
+    {
+      "car": "2024_09_26_09_14_41_anonymous _sedan",
+      "split": "train",
+      "frame": "00671",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_14_41_anonymous _sedan\\frame_00671.jpg"
+    },
+    {
+      "car": "2024_09_26_09_14_41_anonymous _sedan",
+      "split": "train",
+      "frame": "00703",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_14_41_anonymous _sedan\\frame_00703.jpg"
+    },
+    {
+      "car": "2024_09_26_09_14_41_anonymous _sedan",
+      "split": "train",
+      "frame": "00735",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_14_41_anonymous _sedan\\frame_00735.jpg"
+    },
+    {
+      "car": "2024_09_26_09_14_41_anonymous _sedan",
+      "split": "train",
+      "frame": "00766",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_14_41_anonymous _sedan\\frame_00766.jpg"
+    },
+    {
+      "car": "2024_09_26_09_14_41_anonymous _sedan",
+      "split": "train",
+      "frame": "00805",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_14_41_anonymous _sedan\\frame_00805.jpg"
+    },
+    {
+      "car": "2024_09_26_09_14_41_anonymous _sedan",
+      "split": "train",
+      "frame": "00836",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_14_41_anonymous _sedan\\frame_00836.jpg"
+    },
+    {
+      "car": "2024_09_26_09_14_41_anonymous _sedan",
+      "split": "train",
+      "frame": "00867",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_14_41_anonymous _sedan\\frame_00867.jpg"
+    },
+    {
+      "car": "2024_09_26_09_14_41_anonymous _sedan",
+      "split": "train",
+      "frame": "00897",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_14_41_anonymous _sedan\\frame_00897.jpg"
+    },
+    {
+      "car": "2024_09_26_09_14_41_anonymous _sedan",
+      "split": "train",
+      "frame": "00927",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_14_41_anonymous _sedan\\frame_00927.jpg"
+    },
+    {
+      "car": "2024_09_26_09_14_41_anonymous _sedan",
+      "split": "train",
+      "frame": "00958",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_14_41_anonymous _sedan\\frame_00958.jpg"
+    },
+    {
+      "car": "2024_09_26_09_14_41_anonymous _sedan",
+      "split": "train",
+      "frame": "00990",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_14_41_anonymous _sedan\\frame_00990.jpg"
+    },
+    {
+      "car": "2024_09_26_09_14_41_anonymous _sedan",
+      "split": "train",
+      "frame": "01031",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_14_41_anonymous _sedan\\frame_01031.jpg"
+    },
+    {
+      "car": "2024_09_26_09_18_35_anonymous _sedan",
+      "split": "train",
+      "frame": "00000",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_18_35_anonymous _sedan\\frame_00000.jpg"
+    },
+    {
+      "car": "2024_09_26_09_18_35_anonymous _sedan",
+      "split": "train",
+      "frame": "00025",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_18_35_anonymous _sedan\\frame_00025.jpg"
+    },
+    {
+      "car": "2024_09_26_09_18_35_anonymous _sedan",
+      "split": "train",
+      "frame": "00057",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_18_35_anonymous _sedan\\frame_00057.jpg"
+    },
+    {
+      "car": "2024_09_26_09_18_35_anonymous _sedan",
+      "split": "train",
+      "frame": "00088",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_18_35_anonymous _sedan\\frame_00088.jpg"
+    },
+    {
+      "car": "2024_09_26_09_18_35_anonymous _sedan",
+      "split": "train",
+      "frame": "00114",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_18_35_anonymous _sedan\\frame_00114.jpg"
+    },
+    {
+      "car": "2024_09_26_09_18_35_anonymous _sedan",
+      "split": "train",
+      "frame": "00145",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_18_35_anonymous _sedan\\frame_00145.jpg"
+    },
+    {
+      "car": "2024_09_26_09_18_35_anonymous _sedan",
+      "split": "train",
+      "frame": "00177",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_18_35_anonymous _sedan\\frame_00177.jpg"
+    },
+    {
+      "car": "2024_09_26_09_18_35_anonymous _sedan",
+      "split": "train",
+      "frame": "00202",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_18_35_anonymous _sedan\\frame_00202.jpg"
+    },
+    {
+      "car": "2024_09_26_09_18_35_anonymous _sedan",
+      "split": "train",
+      "frame": "00233",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_18_35_anonymous _sedan\\frame_00233.jpg"
+    },
+    {
+      "car": "2024_09_26_09_18_35_anonymous _sedan",
+      "split": "train",
+      "frame": "00264",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_18_35_anonymous _sedan\\frame_00264.jpg"
+    },
+    {
+      "car": "2024_09_26_09_18_35_anonymous _sedan",
+      "split": "train",
+      "frame": "00295",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_18_35_anonymous _sedan\\frame_00295.jpg"
+    },
+    {
+      "car": "2024_09_26_09_18_35_anonymous _sedan",
+      "split": "train",
+      "frame": "00319",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_18_35_anonymous _sedan\\frame_00319.jpg"
+    },
+    {
+      "car": "2024_09_26_09_18_35_anonymous _sedan",
+      "split": "train",
+      "frame": "00348",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_18_35_anonymous _sedan\\frame_00348.jpg"
+    },
+    {
+      "car": "2024_09_26_09_18_35_anonymous _sedan",
+      "split": "train",
+      "frame": "00380",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_18_35_anonymous _sedan\\frame_00380.jpg"
+    },
+    {
+      "car": "2024_09_26_09_18_35_anonymous _sedan",
+      "split": "train",
+      "frame": "00405",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_18_35_anonymous _sedan\\frame_00405.jpg"
+    },
+    {
+      "car": "2024_09_26_09_18_35_anonymous _sedan",
+      "split": "train",
+      "frame": "00436",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_18_35_anonymous _sedan\\frame_00436.jpg"
+    },
+    {
+      "car": "2024_09_26_09_18_35_anonymous _sedan",
+      "split": "train",
+      "frame": "00468",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_18_35_anonymous _sedan\\frame_00468.jpg"
+    },
+    {
+      "car": "2024_09_26_09_18_35_anonymous _sedan",
+      "split": "train",
+      "frame": "00499",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_18_35_anonymous _sedan\\frame_00499.jpg"
+    },
+    {
+      "car": "2024_09_26_09_18_35_anonymous _sedan",
+      "split": "train",
+      "frame": "00525",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_18_35_anonymous _sedan\\frame_00525.jpg"
+    },
+    {
+      "car": "2024_09_26_09_18_35_anonymous _sedan",
+      "split": "train",
+      "frame": "00558",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_18_35_anonymous _sedan\\frame_00558.jpg"
+    },
+    {
+      "car": "2024_09_26_09_18_35_anonymous _sedan",
+      "split": "train",
+      "frame": "00590",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_18_35_anonymous _sedan\\frame_00590.jpg"
+    },
+    {
+      "car": "2024_09_26_09_18_35_anonymous _sedan",
+      "split": "train",
+      "frame": "00616",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_18_35_anonymous _sedan\\frame_00616.jpg"
+    },
+    {
+      "car": "2024_09_26_09_18_35_anonymous _sedan",
+      "split": "train",
+      "frame": "00651",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_18_35_anonymous _sedan\\frame_00651.jpg"
+    },
+    {
+      "car": "2024_09_26_09_18_35_anonymous _sedan",
+      "split": "train",
+      "frame": "00684",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_18_35_anonymous _sedan\\frame_00684.jpg"
+    },
+    {
+      "car": "2024_09_26_09_18_35_anonymous _sedan",
+      "split": "train",
+      "frame": "00716",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_18_35_anonymous _sedan\\frame_00716.jpg"
+    },
+    {
+      "car": "2024_09_26_09_18_35_anonymous _sedan",
+      "split": "train",
+      "frame": "00740",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_18_35_anonymous _sedan\\frame_00740.jpg"
+    },
+    {
+      "car": "2024_09_26_09_18_35_anonymous _sedan",
+      "split": "train",
+      "frame": "00771",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_18_35_anonymous _sedan\\frame_00771.jpg"
+    },
+    {
+      "car": "2024_09_26_09_18_35_anonymous _sedan",
+      "split": "train",
+      "frame": "00805",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_18_35_anonymous _sedan\\frame_00805.jpg"
+    },
+    {
+      "car": "2024_09_26_09_18_35_anonymous _sedan",
+      "split": "train",
+      "frame": "00830",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_18_35_anonymous _sedan\\frame_00830.jpg"
+    },
+    {
+      "car": "2024_09_26_09_18_35_anonymous _sedan",
+      "split": "train",
+      "frame": "00862",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_18_35_anonymous _sedan\\frame_00862.jpg"
+    },
+    {
+      "car": "2024_09_26_09_18_35_anonymous _sedan",
+      "split": "train",
+      "frame": "00893",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_18_35_anonymous _sedan\\frame_00893.jpg"
+    },
+    {
+      "car": "2024_09_26_09_18_35_anonymous _sedan",
+      "split": "train",
+      "frame": "00925",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_18_35_anonymous _sedan\\frame_00925.jpg"
+    },
+    {
+      "car": "2024_09_26_09_25_50_anonymous _suv",
+      "split": "train",
+      "frame": "00000",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_25_50_anonymous _suv\\frame_00000.jpg"
+    },
+    {
+      "car": "2024_09_26_09_25_50_anonymous _suv",
+      "split": "train",
+      "frame": "00033",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_25_50_anonymous _suv\\frame_00033.jpg"
+    },
+    {
+      "car": "2024_09_26_09_25_50_anonymous _suv",
+      "split": "train",
+      "frame": "00071",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_25_50_anonymous _suv\\frame_00071.jpg"
+    },
+    {
+      "car": "2024_09_26_09_25_50_anonymous _suv",
+      "split": "train",
+      "frame": "00110",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_25_50_anonymous _suv\\frame_00110.jpg"
+    },
+    {
+      "car": "2024_09_26_09_25_50_anonymous _suv",
+      "split": "train",
+      "frame": "00149",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_25_50_anonymous _suv\\frame_00149.jpg"
+    },
+    {
+      "car": "2024_09_26_09_25_50_anonymous _suv",
+      "split": "train",
+      "frame": "00193",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_25_50_anonymous _suv\\frame_00193.jpg"
+    },
+    {
+      "car": "2024_09_26_09_25_50_anonymous _suv",
+      "split": "train",
+      "frame": "00229",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_25_50_anonymous _suv\\frame_00229.jpg"
+    },
+    {
+      "car": "2024_09_26_09_25_50_anonymous _suv",
+      "split": "train",
+      "frame": "00259",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_25_50_anonymous _suv\\frame_00259.jpg"
+    },
+    {
+      "car": "2024_09_26_09_25_50_anonymous _suv",
+      "split": "train",
+      "frame": "00295",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_25_50_anonymous _suv\\frame_00295.jpg"
+    },
+    {
+      "car": "2024_09_26_09_25_50_anonymous _suv",
+      "split": "train",
+      "frame": "00331",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_25_50_anonymous _suv\\frame_00331.jpg"
+    },
+    {
+      "car": "2024_09_26_09_25_50_anonymous _suv",
+      "split": "train",
+      "frame": "00367",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_25_50_anonymous _suv\\frame_00367.jpg"
+    },
+    {
+      "car": "2024_09_26_09_25_50_anonymous _suv",
+      "split": "train",
+      "frame": "00396",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_25_50_anonymous _suv\\frame_00396.jpg"
+    },
+    {
+      "car": "2024_09_26_09_25_50_anonymous _suv",
+      "split": "train",
+      "frame": "00435",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_25_50_anonymous _suv\\frame_00435.jpg"
+    },
+    {
+      "car": "2024_09_26_09_25_50_anonymous _suv",
+      "split": "train",
+      "frame": "00474",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_25_50_anonymous _suv\\frame_00474.jpg"
+    },
+    {
+      "car": "2024_09_26_09_25_50_anonymous _suv",
+      "split": "train",
+      "frame": "00505",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_25_50_anonymous _suv\\frame_00505.jpg"
+    },
+    {
+      "car": "2024_09_26_09_25_50_anonymous _suv",
+      "split": "train",
+      "frame": "00551",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_25_50_anonymous _suv\\frame_00551.jpg"
+    },
+    {
+      "car": "2024_09_26_09_25_50_anonymous _suv",
+      "split": "train",
+      "frame": "00587",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_25_50_anonymous _suv\\frame_00587.jpg"
+    },
+    {
+      "car": "2024_09_26_09_25_50_anonymous _suv",
+      "split": "train",
+      "frame": "00621",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_25_50_anonymous _suv\\frame_00621.jpg"
+    },
+    {
+      "car": "2024_09_26_09_25_50_anonymous _suv",
+      "split": "train",
+      "frame": "00653",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_25_50_anonymous _suv\\frame_00653.jpg"
+    },
+    {
+      "car": "2024_09_26_09_25_50_anonymous _suv",
+      "split": "train",
+      "frame": "00690",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_25_50_anonymous _suv\\frame_00690.jpg"
+    },
+    {
+      "car": "2024_09_26_09_25_50_anonymous _suv",
+      "split": "train",
+      "frame": "00727",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_25_50_anonymous _suv\\frame_00727.jpg"
+    },
+    {
+      "car": "2024_09_26_09_25_50_anonymous _suv",
+      "split": "train",
+      "frame": "00757",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_25_50_anonymous _suv\\frame_00757.jpg"
+    },
+    {
+      "car": "2024_09_26_09_25_50_anonymous _suv",
+      "split": "train",
+      "frame": "00794",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_25_50_anonymous _suv\\frame_00794.jpg"
+    },
+    {
+      "car": "2024_09_26_09_25_50_anonymous _suv",
+      "split": "train",
+      "frame": "00833",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_25_50_anonymous _suv\\frame_00833.jpg"
+    },
+    {
+      "car": "2024_09_26_09_25_50_anonymous _suv",
+      "split": "train",
+      "frame": "00883",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_25_50_anonymous _suv\\frame_00883.jpg"
+    },
+    {
+      "car": "2024_09_26_09_25_50_anonymous _suv",
+      "split": "train",
+      "frame": "00914",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_25_50_anonymous _suv\\frame_00914.jpg"
+    },
+    {
+      "car": "2024_09_26_09_25_50_anonymous _suv",
+      "split": "train",
+      "frame": "00953",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_25_50_anonymous _suv\\frame_00953.jpg"
+    },
+    {
+      "car": "2024_09_26_09_25_50_anonymous _suv",
+      "split": "train",
+      "frame": "00993",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_25_50_anonymous _suv\\frame_00993.jpg"
+    },
+    {
+      "car": "2024_09_26_09_25_50_anonymous _suv",
+      "split": "train",
+      "frame": "01023",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_25_50_anonymous _suv\\frame_01023.jpg"
+    },
+    {
+      "car": "2024_09_26_09_25_50_anonymous _suv",
+      "split": "train",
+      "frame": "01059",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_25_50_anonymous _suv\\frame_01059.jpg"
+    },
+    {
+      "car": "2024_09_26_09_25_50_anonymous _suv",
+      "split": "train",
+      "frame": "01095",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_25_50_anonymous _suv\\frame_01095.jpg"
+    },
+    {
+      "car": "2024_09_26_09_25_50_anonymous _suv",
+      "split": "train",
+      "frame": "01133",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_25_50_anonymous _suv\\frame_01133.jpg"
+    },
+    {
+      "car": "2024_09_26_09_35_15_anonymous _sedan",
+      "split": "train",
+      "frame": "00000",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_35_15_anonymous _sedan\\frame_00000.jpg"
+    },
+    {
+      "car": "2024_09_26_09_35_15_anonymous _sedan",
+      "split": "train",
+      "frame": "00024",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_35_15_anonymous _sedan\\frame_00024.jpg"
+    },
+    {
+      "car": "2024_09_26_09_35_15_anonymous _sedan",
+      "split": "train",
+      "frame": "00054",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_35_15_anonymous _sedan\\frame_00054.jpg"
+    },
+    {
+      "car": "2024_09_26_09_35_15_anonymous _sedan",
+      "split": "train",
+      "frame": "00084",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_35_15_anonymous _sedan\\frame_00084.jpg"
+    },
+    {
+      "car": "2024_09_26_09_35_15_anonymous _sedan",
+      "split": "train",
+      "frame": "00114",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_35_15_anonymous _sedan\\frame_00114.jpg"
+    },
+    {
+      "car": "2024_09_26_09_35_15_anonymous _sedan",
+      "split": "train",
+      "frame": "00138",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_35_15_anonymous _sedan\\frame_00138.jpg"
+    },
+    {
+      "car": "2024_09_26_09_35_15_anonymous _sedan",
+      "split": "train",
+      "frame": "00169",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_35_15_anonymous _sedan\\frame_00169.jpg"
+    },
+    {
+      "car": "2024_09_26_09_35_15_anonymous _sedan",
+      "split": "train",
+      "frame": "00198",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_35_15_anonymous _sedan\\frame_00198.jpg"
+    },
+    {
+      "car": "2024_09_26_09_35_15_anonymous _sedan",
+      "split": "train",
+      "frame": "00228",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_35_15_anonymous _sedan\\frame_00228.jpg"
+    },
+    {
+      "car": "2024_09_26_09_35_15_anonymous _sedan",
+      "split": "train",
+      "frame": "00251",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_35_15_anonymous _sedan\\frame_00251.jpg"
+    },
+    {
+      "car": "2024_09_26_09_35_15_anonymous _sedan",
+      "split": "train",
+      "frame": "00282",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_35_15_anonymous _sedan\\frame_00282.jpg"
+    },
+    {
+      "car": "2024_09_26_09_35_15_anonymous _sedan",
+      "split": "train",
+      "frame": "00313",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_35_15_anonymous _sedan\\frame_00313.jpg"
+    },
+    {
+      "car": "2024_09_26_09_35_15_anonymous _sedan",
+      "split": "train",
+      "frame": "00344",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_35_15_anonymous _sedan\\frame_00344.jpg"
+    },
+    {
+      "car": "2024_09_26_09_35_15_anonymous _sedan",
+      "split": "train",
+      "frame": "00374",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_35_15_anonymous _sedan\\frame_00374.jpg"
+    },
+    {
+      "car": "2024_09_26_09_35_15_anonymous _sedan",
+      "split": "train",
+      "frame": "00398",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_35_15_anonymous _sedan\\frame_00398.jpg"
+    },
+    {
+      "car": "2024_09_26_09_35_15_anonymous _sedan",
+      "split": "train",
+      "frame": "00434",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_35_15_anonymous _sedan\\frame_00434.jpg"
+    },
+    {
+      "car": "2024_09_26_09_35_15_anonymous _sedan",
+      "split": "train",
+      "frame": "00465",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_35_15_anonymous _sedan\\frame_00465.jpg"
+    },
+    {
+      "car": "2024_09_26_09_35_15_anonymous _sedan",
+      "split": "train",
+      "frame": "00498",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_35_15_anonymous _sedan\\frame_00498.jpg"
+    },
+    {
+      "car": "2024_09_26_09_35_15_anonymous _sedan",
+      "split": "train",
+      "frame": "00523",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_35_15_anonymous _sedan\\frame_00523.jpg"
+    },
+    {
+      "car": "2024_09_26_09_35_15_anonymous _sedan",
+      "split": "train",
+      "frame": "00553",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_35_15_anonymous _sedan\\frame_00553.jpg"
+    },
+    {
+      "car": "2024_09_26_09_35_15_anonymous _sedan",
+      "split": "train",
+      "frame": "00585",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_35_15_anonymous _sedan\\frame_00585.jpg"
+    },
+    {
+      "car": "2024_09_26_09_35_15_anonymous _sedan",
+      "split": "train",
+      "frame": "00617",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_35_15_anonymous _sedan\\frame_00617.jpg"
+    },
+    {
+      "car": "2024_09_26_09_35_15_anonymous _sedan",
+      "split": "train",
+      "frame": "00647",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_35_15_anonymous _sedan\\frame_00647.jpg"
+    },
+    {
+      "car": "2024_09_26_09_35_15_anonymous _sedan",
+      "split": "train",
+      "frame": "00672",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_35_15_anonymous _sedan\\frame_00672.jpg"
+    },
+    {
+      "car": "2024_09_26_09_35_15_anonymous _sedan",
+      "split": "train",
+      "frame": "00709",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_35_15_anonymous _sedan\\frame_00709.jpg"
+    },
+    {
+      "car": "2024_09_26_09_35_15_anonymous _sedan",
+      "split": "train",
+      "frame": "00742",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_35_15_anonymous _sedan\\frame_00742.jpg"
+    },
+    {
+      "car": "2024_09_26_09_35_15_anonymous _sedan",
+      "split": "train",
+      "frame": "00775",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_35_15_anonymous _sedan\\frame_00775.jpg"
+    },
+    {
+      "car": "2024_09_26_09_35_15_anonymous _sedan",
+      "split": "train",
+      "frame": "00798",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_35_15_anonymous _sedan\\frame_00798.jpg"
+    },
+    {
+      "car": "2024_09_26_09_35_15_anonymous _sedan",
+      "split": "train",
+      "frame": "00829",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_35_15_anonymous _sedan\\frame_00829.jpg"
+    },
+    {
+      "car": "2024_09_26_09_35_15_anonymous _sedan",
+      "split": "train",
+      "frame": "00859",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_35_15_anonymous _sedan\\frame_00859.jpg"
+    },
+    {
+      "car": "2024_09_26_09_35_15_anonymous _sedan",
+      "split": "train",
+      "frame": "00891",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_35_15_anonymous _sedan\\frame_00891.jpg"
+    },
+    {
+      "car": "2024_09_26_09_35_15_anonymous _sedan",
+      "split": "train",
+      "frame": "00922",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_35_15_anonymous _sedan\\frame_00922.jpg"
+    },
+    {
+      "car": "2024_09_26_09_42_48_anonymous _sedan",
+      "split": "train",
+      "frame": "00000",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_42_48_anonymous _sedan\\frame_00000.jpg"
+    },
+    {
+      "car": "2024_09_26_09_42_48_anonymous _sedan",
+      "split": "train",
+      "frame": "00031",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_42_48_anonymous _sedan\\frame_00031.jpg"
+    },
+    {
+      "car": "2024_09_26_09_42_48_anonymous _sedan",
+      "split": "train",
+      "frame": "00070",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_42_48_anonymous _sedan\\frame_00070.jpg"
+    },
+    {
+      "car": "2024_09_26_09_42_48_anonymous _sedan",
+      "split": "train",
+      "frame": "00100",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_42_48_anonymous _sedan\\frame_00100.jpg"
+    },
+    {
+      "car": "2024_09_26_09_42_48_anonymous _sedan",
+      "split": "train",
+      "frame": "00181",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_42_48_anonymous _sedan\\frame_00181.jpg"
+    },
+    {
+      "car": "2024_09_26_09_42_48_anonymous _sedan",
+      "split": "train",
+      "frame": "00217",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_42_48_anonymous _sedan\\frame_00217.jpg"
+    },
+    {
+      "car": "2024_09_26_09_42_48_anonymous _sedan",
+      "split": "train",
+      "frame": "00249",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_42_48_anonymous _sedan\\frame_00249.jpg"
+    },
+    {
+      "car": "2024_09_26_09_42_48_anonymous _sedan",
+      "split": "train",
+      "frame": "00287",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_42_48_anonymous _sedan\\frame_00287.jpg"
+    },
+    {
+      "car": "2024_09_26_09_42_48_anonymous _sedan",
+      "split": "train",
+      "frame": "00326",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_42_48_anonymous _sedan\\frame_00326.jpg"
+    },
+    {
+      "car": "2024_09_26_09_42_48_anonymous _sedan",
+      "split": "train",
+      "frame": "00358",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_42_48_anonymous _sedan\\frame_00358.jpg"
+    },
+    {
+      "car": "2024_09_26_09_42_48_anonymous _sedan",
+      "split": "train",
+      "frame": "00415",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_42_48_anonymous _sedan\\frame_00415.jpg"
+    },
+    {
+      "car": "2024_09_26_09_42_48_anonymous _sedan",
+      "split": "train",
+      "frame": "00452",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_42_48_anonymous _sedan\\frame_00452.jpg"
+    },
+    {
+      "car": "2024_09_26_09_42_48_anonymous _sedan",
+      "split": "train",
+      "frame": "00499",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_42_48_anonymous _sedan\\frame_00499.jpg"
+    },
+    {
+      "car": "2024_09_26_09_42_48_anonymous _sedan",
+      "split": "train",
+      "frame": "00535",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_42_48_anonymous _sedan\\frame_00535.jpg"
+    },
+    {
+      "car": "2024_09_26_09_42_48_anonymous _sedan",
+      "split": "train",
+      "frame": "00618",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_42_48_anonymous _sedan\\frame_00618.jpg"
+    },
+    {
+      "car": "2024_09_26_09_42_48_anonymous _sedan",
+      "split": "train",
+      "frame": "00649",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_42_48_anonymous _sedan\\frame_00649.jpg"
+    },
+    {
+      "car": "2024_09_26_09_42_48_anonymous _sedan",
+      "split": "train",
+      "frame": "00685",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_42_48_anonymous _sedan\\frame_00685.jpg"
+    },
+    {
+      "car": "2024_09_26_09_42_48_anonymous _sedan",
+      "split": "train",
+      "frame": "00715",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_42_48_anonymous _sedan\\frame_00715.jpg"
+    },
+    {
+      "car": "2024_09_26_09_42_48_anonymous _sedan",
+      "split": "train",
+      "frame": "00760",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_42_48_anonymous _sedan\\frame_00760.jpg"
+    },
+    {
+      "car": "2024_09_26_09_42_48_anonymous _sedan",
+      "split": "train",
+      "frame": "00799",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_42_48_anonymous _sedan\\frame_00799.jpg"
+    },
+    {
+      "car": "2024_09_26_09_42_48_anonymous _sedan",
+      "split": "train",
+      "frame": "00845",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_42_48_anonymous _sedan\\frame_00845.jpg"
+    },
+    {
+      "car": "2024_09_26_09_42_48_anonymous _sedan",
+      "split": "train",
+      "frame": "00887",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_42_48_anonymous _sedan\\frame_00887.jpg"
+    },
+    {
+      "car": "2024_09_26_09_42_48_anonymous _sedan",
+      "split": "train",
+      "frame": "00926",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_42_48_anonymous _sedan\\frame_00926.jpg"
+    },
+    {
+      "car": "2024_09_26_09_42_48_anonymous _sedan",
+      "split": "train",
+      "frame": "00958",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_42_48_anonymous _sedan\\frame_00958.jpg"
+    },
+    {
+      "car": "2024_09_26_09_42_48_anonymous _sedan",
+      "split": "train",
+      "frame": "01032",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_42_48_anonymous _sedan\\frame_01032.jpg"
+    },
+    {
+      "car": "2024_09_26_09_42_48_anonymous _sedan",
+      "split": "train",
+      "frame": "01074",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_42_48_anonymous _sedan\\frame_01074.jpg"
+    },
+    {
+      "car": "2024_09_26_09_42_48_anonymous _sedan",
+      "split": "train",
+      "frame": "01107",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_42_48_anonymous _sedan\\frame_01107.jpg"
+    },
+    {
+      "car": "2024_09_26_09_42_48_anonymous _sedan",
+      "split": "train",
+      "frame": "01148",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_42_48_anonymous _sedan\\frame_01148.jpg"
+    },
+    {
+      "car": "2024_09_26_09_42_48_anonymous _sedan",
+      "split": "train",
+      "frame": "01185",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_42_48_anonymous _sedan\\frame_01185.jpg"
+    },
+    {
+      "car": "2024_09_26_09_42_48_anonymous _sedan",
+      "split": "train",
+      "frame": "01224",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_42_48_anonymous _sedan\\frame_01224.jpg"
+    },
+    {
+      "car": "2024_09_26_09_42_48_anonymous _sedan",
+      "split": "train",
+      "frame": "01283",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_42_48_anonymous _sedan\\frame_01283.jpg"
+    },
+    {
+      "car": "2024_09_26_09_42_48_anonymous _sedan",
+      "split": "train",
+      "frame": "01321",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_42_48_anonymous _sedan\\frame_01321.jpg"
+    },
+    {
+      "car": "2024_09_26_09_52_41_anonymous _suv",
+      "split": "train",
+      "frame": "00000",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_52_41_anonymous _suv\\frame_00000.jpg"
+    },
+    {
+      "car": "2024_09_26_09_52_41_anonymous _suv",
+      "split": "train",
+      "frame": "00030",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_52_41_anonymous _suv\\frame_00030.jpg"
+    },
+    {
+      "car": "2024_09_26_09_52_41_anonymous _suv",
+      "split": "train",
+      "frame": "00061",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_52_41_anonymous _suv\\frame_00061.jpg"
+    },
+    {
+      "car": "2024_09_26_09_52_41_anonymous _suv",
+      "split": "train",
+      "frame": "00091",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_52_41_anonymous _suv\\frame_00091.jpg"
+    },
+    {
+      "car": "2024_09_26_09_52_41_anonymous _suv",
+      "split": "train",
+      "frame": "00128",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_52_41_anonymous _suv\\frame_00128.jpg"
+    },
+    {
+      "car": "2024_09_26_09_52_41_anonymous _suv",
+      "split": "train",
+      "frame": "00161",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_52_41_anonymous _suv\\frame_00161.jpg"
+    },
+    {
+      "car": "2024_09_26_09_52_41_anonymous _suv",
+      "split": "train",
+      "frame": "00190",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_52_41_anonymous _suv\\frame_00190.jpg"
+    },
+    {
+      "car": "2024_09_26_09_52_41_anonymous _suv",
+      "split": "train",
+      "frame": "00227",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_52_41_anonymous _suv\\frame_00227.jpg"
+    },
+    {
+      "car": "2024_09_26_09_52_41_anonymous _suv",
+      "split": "train",
+      "frame": "00258",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_52_41_anonymous _suv\\frame_00258.jpg"
+    },
+    {
+      "car": "2024_09_26_09_52_41_anonymous _suv",
+      "split": "train",
+      "frame": "00294",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_52_41_anonymous _suv\\frame_00294.jpg"
+    },
+    {
+      "car": "2024_09_26_09_52_41_anonymous _suv",
+      "split": "train",
+      "frame": "00324",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_52_41_anonymous _suv\\frame_00324.jpg"
+    },
+    {
+      "car": "2024_09_26_09_52_41_anonymous _suv",
+      "split": "train",
+      "frame": "00360",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_52_41_anonymous _suv\\frame_00360.jpg"
+    },
+    {
+      "car": "2024_09_26_09_52_41_anonymous _suv",
+      "split": "train",
+      "frame": "00391",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_52_41_anonymous _suv\\frame_00391.jpg"
+    },
+    {
+      "car": "2024_09_26_09_52_41_anonymous _suv",
+      "split": "train",
+      "frame": "00424",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_52_41_anonymous _suv\\frame_00424.jpg"
+    },
+    {
+      "car": "2024_09_26_09_52_41_anonymous _suv",
+      "split": "train",
+      "frame": "00467",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_52_41_anonymous _suv\\frame_00467.jpg"
+    },
+    {
+      "car": "2024_09_26_09_52_41_anonymous _suv",
+      "split": "train",
+      "frame": "00498",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_52_41_anonymous _suv\\frame_00498.jpg"
+    },
+    {
+      "car": "2024_09_26_09_52_41_anonymous _suv",
+      "split": "train",
+      "frame": "00528",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_52_41_anonymous _suv\\frame_00528.jpg"
+    },
+    {
+      "car": "2024_09_26_09_52_41_anonymous _suv",
+      "split": "train",
+      "frame": "00560",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_52_41_anonymous _suv\\frame_00560.jpg"
+    },
+    {
+      "car": "2024_09_26_09_52_41_anonymous _suv",
+      "split": "train",
+      "frame": "00608",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_52_41_anonymous _suv\\frame_00608.jpg"
+    },
+    {
+      "car": "2024_09_26_09_52_41_anonymous _suv",
+      "split": "train",
+      "frame": "00639",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_52_41_anonymous _suv\\frame_00639.jpg"
+    },
+    {
+      "car": "2024_09_26_09_52_41_anonymous _suv",
+      "split": "train",
+      "frame": "00668",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_52_41_anonymous _suv\\frame_00668.jpg"
+    },
+    {
+      "car": "2024_09_26_09_52_41_anonymous _suv",
+      "split": "train",
+      "frame": "00705",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_52_41_anonymous _suv\\frame_00705.jpg"
+    },
+    {
+      "car": "2024_09_26_09_52_41_anonymous _suv",
+      "split": "train",
+      "frame": "00735",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_52_41_anonymous _suv\\frame_00735.jpg"
+    },
+    {
+      "car": "2024_09_26_09_52_41_anonymous _suv",
+      "split": "train",
+      "frame": "00777",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_52_41_anonymous _suv\\frame_00777.jpg"
+    },
+    {
+      "car": "2024_09_26_09_52_41_anonymous _suv",
+      "split": "train",
+      "frame": "00806",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_52_41_anonymous _suv\\frame_00806.jpg"
+    },
+    {
+      "car": "2024_09_26_09_52_41_anonymous _suv",
+      "split": "train",
+      "frame": "00842",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_52_41_anonymous _suv\\frame_00842.jpg"
+    },
+    {
+      "car": "2024_09_26_09_52_41_anonymous _suv",
+      "split": "train",
+      "frame": "00876",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_52_41_anonymous _suv\\frame_00876.jpg"
+    },
+    {
+      "car": "2024_09_26_09_52_41_anonymous _suv",
+      "split": "train",
+      "frame": "00908",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_52_41_anonymous _suv\\frame_00908.jpg"
+    },
+    {
+      "car": "2024_09_26_09_52_41_anonymous _suv",
+      "split": "train",
+      "frame": "00945",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_52_41_anonymous _suv\\frame_00945.jpg"
+    },
+    {
+      "car": "2024_09_26_09_52_41_anonymous _suv",
+      "split": "train",
+      "frame": "00976",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_52_41_anonymous _suv\\frame_00976.jpg"
+    },
+    {
+      "car": "2024_09_26_09_52_41_anonymous _suv",
+      "split": "train",
+      "frame": "01005",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_52_41_anonymous _suv\\frame_01005.jpg"
+    },
+    {
+      "car": "2024_09_26_09_52_41_anonymous _suv",
+      "split": "train",
+      "frame": "01041",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_52_41_anonymous _suv\\frame_01041.jpg"
+    },
+    {
+      "car": "2024_09_27_11_25_36_anonymous _sedan",
+      "split": "val",
+      "frame": "00000",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_27_11_25_36_anonymous _sedan\\frame_00000.jpg"
+    },
+    {
+      "car": "2024_09_27_11_25_36_anonymous _sedan",
+      "split": "val",
+      "frame": "00049",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_27_11_25_36_anonymous _sedan\\frame_00049.jpg"
+    },
+    {
+      "car": "2024_09_27_11_25_36_anonymous _sedan",
+      "split": "val",
+      "frame": "00108",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_27_11_25_36_anonymous _sedan\\frame_00108.jpg"
+    },
+    {
+      "car": "2024_09_27_11_25_36_anonymous _sedan",
+      "split": "val",
+      "frame": "00156",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_27_11_25_36_anonymous _sedan\\frame_00156.jpg"
+    },
+    {
+      "car": "2024_09_27_11_25_36_anonymous _sedan",
+      "split": "val",
+      "frame": "00207",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_27_11_25_36_anonymous _sedan\\frame_00207.jpg"
+    },
+    {
+      "car": "2024_09_27_11_25_36_anonymous _sedan",
+      "split": "val",
+      "frame": "00265",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_27_11_25_36_anonymous _sedan\\frame_00265.jpg"
+    },
+    {
+      "car": "2024_09_27_11_25_36_anonymous _sedan",
+      "split": "val",
+      "frame": "00315",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_27_11_25_36_anonymous _sedan\\frame_00315.jpg"
+    },
+    {
+      "car": "2024_09_27_11_25_36_anonymous _sedan",
+      "split": "val",
+      "frame": "00369",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_27_11_25_36_anonymous _sedan\\frame_00369.jpg"
+    },
+    {
+      "car": "2024_09_27_11_25_36_anonymous _sedan",
+      "split": "val",
+      "frame": "00426",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_27_11_25_36_anonymous _sedan\\frame_00426.jpg"
+    },
+    {
+      "car": "2024_09_27_11_25_36_anonymous _sedan",
+      "split": "val",
+      "frame": "00478",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_27_11_25_36_anonymous _sedan\\frame_00478.jpg"
+    },
+    {
+      "car": "2024_09_27_11_25_36_anonymous _sedan",
+      "split": "val",
+      "frame": "00539",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_27_11_25_36_anonymous _sedan\\frame_00539.jpg"
+    },
+    {
+      "car": "2024_09_27_11_25_36_anonymous _sedan",
+      "split": "val",
+      "frame": "00600",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_27_11_25_36_anonymous _sedan\\frame_00600.jpg"
+    },
+    {
+      "car": "2024_09_27_11_25_36_anonymous _sedan",
+      "split": "val",
+      "frame": "00656",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_27_11_25_36_anonymous _sedan\\frame_00656.jpg"
+    },
+    {
+      "car": "2024_09_27_11_25_36_anonymous _sedan",
+      "split": "val",
+      "frame": "00707",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_27_11_25_36_anonymous _sedan\\frame_00707.jpg"
+    },
+    {
+      "car": "2024_09_27_11_25_36_anonymous _sedan",
+      "split": "val",
+      "frame": "00763",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_27_11_25_36_anonymous _sedan\\frame_00763.jpg"
+    },
+    {
+      "car": "2024_09_27_11_25_36_anonymous _sedan",
+      "split": "val",
+      "frame": "00815",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_27_11_25_36_anonymous _sedan\\frame_00815.jpg"
+    },
+    {
+      "car": "2024_09_27_13_53_28_anonymous _sedan",
+      "split": "train",
+      "frame": "00000",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_27_13_53_28_anonymous _sedan\\frame_00000.jpg"
+    },
+    {
+      "car": "2024_09_27_13_53_28_anonymous _sedan",
+      "split": "train",
+      "frame": "00084",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_27_13_53_28_anonymous _sedan\\frame_00084.jpg"
+    },
+    {
+      "car": "2024_09_27_13_53_28_anonymous _sedan",
+      "split": "train",
+      "frame": "00185",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_27_13_53_28_anonymous _sedan\\frame_00185.jpg"
+    },
+    {
+      "car": "2024_09_27_13_53_28_anonymous _sedan",
+      "split": "train",
+      "frame": "00277",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_27_13_53_28_anonymous _sedan\\frame_00277.jpg"
+    },
+    {
+      "car": "2024_09_27_13_53_28_anonymous _sedan",
+      "split": "train",
+      "frame": "00355",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_27_13_53_28_anonymous _sedan\\frame_00355.jpg"
+    },
+    {
+      "car": "2024_09_27_13_53_28_anonymous _sedan",
+      "split": "train",
+      "frame": "00487",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_27_13_53_28_anonymous _sedan\\frame_00487.jpg"
+    },
+    {
+      "car": "2024_09_27_13_53_28_anonymous _sedan",
+      "split": "train",
+      "frame": "00568",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_27_13_53_28_anonymous _sedan\\frame_00568.jpg"
+    },
+    {
+      "car": "2024_09_27_13_53_28_anonymous _sedan",
+      "split": "train",
+      "frame": "00684",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_27_13_53_28_anonymous _sedan\\frame_00684.jpg"
+    },
+    {
+      "car": "2024_09_27_13_53_28_anonymous _sedan",
+      "split": "train",
+      "frame": "00763",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_27_13_53_28_anonymous _sedan\\frame_00763.jpg"
+    },
+    {
+      "car": "2024_09_27_13_53_28_anonymous _sedan",
+      "split": "train",
+      "frame": "00846",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_27_13_53_28_anonymous _sedan\\frame_00846.jpg"
+    },
+    {
+      "car": "2024_09_27_13_53_28_anonymous _sedan",
+      "split": "train",
+      "frame": "00995",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_27_13_53_28_anonymous _sedan\\frame_00995.jpg"
+    },
+    {
+      "car": "2024_09_27_13_53_28_anonymous _sedan",
+      "split": "train",
+      "frame": "01106",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_27_13_53_28_anonymous _sedan\\frame_01106.jpg"
+    },
+    {
+      "car": "2024_09_27_13_53_28_anonymous _sedan",
+      "split": "train",
+      "frame": "01183",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_27_13_53_28_anonymous _sedan\\frame_01183.jpg"
+    },
+    {
+      "car": "2024_09_27_13_53_28_anonymous _sedan",
+      "split": "train",
+      "frame": "01264",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_27_13_53_28_anonymous _sedan\\frame_01264.jpg"
+    },
+    {
+      "car": "2024_09_27_13_53_28_anonymous _sedan",
+      "split": "train",
+      "frame": "01342",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_27_13_53_28_anonymous _sedan\\frame_01342.jpg"
+    },
+    {
+      "car": "2024_09_27_13_53_28_anonymous _sedan",
+      "split": "train",
+      "frame": "01460",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_27_13_53_28_anonymous _sedan\\frame_01460.jpg"
+    },
+    {
+      "car": "2024_09_29_10_35_37_anonymous _suv",
+      "split": "train",
+      "frame": "00000",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_29_10_35_37_anonymous _suv\\frame_00000.jpg"
+    },
+    {
+      "car": "2024_09_29_10_35_37_anonymous _suv",
+      "split": "train",
+      "frame": "00069",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_29_10_35_37_anonymous _suv\\frame_00069.jpg"
+    },
+    {
+      "car": "2024_09_29_10_35_37_anonymous _suv",
+      "split": "train",
+      "frame": "00136",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_29_10_35_37_anonymous _suv\\frame_00136.jpg"
+    },
+    {
+      "car": "2024_09_29_10_35_37_anonymous _suv",
+      "split": "train",
+      "frame": "00207",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_29_10_35_37_anonymous _suv\\frame_00207.jpg"
+    },
+    {
+      "car": "2024_09_29_10_35_37_anonymous _suv",
+      "split": "train",
+      "frame": "00314",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_29_10_35_37_anonymous _suv\\frame_00314.jpg"
+    },
+    {
+      "car": "2024_09_29_10_35_37_anonymous _suv",
+      "split": "train",
+      "frame": "00387",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_29_10_35_37_anonymous _suv\\frame_00387.jpg"
+    },
+    {
+      "car": "2024_09_29_10_35_37_anonymous _suv",
+      "split": "train",
+      "frame": "00460",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_29_10_35_37_anonymous _suv\\frame_00460.jpg"
+    },
+    {
+      "car": "2024_09_29_10_35_37_anonymous _suv",
+      "split": "train",
+      "frame": "00530",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_29_10_35_37_anonymous _suv\\frame_00530.jpg"
+    },
+    {
+      "car": "2024_09_29_10_35_37_anonymous _suv",
+      "split": "train",
+      "frame": "00600",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_29_10_35_37_anonymous _suv\\frame_00600.jpg"
+    },
+    {
+      "car": "2024_09_29_10_35_37_anonymous _suv",
+      "split": "train",
+      "frame": "00705",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_29_10_35_37_anonymous _suv\\frame_00705.jpg"
+    },
+    {
+      "car": "2024_09_29_10_35_37_anonymous _suv",
+      "split": "train",
+      "frame": "00774",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_29_10_35_37_anonymous _suv\\frame_00774.jpg"
+    },
+    {
+      "car": "2024_09_29_10_35_37_anonymous _suv",
+      "split": "train",
+      "frame": "00844",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_29_10_35_37_anonymous _suv\\frame_00844.jpg"
+    },
+    {
+      "car": "2024_09_29_10_35_37_anonymous _suv",
+      "split": "train",
+      "frame": "00907",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_29_10_35_37_anonymous _suv\\frame_00907.jpg"
+    },
+    {
+      "car": "2024_09_29_10_35_37_anonymous _suv",
+      "split": "train",
+      "frame": "01028",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_29_10_35_37_anonymous _suv\\frame_01028.jpg"
+    },
+    {
+      "car": "2024_09_29_10_35_37_anonymous _suv",
+      "split": "train",
+      "frame": "01098",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_29_10_35_37_anonymous _suv\\frame_01098.jpg"
+    },
+    {
+      "car": "2024_09_29_10_35_37_anonymous _suv",
+      "split": "train",
+      "frame": "01169",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_29_10_35_37_anonymous _suv\\frame_01169.jpg"
+    },
+    {
+      "car": "2024_09_29_10_41_38_anonymous _suv",
+      "split": "test",
+      "frame": "00000",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_29_10_41_38_anonymous _suv\\frame_00000.jpg"
+    },
+    {
+      "car": "2024_09_29_10_41_38_anonymous _suv",
+      "split": "test",
+      "frame": "00077",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_29_10_41_38_anonymous _suv\\frame_00077.jpg"
+    },
+    {
+      "car": "2024_09_29_10_41_38_anonymous _suv",
+      "split": "test",
+      "frame": "00155",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_29_10_41_38_anonymous _suv\\frame_00155.jpg"
+    },
+    {
+      "car": "2024_09_29_10_41_38_anonymous _suv",
+      "split": "test",
+      "frame": "00231",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_29_10_41_38_anonymous _suv\\frame_00231.jpg"
+    },
+    {
+      "car": "2024_09_29_10_41_38_anonymous _suv",
+      "split": "test",
+      "frame": "00308",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_29_10_41_38_anonymous _suv\\frame_00308.jpg"
+    },
+    {
+      "car": "2024_09_29_10_41_38_anonymous _suv",
+      "split": "test",
+      "frame": "00382",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_29_10_41_38_anonymous _suv\\frame_00382.jpg"
+    },
+    {
+      "car": "2024_09_29_10_41_38_anonymous _suv",
+      "split": "test",
+      "frame": "00460",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_29_10_41_38_anonymous _suv\\frame_00460.jpg"
+    },
+    {
+      "car": "2024_09_29_10_41_38_anonymous _suv",
+      "split": "test",
+      "frame": "00541",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_29_10_41_38_anonymous _suv\\frame_00541.jpg"
+    },
+    {
+      "car": "2024_09_29_10_41_38_anonymous _suv",
+      "split": "test",
+      "frame": "00612",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_29_10_41_38_anonymous _suv\\frame_00612.jpg"
+    },
+    {
+      "car": "2024_09_29_10_41_38_anonymous _suv",
+      "split": "test",
+      "frame": "00682",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_29_10_41_38_anonymous _suv\\frame_00682.jpg"
+    },
+    {
+      "car": "2024_09_29_10_41_38_anonymous _suv",
+      "split": "test",
+      "frame": "00752",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_29_10_41_38_anonymous _suv\\frame_00752.jpg"
+    },
+    {
+      "car": "2024_09_29_10_41_38_anonymous _suv",
+      "split": "test",
+      "frame": "00823",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_29_10_41_38_anonymous _suv\\frame_00823.jpg"
+    },
+    {
+      "car": "2024_09_29_10_41_38_anonymous _suv",
+      "split": "test",
+      "frame": "00896",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_29_10_41_38_anonymous _suv\\frame_00896.jpg"
+    },
+    {
+      "car": "2024_09_29_10_41_38_anonymous _suv",
+      "split": "test",
+      "frame": "00974",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_29_10_41_38_anonymous _suv\\frame_00974.jpg"
+    },
+    {
+      "car": "2024_09_29_10_41_38_anonymous _suv",
+      "split": "test",
+      "frame": "01047",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_29_10_41_38_anonymous _suv\\frame_01047.jpg"
+    },
+    {
+      "car": "2024_09_29_10_41_38_anonymous _suv",
+      "split": "test",
+      "frame": "01117",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_29_10_41_38_anonymous _suv\\frame_01117.jpg"
+    },
+    {
+      "car": "2024_10_04_09_16_53_anonymous _sedan",
+      "split": "train",
+      "frame": "00000",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_10_04_09_16_53_anonymous _sedan\\frame_00000.jpg"
+    },
+    {
+      "car": "2024_10_04_09_16_53_anonymous _sedan",
+      "split": "train",
+      "frame": "00058",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_10_04_09_16_53_anonymous _sedan\\frame_00058.jpg"
+    },
+    {
+      "car": "2024_10_04_09_16_53_anonymous _sedan",
+      "split": "train",
+      "frame": "00142",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_10_04_09_16_53_anonymous _sedan\\frame_00142.jpg"
+    },
+    {
+      "car": "2024_10_04_09_16_53_anonymous _sedan",
+      "split": "train",
+      "frame": "00219",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_10_04_09_16_53_anonymous _sedan\\frame_00219.jpg"
+    },
+    {
+      "car": "2024_10_04_09_16_53_anonymous _sedan",
+      "split": "train",
+      "frame": "00279",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_10_04_09_16_53_anonymous _sedan\\frame_00279.jpg"
+    },
+    {
+      "car": "2024_10_04_09_16_53_anonymous _sedan",
+      "split": "train",
+      "frame": "00345",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_10_04_09_16_53_anonymous _sedan\\frame_00345.jpg"
+    },
+    {
+      "car": "2024_10_04_09_16_53_anonymous _sedan",
+      "split": "train",
+      "frame": "00439",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_10_04_09_16_53_anonymous _sedan\\frame_00439.jpg"
+    },
+    {
+      "car": "2024_10_04_09_16_53_anonymous _sedan",
+      "split": "train",
+      "frame": "00510",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_10_04_09_16_53_anonymous _sedan\\frame_00510.jpg"
+    },
+    {
+      "car": "2024_10_04_09_16_53_anonymous _sedan",
+      "split": "train",
+      "frame": "00599",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_10_04_09_16_53_anonymous _sedan\\frame_00599.jpg"
+    },
+    {
+      "car": "2024_10_04_09_16_53_anonymous _sedan",
+      "split": "train",
+      "frame": "00665",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_10_04_09_16_53_anonymous _sedan\\frame_00665.jpg"
+    },
+    {
+      "car": "2024_10_04_09_16_53_anonymous _sedan",
+      "split": "train",
+      "frame": "00732",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_10_04_09_16_53_anonymous _sedan\\frame_00732.jpg"
+    },
+    {
+      "car": "2024_10_04_09_16_53_anonymous _sedan",
+      "split": "train",
+      "frame": "00813",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_10_04_09_16_53_anonymous _sedan\\frame_00813.jpg"
+    },
+    {
+      "car": "2024_10_04_09_16_53_anonymous _sedan",
+      "split": "train",
+      "frame": "00898",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_10_04_09_16_53_anonymous _sedan\\frame_00898.jpg"
+    },
+    {
+      "car": "2024_10_04_09_16_53_anonymous _sedan",
+      "split": "train",
+      "frame": "01003",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_10_04_09_16_53_anonymous _sedan\\frame_01003.jpg"
+    },
+    {
+      "car": "2024_10_04_09_16_53_anonymous _sedan",
+      "split": "train",
+      "frame": "01078",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_10_04_09_16_53_anonymous _sedan\\frame_01078.jpg"
+    },
+    {
+      "car": "2024_10_04_09_16_53_anonymous _sedan",
+      "split": "train",
+      "frame": "01146",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_10_04_09_16_53_anonymous _sedan\\frame_01146.jpg"
+    },
+    {
+      "car": "2024_10_04_09_44_13_anonymous _sedan",
+      "split": "val",
+      "frame": "00000",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_10_04_09_44_13_anonymous _sedan\\frame_00000.jpg"
+    },
+    {
+      "car": "2024_10_04_09_44_13_anonymous _sedan",
+      "split": "val",
+      "frame": "00079",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_10_04_09_44_13_anonymous _sedan\\frame_00079.jpg"
+    },
+    {
+      "car": "2024_10_04_09_44_13_anonymous _sedan",
+      "split": "val",
+      "frame": "00159",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_10_04_09_44_13_anonymous _sedan\\frame_00159.jpg"
+    },
+    {
+      "car": "2024_10_04_09_44_13_anonymous _sedan",
+      "split": "val",
+      "frame": "00278",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_10_04_09_44_13_anonymous _sedan\\frame_00278.jpg"
+    },
+    {
+      "car": "2024_10_04_09_44_13_anonymous _sedan",
+      "split": "val",
+      "frame": "00371",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_10_04_09_44_13_anonymous _sedan\\frame_00371.jpg"
+    },
+    {
+      "car": "2024_10_04_09_44_13_anonymous _sedan",
+      "split": "val",
+      "frame": "00446",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_10_04_09_44_13_anonymous _sedan\\frame_00446.jpg"
+    },
+    {
+      "car": "2024_10_04_09_44_13_anonymous _sedan",
+      "split": "val",
+      "frame": "00513",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_10_04_09_44_13_anonymous _sedan\\frame_00513.jpg"
+    },
+    {
+      "car": "2024_10_04_09_44_13_anonymous _sedan",
+      "split": "val",
+      "frame": "00592",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_10_04_09_44_13_anonymous _sedan\\frame_00592.jpg"
+    },
+    {
+      "car": "2024_10_04_09_44_13_anonymous _sedan",
+      "split": "val",
+      "frame": "00718",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_10_04_09_44_13_anonymous _sedan\\frame_00718.jpg"
+    },
+    {
+      "car": "2024_10_04_09_44_13_anonymous _sedan",
+      "split": "val",
+      "frame": "00811",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_10_04_09_44_13_anonymous _sedan\\frame_00811.jpg"
+    },
+    {
+      "car": "2024_10_04_09_44_13_anonymous _sedan",
+      "split": "val",
+      "frame": "00880",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_10_04_09_44_13_anonymous _sedan\\frame_00880.jpg"
+    },
+    {
+      "car": "2024_10_04_09_44_13_anonymous _sedan",
+      "split": "val",
+      "frame": "00959",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_10_04_09_44_13_anonymous _sedan\\frame_00959.jpg"
+    },
+    {
+      "car": "2024_10_04_09_44_13_anonymous _sedan",
+      "split": "val",
+      "frame": "01074",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_10_04_09_44_13_anonymous _sedan\\frame_01074.jpg"
+    },
+    {
+      "car": "2024_10_04_09_44_13_anonymous _sedan",
+      "split": "val",
+      "frame": "01148",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_10_04_09_44_13_anonymous _sedan\\frame_01148.jpg"
+    },
+    {
+      "car": "2024_10_04_09_44_13_anonymous _sedan",
+      "split": "val",
+      "frame": "01215",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_10_04_09_44_13_anonymous _sedan\\frame_01215.jpg"
+    },
+    {
+      "car": "2024_10_04_09_44_13_anonymous _sedan",
+      "split": "val",
+      "frame": "01301",
+      "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_10_04_09_44_13_anonymous _sedan\\frame_01301.jpg"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "input_channels": 5,
+  "maximum_cpu_error_m": 0.0,
+  "training_heads_removed": true
+}

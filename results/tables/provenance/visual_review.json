@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "xlsx_sha256": "c74de21a104ed6bcc0c4bbb416198da7675c6927834504c82fe114e192c8adfb",
+  "reviewed_ranges": [
+    "A5:I16",
+    "J5:R12",
+    "S5:W11",
+    "first9trainingmetricrows"
+  ],
+  "findings": "Chinese headers, numbers, units, provenance and wrapped long labels readable; final chronological training order inspected. One worksheet and one filterable table.",
+  "previews": {
+    "context_preview.png": "7099aacaebf9bcfb6cf66ab74c2b3195891fa44de00d579b6cdf36c8f613156a",
+    "history_preview.png": "f8e9745b45112ae0b11e213041e6b4e3ca4a7cf60241cca8aa462c8730f396a8",
+    "main_preview.png": "a47c6ee0cfffcd81f17b32f739d6623d31557d010fa9fb45445cd310a49206ec",
+    "source_preview.png": "880646c221171118a688a7e6ffb1210e05d0841c9080fa3dee3e89a482b7a21e"
+  }
+}

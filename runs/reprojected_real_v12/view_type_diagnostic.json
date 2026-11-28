@@ -1,0 +1,949 @@
+{
+  "role": "exploratory subgroup diagnosis; observation-weighted primary scores unchanged",
+  "rare_rule": "training counts <=50 in the existing sixteen equal angular bins; no score-based threshold selection",
+  "training_bin_counts": [
+    118,
+    185,
+    295,
+    662,
+    21,
+    48,
+    110,
+    14,
+    45,
+    46,
+    46,
+    143,
+    528,
+    378,
+    476,
+    267
+  ],
+  "results": {
+    "val": {
+      "Car": {
+        "observations": 954,
+        "means_m": {
+          "base": 0.15122993451957725,
+          "none": 0.1499070217162579,
+          "vkitti": 0.14957476519360607,
+          "real": 0.14868667822104706
+        },
+        "real_minus_none_m": -0.0012203434952108294,
+        "real_improved_seeds_vs_none": 3
+      },
+      "Van": {
+        "observations": 41,
+        "means_m": {
+          "base": 0.4933979779905905,
+          "none": 0.49866163000706737,
+          "vkitti": 0.5021179596159032,
+          "real": 0.49633636631495587
+        },
+        "real_minus_none_m": -0.002325263692111501,
+        "real_improved_seeds_vs_none": 3
+      },
+      "rare_train_angle": {
+        "observations": 661,
+        "means_m": {
+          "base": 0.13117770476062912,
+          "none": 0.12982331699890376,
+          "vkitti": 0.12926596269928262,
+          "real": 0.12822508492586412
+        },
+        "real_minus_none_m": -0.0015982320730396349,
+        "real_improved_seeds_vs_none": 3
+      },
+      "common_train_angle": {
+        "observations": 334,
+        "means_m": {
+          "base": 0.23291680174405704,
+          "none": 0.23246470961474372,
+          "vkitti": 0.23304299699019887,
+          "real": 0.23185658953831106
+        },
+        "real_minus_none_m": -0.0006081200764326555,
+        "real_improved_seeds_vs_none": 2
+      },
+      "angle_bin_03": {
+        "observations": 171,
+        "means_m": {
+          "base": 0.17360770522270053,
+          "none": 0.1722035866528459,
+          "vkitti": 0.17197274894509865,
+          "real": 0.17312996095267885
+        },
+        "real_minus_none_m": 0.0009263742998329438,
+        "real_improved_seeds_vs_none": 0
+      },
+      "angle_bin_04": {
+        "observations": 535,
+        "means_m": {
+          "base": 0.13210363906120587,
+          "none": 0.1281072237874117,
+          "vkitti": 0.12775349053220586,
+          "real": 0.12717579096277185
+        },
+        "real_minus_none_m": -0.0009314328246398662,
+        "real_improved_seeds_vs_none": 3
+      },
+      "angle_bin_05": {
+        "observations": 126,
+        "means_m": {
+          "base": 0.12724615832564062,
+          "none": 0.13710990325404854,
+          "vkitti": 0.13568796753567994,
+          "real": 0.13268042040407343
+        },
+        "real_minus_none_m": -0.004429482849975103,
+        "real_improved_seeds_vs_none": 3
+      },
+      "angle_bin_12": {
+        "observations": 100,
+        "means_m": {
+          "base": 0.27629418604075906,
+          "none": 0.2758447019631664,
+          "vkitti": 0.2771489846209685,
+          "real": 0.2732006530587872
+        },
+        "real_minus_none_m": -0.0026440489043791926,
+        "real_improved_seeds_vs_none": 3
+      },
+      "angle_bin_13": {
+        "observations": 57,
+        "means_m": {
+          "base": 0.3482153527874347,
+          "none": 0.35104486086999465,
+          "vkitti": 0.35264981398631257,
+          "real": 0.3493149283815894
+        },
+        "real_minus_none_m": -0.0017299324884052503,
+        "real_improved_seeds_vs_none": 3
+      },
+      "angle_bin_14": {
+        "observations": 6,
+        "means_m": {
+          "base": 0.10493341274559498,
+          "none": 0.10039540463023716,
+          "vkitti": 0.10218051096631421,
+          "real": 0.10064355987641546
+        },
+        "real_minus_none_m": 0.00024815524617829987,
+        "real_improved_seeds_vs_none": 1
+      }
+    },
+    "view30right": {
+      "Car": {
+        "observations": 1902,
+        "means_m": {
+          "base": 0.28279169413655775,
+          "none": 0.28076338104817516,
+          "vkitti": 0.2821259308362212,
+          "real": 0.28149978928933883
+        },
+        "real_minus_none_m": 0.0007364082411636663,
+        "real_improved_seeds_vs_none": 2
+      },
+      "Truck": {
+        "observations": 128,
+        "means_m": {
+          "base": 1.3445194808300585,
+          "none": 1.3458437268466998,
+          "vkitti": 1.3454184405660878,
+          "real": 1.3426935146562755
+        },
+        "real_minus_none_m": -0.0031502121904243285,
+        "real_improved_seeds_vs_none": 3
+      },
+      "Van": {
+        "observations": 119,
+        "means_m": {
+          "base": 0.5795814215886492,
+          "none": 0.5714029450626934,
+          "vkitti": 0.5796348235520328,
+          "real": 0.5707784558878559
+        },
+        "real_minus_none_m": -0.0006244891748374837,
+        "real_improved_seeds_vs_none": 1
+      },
+      "rare_train_angle": {
+        "observations": 1393,
+        "means_m": {
+          "base": 0.3889505477627946,
+          "none": 0.3870886651579345,
+          "vkitti": 0.3886180970194694,
+          "real": 0.38722893313646717
+        },
+        "real_minus_none_m": 0.00014026797853267103,
+        "real_improved_seeds_vs_none": 2
+      },
+      "common_train_angle": {
+        "observations": 756,
+        "means_m": {
+          "base": 0.3136645131342021,
+          "none": 0.31092908424267796,
+          "vkitti": 0.3127627191766177,
+          "real": 0.3118916686453464
+        },
+        "real_minus_none_m": 0.0009625844026684427,
+        "real_improved_seeds_vs_none": 2
+      },
+      "angle_bin_01": {
+        "observations": 3,
+        "means_m": {
+          "base": 0.07211407149831454,
+          "none": 0.07334295825825797,
+          "vkitti": 0.07292477041482925,
+          "real": 0.06660008761617872
+        },
+        "real_minus_none_m": -0.006742870642079249,
+        "real_improved_seeds_vs_none": 3
+      },
+      "angle_bin_02": {
+        "observations": 8,
+        "means_m": {
+          "base": 0.17140465881675482,
+          "none": 0.16627382083485523,
+          "vkitti": 0.1646237370247642,
+          "real": 0.16468919347971678
+        },
+        "real_minus_none_m": -0.0015846273551384515,
+        "real_improved_seeds_vs_none": 2
+      },
+      "angle_bin_03": {
+        "observations": 745,
+        "means_m": {
+          "base": 0.31616482207305746,
+          "none": 0.3134391520080684,
+          "vkitti": 0.3153192637450743,
+          "real": 0.3144601176982491
+        },
+        "real_minus_none_m": 0.0010209656901807307,
+        "real_improved_seeds_vs_none": 2
+      },
+      "angle_bin_04": {
+        "observations": 1387,
+        "means_m": {
+          "base": 0.3882554210176321,
+          "none": 0.3863371651430767,
+          "vkitti": 0.38788368502966175,
+          "real": 0.38652954206346923
+        },
+        "real_minus_none_m": 0.00019237692039253407,
+        "real_improved_seeds_vs_none": 2
+      },
+      "angle_bin_05": {
+        "observations": 6,
+        "means_m": {
+          "base": 0.5496406803528467,
+          "none": 0.560810418592559,
+          "vkitti": 0.5583896686633428,
+          "real": 0.5489048361778259
+        },
+        "real_minus_none_m": -0.011905582414733051,
+        "real_improved_seeds_vs_none": 3
+      }
+    },
+    "overcast": {
+      "Car": {
+        "observations": 3372,
+        "means_m": {
+          "base": 0.21411910355323097,
+          "none": 0.21045165552587178,
+          "vkitti": 0.21170437953167162,
+          "real": 0.2111629342607647
+        },
+        "real_minus_none_m": 0.0007112787348929339,
+        "real_improved_seeds_vs_none": 1
+      },
+      "Truck": {
+        "observations": 145,
+        "means_m": {
+          "base": 1.1548436161430402,
+          "none": 1.1596406542706763,
+          "vkitti": 1.1607512082861757,
+          "real": 1.1595881845416693
+        },
+        "real_minus_none_m": -5.246972900696534e-05,
+        "real_improved_seeds_vs_none": 2
+      },
+      "Van": {
+        "observations": 425,
+        "means_m": {
+          "base": 0.5731515440315592,
+          "none": 0.5742240174728281,
+          "vkitti": 0.5749993748320084,
+          "real": 0.5728001423647591
+        },
+        "real_minus_none_m": -0.0014238751080690726,
+        "real_improved_seeds_vs_none": 2
+      },
+      "rare_train_angle": {
+        "observations": 3184,
+        "means_m": {
+          "base": 0.30487502148332796,
+          "none": 0.3022374118993393,
+          "vkitti": 0.30344375800356965,
+          "real": 0.30234625989277153
+        },
+        "real_minus_none_m": 0.00010884799343224838,
+        "real_improved_seeds_vs_none": 2
+      },
+      "common_train_angle": {
+        "observations": 758,
+        "means_m": {
+          "base": 0.21415472207484454,
+          "none": 0.21043821271892274,
+          "vkitti": 0.21159089947563312,
+          "real": 0.21233676793176612
+        },
+        "real_minus_none_m": 0.001898555212843378,
+        "real_improved_seeds_vs_none": 0
+      },
+      "angle_bin_01": {
+        "observations": 2,
+        "means_m": {
+          "base": 0.09020564332604408,
+          "none": 0.09049709203342597,
+          "vkitti": 0.08720059630771478,
+          "real": 0.08844102111955483
+        },
+        "real_minus_none_m": -0.0020560709138711386,
+        "real_improved_seeds_vs_none": 3
+      },
+      "angle_bin_02": {
+        "observations": 8,
+        "means_m": {
+          "base": 0.09597332015012701,
+          "none": 0.09473003928239147,
+          "vkitti": 0.09188332144791882,
+          "real": 0.09388255374506116
+        },
+        "real_minus_none_m": -0.0008474855373303142,
+        "real_improved_seeds_vs_none": 2
+      },
+      "angle_bin_03": {
+        "observations": 642,
+        "means_m": {
+          "base": 0.21924843552869552,
+          "none": 0.21546785231691284,
+          "vkitti": 0.21690861155450158,
+          "real": 0.21752404206096818
+        },
+        "real_minus_none_m": 0.002056189744055331,
+        "real_improved_seeds_vs_none": 0
+      },
+      "angle_bin_04": {
+        "observations": 2018,
+        "means_m": {
+          "base": 0.30147661903376505,
+          "none": 0.29837630894853506,
+          "vkitti": 0.3001094088044484,
+          "real": 0.29882096277127124
+        },
+        "real_minus_none_m": 0.00044465382273617404,
+        "real_improved_seeds_vs_none": 2
+      },
+      "angle_bin_05": {
+        "observations": 1155,
+        "means_m": {
+          "base": 0.31018159652792704,
+          "none": 0.3082825885308855,
+          "vkitti": 0.3086226790971398,
+          "real": 0.3078421659396711
+        },
+        "real_minus_none_m": -0.00044042259121440663,
+        "real_improved_seeds_vs_none": 2
+      },
+      "angle_bin_06": {
+        "observations": 92,
+        "means_m": {
+          "base": 0.12121529737487435,
+          "none": 0.11692185897002186,
+          "vkitti": 0.11689452415305203,
+          "real": 0.11814640687805587
+        },
+        "real_minus_none_m": 0.0012245479080340155,
+        "real_improved_seeds_vs_none": 0
+      },
+      "angle_bin_07": {
+        "observations": 2,
+        "means_m": {
+          "base": 0.5965569615364075,
+          "none": 0.6065397957960764,
+          "vkitti": 0.6002670228481293,
+          "real": 0.5996086100737253
+        },
+        "real_minus_none_m": -0.006931185722351074,
+        "real_improved_seeds_vs_none": 2
+      },
+      "angle_bin_08": {
+        "observations": 3,
+        "means_m": {
+          "base": 0.44705412454075283,
+          "none": 0.4526624944474962,
+          "vkitti": 0.44779058628612095,
+          "real": 0.44549933407041764
+        },
+        "real_minus_none_m": -0.007163160377078537,
+        "real_improved_seeds_vs_none": 2
+      },
+      "angle_bin_09": {
+        "observations": 3,
+        "means_m": {
+          "base": 0.3061697284380595,
+          "none": 0.3116394612524245,
+          "vkitti": 0.30370914273791844,
+          "real": 0.30766935812102425
+        },
+        "real_minus_none_m": -0.003970103131400227,
+        "real_improved_seeds_vs_none": 3
+      },
+      "angle_bin_10": {
+        "observations": 3,
+        "means_m": {
+          "base": 0.20990724033779568,
+          "none": 0.20938427249590555,
+          "vkitti": 0.20997030867470634,
+          "real": 0.21112122303909725
+        },
+        "real_minus_none_m": 0.001736950543191701,
+        "real_improved_seeds_vs_none": 1
+      },
+      "angle_bin_13": {
+        "observations": 14,
+        "means_m": {
+          "base": 0.6765556083548636,
+          "none": 0.6775827521369571,
+          "vkitti": 0.6762006570185933,
+          "real": 0.6788159417254584
+        },
+        "real_minus_none_m": 0.0012331895885013822,
+        "real_improved_seeds_vs_none": 2
+      }
+    },
+    "test": {
+      "Car": {
+        "observations": 3372,
+        "means_m": {
+          "base": 0.23177256812987804,
+          "none": 0.22728643686182506,
+          "vkitti": 0.2289870786707084,
+          "real": 0.22810479824421298
+        },
+        "real_minus_none_m": 0.0008183613823879166,
+        "real_improved_seeds_vs_none": 1
+      },
+      "Truck": {
+        "observations": 145,
+        "means_m": {
+          "base": 1.2036590633378632,
+          "none": 1.2044464644344373,
+          "vkitti": 1.2082686964465283,
+          "real": 1.2016040563583374
+        },
+        "real_minus_none_m": -0.0028424080760998116,
+        "real_improved_seeds_vs_none": 2
+      },
+      "Van": {
+        "observations": 425,
+        "means_m": {
+          "base": 0.6322856967677088,
+          "none": 0.6273286415373578,
+          "vkitti": 0.6318866558431411,
+          "real": 0.6307951570521383
+        },
+        "real_minus_none_m": 0.0034665155147804994,
+        "real_improved_seeds_vs_none": 1
+      },
+      "rare_train_angle": {
+        "observations": 3184,
+        "means_m": {
+          "base": 0.33343623423679003,
+          "none": 0.3290239371225968,
+          "vkitti": 0.3313913760463812,
+          "real": 0.329932127520754
+        },
+        "real_minus_none_m": 0.0009081903981572048,
+        "real_improved_seeds_vs_none": 1
+      },
+      "common_train_angle": {
+        "observations": 758,
+        "means_m": {
+          "base": 0.21520859529587819,
+          "none": 0.21115707031147277,
+          "vkitti": 0.21206474625861818,
+          "real": 0.2123826062962046
+        },
+        "real_minus_none_m": 0.0012255359847318237,
+        "real_improved_seeds_vs_none": 1
+      },
+      "angle_bin_01": {
+        "observations": 2,
+        "means_m": {
+          "base": 0.08632681270440419,
+          "none": 0.0865039024502039,
+          "vkitti": 0.08355168625712395,
+          "real": 0.0849167766670386
+        },
+        "real_minus_none_m": -0.0015871257831652913,
+        "real_improved_seeds_vs_none": 2
+      },
+      "angle_bin_02": {
+        "observations": 8,
+        "means_m": {
+          "base": 0.10234734928235412,
+          "none": 0.10050849181910355,
+          "vkitti": 0.09784222782279055,
+          "real": 0.09910394965360562
+        },
+        "real_minus_none_m": -0.0014045421654979295,
+        "real_improved_seeds_vs_none": 2
+      },
+      "angle_bin_03": {
+        "observations": 642,
+        "means_m": {
+          "base": 0.22058853009562873,
+          "none": 0.21638124181597898,
+          "vkitti": 0.21747033943268368,
+          "real": 0.21752392432554737
+        },
+        "real_minus_none_m": 0.0011426825095683935,
+        "real_improved_seeds_vs_none": 1
+      },
+      "angle_bin_04": {
+        "observations": 2018,
+        "means_m": {
+          "base": 0.32780366692461904,
+          "none": 0.3224330412160555,
+          "vkitti": 0.32514752249833695,
+          "real": 0.32360939045141623
+        },
+        "real_minus_none_m": 0.0011763492353607519,
+        "real_improved_seeds_vs_none": 1
+      },
+      "angle_bin_05": {
+        "observations": 1155,
+        "means_m": {
+          "base": 0.3430687088395696,
+          "none": 0.3401775704651082,
+          "vkitti": 0.3419515785163142,
+          "real": 0.340584694111416
+        },
+        "real_minus_none_m": 0.0004071236463077943,
+        "real_improved_seeds_vs_none": 1
+      },
+      "angle_bin_06": {
+        "observations": 92,
+        "means_m": {
+          "base": 0.12347754543188258,
+          "none": 0.11970009311250802,
+          "vkitti": 0.11979555792809612,
+          "real": 0.12144100816542472
+        },
+        "real_minus_none_m": 0.0017409150529166945,
+        "real_improved_seeds_vs_none": 0
+      },
+      "angle_bin_07": {
+        "observations": 2,
+        "means_m": {
+          "base": 0.5317280391852061,
+          "none": 0.5544857531785965,
+          "vkitti": 0.5587021013100942,
+          "real": 0.5657866100470225
+        },
+        "real_minus_none_m": 0.011300856868425968,
+        "real_improved_seeds_vs_none": 1
+      },
+      "angle_bin_08": {
+        "observations": 3,
+        "means_m": {
+          "base": 0.4346734980742137,
+          "none": 0.448197646273507,
+          "vkitti": 0.45117007692654926,
+          "real": 0.45061422718895805
+        },
+        "real_minus_none_m": 0.00241658091545105,
+        "real_improved_seeds_vs_none": 1
+      },
+      "angle_bin_09": {
+        "observations": 3,
+        "means_m": {
+          "base": 0.31206980182064903,
+          "none": 0.32521182629797196,
+          "vkitti": 0.3223185787598292,
+          "real": 0.32566362122694653
+        },
+        "real_minus_none_m": 0.0004517949289745693,
+        "real_improved_seeds_vs_none": 2
+      },
+      "angle_bin_10": {
+        "observations": 3,
+        "means_m": {
+          "base": 0.20170842276679146,
+          "none": 0.20268160435888502,
+          "vkitti": 0.2034991913371616,
+          "real": 0.20813854369852278
+        },
+        "real_minus_none_m": 0.005456939339637756,
+        "real_improved_seeds_vs_none": 0
+      },
+      "angle_bin_13": {
+        "observations": 14,
+        "means_m": {
+          "base": 0.6542080223915123,
+          "none": 0.6536298388881343,
+          "vkitti": 0.6541490874120167,
+          "real": 0.6571727324099768
+        },
+        "real_minus_none_m": 0.0035428935218424495,
+        "real_improved_seeds_vs_none": 1
+      }
+    },
+    "right": {
+      "Car": {
+        "observations": 3370,
+        "means_m": {
+          "base": 0.23678855190788692,
+          "none": 0.23209919265253076,
+          "vkitti": 0.23386362131102828,
+          "real": 0.23343828075282594
+        },
+        "real_minus_none_m": 0.001339088100295177,
+        "real_improved_seeds_vs_none": 1
+      },
+      "Truck": {
+        "observations": 144,
+        "means_m": {
+          "base": 1.3228967883796603,
+          "none": 1.3197908067592867,
+          "vkitti": 1.3239173349682931,
+          "real": 1.3165772334775991
+        },
+        "real_minus_none_m": -0.0032135732816875873,
+        "real_improved_seeds_vs_none": 2
+      },
+      "Van": {
+        "observations": 439,
+        "means_m": {
+          "base": 0.6491753347812047,
+          "none": 0.6442245163034787,
+          "vkitti": 0.6487828598880324,
+          "real": 0.6471201473098862
+        },
+        "real_minus_none_m": 0.0028956310064075508,
+        "real_improved_seeds_vs_none": 1
+      },
+      "rare_train_angle": {
+        "observations": 3505,
+        "means_m": {
+          "base": 0.3408671485746383,
+          "none": 0.33613287615144727,
+          "vkitti": 0.3385460819919734,
+          "real": 0.33757490890168795
+        },
+        "real_minus_none_m": 0.0014420327502406849,
+        "real_improved_seeds_vs_none": 1
+      },
+      "common_train_angle": {
+        "observations": 448,
+        "means_m": {
+          "base": 0.17572136980154374,
+          "none": 0.1716361320508267,
+          "vkitti": 0.17182178161289943,
+          "real": 0.1722317337643333
+        },
+        "real_minus_none_m": 0.0005956017135065883,
+        "real_improved_seeds_vs_none": 0
+      },
+      "angle_bin_01": {
+        "observations": 1,
+        "means_m": {
+          "base": 0.07421798134843509,
+          "none": 0.07196167980631192,
+          "vkitti": 0.07285066073139508,
+          "real": 0.07175957163174947
+        },
+        "real_minus_none_m": -0.00020210817456245422,
+        "real_improved_seeds_vs_none": 2
+      },
+      "angle_bin_02": {
+        "observations": 7,
+        "means_m": {
+          "base": 0.10458300652958098,
+          "none": 0.10396110621236619,
+          "vkitti": 0.102613261058217,
+          "real": 0.10215165253196444
+        },
+        "real_minus_none_m": -0.0018094536804017514,
+        "real_improved_seeds_vs_none": 2
+      },
+      "angle_bin_03": {
+        "observations": 333,
+        "means_m": {
+          "base": 0.17706386181148323,
+          "none": 0.17231240004181742,
+          "vkitti": 0.17261634148784108,
+          "real": 0.17266138196289837
+        },
+        "real_minus_none_m": 0.0003489819210809597,
+        "real_improved_seeds_vs_none": 2
+      },
+      "angle_bin_04": {
+        "observations": 2279,
+        "means_m": {
+          "base": 0.33469047060916607,
+          "none": 0.32882125287947295,
+          "vkitti": 0.33160096209638473,
+          "real": 0.3308397356327582
+        },
+        "real_minus_none_m": 0.0020184827532852556,
+        "real_improved_seeds_vs_none": 1
+      },
+      "angle_bin_05": {
+        "observations": 1215,
+        "means_m": {
+          "base": 0.35258490271733456,
+          "none": 0.3498409204098137,
+          "vkitti": 0.3515913539227553,
+          "real": 0.3501686366134424
+        },
+        "real_minus_none_m": 0.0003277162036287029,
+        "real_improved_seeds_vs_none": 1
+      },
+      "angle_bin_06": {
+        "observations": 96,
+        "means_m": {
+          "base": 0.11759715692217772,
+          "none": 0.11519051354197371,
+          "vkitti": 0.11475109784320618,
+          "real": 0.11639360058405954
+        },
+        "real_minus_none_m": 0.0012030870420858264,
+        "real_improved_seeds_vs_none": 0
+      },
+      "angle_bin_07": {
+        "observations": 3,
+        "means_m": {
+          "base": 0.5594483779536353,
+          "none": 0.5785936315854391,
+          "vkitti": 0.580123782157898,
+          "real": 0.5840801232390933
+        },
+        "real_minus_none_m": 0.005486491653654224,
+        "real_improved_seeds_vs_none": 1
+      },
+      "angle_bin_08": {
+        "observations": 3,
+        "means_m": {
+          "base": 0.26755914754337734,
+          "none": 0.27657623920175767,
+          "vkitti": 0.2769923127359814,
+          "real": 0.285272490647104
+        },
+        "real_minus_none_m": 0.008696251445346359,
+        "real_improved_seeds_vs_none": 1
+      },
+      "angle_bin_09": {
+        "observations": 4,
+        "means_m": {
+          "base": 0.23692572737733522,
+          "none": 0.24484690154592195,
+          "vkitti": 0.24267899617552757,
+          "real": 0.24803217127919197
+        },
+        "real_minus_none_m": 0.0031852697332700186,
+        "real_improved_seeds_vs_none": 0
+      },
+      "angle_bin_10": {
+        "observations": 1,
+        "means_m": {
+          "base": 0.16039094825585684,
+          "none": 0.1604800820350647,
+          "vkitti": 0.1598654786745707,
+          "real": 0.16121818125247955
+        },
+        "real_minus_none_m": 0.000738099217414856,
+        "real_improved_seeds_vs_none": 1
+      },
+      "angle_bin_13": {
+        "observations": 11,
+        "means_m": {
+          "base": 0.6968437814802835,
+          "none": 0.6959072019566189,
+          "vkitti": 0.6988788696401047,
+          "real": 0.7002699761228128
+        },
+        "real_minus_none_m": 0.004362774166193906,
+        "real_improved_seeds_vs_none": 1
+      }
+    },
+    "view15right": {
+      "Car": {
+        "observations": 2984,
+        "means_m": {
+          "base": 0.2483823959400646,
+          "none": 0.24473245136757732,
+          "vkitti": 0.2463847344314265,
+          "real": 0.24593828346994742
+        },
+        "real_minus_none_m": 0.0012058321023701024,
+        "real_improved_seeds_vs_none": 1
+      },
+      "Truck": {
+        "observations": 142,
+        "means_m": {
+          "base": 1.2047590777242967,
+          "none": 1.2038973516176843,
+          "vkitti": 1.2065826172944805,
+          "real": 1.1985716418726065
+        },
+        "real_minus_none_m": -0.0053257097450778446,
+        "real_improved_seeds_vs_none": 3
+      },
+      "Van": {
+        "observations": 361,
+        "means_m": {
+          "base": 0.6457312363969542,
+          "none": 0.6409448282870559,
+          "vkitti": 0.6450942737477748,
+          "real": 0.6439471891423342
+        },
+        "real_minus_none_m": 0.0030023608552782743,
+        "real_improved_seeds_vs_none": 1
+      },
+      "rare_train_angle": {
+        "observations": 2797,
+        "means_m": {
+          "base": 0.34524014873754005,
+          "none": 0.34177913151822603,
+          "vkitti": 0.34390920771861044,
+          "real": 0.3429866478845127
+        },
+        "real_minus_none_m": 0.0012075163662866872,
+        "real_improved_seeds_vs_none": 2
+      },
+      "common_train_angle": {
+        "observations": 690,
+        "means_m": {
+          "base": 0.26046541861217953,
+          "none": 0.25602885647204476,
+          "vkitti": 0.2572634174394003,
+          "real": 0.2568236118371504
+        },
+        "real_minus_none_m": 0.0007947553651056483,
+        "real_improved_seeds_vs_none": 1
+      },
+      "angle_bin_01": {
+        "observations": 3,
+        "means_m": {
+          "base": 0.06604673630661434,
+          "none": 0.06454192226131757,
+          "vkitti": 0.06238830876019266,
+          "real": 0.06153826291362444
+        },
+        "real_minus_none_m": -0.003003659347693123,
+        "real_improved_seeds_vs_none": 2
+      },
+      "angle_bin_02": {
+        "observations": 8,
+        "means_m": {
+          "base": 0.14597298515339693,
+          "none": 0.14204414561390877,
+          "vkitti": 0.14176758720229068,
+          "real": 0.13986418644587198
+        },
+        "real_minus_none_m": -0.002179959168036788,
+        "real_improved_seeds_vs_none": 3
+      },
+      "angle_bin_03": {
+        "observations": 674,
+        "means_m": {
+          "base": 0.2592652094551352,
+          "none": 0.25461202805344124,
+          "vkitti": 0.25588817037015593,
+          "real": 0.2554718348852605
+        },
+        "real_minus_none_m": 0.0008598068318192431,
+        "real_improved_seeds_vs_none": 1
+      },
+      "angle_bin_04": {
+        "observations": 2351,
+        "means_m": {
+          "base": 0.3634147418618802,
+          "none": 0.3590029224501964,
+          "vkitti": 0.36169070513900775,
+          "real": 0.36026512629629937
+        },
+        "real_minus_none_m": 0.0012622038461029828,
+        "real_improved_seeds_vs_none": 1
+      },
+      "angle_bin_05": {
+        "observations": 438,
+        "means_m": {
+          "base": 0.24840138093788103,
+          "none": 0.24982973263007865,
+          "vkitti": 0.24901648013479724,
+          "real": 0.2507584320871752
+        },
+        "real_minus_none_m": 0.0009286994570965323,
+        "real_improved_seeds_vs_none": 1
+      },
+      "angle_bin_06": {
+        "observations": 4,
+        "means_m": {
+          "base": 0.7172121405601501,
+          "none": 0.7449453746279081,
+          "vkitti": 0.7429418762524923,
+          "real": 0.7445641830563545
+        },
+        "real_minus_none_m": -0.0003811915715535852,
+        "real_improved_seeds_vs_none": 2
+      },
+      "angle_bin_07": {
+        "observations": 2,
+        "means_m": {
+          "base": 0.4203539391358693,
+          "none": 0.43184606234232586,
+          "vkitti": 0.4329559455315272,
+          "real": 0.43585194647312164
+        },
+        "real_minus_none_m": 0.004005884130795778,
+        "real_improved_seeds_vs_none": 1
+      },
+      "angle_bin_08": {
+        "observations": 3,
+        "means_m": {
+          "base": 0.3664420677555932,
+          "none": 0.37751128938462997,
+          "vkitti": 0.37587101260821026,
+          "real": 0.37689052356614006
+        },
+        "real_minus_none_m": -0.0006207658184899101,
+        "real_improved_seeds_vs_none": 1
+      },
+      "angle_bin_09": {
+        "observations": 3,
+        "means_m": {
+          "base": 0.16959965642955568,
+          "none": 0.1729037637511889,
+          "vkitti": 0.17215432640579012,
+          "real": 0.17192449751827452
+        },
+        "real_minus_none_m": -0.0009792662329143886,
+        "real_improved_seeds_vs_none": 2
+      },
+      "angle_bin_13": {
+        "observations": 1,
+        "means_m": {
+          "base": 0.7416150172551473,
+          "none": 0.7416436274846395,
+          "vkitti": 0.7500580747922262,
+          "real": 0.7384904424349467
+        },
+        "real_minus_none_m": -0.0031531850496928637,
+        "real_improved_seeds_vs_none": 2
+      }
+    }
+  }
+}

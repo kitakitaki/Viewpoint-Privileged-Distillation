@@ -1,0 +1,16 @@
+{
+  "stage": "v8",
+  "source": "base",
+  "seed": 42,
+  "split": "val",
+  "vehicles": 3,
+  "views": 83,
+  "normalized_shape_mae": 0.6167644510068089,
+  "shape_correlation": 0.5997384403080467,
+  "depth_order_accuracy": 0.7811785983005102,
+  "ordered_pairs": 144867,
+  "depth_order_policy": "8-pixel pairs, confident valid pixels, true difference >1% of reconstructed length; ties half credit",
+  "normalization": "prediction and scanner depth independently centered and RMS-normalized on confident pixels",
+  "selection": "diagnostic; weights selected only by road validation",
+  "device": "cpu"
+}

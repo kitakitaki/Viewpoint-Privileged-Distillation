@@ -1,0 +1,11 @@
+{
+  "zero_correction_matches_base_exactly": true,
+  "frozen_base_has_no_gradients": true,
+  "frozen_encoder_has_no_gradients": true,
+  "batch_norm_statistics_unchanged": true,
+  "correction_head_has_gradient": true,
+  "mask_centering_error_m": 5.29548627170584e-10,
+  "device": "cpu",
+  "pretrained_weights": "existing cached ImageNet ResNet18",
+  "inference_angle_inputs": false
+}

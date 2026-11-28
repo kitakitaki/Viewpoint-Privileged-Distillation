@@ -1,0 +1,46 @@
+{
+  "verified": true,
+  "road": {
+    "train": {
+      "vehicles": 3382,
+      "RGB_and_masks_unchanged": true,
+      "student_angle_inputs_zero": true
+    },
+    "val": {
+      "vehicles": 995,
+      "RGB_and_masks_unchanged": true,
+      "student_angle_inputs_zero": true
+    },
+    "test": {
+      "vehicles": 3942,
+      "RGB_and_masks_unchanged": true,
+      "student_angle_inputs_zero": true
+    }
+  },
+  "real": {
+    "cars": 18,
+    "views": 466,
+    "RGB_masks_geometry_angles_order_unchanged": true,
+    "relative_depth_targets_identical": true,
+    "angle_bin_counts": [
+      31,
+      30,
+      25,
+      28,
+      28,
+      24,
+      27,
+      28,
+      26,
+      24,
+      31,
+      42,
+      42,
+      23,
+      32,
+      25
+    ]
+  },
+  "prior": "only input D0 changed to frozen DA-V2 metric Base",
+  "test_GT_scale_alignment": false
+}

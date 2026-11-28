@@ -1,0 +1,30 @@
+{
+  "vehicles": [
+    {
+      "vehicle_id": 1,
+      "correction_reconstruction_max_error_m": 8.369481427905612e-07
+    },
+    {
+      "vehicle_id": 2,
+      "correction_reconstruction_max_error_m": 1.4902637275326924e-06
+    },
+    {
+      "vehicle_id": 3,
+      "correction_reconstruction_max_error_m": 9.774109130944453e-07
+    },
+    {
+      "vehicle_id": 4,
+      "correction_reconstruction_max_error_m": 3.311218108592584e-07
+    },
+    {
+      "vehicle_id": 5,
+      "correction_reconstruction_max_error_m": 9.016053482469033e-06
+    },
+    {
+      "vehicle_id": 6,
+      "correction_reconstruction_max_error_m": 3.205685345619713e-06
+    }
+  ],
+  "previous_demo_max_abs_difference_m": 0.0,
+  "gt_used": false
+}

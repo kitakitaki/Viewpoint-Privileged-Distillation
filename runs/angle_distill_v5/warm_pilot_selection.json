@@ -1,0 +1,55 @@
+{
+  "trials": [
+    {
+      "tag": "student_baseline_l0_seed42_initB",
+      "kind": "baseline",
+      "strength": 0.0,
+      "seed": 42,
+      "warm_start": false,
+      "initialize": "B",
+      "augment": false,
+      "best_validation_shape_mae_m": 0.25120245129543933
+    },
+    {
+      "tag": "student_baseline_l0_seed42_initD",
+      "kind": "baseline",
+      "strength": 0.0,
+      "seed": 42,
+      "warm_start": false,
+      "initialize": "D",
+      "augment": false,
+      "best_validation_shape_mae_m": 0.2365727520093846
+    },
+    {
+      "tag": "student_plain_l0.5_seed42_initB",
+      "kind": "plain",
+      "strength": 0.5,
+      "seed": 42,
+      "warm_start": false,
+      "initialize": "B",
+      "augment": false,
+      "best_validation_shape_mae_m": 0.2470838002186624
+    },
+    {
+      "tag": "student_angle_l0.5_seed42_initD",
+      "kind": "angle",
+      "strength": 0.5,
+      "seed": 42,
+      "warm_start": false,
+      "initialize": "D",
+      "augment": false,
+      "best_validation_shape_mae_m": 0.22619044953330078
+    }
+  ],
+  "selected": {
+    "tag": "student_angle_l0.5_seed42_initD",
+    "kind": "angle",
+    "strength": 0.5,
+    "seed": 42,
+    "warm_start": false,
+    "initialize": "D",
+    "augment": false,
+    "best_validation_shape_mae_m": 0.22619044953330078
+  },
+  "selection": "Scene18 validation only; matched 15 teacher + 15 student epochs"
+}

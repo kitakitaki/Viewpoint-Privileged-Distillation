@@ -1,0 +1,20 @@
+[
+  {
+    "tag": "student_onlineB_f0.1_l0.5_seed42_initB_flip",
+    "mode": "B",
+    "seed": 42,
+    "initialize": "B",
+    "feature_strength": 0.1,
+    "strength": 0.5,
+    "best_validation_shape_mae_m": 0.21038791242256835
+  },
+  {
+    "tag": "student_onlineD_f0.1_l0.5_seed42_initB_flip",
+    "mode": "D",
+    "seed": 42,
+    "initialize": "B",
+    "feature_strength": 0.1,
+    "strength": 0.5,
+    "best_validation_shape_mae_m": 0.1732786115989014
+  }
+]

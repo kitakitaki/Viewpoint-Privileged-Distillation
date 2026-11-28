@@ -1,0 +1,7 @@
+{
+  "split": "val",
+  "checkpoint_epoch": 2,
+  "observations": 995,
+  "baseline_mean_mae_m": 2.8352146902294764,
+  "corrected_mean_mae_m": 2.1747116619337294
+}

@@ -1,0 +1,6 @@
+{
+  "passed": true,
+  "xlsx_sha256": "22a8fafab777624230e4224896907312520e32c6abb9f920ed286c4ef2c8c4b6",
+  "rows": 18376,
+  "review": "Unchanged layout previously inspected in main, context, source and epoch ranges. Re-export adds omitted original-resolution summary rows, all source values checked."
+}

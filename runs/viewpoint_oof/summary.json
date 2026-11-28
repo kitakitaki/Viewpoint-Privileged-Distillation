@@ -1,0 +1,20 @@
+{
+  "folds": [
+    {
+      "heldout_scene": "Scene01",
+      "observations": 2357,
+      "circular_mae_deg": 56.74516436622875
+    },
+    {
+      "heldout_scene": "Scene02",
+      "observations": 541,
+      "circular_mae_deg": 30.494521403263132
+    },
+    {
+      "heldout_scene": "Scene06",
+      "observations": 484,
+      "circular_mae_deg": 55.17361927280253
+    }
+  ],
+  "overall_circular_mae_deg": 52.32108817812032
+}

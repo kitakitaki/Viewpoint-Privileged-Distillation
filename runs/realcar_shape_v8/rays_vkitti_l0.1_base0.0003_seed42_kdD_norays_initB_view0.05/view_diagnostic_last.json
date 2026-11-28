@@ -1,0 +1,18 @@
+{
+  "checkpoint_epoch": 15,
+  "checkpoint": "last.pt",
+  "source": "vkitti",
+  "diagnostics": {
+    "road_validation": {
+      "images": 995,
+      "mean_angle_error_deg": 20.952961968111072,
+      "median_angle_error_deg": 15.304725646972656
+    },
+    "real_validation": {
+      "images": 62,
+      "mean_angle_error_deg": 75.81390228819463,
+      "median_angle_error_deg": 67.56274795532227
+    }
+  },
+  "role": "diagnostic only; checkpoint selected on Scene18 depth shape"
+}

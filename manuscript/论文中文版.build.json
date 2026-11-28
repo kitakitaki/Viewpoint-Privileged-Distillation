@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-11-28T07:36:12.541897+00:00",
+  "passed": true,
+  "main_tex": "paper_zh.tex",
+  "project_root": "D:\\projects3\\科研\\CCC2027_VehicleDepth\\manuscript\\chinese",
+  "source_sha256": "ce7f0a8ab429031119c2d20540e1001ca308bb815c20e5dc9c561a754271f391",
+  "compiled_source_sha256": "ce7f0a8ab429031119c2d20540e1001ca308bb815c20e5dc9c561a754271f391",
+  "post_build_source_sha256": "ce7f0a8ab429031119c2d20540e1001ca308bb815c20e5dc9c561a754271f391",
+  "pdf_sha256": "03e7e8671ed9ade530508106ba5c0bc10d2b7de4481c216f7cea40745797e111",
+  "project_manifest_sha256": "a5ba1884369ab30f48fa676afb1cc769804f0ba1e77d9e887c904c8b5eab8e8d",
+  "engine": "xelatex",
+  "tools": {
+    "latexmk": {
+      "path": "C:\\Users\\ASUS\\AppData\\Local\\Programs\\MiKTeX\\miktex\\bin\\x64\\latexmk.EXE",
+      "version": "Latexmk, John Collins, 9 March 2026. Version 4.88"
+    },
+    "xelatex": {
+      "path": "C:\\Users\\ASUS\\AppData\\Local\\Programs\\MiKTeX\\miktex\\bin\\x64\\xelatex.EXE",
+      "version": "MiKTeX-XeTeX 4.16 (MiKTeX 25.12)"
+    }
+  },
+  "commands": [
+    {
+      "command": [
+        "C:\\Users\\ASUS\\AppData\\Local\\Programs\\MiKTeX\\miktex\\bin\\x64\\latexmk.EXE",
+        "-norc",
+        "-gg",
+        "-xelatex",
+        "-e",
+        "$xelatex = 'xelatex -no-shell-escape %O %S'",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-file-line-error",
+        "-outdir=build",
+        "paper_zh.tex"
+      ],
+      "cwd": "D:\\projects3\\科研\\CCC2027_VehicleDepth\\manuscript\\chinese",
+      "returncode": 0,
+      "duration_seconds": 5.344
+    }
+  ],
+  "warnings": [],
+  "allowed_warnings": [],
+  "warning_override": {
+    "patterns": [],
+    "reason": null
+  },
+  "issues": [],
+  "reproduce": "D:\\Ananconda\\envs\\sdc-depth\\python.exe C:\\Users\\ASUS\\.codex\\skills\\math-modeling-skill.disabled\\tools\\latex\\scripts\\latex_paper.py build D:\\projects3\\科研\\CCC2027_VehicleDepth\\manuscript\\chinese\\paper_zh.tex --engine xelatex --timeout 180 --publish D:\\projects3\\科研\\CCC2027_VehicleDepth\\manuscript\\论文中文版.pdf --overwrite"
+}

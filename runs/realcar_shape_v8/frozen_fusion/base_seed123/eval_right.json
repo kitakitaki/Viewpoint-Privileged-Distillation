@@ -1,0 +1,19 @@
+{
+  "seed": 123,
+  "source": "base",
+  "split": "right",
+  "observations": 3953,
+  "tracks": 121,
+  "coefficient": 0,
+  "networks": 1,
+  "inference_inputs": [
+    "RGB",
+    "D0/80",
+    "mask"
+  ],
+  "angle_input": false,
+  "compute_device": "cuda",
+  "shape_mae_m": 0.29698620012886173,
+  "difference1_mae_m": 0.030960075628029382,
+  "difference8_mae_m": 0.13602213599843269
+}

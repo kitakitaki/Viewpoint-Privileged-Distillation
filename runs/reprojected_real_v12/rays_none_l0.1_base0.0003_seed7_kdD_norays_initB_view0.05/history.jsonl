@@ -1,0 +1,15 @@
+{"epoch": 1, "loss": 0.36109030359196215, "auxiliary_loss": 0.0, "shape_mae_m": 0.20362654839403665, "gradient_loss_m": 0.0273915400344228}
+{"epoch": 2, "loss": 0.313781793668585, "auxiliary_loss": 0.0, "shape_mae_m": 0.1898862832867021, "gradient_loss_m": 0.02838971143558858}
+{"epoch": 3, "loss": 0.2885448302159894, "auxiliary_loss": 0.0, "shape_mae_m": 0.2004762776645284, "gradient_loss_m": 0.027182207782826727}
+{"epoch": 4, "loss": 0.2673678826892151, "auxiliary_loss": 0.0, "shape_mae_m": 0.18723011361669056, "gradient_loss_m": 0.027078998467278858}
+{"epoch": 5, "loss": 0.2571359837673745, "auxiliary_loss": 0.0, "shape_mae_m": 0.1781965223351615, "gradient_loss_m": 0.026934306920757368}
+{"epoch": 6, "loss": 0.25053057791489475, "auxiliary_loss": 0.0, "shape_mae_m": 0.18719621839834816, "gradient_loss_m": 0.027140818477149994}
+{"epoch": 7, "loss": 0.2356958957213276, "auxiliary_loss": 0.0, "shape_mae_m": 0.1938178997206029, "gradient_loss_m": 0.02780602162792569}
+{"epoch": 8, "loss": 0.23965333261579838, "auxiliary_loss": 0.0, "shape_mae_m": 0.1770099465534016, "gradient_loss_m": 0.02687207633067691}
+{"epoch": 9, "loss": 0.21966154760909531, "auxiliary_loss": 0.0, "shape_mae_m": 0.1892669392627987, "gradient_loss_m": 0.027411814956437974}
+{"epoch": 10, "loss": 0.21203324304155582, "auxiliary_loss": 0.0, "shape_mae_m": 0.18749634635882761, "gradient_loss_m": 0.027392687276005745}
+{"epoch": 11, "loss": 0.20503863846918322, "auxiliary_loss": 0.0, "shape_mae_m": 0.1837443435873518, "gradient_loss_m": 0.027619079642352603}
+{"epoch": 12, "loss": 0.20076012534071813, "auxiliary_loss": 0.0, "shape_mae_m": 0.17818108635519317, "gradient_loss_m": 0.02757009384887559}
+{"epoch": 13, "loss": 0.19669802008934742, "auxiliary_loss": 0.0, "shape_mae_m": 0.1791716501902995, "gradient_loss_m": 0.027216961341244832}
+{"epoch": 14, "loss": 0.19554961550067057, "auxiliary_loss": 0.0, "shape_mae_m": 0.17729869445214919, "gradient_loss_m": 0.027378119853517367}
+{"epoch": 15, "loss": 0.1938112865922586, "auxiliary_loss": 0.0, "shape_mae_m": 0.17730057799262017, "gradient_loss_m": 0.027395465662555088}

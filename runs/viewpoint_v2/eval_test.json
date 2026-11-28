@@ -1,0 +1,8 @@
+{
+  "split": "test",
+  "checkpoint_epoch": 2,
+  "vehicle_observations": 3942,
+  "circular_mae_deg": 116.34259275771902,
+  "median_error_deg": 122.12861962403989,
+  "p90_error_deg": 165.0542584212061
+}

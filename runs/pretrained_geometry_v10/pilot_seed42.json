@@ -1,0 +1,20 @@
+[
+  {
+    "source": "none",
+    "seed": 42,
+    "best_validation_shape_mae_m": 0.1584498635114138,
+    "initial_validation_shape_mae_m": 0.16103077730791054
+  },
+  {
+    "source": "real",
+    "seed": 42,
+    "best_validation_shape_mae_m": 0.1608131591286791,
+    "initial_validation_shape_mae_m": 0.16103077730791054
+  },
+  {
+    "source": "vkitti",
+    "seed": 42,
+    "best_validation_shape_mae_m": 0.16063156055670288,
+    "initial_validation_shape_mae_m": 0.16103077730791054
+  }
+]

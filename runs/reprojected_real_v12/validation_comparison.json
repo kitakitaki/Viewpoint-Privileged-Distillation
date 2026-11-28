@@ -1,0 +1,97 @@
+{
+  "real_reprojected": {
+    "seed": 42,
+    "source": "real_reprojected",
+    "split": "val",
+    "observations": 995,
+    "tracks": 20,
+    "coefficient": 0.25,
+    "networks": 2,
+    "inference_inputs": [
+      "RGB",
+      "D0/80",
+      "mask"
+    ],
+    "angle_input": false,
+    "compute_device": "cuda",
+    "shape_mae_m": 0.1585048203342524,
+    "difference1_mae_m": 0.026516852100103645,
+    "difference8_mae_m": 0.09353698206569382
+  },
+  "none": {
+    "seed": 42,
+    "source": "none",
+    "split": "val",
+    "observations": 995,
+    "tracks": 20,
+    "coefficient": 0.25,
+    "networks": 2,
+    "inference_inputs": [
+      "RGB",
+      "D0/80",
+      "mask"
+    ],
+    "angle_input": false,
+    "compute_device": "cpu",
+    "shape_mae_m": 0.15935538086909146,
+    "difference1_mae_m": 0.026547604070124613,
+    "difference8_mae_m": 0.09371000016154955
+  },
+  "vkitti_level": {
+    "seed": 42,
+    "source": "vkitti_level",
+    "split": "val",
+    "observations": 995,
+    "tracks": 20,
+    "coefficient": 0.25,
+    "networks": 2,
+    "inference_inputs": [
+      "RGB",
+      "D0/80",
+      "mask"
+    ],
+    "angle_input": false,
+    "compute_device": "cpu",
+    "shape_mae_m": 0.15999276197735388,
+    "difference1_mae_m": 0.026545145318155463,
+    "difference8_mae_m": 0.09389368599495995
+  },
+  "real_raw": {
+    "seed": 42,
+    "source": "real_raw",
+    "split": "val",
+    "observations": 995,
+    "tracks": 20,
+    "coefficient": 0.25,
+    "networks": 2,
+    "inference_inputs": [
+      "RGB",
+      "D0/80",
+      "mask"
+    ],
+    "angle_input": false,
+    "compute_device": "cpu",
+    "shape_mae_m": 0.1602848563511767,
+    "difference1_mae_m": 0.026538891329350483,
+    "difference8_mae_m": 0.09376054611525045
+  },
+  "real_level": {
+    "seed": 42,
+    "source": "real_level",
+    "split": "val",
+    "observations": 995,
+    "tracks": 20,
+    "coefficient": 0.25,
+    "networks": 2,
+    "inference_inputs": [
+      "RGB",
+      "D0/80",
+      "mask"
+    ],
+    "angle_input": false,
+    "compute_device": "cuda",
+    "shape_mae_m": 0.1598974258830799,
+    "difference1_mae_m": 0.0265476000860296,
+    "difference8_mae_m": 0.09379477866143737
+  }
+}

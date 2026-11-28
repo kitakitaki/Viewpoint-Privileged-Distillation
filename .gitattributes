@@ -1,0 +1,21 @@
+# Consistent source-file line endings on Windows and other systems.
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.bat text eol=crlf
+
+# Preserve experimental source bytes: recorded SHA-256 hashes depend on them.
+data/** -text
+runs/** -text
+results/** -text
+.template-seed/** -text
+templates/** -text
+*.cls -text
+*.cfg -text
+*.sty -text
+
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.pdf binary
+*.xlsx binary
+*.docx binary

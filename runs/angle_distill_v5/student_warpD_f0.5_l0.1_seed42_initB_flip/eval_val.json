@@ -1,0 +1,11 @@
+{
+  "model": "student_warpD_f0.5_l0.1_seed42_initB_flip",
+  "split": "val",
+  "observations": 995,
+  "tracks": 20,
+  "checkpoint_epoch": 14,
+  "shape_mae_m": 0.16103517543805304,
+  "flat_shape_mae_m": 0.4332398739442154,
+  "difference1_mae_m": 0.02662546184550428,
+  "difference8_mae_m": 0.09423835882215044
+}

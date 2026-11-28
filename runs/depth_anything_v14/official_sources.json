@@ -1,0 +1,23 @@
+{
+  "repository": "https://github.com/DepthAnything/Depth-Anything-V2",
+  "revision": "a561b849ebae10a6f5ef49e26c83cbbcd36c71bf",
+  "models": {
+    "vits": {
+      "url": "https://huggingface.co/depth-anything/Depth-Anything-V2-Metric-VKITTI-Small/resolve/main/depth_anything_v2_metric_vkitti_vits.pth",
+      "path": "data\\pretrained\\depth_anything_v2\\depth_anything_v2_metric_vkitti_vits.pth",
+      "bytes": 99221808,
+      "sha256": "9203e538d35255c90dda4b7fedb47ff33fe725497bcca3b1e53b3a65ee63f0cb"
+    },
+    "vitb": {
+      "url": "https://huggingface.co/depth-anything/Depth-Anything-V2-Metric-VKITTI-Base/resolve/main/depth_anything_v2_metric_vkitti_vitb.pth",
+      "path": "data\\pretrained\\depth_anything_v2\\depth_anything_v2_metric_vkitti_vitb.pth",
+      "bytes": 389964656,
+      "sha256": "4dad67a7cc10b462bca48e6b8569c762b8eb3c1adada170a3851a6d3ba37bb3e"
+    }
+  },
+  "model_type": "outdoor metric; output metres; max depth 80m; official input size 518",
+  "official_training_scene18": true,
+  "official_training_scene20": true,
+  "virtual_test_role": "in-domain reference; official training includes our virtual validation/test scenes",
+  "primary_external_evaluation": "same 627 KITTI car observations as v13; no per-image GT scale or shift fitting"
+}

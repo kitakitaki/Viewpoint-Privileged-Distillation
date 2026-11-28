@@ -1,0 +1,380 @@
+[
+  {
+    "family": "continued_distillation",
+    "source": "none",
+    "checkpoint": "runs\\realcar_shape_v8\\rays_none_l0.1_base3e-05_seed42_kdD_norays\\last.pt",
+    "weight_interpolation": [
+      {
+        "coefficient": 0.0,
+        "shape_mae_m": 0.16103517543805304,
+        "gradient_loss_m": 0.027249000316101408
+      },
+      {
+        "coefficient": 0.1,
+        "shape_mae_m": 0.16098054035299986,
+        "gradient_loss_m": 0.027269465612277152
+      },
+      {
+        "coefficient": 0.25,
+        "shape_mae_m": 0.1611797738277433,
+        "gradient_loss_m": 0.027307620212908775
+      },
+      {
+        "coefficient": 0.5,
+        "shape_mae_m": 0.16235627685135334,
+        "gradient_loss_m": 0.027394684977711192
+      },
+      {
+        "coefficient": 0.75,
+        "shape_mae_m": 0.16471063174943829,
+        "gradient_loss_m": 0.027513646535457126
+      },
+      {
+        "coefficient": 1.0,
+        "shape_mae_m": 0.16853737689966533,
+        "gradient_loss_m": 0.027677812687461337
+      }
+    ],
+    "output_interpolation": [
+      {
+        "coefficient": 0.0,
+        "shape_mae_m": 0.1610351759622145
+      },
+      {
+        "coefficient": 0.1,
+        "shape_mae_m": 0.16098178026065155
+      },
+      {
+        "coefficient": 0.25,
+        "shape_mae_m": 0.1612500618974767
+      },
+      {
+        "coefficient": 0.5,
+        "shape_mae_m": 0.16260206516289233
+      },
+      {
+        "coefficient": 0.75,
+        "shape_mae_m": 0.1650486309811398
+      },
+      {
+        "coefficient": 1.0,
+        "shape_mae_m": 0.16853737711307393
+      }
+    ]
+  },
+  {
+    "family": "continued_distillation",
+    "source": "real",
+    "checkpoint": "runs\\realcar_shape_v8\\rays_real_l0.1_base3e-05_seed42_kdD_norays\\last.pt",
+    "weight_interpolation": [
+      {
+        "coefficient": 0.0,
+        "shape_mae_m": 0.16103517543805304,
+        "gradient_loss_m": 0.027249000316101408
+      },
+      {
+        "coefficient": 0.1,
+        "shape_mae_m": 0.16099978610873222,
+        "gradient_loss_m": 0.027267520567254414
+      },
+      {
+        "coefficient": 0.25,
+        "shape_mae_m": 0.1611857485044841,
+        "gradient_loss_m": 0.02730313723995572
+      },
+      {
+        "coefficient": 0.5,
+        "shape_mae_m": 0.1621654834691903,
+        "gradient_loss_m": 0.027380678034017957
+      },
+      {
+        "coefficient": 0.75,
+        "shape_mae_m": 0.16415223918068947,
+        "gradient_loss_m": 0.027489490807056427
+      },
+      {
+        "coefficient": 1.0,
+        "shape_mae_m": 0.16746405962498942,
+        "gradient_loss_m": 0.027644789733347438
+      }
+    ],
+    "output_interpolation": [
+      {
+        "coefficient": 0.0,
+        "shape_mae_m": 0.1610351759622145
+      },
+      {
+        "coefficient": 0.1,
+        "shape_mae_m": 0.16097080908603403
+      },
+      {
+        "coefficient": 0.25,
+        "shape_mae_m": 0.16118549324534645
+      },
+      {
+        "coefficient": 0.5,
+        "shape_mae_m": 0.16233329878155908
+      },
+      {
+        "coefficient": 0.75,
+        "shape_mae_m": 0.16443712760755166
+      },
+      {
+        "coefficient": 1.0,
+        "shape_mae_m": 0.16746405941906886
+      }
+    ]
+  },
+  {
+    "family": "continued_distillation",
+    "source": "vkitti",
+    "checkpoint": "runs\\realcar_shape_v8\\rays_vkitti_l0.1_base3e-05_seed42_kdD_norays\\last.pt",
+    "weight_interpolation": [
+      {
+        "coefficient": 0.0,
+        "shape_mae_m": 0.16103517543805304,
+        "gradient_loss_m": 0.027249000316101408
+      },
+      {
+        "coefficient": 0.1,
+        "shape_mae_m": 0.16098660826683045,
+        "gradient_loss_m": 0.027268332177920948
+      },
+      {
+        "coefficient": 0.25,
+        "shape_mae_m": 0.16118955661229153,
+        "gradient_loss_m": 0.027306517970467372
+      },
+      {
+        "coefficient": 0.5,
+        "shape_mae_m": 0.1623603970785836,
+        "gradient_loss_m": 0.027391185333567953
+      },
+      {
+        "coefficient": 0.75,
+        "shape_mae_m": 0.1646896860931986,
+        "gradient_loss_m": 0.027508125063918885
+      },
+      {
+        "coefficient": 1.0,
+        "shape_mae_m": 0.1684509644069564,
+        "gradient_loss_m": 0.027669743679109075
+      }
+    ],
+    "output_interpolation": [
+      {
+        "coefficient": 0.0,
+        "shape_mae_m": 0.1610351759622145
+      },
+      {
+        "coefficient": 0.1,
+        "shape_mae_m": 0.1609892390893033
+      },
+      {
+        "coefficient": 0.25,
+        "shape_mae_m": 0.161262405038479
+      },
+      {
+        "coefficient": 0.5,
+        "shape_mae_m": 0.1626050842504705
+      },
+      {
+        "coefficient": 0.75,
+        "shape_mae_m": 0.16501886734935506
+      },
+      {
+        "coefficient": 1.0,
+        "shape_mae_m": 0.16845096436577225
+      }
+    ]
+  },
+  {
+    "family": "joint_view_shape",
+    "source": "none",
+    "checkpoint": "runs\\realcar_shape_v8\\rays_none_l0.1_base0.0003_seed42_kdD_norays_initB_view0.05\\best.pt",
+    "weight_interpolation": [
+      {
+        "coefficient": 0.0,
+        "shape_mae_m": 0.16103517543805304,
+        "gradient_loss_m": 0.027249000316101408
+      },
+      {
+        "coefficient": 0.1,
+        "shape_mae_m": 0.16099572675162224,
+        "gradient_loss_m": 0.02729077814590363
+      },
+      {
+        "coefficient": 0.25,
+        "shape_mae_m": 0.16130852361570053,
+        "gradient_loss_m": 0.027364565739555965
+      },
+      {
+        "coefficient": 0.5,
+        "shape_mae_m": 0.1631469463246252,
+        "gradient_loss_m": 0.0274749118539076
+      },
+      {
+        "coefficient": 0.75,
+        "shape_mae_m": 0.16548771782960725,
+        "gradient_loss_m": 0.027508105373098737
+      },
+      {
+        "coefficient": 1.0,
+        "shape_mae_m": 0.16823563351104007,
+        "gradient_loss_m": 0.02742773930113467
+      }
+    ],
+    "output_interpolation": [
+      {
+        "coefficient": 0.0,
+        "shape_mae_m": 0.1610351759622145
+      },
+      {
+        "coefficient": 0.1,
+        "shape_mae_m": 0.16035752612442228
+      },
+      {
+        "coefficient": 0.25,
+        "shape_mae_m": 0.15990218978431356
+      },
+      {
+        "coefficient": 0.5,
+        "shape_mae_m": 0.16067333525449187
+      },
+      {
+        "coefficient": 0.75,
+        "shape_mae_m": 0.16344287569199376
+      },
+      {
+        "coefficient": 1.0,
+        "shape_mae_m": 0.16823563303929479
+      }
+    ]
+  },
+  {
+    "family": "joint_view_shape",
+    "source": "real",
+    "checkpoint": "runs\\realcar_shape_v8\\rays_real_l0.1_base0.0003_seed42_kdD_norays_initB_view0.05\\best.pt",
+    "weight_interpolation": [
+      {
+        "coefficient": 0.0,
+        "shape_mae_m": 0.16103517543805304,
+        "gradient_loss_m": 0.027249000316101408
+      },
+      {
+        "coefficient": 0.1,
+        "shape_mae_m": 0.1613318979815023,
+        "gradient_loss_m": 0.027304500400546997
+      },
+      {
+        "coefficient": 0.25,
+        "shape_mae_m": 0.16250809072774258,
+        "gradient_loss_m": 0.027416769858627094
+      },
+      {
+        "coefficient": 0.5,
+        "shape_mae_m": 0.16623255502264103,
+        "gradient_loss_m": 0.02766123218905358
+      },
+      {
+        "coefficient": 0.75,
+        "shape_mae_m": 0.1685821544734677,
+        "gradient_loss_m": 0.027764938298671965
+      },
+      {
+        "coefficient": 1.0,
+        "shape_mae_m": 0.16682718369604355,
+        "gradient_loss_m": 0.0274540703921091
+      }
+    ],
+    "output_interpolation": [
+      {
+        "coefficient": 0.0,
+        "shape_mae_m": 0.1610351759622145
+      },
+      {
+        "coefficient": 0.1,
+        "shape_mae_m": 0.16011327888123952
+      },
+      {
+        "coefficient": 0.25,
+        "shape_mae_m": 0.15936592017960308
+      },
+      {
+        "coefficient": 0.5,
+        "shape_mae_m": 0.15980744994989593
+      },
+      {
+        "coefficient": 0.75,
+        "shape_mae_m": 0.16234773811533224
+      },
+      {
+        "coefficient": 1.0,
+        "shape_mae_m": 0.16682718315316206
+      }
+    ]
+  },
+  {
+    "family": "joint_view_shape",
+    "source": "vkitti",
+    "checkpoint": "runs\\realcar_shape_v8\\rays_vkitti_l0.1_base0.0003_seed42_kdD_norays_initB_view0.05\\best.pt",
+    "weight_interpolation": [
+      {
+        "coefficient": 0.0,
+        "shape_mae_m": 0.16103517543805304,
+        "gradient_loss_m": 0.027249000316101408
+      },
+      {
+        "coefficient": 0.1,
+        "shape_mae_m": 0.16087546213038603,
+        "gradient_loss_m": 0.027276398554917366
+      },
+      {
+        "coefficient": 0.25,
+        "shape_mae_m": 0.16142251026166143,
+        "gradient_loss_m": 0.027358031787333034
+      },
+      {
+        "coefficient": 0.5,
+        "shape_mae_m": 0.16381997709448015,
+        "gradient_loss_m": 0.02750452525085873
+      },
+      {
+        "coefficient": 0.75,
+        "shape_mae_m": 0.16621472368662682,
+        "gradient_loss_m": 0.02753980815528877
+      },
+      {
+        "coefficient": 1.0,
+        "shape_mae_m": 0.16982120162802725,
+        "gradient_loss_m": 0.02742328994449169
+      }
+    ],
+    "output_interpolation": [
+      {
+        "coefficient": 0.0,
+        "shape_mae_m": 0.1610351759622145
+      },
+      {
+        "coefficient": 0.1,
+        "shape_mae_m": 0.16025901089735967
+      },
+      {
+        "coefficient": 0.25,
+        "shape_mae_m": 0.15976374506501098
+      },
+      {
+        "coefficient": 0.5,
+        "shape_mae_m": 0.16082881550917674
+      },
+      {
+        "coefficient": 0.75,
+        "shape_mae_m": 0.1642580242649694
+      },
+      {
+        "coefficient": 1.0,
+        "shape_mae_m": 0.16982120215593272
+      }
+    ]
+  }
+]

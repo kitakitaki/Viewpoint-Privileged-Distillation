@@ -1,0 +1,15 @@
+{"epoch": 1, "primary_loss": 0.3534102140451377, "coordinate_loss": 0.8185518077521954, "gradient_cosine": 0.021715059352573007, "shape_mae_m": 0.2318020874980706, "gradient_loss_m": 0.027628063239038936}
+{"epoch": 2, "primary_loss": 0.3275138270461334, "coordinate_loss": 0.8154968908935223, "gradient_cosine": null, "shape_mae_m": 0.20404849189085578, "gradient_loss_m": 0.028829824918555836}
+{"epoch": 3, "primary_loss": 0.3034903678410458, "coordinate_loss": 0.8094554658768311, "gradient_cosine": null, "shape_mae_m": 0.1934973110954965, "gradient_loss_m": 0.027360214275263604}
+{"epoch": 4, "primary_loss": 0.2874767085853613, "coordinate_loss": 0.8007418549848053, "gradient_cosine": null, "shape_mae_m": 0.17394842772028554, "gradient_loss_m": 0.028157844075134823}
+{"epoch": 5, "primary_loss": 0.27487847918890557, "coordinate_loss": 0.786360242737914, "gradient_cosine": null, "shape_mae_m": 0.20771208403997085, "gradient_loss_m": 0.029631768515895284}
+{"epoch": 6, "primary_loss": 0.27077205022269824, "coordinate_loss": 0.755915179708094, "gradient_cosine": null, "shape_mae_m": 0.18062668188882233, "gradient_loss_m": 0.027706651401425166}
+{"epoch": 7, "primary_loss": 0.26056678543956774, "coordinate_loss": 0.6983270094079791, "gradient_cosine": null, "shape_mae_m": 0.1847921152959517, "gradient_loss_m": 0.027208613852659862}
+{"epoch": 8, "primary_loss": 0.25346322912933694, "coordinate_loss": 0.6337197476400519, "gradient_cosine": null, "shape_mae_m": 0.17892530172613996, "gradient_loss_m": 0.027771913372571507}
+{"epoch": 9, "primary_loss": 0.24603762533867135, "coordinate_loss": 0.5745652064962207, "gradient_cosine": null, "shape_mae_m": 0.18155264967874665, "gradient_loss_m": 0.027559686363452955}
+{"epoch": 10, "primary_loss": 0.24897220990848992, "coordinate_loss": 0.5022278428077698, "gradient_cosine": null, "shape_mae_m": 0.17244983101310443, "gradient_loss_m": 0.02661968084673087}
+{"epoch": 11, "primary_loss": 0.2361121041313657, "coordinate_loss": 0.4370586578294916, "gradient_cosine": null, "shape_mae_m": 0.1679040097561314, "gradient_loss_m": 0.02702239238553577}
+{"epoch": 12, "primary_loss": 0.23558389465763885, "coordinate_loss": 0.40784684786537906, "gradient_cosine": null, "shape_mae_m": 0.1702049528571529, "gradient_loss_m": 0.027321151856865202}
+{"epoch": 13, "primary_loss": 0.22865484767365005, "coordinate_loss": 0.3760246030705155, "gradient_cosine": null, "shape_mae_m": 0.18035092879105452, "gradient_loss_m": 0.02849788712485442}
+{"epoch": 14, "primary_loss": 0.22561013782924078, "coordinate_loss": 0.3512128762338521, "gradient_cosine": null, "shape_mae_m": 0.1817087451304922, "gradient_loss_m": 0.02729661109310294}
+{"epoch": 15, "primary_loss": 0.22054246194520086, "coordinate_loss": 0.33391427586101136, "gradient_cosine": null, "shape_mae_m": 0.19144547628472797, "gradient_loss_m": 0.027468211416687285}

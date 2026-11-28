@@ -1,0 +1,45 @@
+{
+  "trials": [
+    {
+      "tag": "student_baseline_l0_seed42_flip",
+      "kind": "baseline",
+      "strength": 0.0,
+      "seed": 42,
+      "warm_start": false,
+      "initialize": null,
+      "augment": true,
+      "best_validation_shape_mae_m": 0.20104503250825945
+    },
+    {
+      "tag": "student_plain_structure_l0.5_seed42_flip",
+      "kind": "plain_structure",
+      "strength": 0.5,
+      "seed": 42,
+      "warm_start": false,
+      "initialize": null,
+      "augment": true,
+      "best_validation_shape_mae_m": 0.18758777423794545
+    },
+    {
+      "tag": "student_structure_l0.5_seed42_flip",
+      "kind": "structure",
+      "strength": 0.5,
+      "seed": 42,
+      "warm_start": false,
+      "initialize": null,
+      "augment": true,
+      "best_validation_shape_mae_m": 0.17531060660304737
+    }
+  ],
+  "selected": {
+    "tag": "student_structure_l0.5_seed42_flip",
+    "kind": "structure",
+    "strength": 0.5,
+    "seed": 42,
+    "warm_start": false,
+    "initialize": null,
+    "augment": true,
+    "best_validation_shape_mae_m": 0.17531060660304737
+  },
+  "selection": "Scene18 validation only; identical paired reflections in all arms"
+}

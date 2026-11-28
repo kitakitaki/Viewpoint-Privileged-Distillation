@@ -1,0 +1,15 @@
+{
+  "seed": 42,
+  "shape_mae_m": {
+    "direct": 0.19360866959969603,
+    "studentB": 0.20121712665911295,
+    "studentD": 0.19535399570536974,
+    "aux_none": 0.1945145144010309,
+    "aux_vkitti": 0.19325307433928676,
+    "aux_real": 0.1944253497911458,
+    "DA_Base": 1.2183267341037491
+  },
+  "observations": 995,
+  "role": "validation reporting only; fixed .25 fusion, no hyperparameter update",
+  "device": "cpu"
+}

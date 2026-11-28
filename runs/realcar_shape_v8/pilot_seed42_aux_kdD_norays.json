@@ -1,0 +1,23 @@
+[
+  {
+    "tag": "rays_none_l0.1_base3e-05_seed42_kdD_norays",
+    "seed": 42,
+    "source": "none",
+    "initial_shape_mae_m": 0.16103510849140398,
+    "best_shape_mae_m": 0.16103510849140398
+  },
+  {
+    "tag": "rays_real_l0.1_base3e-05_seed42_kdD_norays",
+    "seed": 42,
+    "source": "real",
+    "initial_shape_mae_m": 0.16103510849140398,
+    "best_shape_mae_m": 0.16103510849140398
+  },
+  {
+    "tag": "rays_vkitti_l0.1_base3e-05_seed42_kdD_norays",
+    "seed": 42,
+    "source": "vkitti",
+    "initial_shape_mae_m": 0.16103510849140398,
+    "best_shape_mae_m": 0.16103510849140398
+  }
+]

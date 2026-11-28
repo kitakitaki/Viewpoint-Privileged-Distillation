@@ -1,0 +1,44 @@
+{
+  "split_by_original_scene": {
+    "Scene01": "train",
+    "Scene02": "train",
+    "Scene06": "train",
+    "Scene18": "val",
+    "Scene20": "test"
+  },
+  "conditions": [
+    "clone"
+  ],
+  "camera": 0,
+  "minimum_visible_pixels": 1000,
+  "frames_by_split": {
+    "train": 950,
+    "val": 339,
+    "test": 837
+  },
+  "vehicles_by_split": {
+    "train": 3382,
+    "val": 995,
+    "test": 3942
+  },
+  "frames_by_scene": {
+    "Scene01": 447,
+    "Scene02": 233,
+    "Scene06": 270,
+    "Scene18": 339,
+    "Scene20": 837
+  },
+  "vehicles_by_scene": {
+    "Scene01": 2357,
+    "Scene02": 541,
+    "Scene06": 484,
+    "Scene18": 995,
+    "Scene20": 3942
+  },
+  "classes": {
+    "Car": 7152,
+    "Van": 785,
+    "Truck": 382
+  },
+  "note": "Adjacent frames are correlated; counts are not independent vehicles."
+}

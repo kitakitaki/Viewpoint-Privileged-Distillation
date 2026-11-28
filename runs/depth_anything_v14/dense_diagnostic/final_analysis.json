@@ -1,0 +1,94 @@
+{
+  "results": {
+    "direct_preserve_mean": {
+      "absolute_mae_m": 2.999539208856157,
+      "shape_mae_m": 0.4024301888967979,
+      "mean_distance_error_m": 2.9610094181010935,
+      "absrel": 0.16258401455718807
+    },
+    "direct_shared_distance": {
+      "absolute_mae_m": 1.329114321010129,
+      "shape_mae_m": 0.40238682159658196,
+      "mean_distance_error_m": 1.2199532227953613,
+      "absrel": 0.07123626871457057
+    },
+    "studentB_preserve_mean": {
+      "absolute_mae_m": 3.000417682635046,
+      "shape_mae_m": 0.4111769106144758,
+      "mean_distance_error_m": 2.961009747176902,
+      "absrel": 0.16268050167438142
+    },
+    "studentB_shared_distance": {
+      "absolute_mae_m": 1.3321484490081072,
+      "shape_mae_m": 0.41113307528296134,
+      "mean_distance_error_m": 1.2199479541512297,
+      "absrel": 0.07141449871485593
+    },
+    "studentD_preserve_mean": {
+      "absolute_mae_m": 3.0002399064007235,
+      "shape_mae_m": 0.40766943199014216,
+      "mean_distance_error_m": 2.9610119626376146,
+      "absrel": 0.16262147967938959
+    },
+    "studentD_shared_distance": {
+      "absolute_mae_m": 1.3307195631172626,
+      "shape_mae_m": 0.40762420720615583,
+      "mean_distance_error_m": 1.2199531303010362,
+      "absrel": 0.07127825608510462
+    },
+    "aux_none_preserve_mean": {
+      "absolute_mae_m": 3.00009622992683,
+      "shape_mae_m": 0.40687771632500463,
+      "mean_distance_error_m": 2.961011841423583,
+      "absrel": 0.1626089900060246
+    },
+    "aux_none_shared_distance": {
+      "absolute_mae_m": 1.3303823296060868,
+      "shape_mae_m": 0.4068323961395937,
+      "mean_distance_error_m": 1.21995406733932,
+      "absrel": 0.07125503095414654
+    },
+    "aux_vkitti_preserve_mean": {
+      "absolute_mae_m": 3.000095619749363,
+      "shape_mae_m": 0.40707386125054373,
+      "mean_distance_error_m": 2.961010866817228,
+      "absrel": 0.1626162045299141
+    },
+    "aux_vkitti_shared_distance": {
+      "absolute_mae_m": 1.3304679083480997,
+      "shape_mae_m": 0.4070288871232685,
+      "mean_distance_error_m": 1.2199526553091757,
+      "absrel": 0.07127199513562267
+    },
+    "aux_real_preserve_mean": {
+      "absolute_mae_m": 3.000119781662217,
+      "shape_mae_m": 0.4062631030454423,
+      "mean_distance_error_m": 2.961011338181351,
+      "absrel": 0.1626328774554795
+    },
+    "aux_real_shared_distance": {
+      "absolute_mae_m": 1.3302814447918034,
+      "shape_mae_m": 0.40621761693560443,
+      "mean_distance_error_m": 1.2199529299047895,
+      "absrel": 0.07126153971753342
+    },
+    "DA_Base": {
+      "absolute_mae_m": 3.021152541464389,
+      "shape_mae_m": 1.1222110538344587,
+      "mean_distance_error_m": 2.9608605027680266,
+      "absrel": 0.1619218818831221
+    },
+    "flat_car": {
+      "absolute_mae_m": 3.031889993460303,
+      "shape_mae_m": 0.5541329090260612,
+      "mean_distance_error_m": 2.9608838216791145,
+      "absrel": 0.1688393287008332
+    }
+  },
+  "vehicles": 3942,
+  "frames": 837,
+  "valid_pixels": 35753262,
+  "mask": "GT instance mask; at least1000 valid native pixels; same fixed observations for all arms",
+  "role": "in-domain diagnostic; official DA metric training includes Scene20",
+  "no_GT_scale_alignment": true
+}

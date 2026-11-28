@@ -1,0 +1,241 @@
+{
+  "results": {
+    "base": {
+      "mean_shape_mae_m": 0.3161881834997388,
+      "std_shape_mae_m": 0.004704359261625522,
+      "normalized_shape_mae": 0.47617992393945774,
+      "depth_order_accuracy": 0.8198482867376505,
+      "seeds": {
+        "42": {
+          "seed": 42,
+          "source": "base",
+          "cars": 627,
+          "frames": 264,
+          "laser_points": 279410,
+          "shape_mae_m": 0.31493347296209045,
+          "normalized_shape_mae": 0.48170638904331975,
+          "shape_correlation": 0.7150314431251331,
+          "depth_order_accuracy": 0.816435800394703,
+          "model_selection": "Frozen v12 before prospectively sampled 400-frame confirmation; no training or tuning",
+          "inference_angles": false,
+          "gt_input_to_refiner": false
+        },
+        "7": {
+          "seed": 7,
+          "source": "base",
+          "cars": 627,
+          "frames": 264,
+          "laser_points": 279410,
+          "shape_mae_m": 0.32139268549578043,
+          "normalized_shape_mae": 0.47871370359280846,
+          "shape_correlation": 0.7201604200879845,
+          "depth_order_accuracy": 0.8203742060303603,
+          "model_selection": "Frozen v12 before prospectively sampled 400-frame confirmation; no training or tuning",
+          "inference_angles": false,
+          "gt_input_to_refiner": false
+        },
+        "123": {
+          "seed": 123,
+          "source": "base",
+          "cars": 627,
+          "frames": 264,
+          "laser_points": 279410,
+          "shape_mae_m": 0.3122383920413455,
+          "normalized_shape_mae": 0.468119679182245,
+          "shape_correlation": 0.7249198026867492,
+          "depth_order_accuracy": 0.8227348537878886,
+          "model_selection": "Frozen v12 before prospectively sampled 400-frame confirmation; no training or tuning",
+          "inference_angles": false,
+          "gt_input_to_refiner": false
+        }
+      }
+    },
+    "none": {
+      "mean_shape_mae_m": 0.313737344887981,
+      "std_shape_mae_m": 0.00523198701741468,
+      "normalized_shape_mae": 0.47259941584233084,
+      "depth_order_accuracy": 0.8219374304570355,
+      "seeds": {
+        "42": {
+          "seed": 42,
+          "source": "none",
+          "cars": 627,
+          "frames": 264,
+          "laser_points": 279410,
+          "shape_mae_m": 0.31127522072414654,
+          "normalized_shape_mae": 0.474311626104837,
+          "shape_correlation": 0.7207124599150161,
+          "depth_order_accuracy": 0.8206925844421479,
+          "model_selection": "Frozen v12 before prospectively sampled 400-frame confirmation; no training or tuning",
+          "inference_angles": false,
+          "gt_input_to_refiner": false
+        },
+        "7": {
+          "seed": 7,
+          "source": "none",
+          "cars": 627,
+          "frames": 264,
+          "laser_points": 279410,
+          "shape_mae_m": 0.31974618329385823,
+          "normalized_shape_mae": 0.47804625862333,
+          "shape_correlation": 0.71957103885633,
+          "depth_order_accuracy": 0.8200702013617684,
+          "model_selection": "Frozen v12 before prospectively sampled 400-frame confirmation; no training or tuning",
+          "inference_angles": false,
+          "gt_input_to_refiner": false
+        },
+        "123": {
+          "seed": 123,
+          "source": "none",
+          "cars": 627,
+          "frames": 264,
+          "laser_points": 279410,
+          "shape_mae_m": 0.31019063064593827,
+          "normalized_shape_mae": 0.4654403627988254,
+          "shape_correlation": 0.7266772725297052,
+          "depth_order_accuracy": 0.8250495055671903,
+          "model_selection": "Frozen v12 before prospectively sampled 400-frame confirmation; no training or tuning",
+          "inference_angles": false,
+          "gt_input_to_refiner": false
+        }
+      }
+    },
+    "vkitti": {
+      "mean_shape_mae_m": 0.31360760956788747,
+      "std_shape_mae_m": 0.00505104165875568,
+      "normalized_shape_mae": 0.47209978341691866,
+      "depth_order_accuracy": 0.822218357282385,
+      "seeds": {
+        "42": {
+          "seed": 42,
+          "source": "vkitti",
+          "cars": 627,
+          "frames": 264,
+          "laser_points": 279410,
+          "shape_mae_m": 0.3106621408113167,
+          "normalized_shape_mae": 0.4736052804776546,
+          "shape_correlation": 0.7213990977167656,
+          "depth_order_accuracy": 0.8212797518516974,
+          "model_selection": "Frozen v12 before prospectively sampled 400-frame confirmation; no training or tuning",
+          "inference_angles": false,
+          "gt_input_to_refiner": false
+        },
+        "7": {
+          "seed": 7,
+          "source": "vkitti",
+          "cars": 627,
+          "frames": 264,
+          "laser_points": 279410,
+          "shape_mae_m": 0.3194399519780416,
+          "normalized_shape_mae": 0.47602861895087806,
+          "shape_correlation": 0.7226562051643192,
+          "depth_order_accuracy": 0.8216841331602734,
+          "model_selection": "Frozen v12 before prospectively sampled 400-frame confirmation; no training or tuning",
+          "inference_angles": false,
+          "gt_input_to_refiner": false
+        },
+        "123": {
+          "seed": 123,
+          "source": "vkitti",
+          "cars": 627,
+          "frames": 264,
+          "laser_points": 279410,
+          "shape_mae_m": 0.3107207359143041,
+          "normalized_shape_mae": 0.4666654508222233,
+          "shape_correlation": 0.725319586700182,
+          "depth_order_accuracy": 0.8236911868351844,
+          "model_selection": "Frozen v12 before prospectively sampled 400-frame confirmation; no training or tuning",
+          "inference_angles": false,
+          "gt_input_to_refiner": false
+        }
+      }
+    },
+    "real": {
+      "mean_shape_mae_m": 0.3105751592794643,
+      "std_shape_mae_m": 0.003647306468584466,
+      "normalized_shape_mae": 0.47019747503652404,
+      "depth_order_accuracy": 0.8232456007961138,
+      "seeds": {
+        "42": {
+          "seed": 42,
+          "source": "real",
+          "cars": 627,
+          "frames": 264,
+          "laser_points": 279410,
+          "shape_mae_m": 0.30967849503127204,
+          "normalized_shape_mae": 0.4735232594362096,
+          "shape_correlation": 0.720957118046412,
+          "depth_order_accuracy": 0.8201878264935877,
+          "model_selection": "Frozen v12 before prospectively sampled 400-frame confirmation; no training or tuning",
+          "inference_angles": false,
+          "gt_input_to_refiner": false
+        },
+        "7": {
+          "seed": 7,
+          "source": "real",
+          "cars": 627,
+          "frames": 264,
+          "laser_points": 279410,
+          "shape_mae_m": 0.3145871748063458,
+          "normalized_shape_mae": 0.47242244663373517,
+          "shape_correlation": 0.7259311810911201,
+          "depth_order_accuracy": 0.8236547733524217,
+          "model_selection": "Frozen v12 before prospectively sampled 400-frame confirmation; no training or tuning",
+          "inference_angles": false,
+          "gt_input_to_refiner": false
+        },
+        "123": {
+          "seed": 123,
+          "source": "real",
+          "cars": 627,
+          "frames": 264,
+          "laser_points": 279410,
+          "shape_mae_m": 0.3074598080007749,
+          "normalized_shape_mae": 0.46464671903962723,
+          "shape_correlation": 0.7271218112204967,
+          "depth_order_accuracy": 0.8258942025423319,
+          "model_selection": "Frozen v12 before prospectively sampled 400-frame confirmation; no training or tuning",
+          "inference_angles": false,
+          "gt_input_to_refiner": false
+        }
+      }
+    }
+  },
+  "comparisons": {
+    "base": {
+      "real_minus_control_shape_mae_m": -0.005613024220274586,
+      "image_cluster_interval_95_m": [
+        -0.006668869838505261,
+        -0.004649213785988569
+      ],
+      "frames": 264,
+      "improved_images": 205,
+      "relative_shape_reduction": 0.017752163152166545,
+      "real_improved_seeds": 3
+    },
+    "none": {
+      "real_minus_control_shape_mae_m": -0.003162185608516786,
+      "image_cluster_interval_95_m": [
+        -0.004083990144259161,
+        -0.0023124652833384244
+      ],
+      "frames": 264,
+      "improved_images": 172,
+      "relative_shape_reduction": 0.010079085770442031,
+      "real_improved_seeds": 3
+    },
+    "vkitti": {
+      "real_minus_control_shape_mae_m": -0.0030324502884232574,
+      "image_cluster_interval_95_m": [
+        -0.0038972773678958928,
+        -0.002230295345859911
+      ],
+      "frames": 264,
+      "improved_images": 186,
+      "relative_shape_reduction": 0.009669568581583632,
+      "real_improved_seeds": 3
+    }
+  },
+  "role": "external real-road audit only; no fine-tuning or model selection",
+  "reference": "measured sparse laser points within labeled cars and predicted masks; not dense ground truth"
+}

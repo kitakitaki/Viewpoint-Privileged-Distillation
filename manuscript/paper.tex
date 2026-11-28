@@ -1,0 +1,674 @@
+% !TEX program = pdflatex
+% Research draft with frozen-model confirmation on 400 new KITTI frames.
+\documentclass[english]{cccconf}
+\usepackage[comma,numbers,square,sort&compress]{natbib}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{balance}
+\begin{document}
+\title{Viewpoint-Privileged Distillation for Vehicle Depth Shape: A Controlled Study}
+\author{Long Siyu}
+\affiliation{Affiliation to be completed\email{email to be completed}}
+\maketitle
+\raggedbottom
+\begin{abstract}
+Vehicle observation angle describes visible instance geometry. We use it as training-only privileged information, transferring teacher depth shape and spatial feature affinities to an angle-free student. Matched students share visual initialization, augmentation and optimization. With a lightweight depth prior, angle privilege reduces teacher shape MAE from 0.367 m to 0.261 m; student shape improves by approximately 3\% over direct supervision. Scale-free shape supervision and joint RGB-D reprojection introduce 3DRealCar into road training. On 627 cars from 400 newly sampled KITTI images, shape MAE decreases by 1.01\% and 0.97\% against no-auxiliary and extra-road controls. We further retrain 24 matched branches on frozen Depth Anything V2 metric Base priors. At the same native-image laser pixels, mean-preserving real-car fusion achieves 2.199 m absolute MAE and 0.396 m shape MAE; adding the shared distance module gives 1.427 m absolute MAE. Angle distillation shape error increases by 0.57\% against direct supervision; real supervision decreases by 1.12\% and decreases by 1.06\% against no-auxiliary and extra-road controls. We report absolute depth, within-car shape, a flat-car control and three-seed paired analysis separately. Deployment receives RGB, prior depth and instance masks without angle prediction.
+\end{abstract}
+\keywords{Monocular depth, vehicle shape, privileged information, knowledge distillation}
+
+\section{Introduction}
+Monocular depth estimation recovers scene depth from a single image. For an
+object instance, its geometric description depends on both its distance from
+the camera and the depth variation across its visible surfaces. A chair viewed
+from the front or the side presents different arrangements of its backrest,
+seat and legs; a vehicle similarly presents different visible surfaces and
+depth distributions as the viewpoint changes. These observations motivated our
+initial idea: use object observation angle as a training cue to help a network
+learn visible-surface depth shape.
+
+The initial idea concerned instances from multiple object categories. Studying
+it requires multiview images, instance regions, depth references and consistent
+orientation definitions. During data preparation, assembling a multicategory
+collection that met these requirements proved difficult, while collecting and
+annotating it ourselves required substantial effort. We therefore begin with
+vehicles as a concrete test case. Their front and rear provide clear directional
+references. Virtual KITTI 2~\cite{cabon2020vkitti2} supplies road scenes and
+corresponding annotations, while 3DRealCar~\cite{du2025realcar} supplies RGB-D
+observations captured around vehicles. Together they support an experimental
+study of observation angle and local depth shape.
+
+Our early exploration followed a direct route: predict the observation angle
+and feed it to a depth refinement network. This did not yield the expected
+improvement, prompting us to reconsider how angle information should be used.
+To let angle annotations guide shape learning, we instead retain them during
+training: an angle-conditioned teacher learns geometric relationships and
+transfers its depth shape and spatial feature relations to a student without
+angle input. Following the privileged-information and distillation
+framework~\cite{lopez2016distillation}, deployment needs only RGB, prior depth
+and instance masks.
+
+Shape learning also requires an appropriate evaluation. Moving all predicted
+vehicle depths closer or farther can reduce absolute error without changing
+the depth differences between its front, side and other surfaces. To examine
+the internal structure that motivated this work, we model and evaluate vehicle
+distance and mean-centered instance depth shape separately. A teacher without
+angle input and a directly supervised student provide matched architectural
+controls.
+
+Viewpoint coverage became a further issue in the vehicle experiments. We
+introduced 3DRealCar to supply real multiview shape supervision, but early
+training with the scan data mainly improved the scan domain and transferred
+poorly to road images. This motivated joint RGB-D reprojection: transform both
+appearance and geometry toward road-camera observation conditions, then
+combine scale-free shape supervision with metric road-depth supervision.
+
+Following this exploration, we conduct controlled experiments on
+viewpoint-privileged training, angle-free student distillation and real-vehicle
+data adaptation, using both a depth baseline built with an ImageNet-pretrained
+ResNet-18 and the outdoor metric Base model of Depth Anything
+V2~\cite{yang2024dav2}. Matched architectures, initialization and training
+settings separate the effects of angle information, additional real data and
+shared distance correction on vehicle depth estimation. Within-vehicle shape
+error provides a direct test of the original research idea.
+
+\section{Problem Formulation}
+\label{sec:problem}
+\subsection{Instance Depth Refinement Task}
+Given RGB $I$, prior depth $D_0$ and instance mask $M_i$, the refiner estimates
+visible vehicle depth from the corresponding crops, preserving $D_0$ outside
+instances.
+
+\subsection{Observation Angle}
+The camera axes $x$, $y$ and $z$ point right, down and forward. Let $h$ and $t$
+denote vehicle forward direction and center. The horizontal observation angle
+follows the road-data convention:
+\begin{equation}
+\alpha=\operatorname{wrap}\left[
+\operatorname{atan2}(-h_z,h_x)-\operatorname{atan2}(t_x,t_z)\right].
+\end{equation}
+Here $\operatorname{wrap}$ returns an angle in $[-\pi,\pi]$. Front/rear views
+are approximately positive/negative 90 degrees; labels use
+$(\cos\alpha,\sin\alpha)$.
+
+\subsection{Shape Target and Supervision}
+To separate distance and internal shape, define masked centering by
+\begin{equation}
+C_M(z)=\left(z-\frac{\sum_p M(p)z(p)}{\sum_p M(p)}\right)M.
+\end{equation}
+The target is $s_i^*=C_{V_i}(D^*)$, where $D^*$ is reference depth and $V_i$
+contains valid vehicle pixels. For raw prediction $q_i$, the output is
+$s_i=C_{M_i}(q_i)$, in metres for road data. We minimize reference-shape error
+and evaluate vehicle distance separately. Angle and depth labels supervise
+training; deployment uses only RGB, prior depth and masks.
+
+\section{Viewpoint-Privileged Depth Refinement}
+\subsection{Framework and Distance Correction}
+A U-shaped encoder--decoder predicts $q_i$ from Section~\ref{sec:problem};
+inference centers it using the instance mask.
+A shared frozen scalar module predicts vehicle-distance offset $a_i$.
+Interpolate and recenter shape at original resolution, then update vehicle
+pixels by
+\begin{equation}
+D_i(p)=\operatorname{mean}_{M_i}(D_0)+a_i+s_i(p).
+\end{equation}
+Outside masks, depth remains $D_0$. Shapes control internal depth; $a_i$ shifts
+its mean. The prior combines an ImageNet-initialized
+ResNet-18~\cite{he2016resnet} encoder and skip-connected convolutional decoder,
+trained on road data. Input is 640 by 192 RGB; output is
+$80\operatorname{sigmoid}(z)$ metres. Predicted masks use frozen COCO
+Mask R-CNN~\cite{he2017maskrcnn} with ResNet-50 FPN, score threshold 0.5 and
+minimum area 1000 pixels. The three-layer distance head pools masked features,
+coarse mean depth and mask area. Its target is measured minus prior mean
+depth; it is shared and frozen across shape comparisons.
+
+\subsection{Privileged and Matched Teachers}
+Both teachers receive RGB, $D_0/80$ and the mask. Teacher D additionally receives
+constant maps $\cos\alpha_i$ and $\sin\alpha_i$, encoding the horizontal
+observation angle. Teacher B receives zero maps in these channels. The seven
+input channels feed identical encoder--decoders with channel widths
+24, 48, 96 and 128. Their output convolution is initially zero.
+
+For maps $u$ and $v$, the shape objective is
+\begin{equation}
+\mathcal L_G(u,v)=\|C_V(u)-C_V(v)\|_{1,V}
++2\|\nabla(u-v)\|_{1,V},
+\end{equation}
+where pixel and adjacent-pair losses are averaged over valid pixels and pairs.
+Both teachers minimize $\mathcal L_G(s_T,s^*)$.
+
+\subsection{Angle-Free Student}
+The student has the same depth architecture and always receives zero angle
+channels. Teacher outputs are computed offline for training crops. Output
+transfer minimizes
+\begin{equation}
+\mathcal L_S=\mathcal L_G(s_S,s^*)+
+\lambda\mathcal L_G(s_S,s_T).
+\end{equation}
+A spatial variant also transfers depth differences at offsets 4, 8 and 16.
+For valid pixel pairs $\mathcal P_h$ at offset $h$, let
+$\delta_{pq}s=s(p)-s(q)$ and define
+\begin{equation}
+\mathcal R(s_S,s_T)=\frac{1}{3}\sum_{h\in\{4,8,16\}}
+\operatorname{mean}_{(p,q)\in\mathcal P_h}
+|\delta_{pq}s_S-\delta_{pq}s_T|.
+\end{equation}
+Its distillation term is $\lambda(\mathcal L_G+\mathcal R)$.
+Teacher B supplies a matched distillation control. Directly supervised
+students use $\lambda=0$.
+
+\subsection{Transported Spatial Affinities}
+Both students share B visual initialization. The teacher processes original
+crops; student RGB, depth, mask and reference shape are reflected together
+with probability 0.5. Transporting teacher depth and features by the same
+reflection preserves original-view prediction quality.
+
+At the 8 by 8 bottleneck and 16 by 16 decoder feature, channel-normalized vectors
+define spatial affinity
+\begin{equation}
+A_l(p,q)=\frac{F_l(p)^{\mathsf T}F_l(q)}
+{\|F_l(p)\|_2\|F_l(q)\|_2}.
+\end{equation}
+Outer products of area-pooled mask weights $m_l$ form pair weights $W_l$.
+The affinity objective is
+\begin{equation}
+\mathcal L_A=\tfrac12\sum_l\|A_{S,l}-A_{T,l}\|_{1,W_l},
+\end{equation}
+Weighted means compare spatial relations without channel correspondence.
+The selected loss is
+\begin{equation}
+\mathcal L=\mathcal L_G(s_S,s^*)+
+0.1[\mathcal L_G(s_S,s_T)+\mathcal R]+0.5\mathcal L_A.
+\end{equation}
+Both distilled students use this loss. The direct baseline shares B
+initialization, reflections and 15 further epochs. Removing the two unused
+angle-input channels gives identical five-channel deployment architectures.
+
+\subsection{Real-Shape Transfer Protocol}
+Measured camera-axis depth and calibrated 3DRealCar
+poses~\cite{du2025realcar} provide supervision. Confidence-2 pixels inside
+frozen predicted masks supervise shape. Multiview back-projection aligns each
+vehicle's points; robust long-axis extent $L_c$ and ground-point removal give
+the auxiliary target
+\begin{equation}
+r_j=\frac{4.5}{L_c}C_{V_j}(Z_j).
+\end{equation}
+The common unknown depth/length scale cancels. Reference length 4.5 fixes a
+numerical unit; road supervision retains metres. A training-only relative-shape
+head shares decoder features while allowing different target scales.
+
+For angle labels, we check each vehicle axis's forward sign using RGB and
+transform the axis and center by camera pose, following
+Section~\ref{sec:problem}. A two-output head pools masked bottleneck features
+to predict a unit vector, supervised by $(\cos\alpha,\sin\alpha)$ with cosine
+loss. Branches share B initialization and retain D-teacher geometry and
+affinity supervision on road crops.
+
+\subsection{Joint RGB-D Reprojection}
+Elevated scanner captures and road cameras view different depth components.
+In the expanded training set, scanner optical elevation has median 14.87
+degrees, compared with 0.04 degrees for road observations. We therefore
+reproject appearance and geometry together to a horizontal road camera.
+Let $\boldsymbol\xi$ be centered left/up/forward coordinates normalized by
+$4.5/L_c$. A constant axis conversion $A$ maps them to front/down/left.
+For a training road placement with reference length $L_r$, render
+\begin{equation}
+\begin{aligned}
+P'&=R_y(\alpha+\beta)\frac{L_r}{4.5}A\boldsymbol\xi+t',\\
+\beta&=\operatorname{atan2}(t'_x,t'_z).
+\end{aligned}
+\end{equation}
+Here $t'$ aligns the reconstructed floor to the road placement; $R_y$ changes
+horizontal orientation. Projection with the road intrinsics preserves the
+original $\alpha$ while changing camera elevation. Six neighboring captured
+views supply RGB points. Filled geometry carries appearance in scanner holes;
+only measured points supply depth targets. Separate nearest-depth rasterization
+retains measured supervision. Training-scene depth determines foreground
+occlusion. Old-car pixels are filled from nearby background, and the frozen
+RGB depth network recomputes $D_0$ on the composite scene.
+
+The auxiliary set retains 18 cars and 466 view labels in original order,
+with 23--42 examples per each of sixteen angular bins. Controls share road
+order, reflection draws and update count. Batches contain 16 road and 8
+auxiliary crops; training uses 15 epochs, cosine decay, base learning rate
+0.0003 and head rate 0.0001. Relative-shape loss weight is 0.1; view-head
+cosine loss weight is 0.05 on each batch type. Extra-road controls normalize
+shape by labeled vehicle length and apply the same horizontal-depth
+transformation. The no-auxiliary arm retains road shape and view objectives.
+
+The new branch $s_R$ and frozen earlier student $s_0$ are combined by
+\begin{equation}
+s_{\mathrm{fused}}=0.75s_0+0.25s_R.
+\end{equation}
+Both outputs are centered in the instance mask. The same coefficient applies
+to all auxiliary controls and is fixed before confirmation seeds 7 and 123.
+Deployment physically removes both training heads and unused input channels.
+It evaluates two five-input shape networks using RGB, prior depth and mask;
+camera pose, angle labels and the renderer are used during training only.
+
+% BEGIN V14 METHOD
+\subsection{Residual Refinement of a Strong Metric Prior}
+We retrain refiners on frozen Depth Anything V2 outdoor metric Base priors, using official 518-input inference at native output resolution without test-GT scale fitting. Teachers and students share a small residual architecture:
+\begin{equation}
+s_k=C_M(D_{\rm DA})+C_M(r_k).
+\end{equation}
+The output layer starts at zero, preserving the prior prediction. Teacher B receives zero angle channels; D receives true angles. Students share B initialization, comparing direct supervision and B/D distillation. Three seeds train for 15 epochs; Scene18 shape error selects checkpoints including epoch zero. Relative-shape and view tasks, loss weights and the 0.25 fusion coefficient follow the preceding recipe. Updates within each vehicle mask are:
+\begin{equation}
+D_{\rm final}=D_{\rm DA}+C_M(\mathcal U[0.75r_D+0.25r_R])+a.
+\end{equation}
+Here $r$ is a crop residual, $\mathcal U$ interpolates to the native image and $M$ is the frozen predicted mask. The main comparison fixes $a=0$ to preserve vehicle mean depth before output clipping to 0.1--80 m. A separate zero-initialized shared distance module is selected only by Scene18 distance error and reported independently. All models are fixed before real-KITTI scoring.
+% END V14 METHOD
+
+\section{Experiments}
+\subsection{Data and Experimental Setup}
+Virtual KITTI 2~\cite{cabon2020vkitti2} supplies RGB, dense metric depth,
+instance masks and observation angles. Scene01/02/06 train the models;
+Scene18 selects recipes and checkpoints. Scene20 left camera supplies an
+exploratory evaluation set. The splits contain 3382, 995 and 3942 crops of
+128 by 128 pixels, respectively. The core experiment uses true masks.
+The earlier auxiliary-angle study and this teacher replication use separate
+run records. The current teacher replication uses no 3DRealCar initialization.
+
+The local real-data subset contains 28 passenger vehicles and 761 complete
+RGB/depth/confidence/pose captures. Confidence-2 filtering retains 639 crops.
+Geometric quality checks retain 18/3/2 vehicles and 466/83/60 crops for
+training/validation/testing, separated by vehicle identity. A raw crop needs
+at least 256 confident pixels covering 15\% of its predicted vehicle mask.
+Reprojection retains all 466 training labels, with at least 304 valid output
+pixels per crop and median confident coverage 69.3\%. The frozen earlier v8
+pilot uses 17 training vehicles and 434 crops, and its original 62 validation
+crops. Both versions share the same two test identities and 60 views.
+All refiner recipe and checkpoint selection uses Scene18. Test vehicle points
+are excluded from training, camera-height adaptation and the point renderer.
+
+For scanner evaluation, prediction and measured depth are independently
+centered and divided by their valid-pixel RMS, floored at $10^{-6}$.
+We report normalized shape MAE, correlation and the fraction of correctly
+ordered pixel pairs 8 pixels apart, with measured depth separation greater
+than 1\% of reconstructed vehicle length. This measures relative structure.
+An external KITTI~\cite{geiger2012kitti} road audit samples 80 uniformly spaced
+images from the public labeled training partition for evaluation only.
+Fixed predicted masks and projected laser points yield 119 cars in 53 images
+and 50250 measured points. GT boxes select reference car points; the refiner
+receives only RGB, prior depth and the predicted mask. All v8 weights and the
+fusion coefficient are fixed before this audit.
+After freezing v12, we draw 20 images per each of 20 index strata with random
+seed 20261126, excluding the original 80 images. The additional 400 frames
+yield 627 cars, 264 images and 279410 laser points under the same eligibility
+rules. Model hashes and confirmation criteria precede new-image access; no
+training or tuning follows. We report the two cohorts separately and use
+5000 image-cluster paired bootstrap draws.
+
+
+Teachers and cold-start students train for 15 epochs with batch size 16,
+AdamW learning rate $3\times10^{-4}$ and seeds 42, 7 and 123.
+Seed-42 student pilots use distillation weight 0.5. Model selection minimizes
+mean validation shape MAE, with each vehicle observation weighted equally.
+The principal metric centers predicted and reference depths separately within
+the valid vehicle region. We additionally measure spatial depth differences.
+
+Viewpoint coverage is uneven: the observation-angle interval from
+$-90^\circ$ to $-45^\circ$ contains 69 training crops and 661 validation crops.
+This validation diagnostic motivates the reflection experiment. Scene20 right
+camera supplies an additional 3953 valid crops from 837 frames. It is an
+additional view of the same scene and is reserved until the student recipe
+is frozen. All recipe selection uses Scene18.
+
+Training histories, recipe decisions and per-vehicle scores are retained.
+
+\subsection{Privileged Teacher and Student Comparisons}
+\begin{table}[t]
+\centering
+\caption{Teacher shape MAE in metres. B has no angle input; D receives true angle.}
+\label{tab:teachers}
+\begin{tabular}{lrrrr}
+\hline
+Seed & Val B & Val D & Eval B & Eval D \\
+\hline
+42 & 0.260 & 0.186 & 0.382 & 0.254 \\
+7 & 0.252 & 0.184 & 0.365 & 0.282 \\
+123 & 0.239 & 0.186 & 0.353 & 0.246 \\
+Mean & 0.250 & 0.185 & 0.367 & 0.261 \\
+\hline
+\end{tabular}
+\end{table}
+Teacher D improves in all three seeds (Table~\ref{tab:teachers}), reducing mean
+evaluation MAE by 28.9\%. Holding seed-42 teacher weights and validation images
+fixed gives 0.186 m with correct angles, 0.272 m with zero angle maps,
+0.310 m with opposite angles, and 0.304 m with shuffled angles.
+
+\begin{table}[t]
+\centering
+\caption{Selected students: mean and sample standard deviation over three seeds.
+Left and right camera columns report evaluation shape MAE in metres.}
+\label{tab:students}
+\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lrrr}
+\hline
+Method & Validation & Left & Right \\
+\hline
+Direct & $0.168\pm0.005$ & $0.320\pm0.023$ & $0.332\pm0.027$ \\
+B distill & $0.168\pm0.003$ & $0.316\pm0.012$ & $0.327\pm0.013$ \\
+D distill & $0.165\pm0.006$ & $0.311\pm0.020$ & $0.322\pm0.022$ \\
+\hline
+\end{tabular}
+\end{table}
+Table~\ref{tab:students} compares direct supervision and the two matched
+distillation teachers. D distillation reduces mean left-camera MAE by 3.05\%
+relative to direct supervision and by 1.58\% relative to B distillation.
+The right-camera reductions are 3.11\% and 1.50\%, respectively. Two of the
+three evaluation seeds improve over direct supervision in each camera.
+
+For the left camera, the seed-averaged paired difference D minus direct
+supervision is $-0.00976$ m, with a track-cluster 95\% interval of
+$[-0.01331,-0.00563]$ m; 85 of 123 tracks improve. D minus B distillation is
+$-0.00498$ m, with interval $[-0.00909,-0.00037]$ m; 71 of 123 tracks improve.
+Right-camera intervals are $[-0.01401,-0.00610]$ m against direct supervision
+and $[-0.00829,-0.00077]$ m against B distillation. These intervals resample
+vehicle tracks and average per-observation errors over the three seeds.
+
+\subsection{Additional Heading Confirmation}
+After a further validation-only refinement, we retain the preceding frozen
+recipe and evaluate Scene20 with the previously unscored 15-degree-left camera
+heading. It supplies 4118 valid vehicle crops from 837 frames. Mean shape MAE
+is $0.3236\pm0.0242$ m for direct supervision, $0.3233\pm0.0091$ m for B
+distillation and $0.3177\pm0.0221$ m for D. The reductions are 1.82\% and
+1.74\%, respectively. The track-cluster interval for D minus direct supervision
+is $[-0.00878,-0.00235]$ m. For D minus B it is $[-0.01106,0.00043]$ m,
+with 68 of 122 tracks improving. This is an additional heading of the same
+scene; the recipe decision precedes evaluation of these crops.
+
+\subsection{Original Resolution and Predicted Masks}
+
+\begin{table}[t]
+\centering
+\caption{Seed-42 original-resolution shape MAE/m and full-image AbsRel.
+True masks use 837 frames; predicted masks use 120 fixed frames.}
+\label{tab:full}
+\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lrrrr}
+\hline
+Method & GT shape & Pred shape & GT AbsRel & Pred AbsRel \\
+\hline
+Direct & 0.342 & 0.927 & 0.27481 & 0.27861 \\
+B distill & 0.328 & 0.916 & 0.27481 & 0.27860 \\
+D distill & 0.320 & 0.915 & 0.27493 & 0.27873 \\
+\hline
+\end{tabular}
+\end{table}
+Table~\ref{tab:full} shows that shape improvement persists after original-image
+fusion. The predicted-mask D improvement over direct supervision is 1.35\%;
+its improvement over B distillation is 0.16\%. Shared distance offsets keep
+vehicle mean-depth correction common. Full-image AbsRel increases slightly
+for D despite lower centered shape error. The flat-shape control scores
+0.554 m with true masks.
+
+\subsection{Validation-Driven Refinements}
+Seed-42 cold-start D output distillation gives 0.2438 m validation MAE;
+spatial-difference transfer gives 0.2400 m. With shared B initialization and
+reflection, geometry and relation transfer gives 0.1617 m, while transported
+affinity transfer gives the selected 0.1610 m. On 64 fixed training crops,
+teacher D error rises from 0.1264 m on original images to 0.2956 m on reflected
+images. Transporting original-view teacher predictions preserves the better
+reference. Centering features before affinity construction gives 0.1646 m at
+weight 0.1 and 0.1627 m at weight 0.3, against 0.1672 m for matched B at weight
+0.3. These variants retain the selected recipe. The road-only study contains
+six teachers and thirty students, or 36 training runs; full histories are archived.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/v5_teacher_student.png}
+\caption{Teacher conditioning and student transfer. Error bars show sample
+standard deviation over three training seeds.}
+\label{fig:transfer}
+\end{figure}
+Figure~\ref{fig:transfer} contrasts the teacher conditioning gap with the
+smaller improvements after transfer to an angle-free student.
+
+\subsection{Real-Data Validation Pilot}
+Seed-42 Scene18 MAE for no auxiliary/extra road/real supervision is
+0.168236/0.169821/0.166827 m before fusion and
+0.159902/0.159764/0.159366 m after fusion, against original 0.161035 m.
+These validation-only pilots select the recipe for subsequent frozen-seed
+confirmation. Weight interpolation fails to reproduce the output-fusion gain.
+
+At depth-selected checkpoints, training-only view-head angular errors on road
+validation/held-out real vehicles are 14.25/19.28 degrees for real supervision,
+24.43/87.71 for no auxiliary loss and 23.38/79.25 for extra road.
+Deployment removes these heads.
+
+Raw-real three-seed fusion improves validation but trails both road controls
+on evaluation (Table~\ref{tab:realtransfer}). Seed-42 object-coordinate
+supervision gives real/extra-road/no-auxiliary MAE of
+0.167904/0.159425/0.165517 m; a frozen-encoder residual gives
+0.160813/0.160632/0.158450 m. Neither improves the matched controls.
+Training-label alignment removes scanner depth's vertical component using
+camera pose and object height. Median scanner elevation is about 15 degrees;
+vertical-component RMS is 28.5\% of centered-depth RMS. With 466 training
+images and fixed fusion, raw-real/aligned labels give 0.160285/0.159897 m,
+against extra road 0.159993 m and no auxiliary loss 0.159355 m.
+Label alignment improves transfer but trails the no-auxiliary control.
+
+Joint RGB-D reprojection retains all 18 cars and 466 source-view labels,
+reaching fused seed-42 MAE of 0.158505 m, below the four preceding controls.
+The processing recipe and fusion are frozen before repeating all three
+matched arms with seeds 7 and 123.
+\begin{table}[t]
+\centering
+\caption{Raw-real v8 fusion: three-seed mean shape MAE in metres.}
+\label{tab:realtransfer}
+\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lrrrr}
+\hline
+Split & Original & No aux. & Extra road & Real \\
+\hline
+Validation & 0.165329 & 0.164119 & 0.164213 & 0.163030 \\
+Left & 0.310702 & 0.308379 & 0.308169 & 0.309171 \\
+Right & 0.322151 & 0.319780 & 0.319371 & 0.320332 \\
+Heading right & 0.328465 & 0.327513 & 0.327062 & 0.327711 \\
+\hline
+\end{tabular}
+\end{table}
+
+\subsection{Held-Out Real Vehicles and Real Roads}
+Table~\ref{tab:realeval} reports the frozen three-seed real-vehicle test.
+Real supervision lowers normalized shape MAE by 10.8\% against extra-road
+supervision and by 11.4\% against no auxiliary supervision. All three training
+seeds and both held-out vehicle identities improve against both controls.
+The 60 views comprise 44 sedan and 16 SUV views; they represent two independent
+vehicle identities. Error bars across seeds describe training variability.
+Depth-order accuracy rises from 0.7805 to 0.8277 against extra-road supervision.
+\begin{table}[t]
+\centering
+\caption{Raw-real v8: unseen real-car shape, three-seed mean and sample standard deviation.
+NMAE is dimensionless; order is the correct depth-order fraction.}
+\label{tab:realeval}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrr}
+\hline
+Method & NMAE & Order \\
+\hline
+Original & $0.6684\pm0.0235$ & 0.7854 \\
+No aux. & $0.6685\pm0.0218$ & 0.7812 \\
+Extra road & $0.6638\pm0.0259$ & 0.7805 \\
+Real cars & $0.5924\pm0.0195$ & 0.8277 \\
+\hline
+\end{tabular}
+\end{table}
+\begin{samepage}
+For raw-real v8, KITTI laser-point shape MAE is 0.348382 m for the original
+student, 0.347194 m for no auxiliary supervision, 0.346371 m for extra-road
+supervision, and 0.347906 m for real-car supervision. The real-data result
+improves the original by 0.14\% and remains worse than both matched controls.
+The current transfer benefit is concentrated in close-range scanner imagery;
+the real-road audit identifies the remaining adaptation problem.
+\end{samepage}
+
+% BEGIN V12 CONFIRMATION
+\subsection{Camera-Aligned Confirmation}
+The joint RGB-D recipe is fixed before confirmation seeds 7 and 123. All nine matched branches finish 15 epochs. Real reprojection improves validation in every seed against both auxiliary controls, reducing three-seed mean MAE by 0.77\% against no auxiliary loss and 0.66\% against extra-road supervision. Table~\ref{tab:reproject} reports the scored road conditions. In both reserved conditions, real supervision improves the original and extra-road models; no-auxiliary fusion retains a lower observation-weighted mean. Track-paired differences and seed-level results are archived for each condition.
+\begin{table}[t]
+\centering
+\caption{Joint RGB-D reprojection (v12): three-seed mean shape MAE/m. The 30-degree view and overcast are reserved conditions; other road conditions are prior diagnostics.}
+\label{tab:reproject}
+\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lrrrr}
+\hline
+Condition & Original & No aux. & Extra road & Real \\
+\hline
+Validation & 0.165329 & 0.164278 & 0.164102 & 0.163012 \\
+30-degree view & 0.362466 & 0.360296 & 0.361933 & 0.360726 \\
+Overcast & 0.287431 & 0.284586 & 0.285782 & 0.285038 \\
+Left & 0.310702 & 0.306360 & 0.308446 & 0.307329 \\
+Right & 0.322151 & 0.317490 & 0.319651 & 0.318836 \\
+15-degree view & 0.328465 & 0.324811 & 0.326764 & 0.325937 \\
+\hline
+\end{tabular}
+\end{table}
+% END V12 CONFIRMATION
+
+% BEGIN V12 KITTI
+\subsection{Measured Real-Road Transfer}
+On the original 80-frame KITTI diagnostic, joint reprojection reduces
+three-seed shape MAE by 0.93\% against no auxiliary supervision and 0.87\%
+against extra-road supervision, improving in every seed. All model parameters
+and fusion coefficients are selected on Scene18.
+
+The additional 400-frame confirmation retains the models, mask matching and
+laser-point scoring rules. Real supervision yields 0.310575 m, compared with
+0.313737 m for no auxiliary loss and 0.313608 m for extra-road supervision:
+reductions of 1.01\% and 0.97\%, respectively. All three seeds improve over
+both controls. The image-cluster 95\% intervals for real minus no auxiliary
+and real minus extra road are $[-0.004084,-0.002312]$ m and
+$[-0.003897,-0.002230]$ m. This meets the recorded confirmation rule: lower
+mean error, at least 2/3 improved seeds and an interval upper bound below zero
+for each matched control. Table~\ref{tab:kittiv12} separates the two cohorts.
+\begin{table}[t]
+\centering
+\caption{KITTI measured car shape: three-seed means; MAE includes sample standard deviation. Original 80 sampled frames: 119 cars/53 images. New 400 sampled frames: 627 cars/264 images.}
+\label{tab:kittiv12}
+\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lrrr}
+\hline
+Method & Shape MAE/m & NMAE & Order \\
+\hline
+\multicolumn{4}{c}{Original 80-frame diagnostic} \\
+\hline
+Original & $0.3484\pm0.0022$ & 0.4947 & 0.8098 \\
+No aux. & $0.3469\pm0.0035$ & 0.4900 & 0.8125 \\
+Extra road & $0.3467\pm0.0023$ & 0.4897 & 0.8126 \\
+Real & $0.3437\pm0.0013$ & 0.4873 & 0.8145 \\
+\hline
+\multicolumn{4}{c}{New 400-frame confirmation} \\
+\hline
+Original & $0.3162\pm0.0047$ & 0.4762 & 0.8198 \\
+No aux. & $0.3137\pm0.0052$ & 0.4726 & 0.8219 \\
+Extra road & $0.3136\pm0.0051$ & 0.4721 & 0.8222 \\
+Real & $0.3106\pm0.0036$ & 0.4702 & 0.8232 \\
+\hline
+\end{tabular}
+\end{table}
+At original resolution, seed-42 shape MAE is 0.317182 m for real supervision,
+0.318092 m for no auxiliary loss and 0.317741 m for extra-road supervision.
+With predicted masks, values are 0.913131, 0.912684 and 0.911462 m. Full-image
+AbsRel does not improve.\par
+\begin{samepage}
+The aligned model's held-out scanner NMAE is 0.659908,
+against 0.666631 and 0.663032; the earlier raw-real model retains the larger
+scanner-domain gain in Table~\ref{tab:realeval}.
+\par\end{samepage}
+% END V12 KITTI
+
+% BEGIN V14 EXTERNAL
+\subsection{External Metric-Depth Models}
+We compare the official outdoor metric Small and Base models of Depth Anything V2\cite{yang2024dav2} at the same native-image laser pixels of all 627 cars. No test-GT scale or shift fitting is used. Our existing pipeline interpolates and pastes its residual at deployment resolution, averaged over three seeds. This native-pixel comparison is reported separately from the crop-shape sampling in Table~\ref{tab:kittiv12}.
+\begin{table}[t]
+\centering
+\caption{Native KITTI laser-pixel comparison, instance-equal errors in metres. Our existing pipeline is averaged over three seeds.}
+\label{tab:externalv14}
+\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lrrr}
+\hline
+Model & Abs. MAE & Shape MAE & Mean error \\
+\hline
+Original DepthNet & 2.942395 & 1.385049 & 2.627515 \\
+Existing pipeline & 2.549877 & 0.330036 & 2.505502 \\
+DA-V2 Small & 2.177104 & 1.434233 & 1.882707 \\
+DA-V2 Base & 2.144031 & 1.288819 & 1.967358 \\
+\hline
+\end{tabular}
+\end{table}
+Base has lower vehicle absolute MAE, while our existing pipeline has lower centered shape MAE. The official outdoor model is trained on Virtual KITTI 2, with Scene18 and Scene20 in its public training list. Virtual-scene scores are therefore in-domain diagnostics; real KITTI supplies the principal external comparison.
+% END V14 EXTERNAL
+
+% BEGIN V14 STRONG RESULTS
+\subsection{Matched Training on the Strong Prior}
+Table~\ref{tab:strongv14} reports native laser-pixel errors under both fixed distance settings. Flat car fills each predicted mask with its prior mean, providing a no-shape-learning control. Seed-level records and all image-cluster intervals are retained in the full report.
+Against DA-V2 Base, real-car fusion absolute MAE increases by 2.57\% and shape MAE decreases by 69.26\%; shape improves in 3/3 seeds, with a 95\% image-cluster difference interval of $[-0.975555,-0.812660]$ m.
+Against no-auxiliary fusion, real-car fusion absolute MAE decreases by 0.02\% and shape MAE decreases by 1.12\%; shape improves in 3/3 seeds, with a 95\% image-cluster difference interval of $[-0.005067,-0.003939]$ m.
+Against extra-road fusion, real-car fusion absolute MAE decreases by 0.01\% and shape MAE decreases by 1.06\%; shape improves in 3/3 seeds, with a 95\% image-cluster difference interval of $[-0.004847,-0.003682]$ m.
+Angle-distilled shape error increases by 0.57\% against direct supervision and increases by 0.98\% against B distillation; real-car fusion decreases by 26.90\% against flat car.
+The shared-distance variant absolute MAE decreases by 33.47\% against unchanged Base and decreases by 27.58\% against mean-offset-only correction.
+The dense GT-mask Scene20 diagnostic covers 3942 cars: Base and real-car fusion absolute MAE are 3.021153 and 3.000120 m, with shape MAE 1.122211 and 0.406263 m. This scene appears in the official prior training list.
+\begin{table}[t]
+\centering
+\caption{Matched refinement of frozen DA-V2 Base: three-seed mean errors in metres. Upper rows fix $a=0$; lower rows use the same shared distance module.}
+\label{tab:strongv14}
+\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lrrr}
+\hline
+Method & Abs. MAE & Shape MAE & Mean error \\
+\hline
+DA-V2 Base & 2.144031 & 1.288819 & 1.967358 \\
+Flat car & 2.363757 & 0.541928 & 2.254078 \\
+Direct & 2.202316 & 0.398831 & 2.144932 \\
+B distill & 2.199950 & 0.397241 & 2.142857 \\
+D distill & 2.200340 & 0.401117 & 2.142460 \\
+No aux. fusion & 2.199418 & 0.400663 & 2.141694 \\
+Extra road fusion & 2.199287 & 0.400403 & 2.141696 \\
+Real-car fusion & 2.199081 & 0.396164 & 2.142155 \\
+\hline
+Mean offset only & 1.969777 & 1.288819 & 1.373661 \\
+Real + offset & 1.426525 & 0.396154 & 1.332710 \\
+\hline
+\end{tabular}
+\end{table}
+% END V14 STRONG RESULTS
+
+\begin{samepage}
+\section{Conclusion}
+With a lightweight depth prior, observation-angle privilege improves the teacher, and geometry and spatial-feature distillation transfer part of that gain to an angle-free student. Joint real RGB-D reprojection exceeds matched road controls on newly sampled KITTI images.
+
+On the strong Depth Anything Base prior, mean-preserving real-car fusion achieves 2.199 m absolute MAE and 0.396 m shape MAE; adding shared distance gives 1.427 m absolute MAE. Angle-distilled shape error increases by 0.57\% against direct supervision; real supervision decreases by 1.12\% and decreases by 1.06\% against no-auxiliary and extra-road controls. Matched controls separate refiner gains from the incremental contributions of angle and real data. Every deployed depth branch has five channels without an angle network; pixels outside vehicle masks retain the general depth prediction.
+\end{samepage}
+\begin{thebibliography}{99}
+\bibitem{cabon2020vkitti2}
+Y. Cabon, N. Murray, and M. Humenberger, Virtual KITTI 2,
+arXiv:2001.10773, 2020.
+\bibitem{lopez2016distillation}
+D. Lopez-Paz, L. Bottou, B. Sch\"olkopf, and V. Vapnik,
+Unifying Distillation and Privileged Information, in \emph{ICLR}, 2016.
+\bibitem{du2025realcar}
+X. Du, Y. Wang, H. Sun, et al., 3DRealCar: An In-the-wild RGB-D Car Dataset
+with 360-degree Views, in \emph{ICCV}, pp. 26488--26498, 2025.
+\bibitem{geiger2012kitti}
+A. Geiger, P. Lenz, and R. Urtasun, Are we ready for Autonomous Driving?
+The KITTI Vision Benchmark Suite, in \emph{CVPR}, 2012.
+\bibitem{he2016resnet}
+K. He, X. Zhang, S. Ren, and J. Sun, Deep Residual Learning for Image
+Recognition, in \emph{CVPR}, 2016.
+\bibitem{he2017maskrcnn}
+K. He, G. Gkioxari, P. Doll{\'a}r, and R. Girshick, Mask R-CNN,
+in \emph{ICCV}, 2017.
+\bibitem{yang2024dav2}
+L. Yang, B. Kang, Z. Huang, et al., Depth Anything V2,
+in \emph{NeurIPS}, 2024.
+\end{thebibliography}
+\end{document}

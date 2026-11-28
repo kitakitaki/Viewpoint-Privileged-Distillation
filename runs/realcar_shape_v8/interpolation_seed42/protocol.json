@@ -1,0 +1,23 @@
+{
+  "base": "runs\\angle_distill_v5\\student_warpD_f0.5_l0.1_seed42_initB_flip\\best.pt",
+  "coefficients": [
+    0.0,
+    0.1,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "families": [
+    "continued_distillation",
+    "joint_view_shape"
+  ],
+  "sources": [
+    "none",
+    "real",
+    "vkitti"
+  ],
+  "selection": "Scene18 only; compare real minimum against minima of both matched controls and the base; freeze before seeds 7/123 and test",
+  "outputs": "weight interpolation: one network; output interpolation: two networks; do not conflate compute",
+  "test_scores_used": false
+}

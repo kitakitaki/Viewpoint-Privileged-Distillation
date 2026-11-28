@@ -1,0 +1,2228 @@
+{
+  "header": {
+    "A": "序号",
+    "B": "数据文件夹名称",
+    "C": "品牌",
+    "D": "车型",
+    "E": "光泽",
+    "F": "车辆类型",
+    "G": "颜色",
+    "H": "图片",
+    "I": "拍摄圈数"
+  },
+  "nonempty_sheet_rows": 222,
+  "numbered_records": 200,
+  "unnumbered_records": 21,
+  "records": [
+    {
+      "number": "1",
+      "folder": "2024_09_10_18_14_13",
+      "brand": "日产",
+      "model": "轩逸",
+      "lighting": "standard",
+      "type": "Sedan（轿车）",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "2",
+      "folder": "2024_09_11_10_21_57",
+      "brand": "N/A",
+      "model": "N/A",
+      "lighting": "standard",
+      "type": "特殊车型-三轮车",
+      "color": "绿色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "3",
+      "folder": "2024_09_11_11_18_04",
+      "brand": "N/A",
+      "model": "N/A",
+      "lighting": "standard",
+      "type": "特殊车型-三轮车",
+      "color": "绿色",
+      "capture_laps": "3"
+    },
+    {
+      "number": null,
+      "folder": "2024_09_11_12_47_00",
+      "brand": "斯柯达",
+      "model": "晶锐",
+      "lighting": "standard",
+      "type": "Sedan（轿车）",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "4",
+      "folder": "2024_09_11_12_52_22",
+      "brand": "JINOO",
+      "model": "JINOO",
+      "lighting": "standard",
+      "type": "Sedan（轿车）",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "5",
+      "folder": "2024_9_12_10_28_22",
+      "brand": "福特",
+      "model": "全顺",
+      "lighting": "standard",
+      "type": "特殊车型",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "6",
+      "folder": "2024_9_12_16_22_02",
+      "brand": "大众",
+      "model": "帕萨特",
+      "lighting": "standard",
+      "type": "Sedan（轿车）",
+      "color": "黑色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "7",
+      "folder": "2024_9_12_16_37_32",
+      "brand": "大众",
+      "model": "高尔夫",
+      "lighting": "standard",
+      "type": "Sedan（轿车）",
+      "color": "灰色",
+      "capture_laps": "3"
+    },
+    {
+      "number": null,
+      "folder": "2024_9_12_16_47_06",
+      "brand": "N/A",
+      "model": "N/A",
+      "lighting": "standard",
+      "type": "特殊车型-三轮车",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": null,
+      "folder": "2024_9_12_16_49_19",
+      "brand": "N/A",
+      "model": "N/A",
+      "lighting": "standard",
+      "type": "特殊车型-三轮车",
+      "color": "粉红",
+      "capture_laps": "3"
+    },
+    {
+      "number": "8",
+      "folder": "2024_9_12_16_53_31",
+      "brand": "N/A",
+      "model": "N/A",
+      "lighting": "standard",
+      "type": "特殊车型-三轮车",
+      "color": "蓝色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "9",
+      "folder": "2024_9_12_16_56_42",
+      "brand": "N/A",
+      "model": "N/A",
+      "lighting": "standard",
+      "type": "特殊车型-三轮车",
+      "color": "黑色",
+      "capture_laps": "3"
+    },
+    {
+      "number": null,
+      "folder": "2024_9_19_14_43_02",
+      "brand": "吉利",
+      "model": "熊猫",
+      "lighting": "standard",
+      "type": "Sedan（轿车）",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "10",
+      "folder": "2024_9_19_14_46_59",
+      "brand": "N/A",
+      "model": "N/A",
+      "lighting": "standard",
+      "type": "特殊车型-三轮车",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": null,
+      "folder": "2024_9_19_14_50_10",
+      "brand": "N/A",
+      "model": "N/A",
+      "lighting": "standard",
+      "type": "特殊车型-三轮车",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": null,
+      "folder": "2024_9_19_14_57_09",
+      "brand": "本田",
+      "model": "艾力绅",
+      "lighting": "standard",
+      "type": "MPV（商务）",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": null,
+      "folder": "2024_9_19_15_00_38",
+      "brand": "本田",
+      "model": "艾力绅",
+      "lighting": "standard",
+      "type": "MPV（商务）",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": null,
+      "folder": "2024_9_19_15_03_18",
+      "brand": "奔驰",
+      "model": "奔驰GLC",
+      "lighting": "standard",
+      "type": "  SUV（越野车）  ",
+      "color": "黑色",
+      "capture_laps": "3"
+    },
+    {
+      "number": null,
+      "folder": "2024_9_19_15_06_45",
+      "brand": "大众",
+      "model": "帕萨特",
+      "lighting": "standard",
+      "type": "Sedan（轿车）",
+      "color": "黑色",
+      "capture_laps": "3"
+    },
+    {
+      "number": null,
+      "folder": "2024_9_19_15_12_18",
+      "brand": "N/A",
+      "model": "N/A",
+      "lighting": "standard",
+      "type": "特殊车型",
+      "color": "黄色",
+      "capture_laps": "3"
+    },
+    {
+      "number": null,
+      "folder": "2024_9_19_15_15_28",
+      "brand": "大众",
+      "model": "宝来",
+      "lighting": "standard",
+      "type": "Sedan（轿车）",
+      "color": "褐色",
+      "capture_laps": "3"
+    },
+    {
+      "number": null,
+      "folder": "2024_9_19_15_19_35",
+      "brand": "长城",
+      "model": "哈弗H2",
+      "lighting": "standard",
+      "type": "  SUV（越野车）  ",
+      "color": "灰色",
+      "capture_laps": "3"
+    },
+    {
+      "number": null,
+      "folder": "2024_9_19_15_22_21",
+      "brand": "开瑞",
+      "model": "优劲EV",
+      "lighting": "standard",
+      "type": "Van（货车、面包车）",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": null,
+      "folder": "2024_9_19_15_27_05",
+      "brand": "长安",
+      "model": "长安之星",
+      "lighting": "standard",
+      "type": "Van（货车、面包车）",
+      "color": "黄色",
+      "capture_laps": "3"
+    },
+    {
+      "number": null,
+      "folder": "2024_9_19_15_30_36",
+      "brand": "N/A",
+      "model": "N/A",
+      "lighting": "standard",
+      "type": "特殊车型-三轮车",
+      "color": "白色",
+      "capture_laps": null
+    },
+    {
+      "number": null,
+      "folder": "2024_9_19_15_35_28",
+      "brand": "N/A",
+      "model": "N/A",
+      "lighting": "standard",
+      "type": "特殊车型",
+      "color": "黄色",
+      "capture_laps": "3"
+    },
+    {
+      "number": null,
+      "folder": "2024_9_19_15_40_31",
+      "brand": "丰田",
+      "model": "卡罗拉",
+      "lighting": "standard",
+      "type": "Sedan（轿车）",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "11",
+      "folder": "2024_09_20_08_54_11",
+      "brand": "本田",
+      "model": "雅阁",
+      "lighting": "standard",
+      "type": "Sedan（轿车）",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "12",
+      "folder": "2024_09_20_08_57_37",
+      "brand": "别克",
+      "model": "威朗",
+      "lighting": "standard",
+      "type": "Sedan（轿车）",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "13",
+      "folder": "2024_09_21_09_23_17_anonymous _sedan",
+      "brand": "比亚迪",
+      "model": "海豹",
+      "lighting": "standard",
+      "type": "Sedan（轿车）",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "14",
+      "folder": "2024_09_21_09_30_15_anonymous_tricycle",
+      "brand": "N/A",
+      "model": "N/A",
+      "lighting": "standard",
+      "type": "特殊车型-三轮车",
+      "color": "绿色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "15",
+      "folder": "2024_09_21_09_39_41_anonymous_tricycle",
+      "brand": "N/A",
+      "model": "N/A",
+      "lighting": "standard",
+      "type": "特殊车型-三轮车",
+      "color": "黑色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "16",
+      "folder": "2024_09_21_09_42_15_anonymous_tricycle",
+      "brand": "N/A",
+      "model": "N/A",
+      "lighting": "standard",
+      "type": "特殊车型-三轮车",
+      "color": "蓝色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "17",
+      "folder": "2024_09_21_09_48_30_anonymous_tricycle",
+      "brand": "本田",
+      "model": "CR-V",
+      "lighting": "standard",
+      "type": "Sedan（轿车）",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "18",
+      "folder": "2024_09_21_ 09_53 _33 anonymous tricycle",
+      "brand": "N/A",
+      "model": "N/A",
+      "lighting": "standard",
+      "type": "特殊车型-三轮车",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "19",
+      "folder": "2024_09_21_10 _00_13_anonymous tricycle",
+      "brand": "N/A",
+      "model": "N/A",
+      "lighting": "standard",
+      "type": "特殊车型-三轮车",
+      "color": "米色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "20",
+      "folder": "2024_09 _21 _10 _02 _57 anonymous tricycle",
+      "brand": "N/A",
+      "model": "N/A",
+      "lighting": "standard",
+      "type": "特殊车型-三轮车",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "21",
+      "folder": "2024_09_21_10_31_05 anonymous tricycle",
+      "brand": "N/A",
+      "model": "N/A",
+      "lighting": "standard",
+      "type": "特殊车型-三轮车",
+      "color": "黑色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "22",
+      "folder": "2024_09_21_10 _33_31_anonymous tricycl",
+      "brand": "N/A",
+      "model": "N/A",
+      "lighting": "standard",
+      "type": "特殊车型-三轮车",
+      "color": "黑色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "23",
+      "folder": "2024 _09_21_10_39_58_anonymous _seda",
+      "brand": "大众",
+      "model": "ID3",
+      "lighting": "standard",
+      "type": "Sedan（轿车）",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "24",
+      "folder": "2024 _09 _21 _10_42 _52_anonymous _sedan",
+      "brand": "别克",
+      "model": "阅朗",
+      "lighting": "standard",
+      "type": "Sedan（轿车）",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "25",
+      "folder": "2024 _09 _21 _10 _46_50_anonymous _SUV",
+      "brand": "凯翼",
+      "model": "炫界",
+      "lighting": "standard",
+      "type": "  SUV（越野车）  ",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "26",
+      "folder": "2024_09_ 21 _10_51_ 21 anonymous _Suv",
+      "brand": "东风",
+      "model": "风光S560",
+      "lighting": "standard",
+      "type": "  SUV（越野车）  ",
+      "color": "绿色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "27",
+      "folder": "2024 _09 _21 _10 _56 _00 anonymous _suv",
+      "brand": "比亚迪",
+      "model": "宋pro",
+      "lighting": "reflective",
+      "type": "  SUV（越野车）  ",
+      "color": "蓝色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "28",
+      "folder": "2024 _09 _21 _10 _59 _31_anonymous _SUV",
+      "brand": "吉利",
+      "model": "豪情",
+      "lighting": "standard",
+      "type": "  SUV（越野车）  ",
+      "color": "黑色",
+      "capture_laps": "3"
+    },
+    {
+      "number": null,
+      "folder": "2024 _09 _21 _11 _02_40 anonymous _sedan",
+      "brand": "北京现代",
+      "model": "瑞纳",
+      "lighting": "standard",
+      "type": "Sedan（轿车）",
+      "color": "白色",
+      "capture_laps": "2"
+    },
+    {
+      "number": "29",
+      "folder": "2024 _09 _21 _11 _05 _04 anonymous _sedan",
+      "brand": "奇瑞",
+      "model": "小蚂蚁",
+      "lighting": "standard",
+      "type": "Sedan（轿车）",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "30",
+      "folder": "2024 _09 _21 _11 _09 _11_anonymous _sedan",
+      "brand": "大众",
+      "model": "宝来",
+      "lighting": "standard",
+      "type": "Sedan（轿车）",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "31",
+      "folder": "2024 _09 _21 _14 _03 _06_anonymous _SUV",
+      "brand": "奥迪",
+      "model": "A6",
+      "lighting": "reflective",
+      "type": "  SUV（越野车）  ",
+      "color": "黑色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "32",
+      "folder": "2024 _09 _21 _14 _17 _04_anonymous _SUV",
+      "brand": "东风",
+      "model": "风光580",
+      "lighting": "standard",
+      "type": "  SUV（越野车）  ",
+      "color": "黑色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "33",
+      "folder": "2024 _09 _21 _15 _18 _54_anonymous_tricycl",
+      "brand": "N/A",
+      "model": "N/A",
+      "lighting": "standard",
+      "type": "特殊车型-三轮车",
+      "color": "黑色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "34",
+      "folder": "2024 _09 _21 _15 _23 _21_anonymous_tricycl",
+      "brand": "N/A",
+      "model": "N/A",
+      "lighting": "standard",
+      "type": "特殊车型-三轮车",
+      "color": "绿色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "35",
+      "folder": "2024 _09 _21 _15 _38 _43_anonymous_tricycl",
+      "brand": "N/A",
+      "model": "N/A",
+      "lighting": "standard",
+      "type": "特殊车型-三轮车",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "36",
+      "folder": "2024 _09 _21 _15 _45 _06_anonymous_tricycl",
+      "brand": "N/A",
+      "model": "N/A",
+      "lighting": "standard",
+      "type": "特殊车型-三轮车",
+      "color": "黑色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "37",
+      "folder": "2024 _09 _21 _15 _56 _16_anonymous_tricycl",
+      "brand": "N/A",
+      "model": "N/A",
+      "lighting": "standard",
+      "type": "特殊车型-三轮车",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "38",
+      "folder": "2024 _09 _21 _16 _17 _37_anonymous _sedan",
+      "brand": "N/A",
+      "model": "N/A",
+      "lighting": "standard",
+      "type": "Sedan（轿车）",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "39",
+      "folder": "2024 _09 _21 _16 _54 _30_anonymous_tricycl",
+      "brand": "N/A",
+      "model": "N/A",
+      "lighting": "standard",
+      "type": "特殊车型-三轮车",
+      "color": "黑色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "40",
+      "folder": "2024 _09 _21 _16 _58 _48_anonymous _sedan",
+      "brand": "大众",
+      "model": "高尔夫",
+      "lighting": "standard",
+      "type": "Sedan（轿车）",
+      "color": "咖色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "41",
+      "folder": "2024 _09 _21 _17 _01 _41_anonymous _sedan",
+      "brand": "奇瑞",
+      "model": "艾瑞泽8",
+      "lighting": "standard",
+      "type": "Sedan（轿车）",
+      "color": "黑色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "42",
+      "folder": "2024_09_23_10_18_22_anonymous_tricycl",
+      "brand": "N/A",
+      "model": "N/A",
+      "lighting": "standard",
+      "type": "特殊车型-三轮车",
+      "color": "黑色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "43",
+      "folder": "2024_09_23_10_30_07_anonymous _sedan",
+      "brand": "比亚迪",
+      "model": "海豚",
+      "lighting": "standard",
+      "type": "Sedan（轿车）",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "44",
+      "folder": "2024_09_23_10_35_56_anonymous_tricycl",
+      "brand": "N/A",
+      "model": "N/A",
+      "lighting": "standard",
+      "type": "特殊车型-三轮车",
+      "color": "咖色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "45",
+      "folder": "2024_09_23_10_40_39_anonymous_tricycl",
+      "brand": "N/A",
+      "model": "N/A",
+      "lighting": "standard",
+      "type": "特殊车型-三轮车",
+      "color": "绿色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "46",
+      "folder": "2024_09_23_10_45_08_anonymous _sedan",
+      "brand": "别克",
+      "model": "君威",
+      "lighting": "standard",
+      "type": "Sedan（轿车）",
+      "color": "咖色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "47",
+      "folder": "2024_09_23_10_51_00_anonymous_tricycl",
+      "brand": "N/A",
+      "model": "N/A",
+      "lighting": "standard",
+      "type": "特殊车型-三轮车",
+      "color": "黑色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "48",
+      "folder": "2024_09_23_10_54_54_anonymous_tricycl",
+      "brand": "N/A",
+      "model": "N/A",
+      "lighting": "standard",
+      "type": "特殊车型-三轮车",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "49",
+      "folder": "2024_09_23_10_58_15_anonymous_tricycl",
+      "brand": "N/A",
+      "model": "N/A",
+      "lighting": "standard",
+      "type": "特殊车型-三轮车",
+      "color": "绿色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "50",
+      "folder": "2024_09_23_11_13_10_anonymous_tricycl",
+      "brand": "N/A",
+      "model": "N/A",
+      "lighting": "standard",
+      "type": "特殊车型-三轮车",
+      "color": "绿色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "51",
+      "folder": "2024_09_23_11_17_48_anonymous _sedan",
+      "brand": "现代",
+      "model": "桑纳塔",
+      "lighting": "standard",
+      "type": "Sedan（轿车）",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "52",
+      "folder": "2024_09_24_09_00_40_anonymous_tricycl",
+      "brand": "N/A",
+      "model": "N/A",
+      "lighting": "standard",
+      "type": "特殊车型-三轮车",
+      "color": "黄色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "53",
+      "folder": "2024_09_24_09_08_02_anonymous_tricycl",
+      "brand": "N/A",
+      "model": "N/A",
+      "lighting": "standard",
+      "type": "特殊车型-三轮车",
+      "color": "黄黑色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "54",
+      "folder": "2024_09_24_09_11_04_anonymous_tricycl",
+      "brand": "N/A",
+      "model": "N/A",
+      "lighting": "standard",
+      "type": "特殊车型-三轮车",
+      "color": "黑色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "55",
+      "folder": "2024_09_24_09_17_54_anonymous _sedan",
+      "brand": "雪佛兰",
+      "model": "科鲁泽",
+      "lighting": "standard",
+      "type": "Sedan（轿车）",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "56",
+      "folder": "2024_09_24_09_19_09_anonymous_tricycl",
+      "brand": "N/A",
+      "model": "N/A",
+      "lighting": "standard",
+      "type": "特殊车型-三轮车",
+      "color": "黑色",
+      "capture_laps": "3"
+    },
+    {
+      "number": null,
+      "folder": "2024_09_24_09_24_22_anonymous_suv",
+      "brand": "魏牌",
+      "model": "vv5",
+      "lighting": "standard",
+      "type": "  SUV（越野车）  ",
+      "color": "红色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "57",
+      "folder": "2024_09_24_09_27_07_anonymous_suv",
+      "brand": "别克",
+      "model": "昂科拉",
+      "lighting": "standard",
+      "type": "  SUV（越野车）  ",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "58",
+      "folder": "2024_09_24_09_30_40_anonymous _sedan",
+      "brand": "奥迪",
+      "model": "Q3",
+      "lighting": "standard",
+      "type": "Sedan（轿车）",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "59",
+      "folder": "2024_09_24_09_34_59_anonymous _sedan",
+      "brand": "丰田",
+      "model": "威驰",
+      "lighting": "standard",
+      "type": "Sedan（轿车）",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": null,
+      "folder": "2024_09_24_10_02_05_anonymous_suv",
+      "brand": "吉利",
+      "model": "缤越",
+      "lighting": "standard",
+      "type": "  SUV（越野车）  ",
+      "color": "白色",
+      "capture_laps": null
+    },
+    {
+      "number": "60",
+      "folder": "2024_09_25_09_14_37_anonymous _sedan",
+      "brand": "斯柯达",
+      "model": "昕锐",
+      "lighting": "standard",
+      "type": "Sedan（轿车）",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "61",
+      "folder": "2024_09_25_09_18_10_anonymous _sedan",
+      "brand": "奔驰",
+      "model": "奔驰B级",
+      "lighting": "standard",
+      "type": "Sedan（轿车）",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "62",
+      "folder": "2024_09_25_09_22_24_anonymous _sedan",
+      "brand": "宝马",
+      "model": "7系",
+      "lighting": "reflective",
+      "type": "Sedan（轿车）",
+      "color": "黑色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "63",
+      "folder": "2024_09_25_09_26_26_anonymous _suv",
+      "brand": "福特",
+      "model": "翼虎",
+      "lighting": "standard",
+      "type": "  SUV（越野车）  ",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "64",
+      "folder": "2024_09_25_09_31_05_anonymous _sedan",
+      "brand": "斯柯达",
+      "model": "速派",
+      "lighting": "standard",
+      "type": "Sedan（轿车）",
+      "color": "灰色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "65",
+      "folder": "2024_09_25_09_33_57_anonymous _mpv",
+      "brand": "长安",
+      "model": "凌轩",
+      "lighting": "standard",
+      "type": "MPV（商务）",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "66",
+      "folder": "2024_09_25_09_51_48_anonymous _suv",
+      "brand": "五菱",
+      "model": "宝骏510",
+      "lighting": "standard",
+      "type": "  SUV（越野车）  ",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "67",
+      "folder": "2024_09_25_09_55_07_anonymous _sedan",
+      "brand": "五菱",
+      "model": "宝骏610",
+      "lighting": "standard",
+      "type": "Sedan（轿车）",
+      "color": "黑色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "68",
+      "folder": "2024_09_25_10_45_40_anonymous _suv",
+      "brand": "本田",
+      "model": "XR-V",
+      "lighting": "standard",
+      "type": "  SUV（越野车）  ",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "69",
+      "folder": "2024_09_25_10_48_44_anonymous _sedan",
+      "brand": "奇瑞",
+      "model": "QQ冰淇淋",
+      "lighting": "standard",
+      "type": "Sedan（轿车）",
+      "color": "紫色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "70",
+      "folder": "2024_09_25_14_21_59_anonymous _sedan",
+      "brand": "吉利",
+      "model": "熊猫mini",
+      "lighting": "standard",
+      "type": "Sedan（轿车）",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "71",
+      "folder": "2024_09_2514_32_55_anonymous _mpv",
+      "brand": "北汽",
+      "model": "北汽威旺306EV",
+      "lighting": "standard",
+      "type": "特殊车型",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "72",
+      "folder": "2024_09_25_14_39_40_anonymous _suv",
+      "brand": "奇瑞",
+      "model": "瑞虎5x",
+      "lighting": "standard",
+      "type": "  SUV（越野车）  ",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "73",
+      "folder": "2024_09_25_14_46_58_anonymous _suv",
+      "brand": "哈弗",
+      "model": "H6",
+      "lighting": "standard",
+      "type": "  SUV（越野车）  ",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "74",
+      "folder": "2024_09_25_14_59_27_anonymous _sedan",
+      "brand": "名爵",
+      "model": "MG4 EV",
+      "lighting": "standard",
+      "type": "Sedan（轿车）",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "75",
+      "folder": "2024_09_25_15_03_39_anonymous _sedan",
+      "brand": "本田",
+      "model": "飞度",
+      "lighting": "standard",
+      "type": "Sedan（轿车）",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "76",
+      "folder": "2024_09_25_15_08_55_anonymous _sedan",
+      "brand": "丰田",
+      "model": "卡罗拉",
+      "lighting": "standard",
+      "type": "Sedan（轿车）",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "77",
+      "folder": "2024_09_25_15_13_47_anonymous _sedan",
+      "brand": "江淮",
+      "model": "和悦",
+      "lighting": "standard",
+      "type": "Sedan（轿车）",
+      "color": "黑色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "78",
+      "folder": "2024_09_25_15_17_57_anonymous _suv",
+      "brand": "北京",
+      "model": "北京BW007",
+      "lighting": "standard",
+      "type": "  SUV（越野车）  ",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "79",
+      "folder": "2024_09_25_15_23_51_anonymous _Special models",
+      "brand": "大众",
+      "model": "朗逸",
+      "lighting": "standard",
+      "type": "特殊车型",
+      "color": "红色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "80",
+      "folder": "2024_09_26_09_10_53_anonymous _suv",
+      "brand": "本田",
+      "model": "缤智",
+      "lighting": "standard",
+      "type": "  SUV（越野车）  ",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "81",
+      "folder": "2024_09_26_09_14_41_anonymous _sedan",
+      "brand": "宝马",
+      "model": "5系",
+      "lighting": "reflective",
+      "type": "Sedan（轿车）",
+      "color": "黑色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "82",
+      "folder": "2024_09_26_09_18_35_anonymous _sedan",
+      "brand": "北京现代",
+      "model": "名图",
+      "lighting": "standard",
+      "type": "Sedan（轿车）",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "83",
+      "folder": "2024_09_26_09_25_50_anonymous _suv",
+      "brand": "北京现代",
+      "model": "盛达经典",
+      "lighting": "standard",
+      "type": "  SUV（越野车）  ",
+      "color": "咖色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "84",
+      "folder": "2024_09_26_09_35_15_anonymous _sedan",
+      "brand": "别克",
+      "model": "君威",
+      "lighting": "standard",
+      "type": "Sedan（轿车）",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "85",
+      "folder": "2024_09_26_09_42_48_anonymous _sedan",
+      "brand": "吉利",
+      "model": "帝豪",
+      "lighting": "standard",
+      "type": "Sedan（轿车）",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "86",
+      "folder": "2024_09_26_09_52_41_anonymous _suv",
+      "brand": "比亚迪",
+      "model": "宋plus",
+      "lighting": "standard",
+      "type": "  SUV（越野车）  ",
+      "color": "灰色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "87",
+      "folder": "2024_09_26_10_00_59_anonymous _sedan",
+      "brand": "东风雪铁龙",
+      "model": "雪铁龙C4L",
+      "lighting": "standard",
+      "type": "Sedan（轿车）",
+      "color": "黑色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "88",
+      "folder": "2024_09_26_10_07_50_anonymous _sedan",
+      "brand": "雪佛兰",
+      "model": "科沃兹",
+      "lighting": "standard",
+      "type": "Sedan（轿车）",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "89",
+      "folder": "2024_09_26_10_16_08_anonymous _sedan",
+      "brand": "大众",
+      "model": "速腾",
+      "lighting": "standard",
+      "type": "Sedan（轿车）",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "90",
+      "folder": "2024_09_26_13_29_43_anonymous _sedan",
+      "brand": "奇瑞",
+      "model": "QQ3",
+      "lighting": "standard",
+      "type": "Sedan（轿车）",
+      "color": "银色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "91",
+      "folder": "2024_09_26_13_32_03_anonymous _sedan",
+      "brand": "大众",
+      "model": "凌度",
+      "lighting": "standard",
+      "type": "Sedan（轿车）",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "92",
+      "folder": "2024_09_26_13_57_58_anonymous _sedan",
+      "brand": "比亚迪",
+      "model": "海鸥",
+      "lighting": "standard",
+      "type": "Sedan（轿车）",
+      "color": "米色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "93",
+      "folder": "2024_09_26_14_12_17_anonymous _van",
+      "brand": "长安",
+      "model": "欧诺",
+      "lighting": "standard",
+      "type": "特殊车型",
+      "color": "褐色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "94",
+      "folder": "2024_09_26_14_17_38_anonymous _suv",
+      "brand": "五菱",
+      "model": "宝骏510",
+      "lighting": "standard",
+      "type": "  SUV（越野车）  ",
+      "color": "褐色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "95",
+      "folder": "2024_09_26_14_18_08_anonymous _sedan",
+      "brand": "别克",
+      "model": "君越",
+      "lighting": "standard",
+      "type": "Sedan（轿车）",
+      "color": "黑色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "96",
+      "folder": "2024_09_26_14_27_20_anonymous _sedan",
+      "brand": "比亚迪",
+      "model": "F3 DM",
+      "lighting": "standard",
+      "type": "Sedan（轿车）",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "97",
+      "folder": "2024_09_26_14_45_13_anonymous _sedan",
+      "brand": "宝骏",
+      "model": "云朵",
+      "lighting": "standard",
+      "type": "Sedan（轿车）",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "98",
+      "folder": "2024_09_26_14_50_03_anonymous _sedan",
+      "brand": "雪佛兰",
+      "model": "科鲁泽320",
+      "lighting": "standard",
+      "type": "Sedan（轿车）",
+      "color": "灰色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "99",
+      "folder": "2024_09_26_15_07_14_anonymous _sedan",
+      "brand": "别克",
+      "model": "英朗",
+      "lighting": "standard",
+      "type": "Sedan（轿车）",
+      "color": "黑色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "100",
+      "folder": "2024_09_27_11_24_21_anonymous _sedan",
+      "brand": "丰田",
+      "model": "YARIS L致炫",
+      "lighting": "standard",
+      "type": "Sedan（轿车）",
+      "color": "蓝色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "101",
+      "folder": "2024_09_27_11_24_56_anonymous _sedan",
+      "brand": "比亚迪",
+      "model": "秦Plus",
+      "lighting": "standard",
+      "type": "Sedan（轿车）",
+      "color": "红色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "102",
+      "folder": "2024_09_27_11_25_36_anonymous _sedan",
+      "brand": "丰田",
+      "model": "凯美瑞",
+      "lighting": "standard",
+      "type": "Sedan（轿车）",
+      "color": "黑色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "103",
+      "folder": "2024_09_27_11_26_17_anonymous _suv",
+      "brand": "广汽",
+      "model": "传祺GS3",
+      "lighting": "standard",
+      "type": "  SUV（越野车）  ",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "104",
+      "folder": "2024_09_27_11_26_59_anonymous _sedan",
+      "brand": "现代",
+      "model": "伊兰特",
+      "lighting": "standard",
+      "type": "Sedan（轿车）",
+      "color": "黑色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "105",
+      "folder": "2024_09_27_11_27_44_anonymous _suv",
+      "brand": "江淮",
+      "model": "瑞风S5",
+      "lighting": "standard",
+      "type": "  SUV（越野车）  ",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "106",
+      "folder": "2024_09_27_11_28_38_anonymous _suv",
+      "brand": "吉利",
+      "model": "远景X6",
+      "lighting": "standard",
+      "type": "  SUV（越野车）  ",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "107",
+      "folder": "2024_09_27_11_29_25_anonymous _sedan",
+      "brand": "起亚",
+      "model": "福瑞迪",
+      "lighting": "standard",
+      "type": "Sedan（轿车）",
+      "color": "黑色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "108",
+      "folder": "2024_09_27_12_37_20_anonymous _sedan",
+      "brand": "比亚迪",
+      "model": "海鸥",
+      "lighting": "standard",
+      "type": "Sedan（轿车）",
+      "color": "黄色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "109",
+      "folder": "2024_09_27_13_34_12_anonymous _sedan",
+      "brand": "奥迪",
+      "model": "A4L",
+      "lighting": "standard",
+      "type": "Sedan（轿车）",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "110",
+      "folder": "2024_09_27_13_36_50_anonymous _sedan",
+      "brand": "五菱",
+      "model": "宏光miniev",
+      "lighting": "standard",
+      "type": "Sedan（轿车）",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "111",
+      "folder": "2024_09_27_13_45_26_anonymous _sedan",
+      "brand": "上汽",
+      "model": "CLEVER",
+      "lighting": "standard",
+      "type": "Sedan（轿车）",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "112",
+      "folder": "2024_09_27_13_53_28_anonymous _sedan",
+      "brand": "丰田",
+      "model": "思域",
+      "lighting": "standard",
+      "type": "Sedan（轿车）",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "113",
+      "folder": "2024_09_27_14_11_28_anonymous _sedan",
+      "brand": "奔驰",
+      "model": "C260L",
+      "lighting": "standard",
+      "type": "Sedan（轿车）",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "114",
+      "folder": "2024_09_27_14_13_08_anonymous _sedan",
+      "brand": "丰田",
+      "model": "凯美瑞",
+      "lighting": "standard",
+      "type": "Sedan（轿车）",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "115",
+      "folder": "2024_09_27_14_16_03_anonymous _sedan",
+      "brand": "大众",
+      "model": "golf",
+      "lighting": "standard",
+      "type": "Sedan（轿车）",
+      "color": "蓝色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "116",
+      "folder": "2024_09_27_14_21_03_anonymous _suv",
+      "brand": "吉利",
+      "model": "远景X3",
+      "lighting": "standard",
+      "type": "  SUV（越野车）  ",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "117",
+      "folder": "2024_09_27_14_54_26_anonymous _sedan",
+      "brand": "别克",
+      "model": "英朗",
+      "lighting": "standard",
+      "type": "Sedan（轿车）",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "118",
+      "folder": "2024_09_27_14_55_26_anonymous _mpv",
+      "brand": "现代",
+      "model": "库斯途",
+      "lighting": "standard",
+      "type": "MPV（商务）",
+      "color": "黑色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "119",
+      "folder": "2024_09_27_15_42_14_anonymous _suv",
+      "brand": "现代",
+      "model": "途胜",
+      "lighting": "standard",
+      "type": "  SUV（越野车）  ",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "120",
+      "folder": "2024_09_29_10_31_52_anonymous _mpv",
+      "brand": "东风",
+      "model": "菱智",
+      "lighting": "standard",
+      "type": "MPV（商务）",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "121",
+      "folder": "2024_09_29_10_32_55_anonymous _sedan",
+      "brand": "大众",
+      "model": "捷达",
+      "lighting": "standard",
+      "type": "Sedan（轿车）",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "122",
+      "folder": "2024_09_29_10_35_37_anonymous _suv",
+      "brand": "大众",
+      "model": "途观L",
+      "lighting": "standard",
+      "type": "  SUV（越野车）  ",
+      "color": "黑色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "123",
+      "folder": "2024_09_29_10_39_43_anonymous _sedan",
+      "brand": "上汽",
+      "model": "CLEVER",
+      "lighting": "standard",
+      "type": "Sedan（轿车）",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "124",
+      "folder": "2024_09_29_10_40_11_anonymous _suv",
+      "brand": "奔驰",
+      "model": "GLB",
+      "lighting": "reflective",
+      "type": "  SUV（越野车）  ",
+      "color": "黑色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "125",
+      "folder": "2024_09_29_10_40_41_anonymous _suv",
+      "brand": "奔驰",
+      "model": "GLB",
+      "lighting": "reflective",
+      "type": "  SUV（越野车）  ",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "126",
+      "folder": "2024_09_29_10_41_14_anonymous _sedan",
+      "brand": "大众",
+      "model": "polo",
+      "lighting": "standard",
+      "type": "Sedan（轿车）",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "127",
+      "folder": "2024_09_29_10_41_38_anonymous _suv",
+      "brand": "吉利",
+      "model": "缤越",
+      "lighting": "standard",
+      "type": "  SUV（越野车）  ",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "128",
+      "folder": "2024_09_29_10_42_07_anonymous _sedan",
+      "brand": "本田",
+      "model": "英仕派",
+      "lighting": "standard",
+      "type": "Sedan（轿车）",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "129",
+      "folder": "2024_10_04_09_16_53_anonymous _sedan",
+      "brand": "五菱宏光",
+      "model": "miniev",
+      "lighting": "standard",
+      "type": "Sedan（轿车）",
+      "color": "蓝色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "130",
+      "folder": "2024_10_04_09_37_26_anonymous _sedan",
+      "brand": "东风日产",
+      "model": "骐达TIIDA",
+      "lighting": "standard",
+      "type": "Sedan（轿车）",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "131",
+      "folder": "2024_10_04_09_44_13_anonymous _sedan",
+      "brand": "长安",
+      "model": "逸动",
+      "lighting": "standard",
+      "type": "Sedan（轿车）",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "132",
+      "folder": "2024_10_04_09_59_46_anonymous _sedan",
+      "brand": "长安铃木",
+      "model": "雨燕",
+      "lighting": "standard",
+      "type": "Sedan（轿车）",
+      "color": "黄色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "133",
+      "folder": "2024_10_04_13_49_12_special vehicles",
+      "brand": "五菱宏光",
+      "model": "五菱宏光小卡",
+      "lighting": "standard",
+      "type": "特殊车型",
+      "color": "银色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "134",
+      "folder": "2024_10_04_14_10_43_special vehicles",
+      "brand": "东风",
+      "model": "东风商用车",
+      "lighting": "standard",
+      "type": "特殊车型",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "135",
+      "folder": "2024_10_04_14_22_31_special vehicles",
+      "brand": "艾得机械",
+      "model": "机械车",
+      "lighting": "standard",
+      "type": "特殊车型",
+      "color": "黄色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "136",
+      "folder": "2024_10_04_14_32_24_special vehicles",
+      "brand": "江淮",
+      "model": "叉车",
+      "lighting": "standard",
+      "type": "特殊车型",
+      "color": "橘色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "137",
+      "folder": "2024_10_04_15_54_27_special vehicles",
+      "brand": "东风",
+      "model": "洒水车",
+      "lighting": "standard",
+      "type": "特殊车型",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "138",
+      "folder": "2024_10_04_15_59_10_special vehicles",
+      "brand": "江淮",
+      "model": "康铃",
+      "lighting": "standard",
+      "type": "特殊车型",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "139",
+      "folder": "2024_10_04_16_03_02_special vehicles",
+      "brand": "大众",
+      "model": "甲壳虫",
+      "lighting": "standard",
+      "type": "特殊车型",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "140",
+      "folder": "2024_10_04_16_06_12_special vehicles",
+      "brand": "江淮",
+      "model": "N/A",
+      "lighting": "standard",
+      "type": "特殊车型",
+      "color": "红色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "141",
+      "folder": "2024_10_04_16_41_38_special vehicles",
+      "brand": "杭州",
+      "model": "叉车",
+      "lighting": "standard",
+      "type": "特殊车型",
+      "color": "黄色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "142",
+      "folder": "2024_10_04_16_46_00_special vehicles",
+      "brand": "东风",
+      "model": "垃圾车",
+      "lighting": "standard",
+      "type": "特殊车型",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "143",
+      "folder": "2024_10_04_17_09_44_special vehicles",
+      "brand": "福田",
+      "model": "奥铃",
+      "lighting": "standard",
+      "type": "特殊车型",
+      "color": "红色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "144",
+      "folder": "2024_10_04_17_13_04_special vehicles",
+      "brand": "江淮",
+      "model": "骏铃",
+      "lighting": "standard",
+      "type": "特殊车型",
+      "color": "橙色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "145",
+      "folder": "2024_10_05_09_01_36_special vehicles",
+      "brand": "龙启",
+      "model": "N/A",
+      "lighting": "standard",
+      "type": "特殊车型",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "146",
+      "folder": "2024_10_05_09_07_44_special vehicles",
+      "brand": "福田",
+      "model": "货车",
+      "lighting": "standard",
+      "type": "特殊车型",
+      "color": "银色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "147",
+      "folder": "2024_10_05_09_14_35_special vehicles",
+      "brand": "N/A",
+      "model": "N/A",
+      "lighting": "standard",
+      "type": "特殊车型",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "148",
+      "folder": "2024_10_05_09_23_13_special vehicles",
+      "brand": "压路机",
+      "model": "压路机",
+      "lighting": "standard",
+      "type": "特殊车型",
+      "color": "黄色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "149",
+      "folder": "2024_10_05_09_33_11_special vehicles",
+      "brand": "东风",
+      "model": "多利卡",
+      "lighting": "standard",
+      "type": "特殊车型",
+      "color": "红色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "150",
+      "folder": "2024_10_05_09_37_41_special vehicles",
+      "brand": "福田",
+      "model": "祥菱",
+      "lighting": "standard",
+      "type": "特殊车型",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": null,
+      "folder": "2024_10_05_10_26_45_special vehicles",
+      "brand": "小挖机",
+      "model": "小挖机",
+      "lighting": "standard",
+      "type": "特殊车型",
+      "color": "橙色",
+      "capture_laps": "2"
+    },
+    {
+      "number": "151",
+      "folder": "2024_10_05_10_41_14_special vehicles",
+      "brand": "叉车",
+      "model": "叉车",
+      "lighting": "standard",
+      "type": "特殊车型",
+      "color": "橙色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "152",
+      "folder": "2024_10_05_10_57_02_special vehicles",
+      "brand": "江铃",
+      "model": "宝典",
+      "lighting": "standard",
+      "type": "特殊车型",
+      "color": "橙色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "153",
+      "folder": "2024_10_06_13_55_23_special vehicles",
+      "brand": "江淮",
+      "model": "骐铃",
+      "lighting": "standard",
+      "type": "特殊车型",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "154",
+      "folder": "2024_10_06_13_59_45_special vehicles",
+      "brand": "福田",
+      "model": "奥铃青春版",
+      "lighting": "standard",
+      "type": "特殊车型",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "155",
+      "folder": "2024_10_06_14_04_02_special vehicles",
+      "brand": "大运",
+      "model": "大货车",
+      "lighting": "standard",
+      "type": "特殊车型",
+      "color": "绿色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "156",
+      "folder": "2024_10_06_14_10_39_special vehicles",
+      "brand": "东风",
+      "model": "小康",
+      "lighting": "standard",
+      "type": "特殊车型",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "157",
+      "folder": "2024_10_06_14_16_46_special vehicles",
+      "brand": "福田",
+      "model": "货车",
+      "lighting": "standard",
+      "type": "特殊车型",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "158",
+      "folder": "2024_10_06_14_19_49_special vehicles",
+      "brand": "N/A",
+      "model": "N/A",
+      "lighting": "standard",
+      "type": "特殊车型",
+      "color": "黑色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "159",
+      "folder": "2024_10_06_14_24_05_special vehicles",
+      "brand": "福田",
+      "model": "奥铃",
+      "lighting": "standard",
+      "type": "特殊车型",
+      "color": "银色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "160",
+      "folder": "2024_10_06_14_28_22_special vehicles",
+      "brand": "丰田",
+      "model": "中巴",
+      "lighting": "standard",
+      "type": "特殊车型",
+      "color": "褐色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "161",
+      "folder": "2024_10_06_14_34_30_special vehicles",
+      "brand": "五菱宏光",
+      "model": "小卡",
+      "lighting": "standard",
+      "type": "特殊车型",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "162",
+      "folder": "2024_10_06_14_41_30_special vehicles",
+      "brand": "奥牛",
+      "model": "N/A",
+      "lighting": "standard",
+      "type": "特殊车型",
+      "color": "黄色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "163",
+      "folder": "2024_10_06_15_24_53_special vehicles",
+      "brand": "东风",
+      "model": "小康c3",
+      "lighting": "standard",
+      "type": "特殊车型",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "164",
+      "folder": "2024_10_07_09_03_10_special vehicles",
+      "brand": "超威",
+      "model": "N/A",
+      "lighting": "standard",
+      "type": "特殊车型",
+      "color": "黑色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "165",
+      "folder": "2024_10_07_09_08_52_special vehicles",
+      "brand": "东风",
+      "model": "小康",
+      "lighting": "standard",
+      "type": "特殊车型",
+      "color": "银色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "166",
+      "folder": "2024_10_07_09_25_10_special vehicles",
+      "brand": "福特",
+      "model": "全顺",
+      "lighting": "standard",
+      "type": "特殊车型",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "167",
+      "folder": "2024_10_07_09_38_54_special vehicles",
+      "brand": "N/A",
+      "model": "洒水车",
+      "lighting": "standard",
+      "type": "特殊车型",
+      "color": "橙色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "168",
+      "folder": "2024_10_07_09_43_09_special vehicles",
+      "brand": "N/A",
+      "model": "洒水车",
+      "lighting": "standard",
+      "type": "特殊车型",
+      "color": "绿色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "169",
+      "folder": "2024_10_07_09_49_56_special vehicles",
+      "brand": "叉车",
+      "model": "叉车",
+      "lighting": "standard",
+      "type": "特殊车型",
+      "color": "橙色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "170",
+      "folder": "2024_10_07_09_57_45_special vehicles",
+      "brand": "五菱宏光",
+      "model": "货车",
+      "lighting": "standard",
+      "type": "特殊车型",
+      "color": "银色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "171",
+      "folder": "2024_10_07_10_25_27_special vehicles",
+      "brand": "飞舟",
+      "model": "清运车",
+      "lighting": "standard",
+      "type": "特殊车型",
+      "color": "黑色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "172",
+      "folder": "2024_10_07_12_10_43_special vehicles",
+      "brand": "环卫车",
+      "model": "环卫车",
+      "lighting": "standard",
+      "type": "特殊车型",
+      "color": "蓝白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "173",
+      "folder": "2024_10_07_14_00_18_special vehicles",
+      "brand": "福田",
+      "model": "奥铃",
+      "lighting": "standard",
+      "type": "特殊车型",
+      "color": "银色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "174",
+      "folder": "2024_10_07_14_13_09_special vehicles",
+      "brand": "校车",
+      "model": "校车",
+      "lighting": "standard",
+      "type": "特殊车型",
+      "color": "橙色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "175",
+      "folder": "2024_10_07_14_21_30_special vehicles",
+      "brand": "长安",
+      "model": "跨越",
+      "lighting": "standard",
+      "type": "特殊车型",
+      "color": "银色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "176",
+      "folder": "2024_10_07_14_28_32_special vehicles",
+      "brand": "N/A",
+      "model": "N/A",
+      "lighting": "standard",
+      "type": "特殊车型",
+      "color": "蓝色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "177",
+      "folder": "2024_10_07_14_30_35_special vehicles",
+      "brand": "N/A",
+      "model": "N/A",
+      "lighting": "standard",
+      "type": "特殊车型",
+      "color": "蓝色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "178",
+      "folder": "2024_10_07_14_44_07_special vehicles",
+      "brand": "N/A",
+      "model": "N/A",
+      "lighting": "standard",
+      "type": "特殊车型",
+      "color": "蓝色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "179",
+      "folder": "2024_10_07_15_08_26_special vehicles",
+      "brand": "开瑞",
+      "model": "优优",
+      "lighting": "standard",
+      "type": "特殊车型",
+      "color": "银色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "180",
+      "folder": "2024_10_07_15_18_30_special vehicles",
+      "brand": "长安",
+      "model": "凯程",
+      "lighting": "standard",
+      "type": "特殊车型",
+      "color": "银色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "181",
+      "folder": "2024_10_07_16_07_58_special vehicles",
+      "brand": "英田",
+      "model": "垃圾车",
+      "lighting": "standard",
+      "type": "特殊车型",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "182",
+      "folder": "2024_10_08_08_59_38_anonymous_special vehicles",
+      "brand": "挖掘机",
+      "model": "挖掘机",
+      "lighting": "standard",
+      "type": "特殊车型",
+      "color": "黄色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "183",
+      "folder": "2024_10_08_09_05_47_anonymous_van",
+      "brand": "东风",
+      "model": "小康",
+      "lighting": "standard",
+      "type": "特殊车型",
+      "color": "银色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "184",
+      "folder": "2024_10_08_09_17_32_anonymous_special vehicles",
+      "brand": "东风",
+      "model": "多利卡",
+      "lighting": "standard",
+      "type": "特殊车型",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "185",
+      "folder": "2024_10_08_09_32_28_anonymous_special vehicles",
+      "brand": "长安",
+      "model": "N/A",
+      "lighting": "standard",
+      "type": "特殊车型",
+      "color": "银色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "186",
+      "folder": "2024_10_08_09_41_59_anonymous_special vehicles",
+      "brand": "N/A",
+      "model": "N/A",
+      "lighting": "standard",
+      "type": "特殊车型",
+      "color": "红色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "187",
+      "folder": "2024_10_08_09_55_13_anonymous_special vehicles",
+      "brand": "N/A",
+      "model": "N/A",
+      "lighting": "standard",
+      "type": "特殊车型",
+      "color": "绿色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "188",
+      "folder": "2024_10_08_15_28_38_anonymous_special vehicles",
+      "brand": "东风",
+      "model": "瑞铃",
+      "lighting": "standard",
+      "type": "特殊车型",
+      "color": "红色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "189",
+      "folder": "2024_10_08_15_35_51_anonymous_special vehicles",
+      "brand": "唐骏",
+      "model": "欧玲",
+      "lighting": "standard",
+      "type": "特殊车型",
+      "color": "蓝色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "190",
+      "folder": "2024_10_08_15_42_08_anonymous_special vehicles",
+      "brand": "重汽",
+      "model": "豪沃",
+      "lighting": "standard",
+      "type": "特殊车型",
+      "color": "红色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "191",
+      "folder": "2024_10_08_15_53_32_anonymous_special vehicles",
+      "brand": "叉车",
+      "model": "叉车",
+      "lighting": "standard",
+      "type": "特殊车型",
+      "color": "红色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "192",
+      "folder": "2024_10_09_10_07_55_anonymous_special vehicles",
+      "brand": "江铃",
+      "model": "特顺",
+      "lighting": "standard",
+      "type": "特殊车型",
+      "color": "银色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "193",
+      "folder": "2024_10_09_10_17_02_anonymous_special vehicles",
+      "brand": "丰田",
+      "model": "中巴",
+      "lighting": "standard",
+      "type": "特殊车型",
+      "color": "咖色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "194",
+      "folder": "2024_10_09_10_24_49_anonymous_special vehicles",
+      "brand": "开瑞",
+      "model": "优优",
+      "lighting": "standard",
+      "type": "特殊车型",
+      "color": "灰色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "195",
+      "folder": "2024_10_09_10_54_44_anonymous_special vehicles",
+      "brand": "五菱宏光",
+      "model": "1.2F",
+      "lighting": "standard",
+      "type": "特殊车型",
+      "color": "银色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "196",
+      "folder": "2024_10_11_14_05_02_anonymous_special vehicles",
+      "brand": "挖掘机",
+      "model": "挖掘机",
+      "lighting": "standard",
+      "type": "特殊车型",
+      "color": "黄色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "197",
+      "folder": "2024_10_11_14_13_20_anonymous_special vehicles",
+      "brand": "福田",
+      "model": "驭菱v1",
+      "lighting": "standard",
+      "type": "特殊车型",
+      "color": "银色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "198",
+      "folder": "2024_10_11_14_21_53_anonymous_special vehicles",
+      "brand": "长安",
+      "model": "跨越者d5",
+      "lighting": "standard",
+      "type": "特殊车型",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "199",
+      "folder": "2024_10_11_14_48_49_anonymous_sedan",
+      "brand": "大众",
+      "model": "速腾",
+      "lighting": "standard",
+      "type": "Sedan（轿车）",
+      "color": "白色",
+      "capture_laps": "3"
+    },
+    {
+      "number": "200",
+      "folder": "2024_10_11_14_52_48_anonymous_sedan",
+      "brand": "长安",
+      "model": "糯玉米",
+      "lighting": "standard",
+      "type": "Sedan（轿车）",
+      "color": "白色",
+      "capture_laps": "3"
+    }
+  ]
+}

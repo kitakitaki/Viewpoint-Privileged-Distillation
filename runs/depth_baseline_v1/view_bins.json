@@ -1,0 +1,102 @@
+{
+  "val": [
+    {
+      "angle_min_deg": -180,
+      "angle_max_deg": -135,
+      "vehicles": 0,
+      "shape_mae_m": null
+    },
+    {
+      "angle_min_deg": -135,
+      "angle_max_deg": -90,
+      "vehicles": 171,
+      "shape_mae_m": 1.7264338853264998
+    },
+    {
+      "angle_min_deg": -90,
+      "angle_max_deg": -45,
+      "vehicles": 661,
+      "shape_mae_m": 1.490713135457001
+    },
+    {
+      "angle_min_deg": -45,
+      "angle_max_deg": 0,
+      "vehicles": 0,
+      "shape_mae_m": null
+    },
+    {
+      "angle_min_deg": 0,
+      "angle_max_deg": 45,
+      "vehicles": 0,
+      "shape_mae_m": null
+    },
+    {
+      "angle_min_deg": 45,
+      "angle_max_deg": 90,
+      "vehicles": 0,
+      "shape_mae_m": null
+    },
+    {
+      "angle_min_deg": 90,
+      "angle_max_deg": 135,
+      "vehicles": 157,
+      "shape_mae_m": 3.0362437374545297
+    },
+    {
+      "angle_min_deg": 135,
+      "angle_max_deg": 180,
+      "vehicles": 6,
+      "shape_mae_m": 1.2734698036333174
+    }
+  ],
+  "test": [
+    {
+      "angle_min_deg": -180,
+      "angle_max_deg": -135,
+      "vehicles": 2,
+      "shape_mae_m": 0.25009210481820565
+    },
+    {
+      "angle_min_deg": -135,
+      "angle_max_deg": -90,
+      "vehicles": 650,
+      "shape_mae_m": 2.0063096464754118
+    },
+    {
+      "angle_min_deg": -90,
+      "angle_max_deg": -45,
+      "vehicles": 3173,
+      "shape_mae_m": 3.227976609065106
+    },
+    {
+      "angle_min_deg": -45,
+      "angle_max_deg": 0,
+      "vehicles": 94,
+      "shape_mae_m": 1.3175441026418895
+    },
+    {
+      "angle_min_deg": 0,
+      "angle_max_deg": 45,
+      "vehicles": 6,
+      "shape_mae_m": 5.2119313692408324
+    },
+    {
+      "angle_min_deg": 45,
+      "angle_max_deg": 90,
+      "vehicles": 3,
+      "shape_mae_m": 2.831323779537359
+    },
+    {
+      "angle_min_deg": 90,
+      "angle_max_deg": 135,
+      "vehicles": 14,
+      "shape_mae_m": 2.539365712659213
+    },
+    {
+      "angle_min_deg": 135,
+      "angle_max_deg": 180,
+      "vehicles": 0,
+      "shape_mae_m": null
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "tag": "student_warpD_f0.5_l0.1_seed42_initB_flip",
+  "mode": "D",
+  "seed": 42,
+  "initialize": "B",
+  "warped": true,
+  "centered": false,
+  "feature_strength": 0.5,
+  "strength": 0.1,
+  "best_validation_shape_mae_m": 0.1611652143786301
+}

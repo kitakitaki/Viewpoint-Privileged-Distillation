@@ -1,0 +1,113 @@
+{
+  "split": "test",
+  "scope": "fused",
+  "version": "v2",
+  "observations": 3942,
+  "tracks": 123,
+  "shape_mae_m": {
+    "B": 0.3532015341815379,
+    "C": 0.4944525066208557,
+    "D": 0.274240681158299
+  },
+  "comparisons": {
+    "C-B": {
+      "frame_weighted_difference_m": 0.14125097243931775,
+      "equal_track_difference_m": 0.14612707733998062,
+      "track_cluster_bootstrap_95pct_m": [
+        0.08724090973273094,
+        0.1980235073331263
+      ],
+      "tracks_improved": 25,
+      "tracks_worsened": 98
+    },
+    "D-B": {
+      "frame_weighted_difference_m": -0.07896085302323885,
+      "equal_track_difference_m": -0.11193707266079705,
+      "track_cluster_bootstrap_95pct_m": [
+        -0.11012370507062014,
+        -0.055148178829748276
+      ],
+      "tracks_improved": 105,
+      "tracks_worsened": 18
+    }
+  },
+  "view_bins": [
+    {
+      "range_degrees": [
+        -180,
+        -135
+      ],
+      "observations": 2,
+      "tracks": 1,
+      "B_mae_m": 0.0911671305578687,
+      "C_mae_m": 0.10040954501861245,
+      "D_mae_m": 0.1112750273782565
+    },
+    {
+      "range_degrees": [
+        -135,
+        -90
+      ],
+      "observations": 650,
+      "tracks": 7,
+      "B_mae_m": 0.231683447422966,
+      "C_mae_m": 0.24029027746324105,
+      "D_mae_m": 0.2370079184302576
+    },
+    {
+      "range_degrees": [
+        -90,
+        -45
+      ],
+      "observations": 3173,
+      "tracks": 118,
+      "B_mae_m": 0.38177032710952036,
+      "C_mae_m": 0.5546763779785202,
+      "D_mae_m": 0.28397157996665384
+    },
+    {
+      "range_degrees": [
+        -45,
+        0
+      ],
+      "observations": 94,
+      "tracks": 47,
+      "B_mae_m": 0.16581850104991014,
+      "C_mae_m": 0.2015978856503998,
+      "D_mae_m": 0.1718124396525739
+    },
+    {
+      "range_degrees": [
+        0,
+        45
+      ],
+      "observations": 6,
+      "tracks": 1,
+      "B_mae_m": 0.5657266073445838,
+      "C_mae_m": 0.7824995854656941,
+      "D_mae_m": 0.7138247563059794
+    },
+    {
+      "range_degrees": [
+        45,
+        90
+      ],
+      "observations": 3,
+      "tracks": 1,
+      "B_mae_m": 0.20783779124703416,
+      "C_mae_m": 0.2396794605976834,
+      "D_mae_m": 0.24129784631299347
+    },
+    {
+      "range_degrees": [
+        90,
+        135
+      ],
+      "observations": 14,
+      "tracks": 2,
+      "B_mae_m": 0.7558437587550132,
+      "C_mae_m": 0.599278370478532,
+      "D_mae_m": 0.32714524666295314
+    }
+  ]
+}

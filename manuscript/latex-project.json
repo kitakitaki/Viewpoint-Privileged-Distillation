@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "contest": "generic",
+  "main_tex": "paper.tex",
+  "template": {
+    "path": "D:\\projects3\\科研\\CCC2027_VehicleDepth\\.template-seed",
+    "source": "https://cms.amss.ac.cn/resources.php",
+    "version": "CCC-LaTeX-v2.1",
+    "sha256": "d93e99a264b43be5dfcd45d8c36019b4fb4e33933cb73f0734f152d78828e292"
+  },
+  "created_at": "2026-11-14T02:46:13.293921+00:00"
+}

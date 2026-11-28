@@ -1,0 +1,2018 @@
+[
+  {
+    "vehicle": "2024_09_11_11_18_04",
+    "frames": 16,
+    "pairs": 13,
+    "depth_dtype": "uint16",
+    "depth_shape": [
+      192,
+      256
+    ],
+    "raw_percentiles": [
+      1758.0,
+      2547.0,
+      3729.0,
+      17813.0,
+      24484.0
+    ],
+    "confidence_values": [
+      0,
+      1,
+      2
+    ],
+    "hypotheses": [
+      {
+        "divisor": 100.0,
+        "representation": "Z",
+        "comparisons": 26987,
+        "median_relative_reprojection_error": 0.08049399709186561
+      },
+      {
+        "divisor": 100.0,
+        "representation": "ray",
+        "comparisons": 27024,
+        "median_relative_reprojection_error": 0.08875603406530334
+      },
+      {
+        "divisor": 500.0,
+        "representation": "Z",
+        "comparisons": 26092,
+        "median_relative_reprojection_error": 0.04891600148258131
+      },
+      {
+        "divisor": 500.0,
+        "representation": "ray",
+        "comparisons": 25443,
+        "median_relative_reprojection_error": 0.034091717298780126
+      },
+      {
+        "divisor": 1000.0,
+        "representation": "Z",
+        "comparisons": 23814,
+        "median_relative_reprojection_error": 0.016645306566816655
+      },
+      {
+        "divisor": 1000.0,
+        "representation": "ray",
+        "comparisons": 22674,
+        "median_relative_reprojection_error": 0.03264504954955952
+      },
+      {
+        "divisor": 2000.0,
+        "representation": "Z",
+        "comparisons": 16886,
+        "median_relative_reprojection_error": 0.08907222306128071
+      },
+      {
+        "divisor": 2000.0,
+        "representation": "ray",
+        "comparisons": 15696,
+        "median_relative_reprojection_error": 0.14726876465494532
+      },
+      {
+        "divisor": 65535.0,
+        "representation": "Z",
+        "comparisons": 556,
+        "median_relative_reprojection_error": 7.176111590562358
+      },
+      {
+        "divisor": 65535.0,
+        "representation": "ray",
+        "comparisons": 351,
+        "median_relative_reprojection_error": 4.817284623418985
+      }
+    ]
+  },
+  {
+    "vehicle": "2024_09_11_12_52_22",
+    "frames": 16,
+    "pairs": 12,
+    "depth_dtype": "uint16",
+    "depth_shape": [
+      192,
+      256
+    ],
+    "raw_percentiles": [
+      1717.0,
+      2344.0,
+      3457.0,
+      9500.0,
+      14367.0
+    ],
+    "confidence_values": [
+      0,
+      1,
+      2
+    ],
+    "hypotheses": [
+      {
+        "divisor": 100.0,
+        "representation": "Z",
+        "comparisons": 27857,
+        "median_relative_reprojection_error": 0.13145156223670448
+      },
+      {
+        "divisor": 100.0,
+        "representation": "ray",
+        "comparisons": 27909,
+        "median_relative_reprojection_error": 0.14373904163211257
+      },
+      {
+        "divisor": 500.0,
+        "representation": "Z",
+        "comparisons": 28658,
+        "median_relative_reprojection_error": 0.06662998013940306
+      },
+      {
+        "divisor": 500.0,
+        "representation": "ray",
+        "comparisons": 28447,
+        "median_relative_reprojection_error": 0.06805611781597432
+      },
+      {
+        "divisor": 1000.0,
+        "representation": "Z",
+        "comparisons": 27594,
+        "median_relative_reprojection_error": 0.006733636483291282
+      },
+      {
+        "divisor": 1000.0,
+        "representation": "ray",
+        "comparisons": 26604,
+        "median_relative_reprojection_error": 0.028493001331270314
+      },
+      {
+        "divisor": 2000.0,
+        "representation": "Z",
+        "comparisons": 19048,
+        "median_relative_reprojection_error": 0.10675566806243185
+      },
+      {
+        "divisor": 2000.0,
+        "representation": "ray",
+        "comparisons": 17591,
+        "median_relative_reprojection_error": 0.1710356156588426
+      },
+      {
+        "divisor": 65535.0,
+        "representation": "Z",
+        "comparisons": 168,
+        "median_relative_reprojection_error": 3.236235157906834
+      },
+      {
+        "divisor": 65535.0,
+        "representation": "ray",
+        "comparisons": 69,
+        "median_relative_reprojection_error": 3.383503945908224
+      }
+    ]
+  },
+  {
+    "vehicle": "2024_09_21_09_30_15_anonymous_tricycle",
+    "frames": 16,
+    "pairs": 14,
+    "depth_dtype": "uint16",
+    "depth_shape": [
+      192,
+      256
+    ],
+    "raw_percentiles": [
+      1252.0,
+      2895.0,
+      5191.0,
+      17578.0,
+      24359.0
+    ],
+    "confidence_values": [
+      0,
+      1,
+      2
+    ],
+    "hypotheses": [
+      {
+        "divisor": 100.0,
+        "representation": "Z",
+        "comparisons": 25778,
+        "median_relative_reprojection_error": 0.07003282405754706
+      },
+      {
+        "divisor": 100.0,
+        "representation": "ray",
+        "comparisons": 25827,
+        "median_relative_reprojection_error": 0.08548053877643004
+      },
+      {
+        "divisor": 500.0,
+        "representation": "Z",
+        "comparisons": 27646,
+        "median_relative_reprojection_error": 0.03452376055148165
+      },
+      {
+        "divisor": 500.0,
+        "representation": "ray",
+        "comparisons": 27667,
+        "median_relative_reprojection_error": 0.04085373082801145
+      },
+      {
+        "divisor": 1000.0,
+        "representation": "Z",
+        "comparisons": 28013,
+        "median_relative_reprojection_error": 0.01013489152210985
+      },
+      {
+        "divisor": 1000.0,
+        "representation": "ray",
+        "comparisons": 27198,
+        "median_relative_reprojection_error": 0.03316297959943923
+      },
+      {
+        "divisor": 2000.0,
+        "representation": "Z",
+        "comparisons": 21914,
+        "median_relative_reprojection_error": 0.07812794195591671
+      },
+      {
+        "divisor": 2000.0,
+        "representation": "ray",
+        "comparisons": 20823,
+        "median_relative_reprojection_error": 0.10789775210374862
+      },
+      {
+        "divisor": 65535.0,
+        "representation": "Z",
+        "comparisons": 3,
+        "median_relative_reprojection_error": 8.733435327687229
+      },
+      {
+        "divisor": 65535.0,
+        "representation": "ray",
+        "comparisons": 2,
+        "median_relative_reprojection_error": 1.1953035030168597
+      }
+    ]
+  },
+  {
+    "vehicle": "2024_09_21_09_42_15_anonymous_tricycle",
+    "frames": 16,
+    "pairs": 14,
+    "depth_dtype": "uint16",
+    "depth_shape": [
+      192,
+      256
+    ],
+    "raw_percentiles": [
+      1838.0,
+      2373.0,
+      4381.0,
+      6688.0,
+      14648.0
+    ],
+    "confidence_values": [
+      0,
+      1,
+      2
+    ],
+    "hypotheses": [
+      {
+        "divisor": 100.0,
+        "representation": "Z",
+        "comparisons": 22665,
+        "median_relative_reprojection_error": 0.037015225631867765
+      },
+      {
+        "divisor": 100.0,
+        "representation": "ray",
+        "comparisons": 22765,
+        "median_relative_reprojection_error": 0.08491306085099902
+      },
+      {
+        "divisor": 500.0,
+        "representation": "Z",
+        "comparisons": 25329,
+        "median_relative_reprojection_error": 0.022299245824234138
+      },
+      {
+        "divisor": 500.0,
+        "representation": "ray",
+        "comparisons": 25899,
+        "median_relative_reprojection_error": 0.05367603219859111
+      },
+      {
+        "divisor": 1000.0,
+        "representation": "Z",
+        "comparisons": 29685,
+        "median_relative_reprojection_error": 0.009506990578620903
+      },
+      {
+        "divisor": 1000.0,
+        "representation": "ray",
+        "comparisons": 29885,
+        "median_relative_reprojection_error": 0.028396096256261265
+      },
+      {
+        "divisor": 2000.0,
+        "representation": "Z",
+        "comparisons": 26062,
+        "median_relative_reprojection_error": 0.025935831953508764
+      },
+      {
+        "divisor": 2000.0,
+        "representation": "ray",
+        "comparisons": 23961,
+        "median_relative_reprojection_error": 0.047585455253137975
+      },
+      {
+        "divisor": 65535.0,
+        "representation": "Z",
+        "comparisons": 0,
+        "median_relative_reprojection_error": null
+      },
+      {
+        "divisor": 65535.0,
+        "representation": "ray",
+        "comparisons": 0,
+        "median_relative_reprojection_error": null
+      }
+    ]
+  },
+  {
+    "vehicle": "2024_09_21_14_03_06_anonymous _sedan",
+    "frames": 16,
+    "pairs": 7,
+    "depth_dtype": "uint16",
+    "depth_shape": [
+      192,
+      256
+    ],
+    "raw_percentiles": [
+      1886.0,
+      2707.0,
+      4682.0,
+      17719.0,
+      24172.0
+    ],
+    "confidence_values": [
+      0,
+      1,
+      2
+    ],
+    "hypotheses": [
+      {
+        "divisor": 100.0,
+        "representation": "Z",
+        "comparisons": 13223,
+        "median_relative_reprojection_error": 0.02750278616579368
+      },
+      {
+        "divisor": 100.0,
+        "representation": "ray",
+        "comparisons": 13228,
+        "median_relative_reprojection_error": 0.028377063071497642
+      },
+      {
+        "divisor": 500.0,
+        "representation": "Z",
+        "comparisons": 12377,
+        "median_relative_reprojection_error": 0.0097918833236307
+      },
+      {
+        "divisor": 500.0,
+        "representation": "ray",
+        "comparisons": 12038,
+        "median_relative_reprojection_error": 0.02880311442016932
+      },
+      {
+        "divisor": 1000.0,
+        "representation": "Z",
+        "comparisons": 10763,
+        "median_relative_reprojection_error": 0.020387782808306266
+      },
+      {
+        "divisor": 1000.0,
+        "representation": "ray",
+        "comparisons": 10243,
+        "median_relative_reprojection_error": 0.044164506732691185
+      },
+      {
+        "divisor": 2000.0,
+        "representation": "Z",
+        "comparisons": 7434,
+        "median_relative_reprojection_error": 0.06574472574297656
+      },
+      {
+        "divisor": 2000.0,
+        "representation": "ray",
+        "comparisons": 6934,
+        "median_relative_reprojection_error": 0.10338192067760821
+      },
+      {
+        "divisor": 65535.0,
+        "representation": "Z",
+        "comparisons": 0,
+        "median_relative_reprojection_error": null
+      },
+      {
+        "divisor": 65535.0,
+        "representation": "ray",
+        "comparisons": 0,
+        "median_relative_reprojection_error": null
+      }
+    ]
+  },
+  {
+    "vehicle": "2024_09_23_10_30_07_anonymous _sedan",
+    "frames": 16,
+    "pairs": 6,
+    "depth_dtype": "uint16",
+    "depth_shape": [
+      192,
+      256
+    ],
+    "raw_percentiles": [
+      1789.0,
+      2846.0,
+      4188.0,
+      15695.0,
+      24313.0
+    ],
+    "confidence_values": [
+      0,
+      1,
+      2
+    ],
+    "hypotheses": [
+      {
+        "divisor": 100.0,
+        "representation": "Z",
+        "comparisons": 14615,
+        "median_relative_reprojection_error": 0.031168224635545083
+      },
+      {
+        "divisor": 100.0,
+        "representation": "ray",
+        "comparisons": 14594,
+        "median_relative_reprojection_error": 0.035618780105414055
+      },
+      {
+        "divisor": 500.0,
+        "representation": "Z",
+        "comparisons": 14395,
+        "median_relative_reprojection_error": 0.01730419037049424
+      },
+      {
+        "divisor": 500.0,
+        "representation": "ray",
+        "comparisons": 14348,
+        "median_relative_reprojection_error": 0.027709633632311863
+      },
+      {
+        "divisor": 1000.0,
+        "representation": "Z",
+        "comparisons": 13919,
+        "median_relative_reprojection_error": 0.008491788877117773
+      },
+      {
+        "divisor": 1000.0,
+        "representation": "ray",
+        "comparisons": 13716,
+        "median_relative_reprojection_error": 0.02281816897749292
+      },
+      {
+        "divisor": 2000.0,
+        "representation": "Z",
+        "comparisons": 12152,
+        "median_relative_reprojection_error": 0.038213009400788964
+      },
+      {
+        "divisor": 2000.0,
+        "representation": "ray",
+        "comparisons": 11797,
+        "median_relative_reprojection_error": 0.04883487768909232
+      },
+      {
+        "divisor": 65535.0,
+        "representation": "Z",
+        "comparisons": 3158,
+        "median_relative_reprojection_error": 5.257003878708906
+      },
+      {
+        "divisor": 65535.0,
+        "representation": "ray",
+        "comparisons": 3172,
+        "median_relative_reprojection_error": 5.415853239750673
+      }
+    ]
+  },
+  {
+    "vehicle": "2024_09_23_10_40_39_anonymous_tricycl",
+    "frames": 16,
+    "pairs": 16,
+    "depth_dtype": "uint16",
+    "depth_shape": [
+      192,
+      256
+    ],
+    "raw_percentiles": [
+      1790.0,
+      2365.0,
+      3703.0,
+      6117.0,
+      22625.0
+    ],
+    "confidence_values": [
+      0,
+      1,
+      2
+    ],
+    "hypotheses": [
+      {
+        "divisor": 100.0,
+        "representation": "Z",
+        "comparisons": 21410,
+        "median_relative_reprojection_error": 0.020884112022473738
+      },
+      {
+        "divisor": 100.0,
+        "representation": "ray",
+        "comparisons": 21440,
+        "median_relative_reprojection_error": 0.07527565206986238
+      },
+      {
+        "divisor": 500.0,
+        "representation": "Z",
+        "comparisons": 22964,
+        "median_relative_reprojection_error": 0.013489339970873402
+      },
+      {
+        "divisor": 500.0,
+        "representation": "ray",
+        "comparisons": 23144,
+        "median_relative_reprojection_error": 0.059079193950228634
+      },
+      {
+        "divisor": 1000.0,
+        "representation": "Z",
+        "comparisons": 25160,
+        "median_relative_reprojection_error": 0.008492535220150924
+      },
+      {
+        "divisor": 1000.0,
+        "representation": "ray",
+        "comparisons": 25414,
+        "median_relative_reprojection_error": 0.03346527785868798
+      },
+      {
+        "divisor": 2000.0,
+        "representation": "Z",
+        "comparisons": 22392,
+        "median_relative_reprojection_error": 0.015085684029145556
+      },
+      {
+        "divisor": 2000.0,
+        "representation": "ray",
+        "comparisons": 20329,
+        "median_relative_reprojection_error": 0.04915090718207907
+      },
+      {
+        "divisor": 65535.0,
+        "representation": "Z",
+        "comparisons": 0,
+        "median_relative_reprojection_error": null
+      },
+      {
+        "divisor": 65535.0,
+        "representation": "ray",
+        "comparisons": 0,
+        "median_relative_reprojection_error": null
+      }
+    ]
+  },
+  {
+    "vehicle": "2024_09_23_10_45_08_anonymous _sedan",
+    "frames": 16,
+    "pairs": 9,
+    "depth_dtype": "uint16",
+    "depth_shape": [
+      192,
+      256
+    ],
+    "raw_percentiles": [
+      1518.0,
+      2549.0,
+      3872.0,
+      8789.0,
+      11625.0
+    ],
+    "confidence_values": [
+      0,
+      1,
+      2
+    ],
+    "hypotheses": [
+      {
+        "divisor": 100.0,
+        "representation": "Z",
+        "comparisons": 13556,
+        "median_relative_reprojection_error": 0.05977199102299631
+      },
+      {
+        "divisor": 100.0,
+        "representation": "ray",
+        "comparisons": 13543,
+        "median_relative_reprojection_error": 0.07810901881822206
+      },
+      {
+        "divisor": 500.0,
+        "representation": "Z",
+        "comparisons": 13013,
+        "median_relative_reprojection_error": 0.03594114618483195
+      },
+      {
+        "divisor": 500.0,
+        "representation": "ray",
+        "comparisons": 12697,
+        "median_relative_reprojection_error": 0.03222101653627407
+      },
+      {
+        "divisor": 1000.0,
+        "representation": "Z",
+        "comparisons": 11269,
+        "median_relative_reprojection_error": 0.0068478202200211195
+      },
+      {
+        "divisor": 1000.0,
+        "representation": "ray",
+        "comparisons": 10830,
+        "median_relative_reprojection_error": 0.037451716207785535
+      },
+      {
+        "divisor": 2000.0,
+        "representation": "Z",
+        "comparisons": 6713,
+        "median_relative_reprojection_error": 0.05662355411751502
+      },
+      {
+        "divisor": 2000.0,
+        "representation": "ray",
+        "comparisons": 5967,
+        "median_relative_reprojection_error": 0.11565753968736028
+      },
+      {
+        "divisor": 65535.0,
+        "representation": "Z",
+        "comparisons": 0,
+        "median_relative_reprojection_error": null
+      },
+      {
+        "divisor": 65535.0,
+        "representation": "ray",
+        "comparisons": 0,
+        "median_relative_reprojection_error": null
+      }
+    ]
+  },
+  {
+    "vehicle": "2024_09_25_09_33_57_anonymous _mpv",
+    "frames": 16,
+    "pairs": 10,
+    "depth_dtype": "uint16",
+    "depth_shape": [
+      192,
+      256
+    ],
+    "raw_percentiles": [
+      1925.0,
+      2793.0,
+      3828.0,
+      6965.0,
+      17016.0
+    ],
+    "confidence_values": [
+      0,
+      1,
+      2
+    ],
+    "hypotheses": [
+      {
+        "divisor": 100.0,
+        "representation": "Z",
+        "comparisons": 20630,
+        "median_relative_reprojection_error": 0.021738070229070903
+      },
+      {
+        "divisor": 100.0,
+        "representation": "ray",
+        "comparisons": 20643,
+        "median_relative_reprojection_error": 0.044962462201943845
+      },
+      {
+        "divisor": 500.0,
+        "representation": "Z",
+        "comparisons": 20916,
+        "median_relative_reprojection_error": 0.015068934049171645
+      },
+      {
+        "divisor": 500.0,
+        "representation": "ray",
+        "comparisons": 20650,
+        "median_relative_reprojection_error": 0.03359208940536691
+      },
+      {
+        "divisor": 1000.0,
+        "representation": "Z",
+        "comparisons": 18878,
+        "median_relative_reprojection_error": 0.01421118982353511
+      },
+      {
+        "divisor": 1000.0,
+        "representation": "ray",
+        "comparisons": 17998,
+        "median_relative_reprojection_error": 0.04029976850008106
+      },
+      {
+        "divisor": 2000.0,
+        "representation": "Z",
+        "comparisons": 11526,
+        "median_relative_reprojection_error": 0.04355066950122459
+      },
+      {
+        "divisor": 2000.0,
+        "representation": "ray",
+        "comparisons": 10803,
+        "median_relative_reprojection_error": 0.09937598319919459
+      },
+      {
+        "divisor": 65535.0,
+        "representation": "Z",
+        "comparisons": 0,
+        "median_relative_reprojection_error": null
+      },
+      {
+        "divisor": 65535.0,
+        "representation": "ray",
+        "comparisons": 0,
+        "median_relative_reprojection_error": null
+      }
+    ]
+  },
+  {
+    "vehicle": "2024_09_25_09_55_07_anonymous _sedan",
+    "frames": 17,
+    "pairs": 12,
+    "depth_dtype": "uint16",
+    "depth_shape": [
+      192,
+      256
+    ],
+    "raw_percentiles": [
+      1629.0,
+      2301.0,
+      3787.0,
+      15703.0,
+      24125.0
+    ],
+    "confidence_values": [
+      0,
+      1,
+      2
+    ],
+    "hypotheses": [
+      {
+        "divisor": 100.0,
+        "representation": "Z",
+        "comparisons": 13886,
+        "median_relative_reprojection_error": 0.025974022581591445
+      },
+      {
+        "divisor": 100.0,
+        "representation": "ray",
+        "comparisons": 13938,
+        "median_relative_reprojection_error": 0.04338570354985432
+      },
+      {
+        "divisor": 500.0,
+        "representation": "Z",
+        "comparisons": 15437,
+        "median_relative_reprojection_error": 0.018303140393798465
+      },
+      {
+        "divisor": 500.0,
+        "representation": "ray",
+        "comparisons": 15461,
+        "median_relative_reprojection_error": 0.026815390349781188
+      },
+      {
+        "divisor": 1000.0,
+        "representation": "Z",
+        "comparisons": 15914,
+        "median_relative_reprojection_error": 0.01354696769687647
+      },
+      {
+        "divisor": 1000.0,
+        "representation": "ray",
+        "comparisons": 15538,
+        "median_relative_reprojection_error": 0.031930781950242376
+      },
+      {
+        "divisor": 2000.0,
+        "representation": "Z",
+        "comparisons": 10707,
+        "median_relative_reprojection_error": 0.022901144180850333
+      },
+      {
+        "divisor": 2000.0,
+        "representation": "ray",
+        "comparisons": 9603,
+        "median_relative_reprojection_error": 0.08622973834956389
+      },
+      {
+        "divisor": 65535.0,
+        "representation": "Z",
+        "comparisons": 1492,
+        "median_relative_reprojection_error": 0.19163913814439698
+      },
+      {
+        "divisor": 65535.0,
+        "representation": "ray",
+        "comparisons": 1620,
+        "median_relative_reprojection_error": 0.09202543447201751
+      }
+    ]
+  },
+  {
+    "vehicle": "2024_09_25_15_13_47_anonymous _sedan",
+    "frames": 16,
+    "pairs": 7,
+    "depth_dtype": "uint16",
+    "depth_shape": [
+      192,
+      256
+    ],
+    "raw_percentiles": [
+      1628.0,
+      2424.0,
+      3326.0,
+      8844.0,
+      24266.0
+    ],
+    "confidence_values": [
+      0,
+      1,
+      2
+    ],
+    "hypotheses": [
+      {
+        "divisor": 100.0,
+        "representation": "Z",
+        "comparisons": 13178,
+        "median_relative_reprojection_error": 0.01742453628461308
+      },
+      {
+        "divisor": 100.0,
+        "representation": "ray",
+        "comparisons": 13186,
+        "median_relative_reprojection_error": 0.039339071214937515
+      },
+      {
+        "divisor": 500.0,
+        "representation": "Z",
+        "comparisons": 13445,
+        "median_relative_reprojection_error": 0.014029003239076602
+      },
+      {
+        "divisor": 500.0,
+        "representation": "ray",
+        "comparisons": 13403,
+        "median_relative_reprojection_error": 0.02482421068452232
+      },
+      {
+        "divisor": 1000.0,
+        "representation": "Z",
+        "comparisons": 13072,
+        "median_relative_reprojection_error": 0.006569070516227859
+      },
+      {
+        "divisor": 1000.0,
+        "representation": "ray",
+        "comparisons": 12774,
+        "median_relative_reprojection_error": 0.028577797384594046
+      },
+      {
+        "divisor": 2000.0,
+        "representation": "Z",
+        "comparisons": 10330,
+        "median_relative_reprojection_error": 0.028697886429858564
+      },
+      {
+        "divisor": 2000.0,
+        "representation": "ray",
+        "comparisons": 9834,
+        "median_relative_reprojection_error": 0.06059505588888353
+      },
+      {
+        "divisor": 65535.0,
+        "representation": "Z",
+        "comparisons": 986,
+        "median_relative_reprojection_error": 5.51290872275635
+      },
+      {
+        "divisor": 65535.0,
+        "representation": "ray",
+        "comparisons": 952,
+        "median_relative_reprojection_error": 5.520887398866622
+      }
+    ]
+  },
+  {
+    "vehicle": "2024_09_27_11_25_36_anonymous _sedan",
+    "frames": 16,
+    "pairs": 8,
+    "depth_dtype": "uint16",
+    "depth_shape": [
+      192,
+      256
+    ],
+    "raw_percentiles": [
+      1697.0,
+      2250.0,
+      3084.0,
+      10563.0,
+      19547.0
+    ],
+    "confidence_values": [
+      0,
+      1,
+      2
+    ],
+    "hypotheses": [
+      {
+        "divisor": 100.0,
+        "representation": "Z",
+        "comparisons": 13673,
+        "median_relative_reprojection_error": 0.022597891668750158
+      },
+      {
+        "divisor": 100.0,
+        "representation": "ray",
+        "comparisons": 13721,
+        "median_relative_reprojection_error": 0.039137674357845764
+      },
+      {
+        "divisor": 500.0,
+        "representation": "Z",
+        "comparisons": 14533,
+        "median_relative_reprojection_error": 0.011724458650968168
+      },
+      {
+        "divisor": 500.0,
+        "representation": "ray",
+        "comparisons": 14546,
+        "median_relative_reprojection_error": 0.021173815679105652
+      },
+      {
+        "divisor": 1000.0,
+        "representation": "Z",
+        "comparisons": 14614,
+        "median_relative_reprojection_error": 0.006154277073283195
+      },
+      {
+        "divisor": 1000.0,
+        "representation": "ray",
+        "comparisons": 14065,
+        "median_relative_reprojection_error": 0.02867126659879556
+      },
+      {
+        "divisor": 2000.0,
+        "representation": "Z",
+        "comparisons": 9780,
+        "median_relative_reprojection_error": 0.02361049773422376
+      },
+      {
+        "divisor": 2000.0,
+        "representation": "ray",
+        "comparisons": 8892,
+        "median_relative_reprojection_error": 0.07818620932335452
+      },
+      {
+        "divisor": 65535.0,
+        "representation": "Z",
+        "comparisons": 0,
+        "median_relative_reprojection_error": null
+      },
+      {
+        "divisor": 65535.0,
+        "representation": "ray",
+        "comparisons": 4,
+        "median_relative_reprojection_error": 0.31891474712078094
+      }
+    ]
+  },
+  {
+    "vehicle": "2024_09_27_13_53_28_anonymous _sedan",
+    "frames": 16,
+    "pairs": 6,
+    "depth_dtype": "uint16",
+    "depth_shape": [
+      192,
+      256
+    ],
+    "raw_percentiles": [
+      1923.0,
+      2611.0,
+      4426.0,
+      7594.0,
+      17922.0
+    ],
+    "confidence_values": [
+      0,
+      1,
+      2
+    ],
+    "hypotheses": [
+      {
+        "divisor": 100.0,
+        "representation": "Z",
+        "comparisons": 13500,
+        "median_relative_reprojection_error": 0.02301064184086052
+      },
+      {
+        "divisor": 100.0,
+        "representation": "ray",
+        "comparisons": 13464,
+        "median_relative_reprojection_error": 0.05343717605928941
+      },
+      {
+        "divisor": 500.0,
+        "representation": "Z",
+        "comparisons": 14122,
+        "median_relative_reprojection_error": 0.013806266187004448
+      },
+      {
+        "divisor": 500.0,
+        "representation": "ray",
+        "comparisons": 14165,
+        "median_relative_reprojection_error": 0.029145404347364026
+      },
+      {
+        "divisor": 1000.0,
+        "representation": "Z",
+        "comparisons": 14201,
+        "median_relative_reprojection_error": 0.00813321617290375
+      },
+      {
+        "divisor": 1000.0,
+        "representation": "ray",
+        "comparisons": 13651,
+        "median_relative_reprojection_error": 0.0206546251197635
+      },
+      {
+        "divisor": 2000.0,
+        "representation": "Z",
+        "comparisons": 9620,
+        "median_relative_reprojection_error": 0.028953282977453434
+      },
+      {
+        "divisor": 2000.0,
+        "representation": "ray",
+        "comparisons": 9147,
+        "median_relative_reprojection_error": 0.06890176055274994
+      },
+      {
+        "divisor": 65535.0,
+        "representation": "Z",
+        "comparisons": 0,
+        "median_relative_reprojection_error": null
+      },
+      {
+        "divisor": 65535.0,
+        "representation": "ray",
+        "comparisons": 0,
+        "median_relative_reprojection_error": null
+      }
+    ]
+  },
+  {
+    "vehicle": "2024_09_29_10_35_37_anonymous _suv",
+    "frames": 16,
+    "pairs": 6,
+    "depth_dtype": "uint16",
+    "depth_shape": [
+      192,
+      256
+    ],
+    "raw_percentiles": [
+      1823.0,
+      2297.0,
+      3690.0,
+      6996.0,
+      11133.0
+    ],
+    "confidence_values": [
+      0,
+      1,
+      2
+    ],
+    "hypotheses": [
+      {
+        "divisor": 100.0,
+        "representation": "Z",
+        "comparisons": 13409,
+        "median_relative_reprojection_error": 0.01730159961713205
+      },
+      {
+        "divisor": 100.0,
+        "representation": "ray",
+        "comparisons": 13441,
+        "median_relative_reprojection_error": 0.026176640424093095
+      },
+      {
+        "divisor": 500.0,
+        "representation": "Z",
+        "comparisons": 13908,
+        "median_relative_reprojection_error": 0.008797773494250481
+      },
+      {
+        "divisor": 500.0,
+        "representation": "ray",
+        "comparisons": 13873,
+        "median_relative_reprojection_error": 0.016935446759942078
+      },
+      {
+        "divisor": 1000.0,
+        "representation": "Z",
+        "comparisons": 13792,
+        "median_relative_reprojection_error": 0.005695983327338328
+      },
+      {
+        "divisor": 1000.0,
+        "representation": "ray",
+        "comparisons": 13624,
+        "median_relative_reprojection_error": 0.017041900902670208
+      },
+      {
+        "divisor": 2000.0,
+        "representation": "Z",
+        "comparisons": 11950,
+        "median_relative_reprojection_error": 0.025093849744693617
+      },
+      {
+        "divisor": 2000.0,
+        "representation": "ray",
+        "comparisons": 11446,
+        "median_relative_reprojection_error": 0.038747216291555656
+      },
+      {
+        "divisor": 65535.0,
+        "representation": "Z",
+        "comparisons": 0,
+        "median_relative_reprojection_error": null
+      },
+      {
+        "divisor": 65535.0,
+        "representation": "ray",
+        "comparisons": 0,
+        "median_relative_reprojection_error": null
+      }
+    ]
+  },
+  {
+    "vehicle": "2024_09_29_10_41_38_anonymous _suv",
+    "frames": 16,
+    "pairs": 8,
+    "depth_dtype": "uint16",
+    "depth_shape": [
+      192,
+      256
+    ],
+    "raw_percentiles": [
+      1829.0,
+      2566.0,
+      3908.0,
+      7496.0,
+      11375.0
+    ],
+    "confidence_values": [
+      0,
+      1,
+      2
+    ],
+    "hypotheses": [
+      {
+        "divisor": 100.0,
+        "representation": "Z",
+        "comparisons": 16456,
+        "median_relative_reprojection_error": 0.03041352955719541
+      },
+      {
+        "divisor": 100.0,
+        "representation": "ray",
+        "comparisons": 16473,
+        "median_relative_reprojection_error": 0.06299187169966815
+      },
+      {
+        "divisor": 500.0,
+        "representation": "Z",
+        "comparisons": 17020,
+        "median_relative_reprojection_error": 0.01649810322575008
+      },
+      {
+        "divisor": 500.0,
+        "representation": "ray",
+        "comparisons": 16986,
+        "median_relative_reprojection_error": 0.04054624464889983
+      },
+      {
+        "divisor": 1000.0,
+        "representation": "Z",
+        "comparisons": 16394,
+        "median_relative_reprojection_error": 0.016307670635990472
+      },
+      {
+        "divisor": 1000.0,
+        "representation": "ray",
+        "comparisons": 15885,
+        "median_relative_reprojection_error": 0.02849933479066994
+      },
+      {
+        "divisor": 2000.0,
+        "representation": "Z",
+        "comparisons": 11571,
+        "median_relative_reprojection_error": 0.08008663358326995
+      },
+      {
+        "divisor": 2000.0,
+        "representation": "ray",
+        "comparisons": 10970,
+        "median_relative_reprojection_error": 0.0971767104723174
+      },
+      {
+        "divisor": 65535.0,
+        "representation": "Z",
+        "comparisons": 1702,
+        "median_relative_reprojection_error": 3.9778495186412597
+      },
+      {
+        "divisor": 65535.0,
+        "representation": "ray",
+        "comparisons": 1466,
+        "median_relative_reprojection_error": 4.978708036153954
+      }
+    ]
+  },
+  {
+    "vehicle": "2024_10_04_09_16_53_anonymous _sedan",
+    "frames": 16,
+    "pairs": 8,
+    "depth_dtype": "uint16",
+    "depth_shape": [
+      192,
+      256
+    ],
+    "raw_percentiles": [
+      1759.0,
+      2084.0,
+      3305.0,
+      9156.0,
+      24188.0
+    ],
+    "confidence_values": [
+      0,
+      1,
+      2
+    ],
+    "hypotheses": [
+      {
+        "divisor": 100.0,
+        "representation": "Z",
+        "comparisons": 17428,
+        "median_relative_reprojection_error": 0.04434062305424806
+      },
+      {
+        "divisor": 100.0,
+        "representation": "ray",
+        "comparisons": 17399,
+        "median_relative_reprojection_error": 0.05425926499032068
+      },
+      {
+        "divisor": 500.0,
+        "representation": "Z",
+        "comparisons": 17743,
+        "median_relative_reprojection_error": 0.023512231163789643
+      },
+      {
+        "divisor": 500.0,
+        "representation": "ray",
+        "comparisons": 17660,
+        "median_relative_reprojection_error": 0.03431798795090238
+      },
+      {
+        "divisor": 1000.0,
+        "representation": "Z",
+        "comparisons": 16792,
+        "median_relative_reprojection_error": 0.010487609030563207
+      },
+      {
+        "divisor": 1000.0,
+        "representation": "ray",
+        "comparisons": 16519,
+        "median_relative_reprojection_error": 0.025163172602288498
+      },
+      {
+        "divisor": 2000.0,
+        "representation": "Z",
+        "comparisons": 13186,
+        "median_relative_reprojection_error": 0.05612259290860594
+      },
+      {
+        "divisor": 2000.0,
+        "representation": "ray",
+        "comparisons": 12700,
+        "median_relative_reprojection_error": 0.07087776883729366
+      },
+      {
+        "divisor": 65535.0,
+        "representation": "Z",
+        "comparisons": 0,
+        "median_relative_reprojection_error": null
+      },
+      {
+        "divisor": 65535.0,
+        "representation": "ray",
+        "comparisons": 0,
+        "median_relative_reprojection_error": null
+      }
+    ]
+  },
+  {
+    "vehicle": "2024_10_04_09_44_13_anonymous _sedan",
+    "frames": 16,
+    "pairs": 3,
+    "depth_dtype": "uint16",
+    "depth_shape": [
+      192,
+      256
+    ],
+    "raw_percentiles": [
+      1886.0,
+      2613.0,
+      4273.0,
+      10063.0,
+      16250.0
+    ],
+    "confidence_values": [
+      0,
+      1,
+      2
+    ],
+    "hypotheses": [
+      {
+        "divisor": 100.0,
+        "representation": "Z",
+        "comparisons": 7542,
+        "median_relative_reprojection_error": 0.025054801548507498
+      },
+      {
+        "divisor": 100.0,
+        "representation": "ray",
+        "comparisons": 7574,
+        "median_relative_reprojection_error": 0.05657284872586288
+      },
+      {
+        "divisor": 500.0,
+        "representation": "Z",
+        "comparisons": 7415,
+        "median_relative_reprojection_error": 0.017449810415906403
+      },
+      {
+        "divisor": 500.0,
+        "representation": "ray",
+        "comparisons": 7248,
+        "median_relative_reprojection_error": 0.03404540006135698
+      },
+      {
+        "divisor": 1000.0,
+        "representation": "Z",
+        "comparisons": 6265,
+        "median_relative_reprojection_error": 0.00852928415160945
+      },
+      {
+        "divisor": 1000.0,
+        "representation": "ray",
+        "comparisons": 6016,
+        "median_relative_reprojection_error": 0.01590704675590089
+      },
+      {
+        "divisor": 2000.0,
+        "representation": "Z",
+        "comparisons": 3849,
+        "median_relative_reprojection_error": 0.028328260296696446
+      },
+      {
+        "divisor": 2000.0,
+        "representation": "ray",
+        "comparisons": 3622,
+        "median_relative_reprojection_error": 0.06686031517965715
+      },
+      {
+        "divisor": 65535.0,
+        "representation": "Z",
+        "comparisons": 0,
+        "median_relative_reprojection_error": null
+      },
+      {
+        "divisor": 65535.0,
+        "representation": "ray",
+        "comparisons": 0,
+        "median_relative_reprojection_error": null
+      }
+    ]
+  },
+  {
+    "vehicle": "2024_10_04_15_54_27_special vehicles",
+    "frames": 16,
+    "pairs": 8,
+    "depth_dtype": "uint16",
+    "depth_shape": [
+      192,
+      256
+    ],
+    "raw_percentiles": [
+      2002.0,
+      2910.0,
+      4938.0,
+      17516.0,
+      24984.0
+    ],
+    "confidence_values": [
+      0,
+      1,
+      2
+    ],
+    "hypotheses": [
+      {
+        "divisor": 100.0,
+        "representation": "Z",
+        "comparisons": 12854,
+        "median_relative_reprojection_error": 0.0282256645781978
+      },
+      {
+        "divisor": 100.0,
+        "representation": "ray",
+        "comparisons": 12893,
+        "median_relative_reprojection_error": 0.04269265017882538
+      },
+      {
+        "divisor": 500.0,
+        "representation": "Z",
+        "comparisons": 14258,
+        "median_relative_reprojection_error": 0.01650361792817339
+      },
+      {
+        "divisor": 500.0,
+        "representation": "ray",
+        "comparisons": 14389,
+        "median_relative_reprojection_error": 0.03154843825220428
+      },
+      {
+        "divisor": 1000.0,
+        "representation": "Z",
+        "comparisons": 15436,
+        "median_relative_reprojection_error": 0.010315401428375226
+      },
+      {
+        "divisor": 1000.0,
+        "representation": "ray",
+        "comparisons": 15338,
+        "median_relative_reprojection_error": 0.021496880610214507
+      },
+      {
+        "divisor": 2000.0,
+        "representation": "Z",
+        "comparisons": 12852,
+        "median_relative_reprojection_error": 0.04355907033388336
+      },
+      {
+        "divisor": 2000.0,
+        "representation": "ray",
+        "comparisons": 12189,
+        "median_relative_reprojection_error": 0.05245588625502856
+      },
+      {
+        "divisor": 65535.0,
+        "representation": "Z",
+        "comparisons": 1179,
+        "median_relative_reprojection_error": 12.013967279416768
+      },
+      {
+        "divisor": 65535.0,
+        "representation": "ray",
+        "comparisons": 959,
+        "median_relative_reprojection_error": 11.809490451883034
+      }
+    ]
+  },
+  {
+    "vehicle": "2024_10_06_14_24_05_special vehicles",
+    "frames": 16,
+    "pairs": 7,
+    "depth_dtype": "uint16",
+    "depth_shape": [
+      192,
+      256
+    ],
+    "raw_percentiles": [
+      2611.0,
+      3238.0,
+      5539.0,
+      20313.0,
+      24766.0
+    ],
+    "confidence_values": [
+      0,
+      1,
+      2
+    ],
+    "hypotheses": [
+      {
+        "divisor": 100.0,
+        "representation": "Z",
+        "comparisons": 11412,
+        "median_relative_reprojection_error": 0.02838969558375158
+      },
+      {
+        "divisor": 100.0,
+        "representation": "ray",
+        "comparisons": 11423,
+        "median_relative_reprojection_error": 0.032485336792602224
+      },
+      {
+        "divisor": 500.0,
+        "representation": "Z",
+        "comparisons": 12451,
+        "median_relative_reprojection_error": 0.0217364580634409
+      },
+      {
+        "divisor": 500.0,
+        "representation": "ray",
+        "comparisons": 12487,
+        "median_relative_reprojection_error": 0.019069315626784867
+      },
+      {
+        "divisor": 1000.0,
+        "representation": "Z",
+        "comparisons": 13044,
+        "median_relative_reprojection_error": 0.009054924390913516
+      },
+      {
+        "divisor": 1000.0,
+        "representation": "ray",
+        "comparisons": 12871,
+        "median_relative_reprojection_error": 0.012389890417530336
+      },
+      {
+        "divisor": 2000.0,
+        "representation": "Z",
+        "comparisons": 10201,
+        "median_relative_reprojection_error": 0.03556526593806595
+      },
+      {
+        "divisor": 2000.0,
+        "representation": "ray",
+        "comparisons": 9737,
+        "median_relative_reprojection_error": 0.05605921321679728
+      },
+      {
+        "divisor": 65535.0,
+        "representation": "Z",
+        "comparisons": 280,
+        "median_relative_reprojection_error": 0.4212437200544399
+      },
+      {
+        "divisor": 65535.0,
+        "representation": "ray",
+        "comparisons": 246,
+        "median_relative_reprojection_error": 0.5693570875071681
+      }
+    ]
+  },
+  {
+    "vehicle": "2024_10_06_14_28_22_special vehicles",
+    "frames": 16,
+    "pairs": 11,
+    "depth_dtype": "uint16",
+    "depth_shape": [
+      192,
+      256
+    ],
+    "raw_percentiles": [
+      2678.0,
+      4027.0,
+      8016.0,
+      18344.0,
+      24188.0
+    ],
+    "confidence_values": [
+      0,
+      1,
+      2
+    ],
+    "hypotheses": [
+      {
+        "divisor": 100.0,
+        "representation": "Z",
+        "comparisons": 21171,
+        "median_relative_reprojection_error": 0.026633403143988595
+      },
+      {
+        "divisor": 100.0,
+        "representation": "ray",
+        "comparisons": 21188,
+        "median_relative_reprojection_error": 0.02780651730591864
+      },
+      {
+        "divisor": 500.0,
+        "representation": "Z",
+        "comparisons": 21779,
+        "median_relative_reprojection_error": 0.019194404949611086
+      },
+      {
+        "divisor": 500.0,
+        "representation": "ray",
+        "comparisons": 21777,
+        "median_relative_reprojection_error": 0.01770362014281475
+      },
+      {
+        "divisor": 1000.0,
+        "representation": "Z",
+        "comparisons": 21584,
+        "median_relative_reprojection_error": 0.010869169919701598
+      },
+      {
+        "divisor": 1000.0,
+        "representation": "ray",
+        "comparisons": 21238,
+        "median_relative_reprojection_error": 0.017195246402876105
+      },
+      {
+        "divisor": 2000.0,
+        "representation": "Z",
+        "comparisons": 17988,
+        "median_relative_reprojection_error": 0.03471089767574453
+      },
+      {
+        "divisor": 2000.0,
+        "representation": "ray",
+        "comparisons": 17262,
+        "median_relative_reprojection_error": 0.04802416405186699
+      },
+      {
+        "divisor": 65535.0,
+        "representation": "Z",
+        "comparisons": 1617,
+        "median_relative_reprojection_error": 3.9279635225334313
+      },
+      {
+        "divisor": 65535.0,
+        "representation": "ray",
+        "comparisons": 1609,
+        "median_relative_reprojection_error": 4.0263500737677775
+      }
+    ]
+  },
+  {
+    "vehicle": "2024_10_07_09_43_09_special vehicles",
+    "frames": 16,
+    "pairs": 11,
+    "depth_dtype": "uint16",
+    "depth_shape": [
+      192,
+      256
+    ],
+    "raw_percentiles": [
+      1478.0,
+      1977.75,
+      3141.0,
+      7410.0,
+      21219.0
+    ],
+    "confidence_values": [
+      0,
+      1,
+      2
+    ],
+    "hypotheses": [
+      {
+        "divisor": 100.0,
+        "representation": "Z",
+        "comparisons": 20966,
+        "median_relative_reprojection_error": 0.041765478790050596
+      },
+      {
+        "divisor": 100.0,
+        "representation": "ray",
+        "comparisons": 21054,
+        "median_relative_reprojection_error": 0.07327903437109982
+      },
+      {
+        "divisor": 500.0,
+        "representation": "Z",
+        "comparisons": 23587,
+        "median_relative_reprojection_error": 0.021291125524345547
+      },
+      {
+        "divisor": 500.0,
+        "representation": "ray",
+        "comparisons": 23946,
+        "median_relative_reprojection_error": 0.043902493586412614
+      },
+      {
+        "divisor": 1000.0,
+        "representation": "Z",
+        "comparisons": 25744,
+        "median_relative_reprojection_error": 0.009791227139460894
+      },
+      {
+        "divisor": 1000.0,
+        "representation": "ray",
+        "comparisons": 25602,
+        "median_relative_reprojection_error": 0.02961261690394923
+      },
+      {
+        "divisor": 2000.0,
+        "representation": "Z",
+        "comparisons": 22556,
+        "median_relative_reprojection_error": 0.08007329451102527
+      },
+      {
+        "divisor": 2000.0,
+        "representation": "ray",
+        "comparisons": 21865,
+        "median_relative_reprojection_error": 0.07908051224379778
+      },
+      {
+        "divisor": 65535.0,
+        "representation": "Z",
+        "comparisons": 9010,
+        "median_relative_reprojection_error": 5.8591934062139135
+      },
+      {
+        "divisor": 65535.0,
+        "representation": "ray",
+        "comparisons": 8776,
+        "median_relative_reprojection_error": 6.179791647555948
+      }
+    ]
+  },
+  {
+    "vehicle": "2024_10_07_10_25_27_special vehicles",
+    "frames": 16,
+    "pairs": 10,
+    "depth_dtype": "uint16",
+    "depth_shape": [
+      192,
+      256
+    ],
+    "raw_percentiles": [
+      1823.0,
+      2814.0,
+      3869.0,
+      8305.0,
+      23672.0
+    ],
+    "confidence_values": [
+      0,
+      1,
+      2
+    ],
+    "hypotheses": [
+      {
+        "divisor": 100.0,
+        "representation": "Z",
+        "comparisons": 14103,
+        "median_relative_reprojection_error": 0.06124504618981861
+      },
+      {
+        "divisor": 100.0,
+        "representation": "ray",
+        "comparisons": 14128,
+        "median_relative_reprojection_error": 0.07820393046110266
+      },
+      {
+        "divisor": 500.0,
+        "representation": "Z",
+        "comparisons": 16148,
+        "median_relative_reprojection_error": 0.03874995490726384
+      },
+      {
+        "divisor": 500.0,
+        "representation": "ray",
+        "comparisons": 16321,
+        "median_relative_reprojection_error": 0.04751495241104116
+      },
+      {
+        "divisor": 1000.0,
+        "representation": "Z",
+        "comparisons": 17755,
+        "median_relative_reprojection_error": 0.016799513086898737
+      },
+      {
+        "divisor": 1000.0,
+        "representation": "ray",
+        "comparisons": 17677,
+        "median_relative_reprojection_error": 0.040546750349085885
+      },
+      {
+        "divisor": 2000.0,
+        "representation": "Z",
+        "comparisons": 11613,
+        "median_relative_reprojection_error": 0.06123983526476163
+      },
+      {
+        "divisor": 2000.0,
+        "representation": "ray",
+        "comparisons": 10450,
+        "median_relative_reprojection_error": 0.12234866341036646
+      },
+      {
+        "divisor": 65535.0,
+        "representation": "Z",
+        "comparisons": 0,
+        "median_relative_reprojection_error": null
+      },
+      {
+        "divisor": 65535.0,
+        "representation": "ray",
+        "comparisons": 8,
+        "median_relative_reprojection_error": 0.1474747220701751
+      }
+    ]
+  },
+  {
+    "vehicle": "2024_10_08_15_28_38_anonymous_special vehicles",
+    "frames": 16,
+    "pairs": 9,
+    "depth_dtype": "uint16",
+    "depth_shape": [
+      192,
+      256
+    ],
+    "raw_percentiles": [
+      1666.0,
+      2057.0,
+      2520.0,
+      7648.0,
+      23969.0
+    ],
+    "confidence_values": [
+      0,
+      1,
+      2
+    ],
+    "hypotheses": [
+      {
+        "divisor": 100.0,
+        "representation": "Z",
+        "comparisons": 12679,
+        "median_relative_reprojection_error": 0.0659363844434003
+      },
+      {
+        "divisor": 100.0,
+        "representation": "ray",
+        "comparisons": 12700,
+        "median_relative_reprojection_error": 0.06997885901740214
+      },
+      {
+        "divisor": 500.0,
+        "representation": "Z",
+        "comparisons": 13796,
+        "median_relative_reprojection_error": 0.048821142967623625
+      },
+      {
+        "divisor": 500.0,
+        "representation": "ray",
+        "comparisons": 13922,
+        "median_relative_reprojection_error": 0.05306323217535476
+      },
+      {
+        "divisor": 1000.0,
+        "representation": "Z",
+        "comparisons": 14657,
+        "median_relative_reprojection_error": 0.012692753689425653
+      },
+      {
+        "divisor": 1000.0,
+        "representation": "ray",
+        "comparisons": 14351,
+        "median_relative_reprojection_error": 0.02286877459676437
+      },
+      {
+        "divisor": 2000.0,
+        "representation": "Z",
+        "comparisons": 11025,
+        "median_relative_reprojection_error": 0.045935197507198086
+      },
+      {
+        "divisor": 2000.0,
+        "representation": "ray",
+        "comparisons": 10694,
+        "median_relative_reprojection_error": 0.07749398821094453
+      },
+      {
+        "divisor": 65535.0,
+        "representation": "Z",
+        "comparisons": 0,
+        "median_relative_reprojection_error": null
+      },
+      {
+        "divisor": 65535.0,
+        "representation": "ray",
+        "comparisons": 0,
+        "median_relative_reprojection_error": null
+      }
+    ]
+  },
+  {
+    "vehicle": "2024_10_09_10_24_49_anonymous_special vehicles",
+    "frames": 16,
+    "pairs": 11,
+    "depth_dtype": "uint16",
+    "depth_shape": [
+      192,
+      256
+    ],
+    "raw_percentiles": [
+      1855.0,
+      2836.0,
+      4910.0,
+      18891.0,
+      24281.0
+    ],
+    "confidence_values": [
+      0,
+      1,
+      2
+    ],
+    "hypotheses": [
+      {
+        "divisor": 100.0,
+        "representation": "Z",
+        "comparisons": 15740,
+        "median_relative_reprojection_error": 0.018469634979400136
+      },
+      {
+        "divisor": 100.0,
+        "representation": "ray",
+        "comparisons": 15795,
+        "median_relative_reprojection_error": 0.03658093476054387
+      },
+      {
+        "divisor": 500.0,
+        "representation": "Z",
+        "comparisons": 17094,
+        "median_relative_reprojection_error": 0.011579453394297123
+      },
+      {
+        "divisor": 500.0,
+        "representation": "ray",
+        "comparisons": 17258,
+        "median_relative_reprojection_error": 0.026171041619392765
+      },
+      {
+        "divisor": 1000.0,
+        "representation": "Z",
+        "comparisons": 17257,
+        "median_relative_reprojection_error": 0.0072078936609541195
+      },
+      {
+        "divisor": 1000.0,
+        "representation": "ray",
+        "comparisons": 16969,
+        "median_relative_reprojection_error": 0.018816407051321767
+      },
+      {
+        "divisor": 2000.0,
+        "representation": "Z",
+        "comparisons": 13342,
+        "median_relative_reprojection_error": 0.025012371769060848
+      },
+      {
+        "divisor": 2000.0,
+        "representation": "ray",
+        "comparisons": 12681,
+        "median_relative_reprojection_error": 0.05503827050140154
+      },
+      {
+        "divisor": 65535.0,
+        "representation": "Z",
+        "comparisons": 42,
+        "median_relative_reprojection_error": 5.93271286084122
+      },
+      {
+        "divisor": 65535.0,
+        "representation": "ray",
+        "comparisons": 107,
+        "median_relative_reprojection_error": 5.919400824146966
+      }
+    ]
+  }
+]

@@ -1,0 +1,71 @@
+{
+  "objective": "Integrate verified 3DRealCar shape into the teacher/angle-free-student workflow, expand coverage, iterate matched pretraining and road adaptation, obtain repeatable real-data gains, synchronize bilingual paper and stage reports",
+  "requirements": {
+    "depth_and_view_audit": {
+      "passed": true,
+      "depth_samples": 24,
+      "best_Z_samples": 24,
+      "camera_geometry": "confidence-filtered measured camera Z, pose-derived angles, front signs checked; scale-free targets",
+      "evidence": [
+        "runs/two_dataset_v3/depth_audit.json",
+        "runs/canonical_shape_v9/canonical_geometry.json",
+        "runs\\reprojected_real_v12\\implementation_checks.json"
+      ]
+    },
+    "expanded_real_coverage": {
+      "passed": true,
+      "earlier_views": 434,
+      "final_views": 466,
+      "final_cars": 18,
+      "all_16_bins_populated": true
+    },
+    "matched_pretraining_and_road_adaptation": {
+      "passed": true,
+      "pretraining_and_adaptation_records": 14,
+      "final_matched_branches": 9,
+      "epochs_each": 15,
+      "negative_experiments_retained": true
+    },
+    "reproducible_real_road_benefit": {
+      "passed": true,
+      "measured_KITTI_means_m": {
+        "base": 0.34838231838717854,
+        "none": 0.346884881435823,
+        "vkitti": 0.3466544737335013,
+        "real": 0.3436546325683594
+      },
+      "improved_training_seeds": 3,
+      "matched_controls": [
+        "none",
+        "vkitti"
+      ],
+      "virtual_negative_controls_preserved": true,
+      "scope": "measured car shape on the previously reported KITTI diagnostic, not a universal full-image-depth gain"
+    },
+    "export_and_RGB_inference": {
+      "passed": true,
+      "exported_models": 9,
+      "inputs": [
+        "RGB",
+        "D0/80",
+        "mask"
+      ],
+      "standalone_export_loaded": true,
+      "background_unchanged": true
+    },
+    "bilingual_paper_reports_and_reproduction": {
+      "passed": true,
+      "equations": 12,
+      "tables": 7,
+      "references": 6,
+      "pages": {
+        "manuscript/build/paper.pdf": 5,
+        "manuscript/\u8bba\u6587\u4e2d\u6587\u7248.pdf": 5
+      },
+      "compile_warnings": 0,
+      "rendered_visual_review": true
+    }
+  },
+  "all_requirements_verified": true,
+  "important_result_scope": "KITTI sparse measured-car shape improves in all seeds; virtual-road and predicted-mask mixed results remain reported"
+}

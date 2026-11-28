@@ -1,0 +1,12 @@
+{
+  "split": "test",
+  "checkpoint_epoch": 9,
+  "frames": 837,
+  "valid_pixels": 272510962,
+  "vehicle_observations": 3942,
+  "absrel": 0.27788025642799646,
+  "rmse_m": 8.7792975941396,
+  "vehicle_shape_mae_m": 2.979740502324161,
+  "vehicle_absolute_mae_m": 6.503536569358404,
+  "vehicle_mean_abs_error_m": 5.899026961984731
+}

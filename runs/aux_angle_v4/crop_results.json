@@ -1,0 +1,224 @@
+{
+  "42": {
+    "B": {
+      "val": {
+        "observations": 995,
+        "tracks": 20,
+        "checkpoint_epoch": 18,
+        "shape_mae_m": 0.259634209675106,
+        "flat_shape_mae_m": 0.4332398739442154,
+        "difference8_mae_m": 0.13575469179818378
+      },
+      "test": {
+        "observations": 3942,
+        "tracks": 123,
+        "checkpoint_epoch": 18,
+        "shape_mae_m": 0.38831350948323246,
+        "flat_shape_mae_m": 0.5543124559985115,
+        "difference8_mae_m": 0.1731962256534247
+      }
+    },
+    "G": {
+      "val": {
+        "observations": 995,
+        "tracks": 20,
+        "checkpoint_epoch": 13,
+        "shape_mae_m": 0.28539564824433783,
+        "flat_shape_mae_m": 0.4332398739442154,
+        "difference8_mae_m": 0.14365120788090793
+      },
+      "test": {
+        "observations": 3942,
+        "tracks": 123,
+        "checkpoint_epoch": 13,
+        "shape_mae_m": 0.40835334126894723,
+        "flat_shape_mae_m": 0.5543124559985115,
+        "difference8_mae_m": 0.17884195325324403
+      }
+    },
+    "S": {
+      "val": {
+        "observations": 995,
+        "tracks": 20,
+        "checkpoint_epoch": 15,
+        "shape_mae_m": 0.2595001578705395,
+        "flat_shape_mae_m": 0.4332398739442154,
+        "difference8_mae_m": 0.14192769029481928
+      },
+      "test": {
+        "observations": 3942,
+        "tracks": 123,
+        "checkpoint_epoch": 15,
+        "shape_mae_m": 0.42544433138111654,
+        "flat_shape_mae_m": 0.5543124559985115,
+        "difference8_mae_m": 0.18392807521957966
+      }
+    },
+    "P": {
+      "val": {
+        "observations": 995,
+        "tracks": 20,
+        "checkpoint_epoch": 13,
+        "shape_mae_m": 0.28299900667002453,
+        "flat_shape_mae_m": 0.4332398739442154,
+        "difference8_mae_m": 0.14679455999378582
+      },
+      "test": {
+        "observations": 3942,
+        "tracks": 123,
+        "checkpoint_epoch": 13,
+        "shape_mae_m": 0.4334675450495079,
+        "flat_shape_mae_m": 0.5543124559985115,
+        "difference8_mae_m": 0.18893499357624896
+      }
+    }
+  },
+  "7": {
+    "B": {
+      "val": {
+        "observations": 995,
+        "tracks": 20,
+        "checkpoint_epoch": 18,
+        "shape_mae_m": 0.2797612983452615,
+        "flat_shape_mae_m": 0.4332398739442154,
+        "difference8_mae_m": 0.140852078784201
+      },
+      "test": {
+        "observations": 3942,
+        "tracks": 123,
+        "checkpoint_epoch": 18,
+        "shape_mae_m": 0.42225361167949843,
+        "flat_shape_mae_m": 0.5543124559985115,
+        "difference8_mae_m": 0.18255088542872036
+      }
+    },
+    "G": {
+      "val": {
+        "observations": 995,
+        "tracks": 20,
+        "checkpoint_epoch": 11,
+        "shape_mae_m": 0.2739900450535755,
+        "flat_shape_mae_m": 0.4332398739442154,
+        "difference8_mae_m": 0.14254224637345453
+      },
+      "test": {
+        "observations": 3942,
+        "tracks": 123,
+        "checkpoint_epoch": 11,
+        "shape_mae_m": 0.4079049984309756,
+        "flat_shape_mae_m": 0.5543124559985115,
+        "difference8_mae_m": 0.18177412150835004
+      }
+    },
+    "S": {
+      "val": {
+        "observations": 995,
+        "tracks": 20,
+        "checkpoint_epoch": 18,
+        "shape_mae_m": 0.27812240585010856,
+        "flat_shape_mae_m": 0.4332398739442154,
+        "difference8_mae_m": 0.14503139018188768
+      },
+      "test": {
+        "observations": 3942,
+        "tracks": 123,
+        "checkpoint_epoch": 18,
+        "shape_mae_m": 0.4494113568254363,
+        "flat_shape_mae_m": 0.5543124559985115,
+        "difference8_mae_m": 0.1916085895045057
+      }
+    },
+    "P": {
+      "val": {
+        "observations": 995,
+        "tracks": 20,
+        "checkpoint_epoch": 18,
+        "shape_mae_m": 0.2964590347666836,
+        "flat_shape_mae_m": 0.4332398739442154,
+        "difference8_mae_m": 0.15587001701245956
+      },
+      "test": {
+        "observations": 3942,
+        "tracks": 123,
+        "checkpoint_epoch": 18,
+        "shape_mae_m": 0.45666958501478366,
+        "flat_shape_mae_m": 0.5543124559985115,
+        "difference8_mae_m": 0.20260616792115477
+      }
+    }
+  },
+  "123": {
+    "B": {
+      "val": {
+        "observations": 995,
+        "tracks": 20,
+        "checkpoint_epoch": 18,
+        "shape_mae_m": 0.26444388064158025,
+        "flat_shape_mae_m": 0.4332398739442154,
+        "difference8_mae_m": 0.14207486622597104
+      },
+      "test": {
+        "observations": 3942,
+        "tracks": 123,
+        "checkpoint_epoch": 18,
+        "shape_mae_m": 0.42287046227364117,
+        "flat_shape_mae_m": 0.5543124559985115,
+        "difference8_mae_m": 0.1808817911513229
+      }
+    },
+    "G": {
+      "val": {
+        "observations": 995,
+        "tracks": 20,
+        "checkpoint_epoch": 18,
+        "shape_mae_m": 0.27158017054799216,
+        "flat_shape_mae_m": 0.4332398739442154,
+        "difference8_mae_m": 0.1429108514969972
+      },
+      "test": {
+        "observations": 3942,
+        "tracks": 123,
+        "checkpoint_epoch": 18,
+        "shape_mae_m": 0.41871556116977754,
+        "flat_shape_mae_m": 0.5543124559985115,
+        "difference8_mae_m": 0.18795777744940095
+      }
+    },
+    "S": {
+      "val": {
+        "observations": 995,
+        "tracks": 20,
+        "checkpoint_epoch": 16,
+        "shape_mae_m": 0.268653746181397,
+        "flat_shape_mae_m": 0.4332398739442154,
+        "difference8_mae_m": 0.14500944409238634
+      },
+      "test": {
+        "observations": 3942,
+        "tracks": 123,
+        "checkpoint_epoch": 16,
+        "shape_mae_m": 0.41790477636935053,
+        "flat_shape_mae_m": 0.5543124559985115,
+        "difference8_mae_m": 0.18142752624946099
+      }
+    },
+    "P": {
+      "val": {
+        "observations": 995,
+        "tracks": 20,
+        "checkpoint_epoch": 16,
+        "shape_mae_m": 0.2829760907957302,
+        "flat_shape_mae_m": 0.4332398739442154,
+        "difference8_mae_m": 0.14917981625352073
+      },
+      "test": {
+        "observations": 3942,
+        "tracks": 123,
+        "checkpoint_epoch": 16,
+        "shape_mae_m": 0.46242824931194765,
+        "flat_shape_mae_m": 0.5543124559985115,
+        "difference8_mae_m": 0.19281696346987706
+      }
+    }
+  }
+}

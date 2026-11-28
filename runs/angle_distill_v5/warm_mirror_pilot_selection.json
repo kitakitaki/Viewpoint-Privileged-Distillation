@@ -1,0 +1,45 @@
+{
+  "trials": [
+    {
+      "tag": "student_baseline_l0_seed42_initB_flip",
+      "kind": "baseline",
+      "strength": 0.0,
+      "seed": 42,
+      "warm_start": false,
+      "initialize": "B",
+      "augment": true,
+      "best_validation_shape_mae_m": 0.16276729317690858
+    },
+    {
+      "tag": "student_plain_structure_l0.5_seed42_initB_flip",
+      "kind": "plain_structure",
+      "strength": 0.5,
+      "seed": 42,
+      "warm_start": false,
+      "initialize": "B",
+      "augment": true,
+      "best_validation_shape_mae_m": 0.17283553519290895
+    },
+    {
+      "tag": "student_structure_l0.5_seed42_initD_flip",
+      "kind": "structure",
+      "strength": 0.5,
+      "seed": 42,
+      "warm_start": false,
+      "initialize": "D",
+      "augment": true,
+      "best_validation_shape_mae_m": 0.17408708792984784
+    }
+  ],
+  "selected": {
+    "tag": "student_baseline_l0_seed42_initB_flip",
+    "kind": "baseline",
+    "strength": 0.0,
+    "seed": 42,
+    "warm_start": false,
+    "initialize": "B",
+    "augment": true,
+    "best_validation_shape_mae_m": 0.16276729317690858
+  },
+  "selection": "Scene18 validation only; matched initialization budget and paired reflections"
+}

@@ -1,0 +1,26 @@
+{
+  "created_local": "2026-11-26",
+  "purpose": "Complete the previously specified held-out real-vehicle shape evaluation; keep road metrics and their negative comparisons",
+  "model_family": "v8 output fusion, already frozen before any scanner shape scoring",
+  "seeds": [
+    42,
+    7,
+    123
+  ],
+  "sources": [
+    "base",
+    "none",
+    "real",
+    "vkitti"
+  ],
+  "main_metric": "independently centered and RMS-normalized prediction and scanner shape MAE",
+  "secondary": [
+    "shape correlation",
+    "8-pixel depth-order accuracy where scanner difference >1% of reconstructed length"
+  ],
+  "held_out_test": "2 vehicle identities, 60 high-confidence views; fixed original split",
+  "available_validation": "3 other unseen identities, 83 views; preliminary diagnostic",
+  "selection": "All v8 weights and fusion coefficient selected on Scene18, no scanner shape test selection",
+  "retain": "all virtual-road results, including matched-control failures",
+  "v10_recipe_frozen_sha256": "a31f2285ac0cb3b2a5805dafdb4a0a2c1ad4b1136e17204e81900f63eed35a45"
+}

@@ -1,0 +1,21 @@
+{
+  "road_abs_vertical_projection_quantiles": [
+    5.5670061556156725e-05,
+    0.0006972588889766484,
+    0.04116590321063996
+  ],
+  "real_abs_vertical_projection_quantiles": [
+    0.18366634845733643,
+    0.2566516250371933,
+    0.33655834197998047
+  ],
+  "real_vertical_component_relative_rms": [
+    0.11221136525273323,
+    0.28513459861278534,
+    0.7842852771282196
+  ],
+  "real_training_images": 466,
+  "real_training_cars": 18,
+  "formula": "q_horizontal = center(q_camera_Z - w_up * q_object_up) / sqrt(1 - w_up^2)",
+  "scope": "training metadata only"
+}

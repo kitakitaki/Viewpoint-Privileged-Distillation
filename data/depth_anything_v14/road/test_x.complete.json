@@ -1,0 +1,7 @@
+{
+  "split": "test",
+  "vehicles": 3942,
+  "frames": 837,
+  "prior": "DA-V2 metric Base native RGB infer518; same original crops/masks/GT",
+  "no_GT_alignment": true
+}

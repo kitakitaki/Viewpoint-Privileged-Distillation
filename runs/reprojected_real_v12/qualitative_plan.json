@@ -1,0 +1,89 @@
+{
+  "rule": "Largest valid vehicle at four fixed evenly spaced frames; no model errors used",
+  "frames": [
+    0,
+    209,
+    418,
+    627
+  ],
+  "conditions": {
+    "test": [
+      {
+        "index": 0,
+        "scene": "Scene20",
+        "frame": 0,
+        "track_id": "0"
+      },
+      {
+        "index": 1274,
+        "scene": "Scene20",
+        "frame": 209,
+        "track_id": "12"
+      },
+      {
+        "index": 2463,
+        "scene": "Scene20",
+        "frame": 418,
+        "track_id": "12"
+      },
+      {
+        "index": 3656,
+        "scene": "Scene20",
+        "frame": 627,
+        "track_id": "12"
+      }
+    ],
+    "view30right": [
+      {
+        "index": 3,
+        "scene": "Scene20",
+        "frame": 0,
+        "track_id": 16
+      },
+      {
+        "index": 740,
+        "scene": "Scene20",
+        "frame": 209,
+        "track_id": 38
+      },
+      {
+        "index": 1329,
+        "scene": "Scene20",
+        "frame": 418,
+        "track_id": 12
+      },
+      {
+        "index": 1839,
+        "scene": "Scene20",
+        "frame": 627,
+        "track_id": 12
+      }
+    ],
+    "overcast": [
+      {
+        "index": 0,
+        "scene": "Scene20",
+        "frame": 0,
+        "track_id": 0
+      },
+      {
+        "index": 1274,
+        "scene": "Scene20",
+        "frame": 209,
+        "track_id": 12
+      },
+      {
+        "index": 2463,
+        "scene": "Scene20",
+        "frame": 418,
+        "track_id": 12
+      },
+      {
+        "index": 3656,
+        "scene": "Scene20",
+        "frame": 627,
+        "track_id": 12
+      }
+    ]
+  }
+}

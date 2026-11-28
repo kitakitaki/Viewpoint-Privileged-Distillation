@@ -1,0 +1,9 @@
+{
+  "scene": "Scene20",
+  "camera": 0,
+  "condition": "15-deg-right",
+  "frames": 837,
+  "observations": 3487,
+  "purpose": "Sealed camera-view confirmation after selecting the student recipe",
+  "refiner_scores_computed": false
+}

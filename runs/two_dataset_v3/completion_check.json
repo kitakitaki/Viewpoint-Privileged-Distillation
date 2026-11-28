@@ -1,0 +1,46 @@
+{
+  "angle.pt": {
+    "exists": true,
+    "bytes": 44877954
+  },
+  "B_pretrain.pt": {
+    "exists": true,
+    "bytes": 1571490
+  },
+  "C_pretrain.pt": {
+    "exists": true,
+    "bytes": 1571490
+  },
+  "D_pretrain.pt": {
+    "exists": true,
+    "bytes": 1571490
+  },
+  "B_metric.pt": {
+    "exists": true,
+    "bytes": 1571412
+  },
+  "C_metric.pt": {
+    "exists": true,
+    "bytes": 1571412
+  },
+  "D_metric.pt": {
+    "exists": true,
+    "bytes": 1571412
+  },
+  "C_scratch_metric.pt": {
+    "exists": true,
+    "bytes": 1571724
+  },
+  "gate.pt": {
+    "exists": true,
+    "bytes": 3384
+  },
+  "whole_frame_results.json": {
+    "exists": true,
+    "bytes": 4692
+  },
+  "rgb_only_demo/vehicles.json": {
+    "exists": true,
+    "bytes": 3629
+  }
+}

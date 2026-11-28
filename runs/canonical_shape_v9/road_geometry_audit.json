@@ -1,0 +1,795 @@
+{
+  "selection": {
+    "matrix_order": "zyx",
+    "anchor": "bottom",
+    "mean_normalized_box_violation": 0.0021497105337586263
+  },
+  "all_conventions": [
+    {
+      "matrix_order": "zyx",
+      "anchor": "bottom",
+      "mean_normalized_box_violation": 0.0021497105337586263
+    },
+    {
+      "matrix_order": "yxz",
+      "anchor": "bottom",
+      "mean_normalized_box_violation": 0.0024161688729349125
+    },
+    {
+      "matrix_order": "yzx",
+      "anchor": "bottom",
+      "mean_normalized_box_violation": 0.0024171598148065567
+    },
+    {
+      "matrix_order": "xzy",
+      "anchor": "bottom",
+      "mean_normalized_box_violation": 0.002509435230470299
+    },
+    {
+      "matrix_order": "zxy",
+      "anchor": "bottom",
+      "mean_normalized_box_violation": 0.0025099848596749075
+    },
+    {
+      "matrix_order": "xyz",
+      "anchor": "bottom",
+      "mean_normalized_box_violation": 0.002785218253689817
+    },
+    {
+      "matrix_order": "zyx",
+      "anchor": "center",
+      "mean_normalized_box_violation": 0.041256824847802256
+    },
+    {
+      "matrix_order": "xzy",
+      "anchor": "center",
+      "mean_normalized_box_violation": 0.041406333821369296
+    },
+    {
+      "matrix_order": "zxy",
+      "anchor": "center",
+      "mean_normalized_box_violation": 0.041407114602094716
+    },
+    {
+      "matrix_order": "yxz",
+      "anchor": "center",
+      "mean_normalized_box_violation": 0.043090450839620605
+    },
+    {
+      "matrix_order": "yzx",
+      "anchor": "center",
+      "mean_normalized_box_violation": 0.043091502875182056
+    },
+    {
+      "matrix_order": "xyz",
+      "anchor": "center",
+      "mean_normalized_box_violation": 0.04324541507255716
+    }
+  ],
+  "training_tracks": 120,
+  "training_observations": [
+    {
+      "scene": "Scene01",
+      "frame": "1",
+      "track_id": "0",
+      "pixels": 4093
+    },
+    {
+      "scene": "Scene01",
+      "frame": "7",
+      "track_id": "1",
+      "pixels": 3740
+    },
+    {
+      "scene": "Scene01",
+      "frame": "13",
+      "track_id": "2",
+      "pixels": 4519
+    },
+    {
+      "scene": "Scene01",
+      "frame": "14",
+      "track_id": "3",
+      "pixels": 4702
+    },
+    {
+      "scene": "Scene01",
+      "frame": "19",
+      "track_id": "93",
+      "pixels": 1736
+    },
+    {
+      "scene": "Scene01",
+      "frame": "34",
+      "track_id": "4",
+      "pixels": 3455
+    },
+    {
+      "scene": "Scene01",
+      "frame": "24",
+      "track_id": "95",
+      "pixels": 1464
+    },
+    {
+      "scene": "Scene01",
+      "frame": "22",
+      "track_id": "94",
+      "pixels": 1346
+    },
+    {
+      "scene": "Scene01",
+      "frame": "41",
+      "track_id": "5",
+      "pixels": 3299
+    },
+    {
+      "scene": "Scene01",
+      "frame": "26",
+      "track_id": "92",
+      "pixels": 3741
+    },
+    {
+      "scene": "Scene01",
+      "frame": "39",
+      "track_id": "6",
+      "pixels": 3612
+    },
+    {
+      "scene": "Scene01",
+      "frame": "46",
+      "track_id": "7",
+      "pixels": 4210
+    },
+    {
+      "scene": "Scene01",
+      "frame": "28",
+      "track_id": "97",
+      "pixels": 1003
+    },
+    {
+      "scene": "Scene01",
+      "frame": "52",
+      "track_id": "9",
+      "pixels": 4394
+    },
+    {
+      "scene": "Scene01",
+      "frame": "72",
+      "track_id": "13",
+      "pixels": 2485
+    },
+    {
+      "scene": "Scene01",
+      "frame": "66",
+      "track_id": "89",
+      "pixels": 3288
+    },
+    {
+      "scene": "Scene01",
+      "frame": "62",
+      "track_id": "10",
+      "pixels": 4546
+    },
+    {
+      "scene": "Scene01",
+      "frame": "64",
+      "track_id": "8",
+      "pixels": 3169
+    },
+    {
+      "scene": "Scene01",
+      "frame": "69",
+      "track_id": "12",
+      "pixels": 3045
+    },
+    {
+      "scene": "Scene01",
+      "frame": "84",
+      "track_id": "11",
+      "pixels": 4190
+    },
+    {
+      "scene": "Scene01",
+      "frame": "70",
+      "track_id": "26",
+      "pixels": 1798
+    },
+    {
+      "scene": "Scene01",
+      "frame": "76",
+      "track_id": "14",
+      "pixels": 3513
+    },
+    {
+      "scene": "Scene01",
+      "frame": "84",
+      "track_id": "16",
+      "pixels": 3550
+    },
+    {
+      "scene": "Scene01",
+      "frame": "81",
+      "track_id": "18",
+      "pixels": 3551
+    },
+    {
+      "scene": "Scene01",
+      "frame": "66",
+      "track_id": "27",
+      "pixels": 923
+    },
+    {
+      "scene": "Scene01",
+      "frame": "75",
+      "track_id": "17",
+      "pixels": 3598
+    },
+    {
+      "scene": "Scene01",
+      "frame": "94",
+      "track_id": "19",
+      "pixels": 3739
+    },
+    {
+      "scene": "Scene01",
+      "frame": "87",
+      "track_id": "28",
+      "pixels": 3243
+    },
+    {
+      "scene": "Scene01",
+      "frame": "99",
+      "track_id": "20",
+      "pixels": 3656
+    },
+    {
+      "scene": "Scene01",
+      "frame": "101",
+      "track_id": "23",
+      "pixels": 2629
+    },
+    {
+      "scene": "Scene01",
+      "frame": "91",
+      "track_id": "29",
+      "pixels": 3715
+    },
+    {
+      "scene": "Scene01",
+      "frame": "104",
+      "track_id": "21",
+      "pixels": 4692
+    },
+    {
+      "scene": "Scene01",
+      "frame": "109",
+      "track_id": "22",
+      "pixels": 4496
+    },
+    {
+      "scene": "Scene01",
+      "frame": "107",
+      "track_id": "25",
+      "pixels": 2228
+    },
+    {
+      "scene": "Scene01",
+      "frame": "94",
+      "track_id": "30",
+      "pixels": 4066
+    },
+    {
+      "scene": "Scene01",
+      "frame": "96",
+      "track_id": "31",
+      "pixels": 4097
+    },
+    {
+      "scene": "Scene01",
+      "frame": "113",
+      "track_id": "34",
+      "pixels": 4077
+    },
+    {
+      "scene": "Scene01",
+      "frame": "110",
+      "track_id": "32",
+      "pixels": 3516
+    },
+    {
+      "scene": "Scene01",
+      "frame": "105",
+      "track_id": "24",
+      "pixels": 3992
+    },
+    {
+      "scene": "Scene01",
+      "frame": "116",
+      "track_id": "33",
+      "pixels": 4149
+    },
+    {
+      "scene": "Scene01",
+      "frame": "118",
+      "track_id": "35",
+      "pixels": 4515
+    },
+    {
+      "scene": "Scene01",
+      "frame": "121",
+      "track_id": "36",
+      "pixels": 3742
+    },
+    {
+      "scene": "Scene01",
+      "frame": "130",
+      "track_id": "38",
+      "pixels": 4212
+    },
+    {
+      "scene": "Scene01",
+      "frame": "127",
+      "track_id": "37",
+      "pixels": 3939
+    },
+    {
+      "scene": "Scene01",
+      "frame": "132",
+      "track_id": "39",
+      "pixels": 3933
+    },
+    {
+      "scene": "Scene01",
+      "frame": "144",
+      "track_id": "40",
+      "pixels": 3829
+    },
+    {
+      "scene": "Scene01",
+      "frame": "141",
+      "track_id": "41",
+      "pixels": 3527
+    },
+    {
+      "scene": "Scene01",
+      "frame": "147",
+      "track_id": "42",
+      "pixels": 3581
+    },
+    {
+      "scene": "Scene01",
+      "frame": "150",
+      "track_id": "43",
+      "pixels": 4406
+    },
+    {
+      "scene": "Scene01",
+      "frame": "154",
+      "track_id": "46",
+      "pixels": 3986
+    },
+    {
+      "scene": "Scene01",
+      "frame": "229",
+      "track_id": "90",
+      "pixels": 4311
+    },
+    {
+      "scene": "Scene01",
+      "frame": "170",
+      "track_id": "52",
+      "pixels": 2315
+    },
+    {
+      "scene": "Scene01",
+      "frame": "187",
+      "track_id": "49",
+      "pixels": 2974
+    },
+    {
+      "scene": "Scene01",
+      "frame": "160",
+      "track_id": "51",
+      "pixels": 3116
+    },
+    {
+      "scene": "Scene01",
+      "frame": "239",
+      "track_id": "91",
+      "pixels": 3336
+    },
+    {
+      "scene": "Scene01",
+      "frame": "231",
+      "track_id": "48",
+      "pixels": 7010
+    },
+    {
+      "scene": "Scene01",
+      "frame": "226",
+      "track_id": "54",
+      "pixels": 3884
+    },
+    {
+      "scene": "Scene01",
+      "frame": "225",
+      "track_id": "55",
+      "pixels": 4546
+    },
+    {
+      "scene": "Scene01",
+      "frame": "206",
+      "track_id": "50",
+      "pixels": 973
+    },
+    {
+      "scene": "Scene01",
+      "frame": "244",
+      "track_id": "57",
+      "pixels": 2520
+    },
+    {
+      "scene": "Scene01",
+      "frame": "253",
+      "track_id": "60",
+      "pixels": 2484
+    },
+    {
+      "scene": "Scene01",
+      "frame": "257",
+      "track_id": "56",
+      "pixels": 3776
+    },
+    {
+      "scene": "Scene01",
+      "frame": "264",
+      "track_id": "58",
+      "pixels": 4480
+    },
+    {
+      "scene": "Scene01",
+      "frame": "273",
+      "track_id": "59",
+      "pixels": 4864
+    },
+    {
+      "scene": "Scene01",
+      "frame": "238",
+      "track_id": "53",
+      "pixels": 5234
+    },
+    {
+      "scene": "Scene01",
+      "frame": "264",
+      "track_id": "66",
+      "pixels": 1787
+    },
+    {
+      "scene": "Scene01",
+      "frame": "250",
+      "track_id": "62",
+      "pixels": 3228
+    },
+    {
+      "scene": "Scene01",
+      "frame": "278",
+      "track_id": "61",
+      "pixels": 4338
+    },
+    {
+      "scene": "Scene01",
+      "frame": "292",
+      "track_id": "63",
+      "pixels": 4413
+    },
+    {
+      "scene": "Scene01",
+      "frame": "283",
+      "track_id": "64",
+      "pixels": 4207
+    },
+    {
+      "scene": "Scene01",
+      "frame": "287",
+      "track_id": "65",
+      "pixels": 4154
+    },
+    {
+      "scene": "Scene01",
+      "frame": "304",
+      "track_id": "69",
+      "pixels": 4826
+    },
+    {
+      "scene": "Scene01",
+      "frame": "313",
+      "track_id": "67",
+      "pixels": 4462
+    },
+    {
+      "scene": "Scene01",
+      "frame": "298",
+      "track_id": "68",
+      "pixels": 3621
+    },
+    {
+      "scene": "Scene01",
+      "frame": "309",
+      "track_id": "70",
+      "pixels": 4414
+    },
+    {
+      "scene": "Scene01",
+      "frame": "314",
+      "track_id": "72",
+      "pixels": 4195
+    },
+    {
+      "scene": "Scene01",
+      "frame": "318",
+      "track_id": "71",
+      "pixels": 4082
+    },
+    {
+      "scene": "Scene01",
+      "frame": "319",
+      "track_id": "74",
+      "pixels": 3876
+    },
+    {
+      "scene": "Scene01",
+      "frame": "323",
+      "track_id": "73",
+      "pixels": 3948
+    },
+    {
+      "scene": "Scene01",
+      "frame": "325",
+      "track_id": "76",
+      "pixels": 3983
+    },
+    {
+      "scene": "Scene01",
+      "frame": "339",
+      "track_id": "75",
+      "pixels": 4838
+    },
+    {
+      "scene": "Scene01",
+      "frame": "330",
+      "track_id": "77",
+      "pixels": 3796
+    },
+    {
+      "scene": "Scene01",
+      "frame": "336",
+      "track_id": "78",
+      "pixels": 3809
+    },
+    {
+      "scene": "Scene01",
+      "frame": "344",
+      "track_id": "79",
+      "pixels": 4837
+    },
+    {
+      "scene": "Scene01",
+      "frame": "343",
+      "track_id": "80",
+      "pixels": 3790
+    },
+    {
+      "scene": "Scene01",
+      "frame": "372",
+      "track_id": "87",
+      "pixels": 2988
+    },
+    {
+      "scene": "Scene01",
+      "frame": "370",
+      "track_id": "84",
+      "pixels": 3762
+    },
+    {
+      "scene": "Scene01",
+      "frame": "362",
+      "track_id": "81",
+      "pixels": 3551
+    },
+    {
+      "scene": "Scene01",
+      "frame": "351",
+      "track_id": "85",
+      "pixels": 4528
+    },
+    {
+      "scene": "Scene01",
+      "frame": "421",
+      "track_id": "86",
+      "pixels": 4518
+    },
+    {
+      "scene": "Scene01",
+      "frame": "403",
+      "track_id": "83",
+      "pixels": 4333
+    },
+    {
+      "scene": "Scene01",
+      "frame": "387",
+      "track_id": "88",
+      "pixels": 2559
+    },
+    {
+      "scene": "Scene02",
+      "frame": "0",
+      "track_id": "10",
+      "pixels": 3531
+    },
+    {
+      "scene": "Scene02",
+      "frame": "2",
+      "track_id": "11",
+      "pixels": 2533
+    },
+    {
+      "scene": "Scene02",
+      "frame": "8",
+      "track_id": "12",
+      "pixels": 3364
+    },
+    {
+      "scene": "Scene02",
+      "frame": "67",
+      "track_id": "0",
+      "pixels": 3323
+    },
+    {
+      "scene": "Scene02",
+      "frame": "104",
+      "track_id": "1",
+      "pixels": 3947
+    },
+    {
+      "scene": "Scene02",
+      "frame": "167",
+      "track_id": "7",
+      "pixels": 3953
+    },
+    {
+      "scene": "Scene02",
+      "frame": "152",
+      "track_id": "6",
+      "pixels": 2408
+    },
+    {
+      "scene": "Scene02",
+      "frame": "105",
+      "track_id": "14",
+      "pixels": 3013
+    },
+    {
+      "scene": "Scene02",
+      "frame": "115",
+      "track_id": "2",
+      "pixels": 3675
+    },
+    {
+      "scene": "Scene02",
+      "frame": "113",
+      "track_id": "15",
+      "pixels": 2712
+    },
+    {
+      "scene": "Scene02",
+      "frame": "134",
+      "track_id": "5",
+      "pixels": 3756
+    },
+    {
+      "scene": "Scene02",
+      "frame": "201",
+      "track_id": "8",
+      "pixels": 2807
+    },
+    {
+      "scene": "Scene02",
+      "frame": "193",
+      "track_id": "9",
+      "pixels": 1901
+    },
+    {
+      "scene": "Scene06",
+      "frame": "4",
+      "track_id": "0",
+      "pixels": 3004
+    },
+    {
+      "scene": "Scene06",
+      "frame": "8",
+      "track_id": "1",
+      "pixels": 2285
+    },
+    {
+      "scene": "Scene06",
+      "frame": "41",
+      "track_id": "2",
+      "pixels": 3697
+    },
+    {
+      "scene": "Scene06",
+      "frame": "47",
+      "track_id": "7",
+      "pixels": 3495
+    },
+    {
+      "scene": "Scene06",
+      "frame": "57",
+      "track_id": "8",
+      "pixels": 4644
+    },
+    {
+      "scene": "Scene06",
+      "frame": "61",
+      "track_id": "3",
+      "pixels": 3413
+    },
+    {
+      "scene": "Scene06",
+      "frame": "79",
+      "track_id": "9",
+      "pixels": 5759
+    },
+    {
+      "scene": "Scene06",
+      "frame": "75",
+      "track_id": "4",
+      "pixels": 4091
+    },
+    {
+      "scene": "Scene06",
+      "frame": "89",
+      "track_id": "12",
+      "pixels": 2413
+    },
+    {
+      "scene": "Scene06",
+      "frame": "91",
+      "track_id": "5",
+      "pixels": 4746
+    },
+    {
+      "scene": "Scene06",
+      "frame": "101",
+      "track_id": "6",
+      "pixels": 3448
+    },
+    {
+      "scene": "Scene06",
+      "frame": "106",
+      "track_id": "10",
+      "pixels": 3230
+    },
+    {
+      "scene": "Scene06",
+      "frame": "128",
+      "track_id": "11",
+      "pixels": 4619
+    },
+    {
+      "scene": "Scene06",
+      "frame": "237",
+      "track_id": "13",
+      "pixels": 6415
+    },
+    {
+      "scene": "Scene06",
+      "frame": "267",
+      "track_id": "14",
+      "pixels": 2918
+    }
+  ],
+  "scope": "training data only; no validation/test convention selection",
+  "canonical_axes": "left = rotated local Z; up = negative rotated local Y; forward = rotated local X",
+  "reference": "https://openaccess.thecvf.com/content_CVPR_2019/html/Wang_Normalized_Object_Coordinate_Space_for_Category-Level_6D_Object_Pose_and_CVPR_2019_paper.html"
+}

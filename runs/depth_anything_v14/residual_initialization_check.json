@@ -1,0 +1,5 @@
+{
+  "zero_residual_maximum_difference_m": 0.0,
+  "finite_nonzero_training_gradient": true,
+  "check": "actual DA training crops; no CUDA model job"
+}

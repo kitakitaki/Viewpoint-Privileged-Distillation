@@ -1,0 +1,170 @@
+[
+  {
+    "training": {
+      "tag": "rays_none_l0.1_base0.0003_seed7_kdD_norays_initB_view0.05",
+      "seed": 7,
+      "source": "none",
+      "initial_shape_mae_m": 0.252300857194704,
+      "best_shape_mae_m": 0.1770099465534016
+    },
+    "fusion": {
+      "seed": 7,
+      "source": "none",
+      "split": "val",
+      "observations": 995,
+      "tracks": 20,
+      "coefficient": 0.25,
+      "networks": 2,
+      "inference_inputs": [
+        "RGB",
+        "D0/80",
+        "mask"
+      ],
+      "angle_input": false,
+      "compute_device": "cuda",
+      "shape_mae_m": 0.17025530204251782,
+      "difference1_mae_m": 0.026617182872665287,
+      "difference8_mae_m": 0.09940567860875897
+    }
+  },
+  {
+    "training": {
+      "tag": "rays_vkitti_l0.1_base0.0003_seed7_kdD_norays_initB_view0.05",
+      "seed": 7,
+      "source": "vkitti",
+      "initial_shape_mae_m": 0.252300857194704,
+      "best_shape_mae_m": 0.17544010899698914
+    },
+    "fusion": {
+      "seed": 7,
+      "source": "vkitti",
+      "split": "val",
+      "observations": 995,
+      "tracks": 20,
+      "coefficient": 0.25,
+      "networks": 2,
+      "inference_inputs": [
+        "RGB",
+        "D0/80",
+        "mask"
+      ],
+      "angle_input": false,
+      "compute_device": "cuda",
+      "shape_mae_m": 0.17004569789872098,
+      "difference1_mae_m": 0.02672372764098135,
+      "difference8_mae_m": 0.09958652558563343
+    }
+  },
+  {
+    "training": {
+      "tag": "rays_real_l0.1_base0.0003_seed7_kdD_norays_initB_view0.05",
+      "seed": 7,
+      "source": "real",
+      "initial_shape_mae_m": 0.252300857194704,
+      "best_shape_mae_m": 0.17193586324252674
+    },
+    "fusion": {
+      "seed": 7,
+      "source": "real",
+      "split": "val",
+      "observations": 995,
+      "tracks": 20,
+      "coefficient": 0.25,
+      "networks": 2,
+      "inference_inputs": [
+        "RGB",
+        "D0/80",
+        "mask"
+      ],
+      "angle_input": false,
+      "compute_device": "cuda",
+      "shape_mae_m": 0.1690478146001322,
+      "difference1_mae_m": 0.02670766551178604,
+      "difference8_mae_m": 0.09935886388148495
+    }
+  },
+  {
+    "training": {
+      "tag": "rays_none_l0.1_base0.0003_seed123_kdD_norays_initB_view0.05",
+      "seed": 123,
+      "source": "none",
+      "initial_shape_mae_m": 0.23896491885297563,
+      "best_shape_mae_m": 0.1718145243673768
+    },
+    "fusion": {
+      "seed": 123,
+      "source": "none",
+      "split": "val",
+      "observations": 995,
+      "tracks": 20,
+      "coefficient": 0.25,
+      "networks": 2,
+      "inference_inputs": [
+        "RGB",
+        "D0/80",
+        "mask"
+      ],
+      "angle_input": false,
+      "compute_device": "cuda",
+      "shape_mae_m": 0.16322276289364201,
+      "difference1_mae_m": 0.02599002778642441,
+      "difference8_mae_m": 0.0937618302190723
+    }
+  },
+  {
+    "training": {
+      "tag": "rays_vkitti_l0.1_base0.0003_seed123_kdD_norays_initB_view0.05",
+      "seed": 123,
+      "source": "vkitti",
+      "initial_shape_mae_m": 0.23896491885297563,
+      "best_shape_mae_m": 0.17462433512935685
+    },
+    "fusion": {
+      "seed": 123,
+      "source": "vkitti",
+      "split": "val",
+      "observations": 995,
+      "tracks": 20,
+      "coefficient": 0.25,
+      "networks": 2,
+      "inference_inputs": [
+        "RGB",
+        "D0/80",
+        "mask"
+      ],
+      "angle_input": false,
+      "compute_device": "cuda",
+      "shape_mae_m": 0.16226655580290597,
+      "difference1_mae_m": 0.02600037032298407,
+      "difference8_mae_m": 0.09359541050528163
+    }
+  },
+  {
+    "training": {
+      "tag": "rays_real_l0.1_base0.0003_seed123_kdD_norays_initB_view0.05",
+      "seed": 123,
+      "source": "real",
+      "initial_shape_mae_m": 0.23896491885297563,
+      "best_shape_mae_m": 0.17418182462678483
+    },
+    "fusion": {
+      "seed": 123,
+      "source": "real",
+      "split": "val",
+      "observations": 995,
+      "tracks": 20,
+      "coefficient": 0.25,
+      "networks": 2,
+      "inference_inputs": [
+        "RGB",
+        "D0/80",
+        "mask"
+      ],
+      "angle_input": false,
+      "compute_device": "cuda",
+      "shape_mae_m": 0.16148319031724978,
+      "difference1_mae_m": 0.026092256351968452,
+      "difference8_mae_m": 0.09366503408431408
+    }
+  }
+]

@@ -1,0 +1,5 @@
+{
+  "input_channels": 5,
+  "max_output_difference_m": 3.814697265625e-06,
+  "angle_parameters_removed": true
+}

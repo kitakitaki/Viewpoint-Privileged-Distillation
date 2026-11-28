@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-25",
+  "status": "route_closed",
+  "total_trainings": 36,
+  "retained_recipe": "v5 transported geometric and spatial-affinity distillation",
+  "predeclared_target_met": false,
+  "measured_relative_gains": {
+    "test_vs_baseline": 0.030465207650799964,
+    "test_vs_plain": 0.015764080242631984,
+    "right_vs_baseline": 0.031092251946421512,
+    "right_vs_plain": 0.01503001686109795,
+    "improved_test_seeds": 2,
+    "view15_vs_baseline": 0.018197889710177217,
+    "view15_vs_plain": 0.017425677477027945
+  },
+  "reason": "Small controlled shape gain; extra angle benefit under predicted masks is 0.16 percent, full-image AbsRel increases slightly, centered-affinity refinements fail on validation, and new-heading angle-specific track interval includes zero.",
+  "models_preserved": true,
+  "bilingual_manuscript_synchronized": true
+}

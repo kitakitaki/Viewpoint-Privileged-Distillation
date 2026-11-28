@@ -1,0 +1,6 @@
+{
+  "status": "deferred",
+  "completed_real_comparisons": 0,
+  "partial_control_epochs": 8,
+  "reason": "Prioritize the originally proposed complete relative-pretraining -> road teachers -> angle-free student cascade; partial run excluded from completed comparisons."
+}

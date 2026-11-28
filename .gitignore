@@ -1,0 +1,82 @@
+# Python environments and generated caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Model weights, tensor caches and downloaded archives stay on this computer.
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.npy
+*.npz
+*.pkl
+*.pickle
+*.bin
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+*.7z
+*.rar
+*.part
+*.partial
+
+# Keep generated sample manifests and split metadata, not the datasets.
+/data/**
+!/data/**/
+!/data/**/*.md
+!/data/**/*.json
+!/data/**/*.csv
+!/data/**/*.txt
+/data/3drealcar_sample/**
+/data/vkitti2_selected/**
+/data/pretrained/**
+
+# This 136 MB file is a downloadable archive's member listing, not a metric.
+/runs/two_dataset_v3/hq200_members.json
+
+# Vendor README illustration; source code, licence and split lists are tracked.
+/third_party/depth_anything_v2/metric_depth/assets/
+
+# LaTeX build products
+/manuscript/build/
+/manuscript/chinese/build/
+/manuscript/tmp/
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.synctex.gz
+*.xdv
+
+# Editor autosaves and OS temporary files
+*.tmp
+*.bak
+*.swp
+*.swo
+*.drawio.dtmp
+*.drawio.bkp
+~$*.xlsx
+~$*.docx
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local credentials
+.env
+.env.*
+!.env.example
+!.env.template
+*.pem
+*.key
+*.p12
+credentials*.json
+token.json

@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-25",
+  "teacher_source": "runs/angle_distill_v5",
+  "modification": "Subtract the masked instance mean at each feature channel before spatial affinity",
+  "diagnostic": "D decoder common feature energy fraction 0.8447 on 64 fixed training crops",
+  "geometric_distillation_weight": 0.1,
+  "feature_weights": [
+    0.1,
+    0.3
+  ],
+  "student_initialization": "Same no-angle B teacher checkpoint in all groups",
+  "selection": "Seed-42 Scene18 only; v5 test results are not recipe-selection inputs",
+  "additional_confirmation": "Scene20 15-deg-left Camera_0, unscored until the final recipe is frozen",
+  "targets": {
+    "relative_gain_vs_direct": 0.05,
+    "relative_gain_vs_plain": 0.02,
+    "majority_seeds": true
+  }
+}

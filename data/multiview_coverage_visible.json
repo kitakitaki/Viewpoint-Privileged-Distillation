@@ -1,0 +1,43 @@
+{
+  "source": "data\\vkitti_2.0.3_textgt.tar.gz",
+  "conditions": "clone; Camera_0",
+  "minimum_visible_pixels_per_frame": 1000,
+  "minimum_frames_per_track": 3,
+  "scenes": {
+    "Scene01": {
+      "eligible_tracks": 91,
+      "span_at_least_30_deg": 65,
+      "span_at_least_60_deg": 4,
+      "median_span_deg": 37.84,
+      "max_span_deg": 105.37
+    },
+    "Scene02": {
+      "eligible_tracks": 13,
+      "span_at_least_30_deg": 6,
+      "span_at_least_60_deg": 2,
+      "median_span_deg": 29.42,
+      "max_span_deg": 195.19
+    },
+    "Scene06": {
+      "eligible_tracks": 15,
+      "span_at_least_30_deg": 11,
+      "span_at_least_60_deg": 0,
+      "median_span_deg": 40.89,
+      "max_span_deg": 58.73
+    },
+    "Scene18": {
+      "eligible_tracks": 20,
+      "span_at_least_30_deg": 9,
+      "span_at_least_60_deg": 0,
+      "median_span_deg": 28.07,
+      "max_span_deg": 38.05
+    },
+    "Scene20": {
+      "eligible_tracks": 120,
+      "span_at_least_30_deg": 44,
+      "span_at_least_60_deg": 2,
+      "median_span_deg": 24.0,
+      "max_span_deg": 143.25
+    }
+  }
+}

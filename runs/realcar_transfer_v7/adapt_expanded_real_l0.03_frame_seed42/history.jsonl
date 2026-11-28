@@ -1,0 +1,15 @@
+{"epoch": 1, "loss": 0.2841019922832273, "auxiliary_relative_loss": 0.7396297266460815, "shape_mae_m": 0.20630093975058153, "gradient_loss_m": 0.02837255721290906}
+{"epoch": 2, "loss": 0.26211757936848784, "auxiliary_relative_loss": 0.65977183223333, "shape_mae_m": 0.20651014991965724, "gradient_loss_m": 0.029143740556069782}
+{"epoch": 3, "loss": 0.24472541109008608, "auxiliary_relative_loss": 0.6097699181651169, "shape_mae_m": 0.17565721690879396, "gradient_loss_m": 0.02772442621016313}
+{"epoch": 4, "loss": 0.2338114746336667, "auxiliary_relative_loss": 0.559437558054924, "shape_mae_m": 0.19086631254934186, "gradient_loss_m": 0.028580278749503786}
+{"epoch": 5, "loss": 0.22115174132697987, "auxiliary_relative_loss": 0.5365395181865062, "shape_mae_m": 0.18065618285207294, "gradient_loss_m": 0.028320133035618162}
+{"epoch": 6, "loss": 0.2177345170727316, "auxiliary_relative_loss": 0.5003822330596313, "shape_mae_m": 0.20469249209866452, "gradient_loss_m": 0.028821025960265645}
+{"epoch": 7, "loss": 0.21339474744954198, "auxiliary_relative_loss": 0.4767709143178643, "shape_mae_m": 0.1876240365169755, "gradient_loss_m": 0.02692658655227177}
+{"epoch": 8, "loss": 0.20482247140047685, "auxiliary_relative_loss": 0.45470071527755485, "shape_mae_m": 0.19040385139123278, "gradient_loss_m": 0.028230495810035675}
+{"epoch": 9, "loss": 0.1984608493183019, "auxiliary_relative_loss": 0.4394467082226051, "shape_mae_m": 0.1832317444921738, "gradient_loss_m": 0.027809798274011838}
+{"epoch": 10, "loss": 0.19756841343247666, "auxiliary_relative_loss": 0.4252529713623929, "shape_mae_m": 0.19492300134807375, "gradient_loss_m": 0.028596724043526346}
+{"epoch": 11, "loss": 0.19322697881538914, "auxiliary_relative_loss": 0.416728267973324, "shape_mae_m": 0.17570011782736036, "gradient_loss_m": 0.027988020567193864}
+{"epoch": 12, "loss": 0.18889683351482986, "auxiliary_relative_loss": 0.39734391080883313, "shape_mae_m": 0.1674883019684547, "gradient_loss_m": 0.02851566193359239}
+{"epoch": 13, "loss": 0.18751381928066038, "auxiliary_relative_loss": 0.38533801276166485, "shape_mae_m": 0.16815716887463877, "gradient_loss_m": 0.027511622963680163}
+{"epoch": 14, "loss": 0.18370128349172618, "auxiliary_relative_loss": 0.3781783012146095, "shape_mae_m": 0.1746866295535361, "gradient_loss_m": 0.02740705752420047}
+{"epoch": 15, "loss": 0.17807769922996466, "auxiliary_relative_loss": 0.36410027763472413, "shape_mae_m": 0.17754487361590468, "gradient_loss_m": 0.027865385370595113}

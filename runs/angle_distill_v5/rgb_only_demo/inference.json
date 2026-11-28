@@ -1,0 +1,81 @@
+{
+  "image": "data/vkitti2_selected/Scene20/clone/frames/rgb/Camera_0/rgb_00000.jpg",
+  "vehicles": [
+    {
+      "id": 1,
+      "box": [
+        -24,
+        127,
+        224,
+        375
+      ],
+      "label": 3,
+      "score": 0.9985526204109192,
+      "mean_offset_m": -0.4218426048755646
+    },
+    {
+      "id": 2,
+      "box": [
+        290,
+        165,
+        393,
+        269
+      ],
+      "label": 3,
+      "score": 0.9971082806587219,
+      "mean_offset_m": -1.3394502401351929
+    },
+    {
+      "id": 3,
+      "box": [
+        342,
+        158,
+        506,
+        321
+      ],
+      "label": 3,
+      "score": 0.9958816766738892,
+      "mean_offset_m": -0.5783726572990417
+    },
+    {
+      "id": 4,
+      "box": [
+        680,
+        188,
+        824,
+        333
+      ],
+      "label": 3,
+      "score": 0.9836745262145996,
+      "mean_offset_m": -0.4223569631576538
+    },
+    {
+      "id": 5,
+      "box": [
+        465,
+        171,
+        552,
+        259
+      ],
+      "label": 3,
+      "score": 0.978657066822052,
+      "mean_offset_m": -3.1044178009033203
+    },
+    {
+      "id": 6,
+      "box": [
+        672,
+        192,
+        734,
+        254
+      ],
+      "label": 3,
+      "score": 0.9685118198394775,
+      "mean_offset_m": -0.6016232967376709
+    }
+  ],
+  "angle_input": false,
+  "angle_network": false,
+  "ground_truth_read": false,
+  "input_channels": 5
+}

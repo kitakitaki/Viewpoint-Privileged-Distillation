@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-11-26T05:49:34.627943+00:00",
+  "passed": true,
+  "main_tex": "paper.tex",
+  "project_root": "D:\\projects3\\科研\\ccc2027_sdc_depth\\manuscript",
+  "source_sha256": "e0b32e5ce2c661c1cb6e4731235fdb5977832eea71523a6618b7d9fec0add331",
+  "compiled_source_sha256": "e0b32e5ce2c661c1cb6e4731235fdb5977832eea71523a6618b7d9fec0add331",
+  "post_build_source_sha256": "e0b32e5ce2c661c1cb6e4731235fdb5977832eea71523a6618b7d9fec0add331",
+  "pdf_sha256": "2b80a940e0cff4ea9299c5cf20569bd4ea7c1282d40e073094a5c75bca5d3c26",
+  "project_manifest_sha256": "9d45aabe46eca8ac93ca84348ac457604ea18c266e16a9a85c33118dcdf2f213",
+  "engine": "pdflatex",
+  "tools": {
+    "latexmk": {
+      "path": "C:\\Users\\ASUS\\AppData\\Local\\Programs\\MiKTeX\\miktex\\bin\\x64\\latexmk.EXE",
+      "version": "Latexmk, John Collins, 9 March 2026. Version 4.88"
+    },
+    "pdflatex": {
+      "path": "C:\\Users\\ASUS\\AppData\\Local\\Programs\\MiKTeX\\miktex\\bin\\x64\\pdflatex.EXE",
+      "version": "MiKTeX-pdfTeX 4.23 (MiKTeX 25.12)"
+    }
+  },
+  "commands": [
+    {
+      "command": [
+        "C:\\Users\\ASUS\\AppData\\Local\\Programs\\MiKTeX\\miktex\\bin\\x64\\latexmk.EXE",
+        "-norc",
+        "-gg",
+        "-pdf",
+        "-e",
+        "$pdflatex = 'pdflatex -no-shell-escape %O %S'",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-file-line-error",
+        "-outdir=build",
+        "paper.tex"
+      ],
+      "cwd": "D:\\projects3\\科研\\ccc2027_sdc_depth\\manuscript",
+      "returncode": 0,
+      "duration_seconds": 3.937
+    }
+  ],
+  "warnings": [],
+  "allowed_warnings": [],
+  "warning_override": {
+    "patterns": [],
+    "reason": null
+  },
+  "issues": [],
+  "reproduce": "D:\\Ananconda\\envs\\sdc-depth\\python.exe C:\\Users\\ASUS\\.codex\\skills\\math-modeling-skill.disabled\\tools\\latex\\scripts\\latex_paper.py build D:\\projects3\\科研\\ccc2027_sdc_depth\\manuscript\\paper.tex --engine pdflatex --timeout 180"
+}

@@ -1,0 +1,20 @@
+{
+  "seed": 42,
+  "source": "none",
+  "epochs": 8,
+  "coordinate_strength": 0.1,
+  "coordinate_on_main_road": true,
+  "coordinate_on_auxiliary": false,
+  "frozen_base": "runs\\angle_distill_v5\\student_warpD_f0.5_l0.1_seed42_initB_flip",
+  "image_encoder": "frozen ImageNet ResNet18; no running-stat updates",
+  "raw_residual_bound_m": 0.5,
+  "residual_l1_weight": 0.05,
+  "decoder_lr": 0.0003,
+  "coordinate_head_lr": 0.001,
+  "lr_schedule": "cosine",
+  "main_batch": 16,
+  "auxiliary_batch": 8,
+  "inference_inputs": "RGB,D0/80,mask; no angle/coordinate/intrinsic inputs",
+  "inference_networks": 2,
+  "checkpoint_selection": "Scene18 shape MAE including initial zero correction"
+}

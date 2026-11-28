@@ -1,0 +1,29 @@
+[
+  {
+    "index": 979,
+    "angle_deg": -91.61285746932492,
+    "errors_m": {
+      "B": 0.2549104690551758,
+      "D": 0.21119125187397003
+    },
+    "selection": "Nearest to a fixed angle; no error-based selection"
+  },
+  {
+    "index": 348,
+    "angle_deg": -60.070843298018964,
+    "errors_m": {
+      "B": 0.29730424284935,
+      "D": 0.24948416650295258
+    },
+    "selection": "Nearest to a fixed angle; no error-based selection"
+  },
+  {
+    "index": 598,
+    "angle_deg": 119.76468036684183,
+    "errors_m": {
+      "B": 0.5700374245643616,
+      "D": 0.2163340300321579
+    },
+    "selection": "Nearest to a fixed angle; no error-based selection"
+  }
+]

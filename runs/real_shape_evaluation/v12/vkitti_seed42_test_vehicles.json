@@ -1,0 +1,482 @@
+[
+  {
+    "car": "2024_09_23_10_30_07_anonymous _sedan",
+    "frame": "00000",
+    "normalized_shape_mae": 0.4569626748561859,
+    "shape_correlation": 0.8373652100563049,
+    "ordered_pairs": 2574,
+    "ordered_correct": 2405.0
+  },
+  {
+    "car": "2024_09_23_10_30_07_anonymous _sedan",
+    "frame": "00033",
+    "normalized_shape_mae": 0.5509539246559143,
+    "shape_correlation": 0.7706901431083679,
+    "ordered_pairs": 2356,
+    "ordered_correct": 1827.0
+  },
+  {
+    "car": "2024_09_23_10_30_07_anonymous _sedan",
+    "frame": "00064",
+    "normalized_shape_mae": 0.38372793793678284,
+    "shape_correlation": 0.8712723255157471,
+    "ordered_pairs": 2768,
+    "ordered_correct": 2744.0
+  },
+  {
+    "car": "2024_09_23_10_30_07_anonymous _sedan",
+    "frame": "00070",
+    "normalized_shape_mae": 0.23521068692207336,
+    "shape_correlation": 0.9346099495887756,
+    "ordered_pairs": 3350,
+    "ordered_correct": 2825.0
+  },
+  {
+    "car": "2024_09_23_10_30_07_anonymous _sedan",
+    "frame": "00102",
+    "normalized_shape_mae": 0.5429732203483582,
+    "shape_correlation": 0.6596879959106445,
+    "ordered_pairs": 2663,
+    "ordered_correct": 1868.0
+  },
+  {
+    "car": "2024_09_23_10_30_07_anonymous _sedan",
+    "frame": "00135",
+    "normalized_shape_mae": 0.7225547432899475,
+    "shape_correlation": 0.46674254536628723,
+    "ordered_pairs": 2549,
+    "ordered_correct": 1848.0
+  },
+  {
+    "car": "2024_09_23_10_30_07_anonymous _sedan",
+    "frame": "00142",
+    "normalized_shape_mae": 0.7352582812309265,
+    "shape_correlation": 0.5093783736228943,
+    "ordered_pairs": 2266,
+    "ordered_correct": 1366.0
+  },
+  {
+    "car": "2024_09_23_10_30_07_anonymous _sedan",
+    "frame": "00176",
+    "normalized_shape_mae": 0.5087292194366455,
+    "shape_correlation": 0.7357761859893799,
+    "ordered_pairs": 1425,
+    "ordered_correct": 1317.0
+  },
+  {
+    "car": "2024_09_23_10_30_07_anonymous _sedan",
+    "frame": "00209",
+    "normalized_shape_mae": 1.1066454648971558,
+    "shape_correlation": 0.043926093727350235,
+    "ordered_pairs": 465,
+    "ordered_correct": 233.0
+  },
+  {
+    "car": "2024_09_23_10_30_07_anonymous _sedan",
+    "frame": "00223",
+    "normalized_shape_mae": 0.5205656886100769,
+    "shape_correlation": 0.8188886046409607,
+    "ordered_pairs": 2306,
+    "ordered_correct": 2303.0
+  },
+  {
+    "car": "2024_09_23_10_30_07_anonymous _sedan",
+    "frame": "00242",
+    "normalized_shape_mae": 0.34668081998825073,
+    "shape_correlation": 0.8924588561058044,
+    "ordered_pairs": 2482,
+    "ordered_correct": 1929.0
+  },
+  {
+    "car": "2024_09_23_10_30_07_anonymous _sedan",
+    "frame": "00280",
+    "normalized_shape_mae": 1.1712082624435425,
+    "shape_correlation": -0.23413459956645966,
+    "ordered_pairs": 2676,
+    "ordered_correct": 1371.0
+  },
+  {
+    "car": "2024_09_23_10_30_07_anonymous _sedan",
+    "frame": "00300",
+    "normalized_shape_mae": 1.3233940601348877,
+    "shape_correlation": -0.4461193084716797,
+    "ordered_pairs": 1017,
+    "ordered_correct": 258.0
+  },
+  {
+    "car": "2024_09_23_10_30_07_anonymous _sedan",
+    "frame": "00319",
+    "normalized_shape_mae": 0.9467002153396606,
+    "shape_correlation": 0.2827683091163635,
+    "ordered_pairs": 1874,
+    "ordered_correct": 928.0
+  },
+  {
+    "car": "2024_09_23_10_30_07_anonymous _sedan",
+    "frame": "00365",
+    "normalized_shape_mae": 0.767503023147583,
+    "shape_correlation": 0.46536585688591003,
+    "ordered_pairs": 3161,
+    "ordered_correct": 2461.0
+  },
+  {
+    "car": "2024_09_23_10_30_07_anonymous _sedan",
+    "frame": "00377",
+    "normalized_shape_mae": 0.7388911843299866,
+    "shape_correlation": 0.5718334913253784,
+    "ordered_pairs": 2934,
+    "ordered_correct": 2611.0
+  },
+  {
+    "car": "2024_09_23_10_30_07_anonymous _sedan",
+    "frame": "00397",
+    "normalized_shape_mae": 0.491520494222641,
+    "shape_correlation": 0.794062077999115,
+    "ordered_pairs": 3134,
+    "ordered_correct": 2866.0
+  },
+  {
+    "car": "2024_09_23_10_30_07_anonymous _sedan",
+    "frame": "00436",
+    "normalized_shape_mae": 0.44215965270996094,
+    "shape_correlation": 0.7879385352134705,
+    "ordered_pairs": 2661,
+    "ordered_correct": 2251.0
+  },
+  {
+    "car": "2024_09_23_10_30_07_anonymous _sedan",
+    "frame": "00448",
+    "normalized_shape_mae": 0.29152676463127136,
+    "shape_correlation": 0.9279471039772034,
+    "ordered_pairs": 2894,
+    "ordered_correct": 1945.0
+  },
+  {
+    "car": "2024_09_23_10_30_07_anonymous _sedan",
+    "frame": "00466",
+    "normalized_shape_mae": 0.4352433383464813,
+    "shape_correlation": 0.7661085724830627,
+    "ordered_pairs": 2215,
+    "ordered_correct": 1629.0
+  },
+  {
+    "car": "2024_09_23_10_30_07_anonymous _sedan",
+    "frame": "00498",
+    "normalized_shape_mae": 1.0194475650787354,
+    "shape_correlation": 0.12256869673728943,
+    "ordered_pairs": 2267,
+    "ordered_correct": 1485.0
+  },
+  {
+    "car": "2024_09_23_10_30_07_anonymous _sedan",
+    "frame": "00518",
+    "normalized_shape_mae": 0.8251700401306152,
+    "shape_correlation": 0.4984515905380249,
+    "ordered_pairs": 2733,
+    "ordered_correct": 1803.0
+  },
+  {
+    "car": "2024_09_23_10_30_07_anonymous _sedan",
+    "frame": "00537",
+    "normalized_shape_mae": 0.32998597621917725,
+    "shape_correlation": 0.9092040657997131,
+    "ordered_pairs": 1663,
+    "ordered_correct": 1496.0
+  },
+  {
+    "car": "2024_09_23_10_30_07_anonymous _sedan",
+    "frame": "00570",
+    "normalized_shape_mae": 0.8861649632453918,
+    "shape_correlation": 0.4234214723110199,
+    "ordered_pairs": 1160,
+    "ordered_correct": 909.0
+  },
+  {
+    "car": "2024_09_23_10_30_07_anonymous _sedan",
+    "frame": "00597",
+    "normalized_shape_mae": 0.34836623072624207,
+    "shape_correlation": 0.888200581073761,
+    "ordered_pairs": 2360,
+    "ordered_correct": 1958.0
+  },
+  {
+    "car": "2024_09_23_10_30_07_anonymous _sedan",
+    "frame": "00610",
+    "normalized_shape_mae": 0.5140007734298706,
+    "shape_correlation": 0.7812432646751404,
+    "ordered_pairs": 2668,
+    "ordered_correct": 2055.0
+  },
+  {
+    "car": "2024_09_23_10_30_07_anonymous _sedan",
+    "frame": "00643",
+    "normalized_shape_mae": 0.43282759189605713,
+    "shape_correlation": 0.8151506185531616,
+    "ordered_pairs": 2871,
+    "ordered_correct": 1908.0
+  },
+  {
+    "car": "2024_09_23_10_30_07_anonymous _sedan",
+    "frame": "00669",
+    "normalized_shape_mae": 1.1300932168960571,
+    "shape_correlation": -0.04984220489859581,
+    "ordered_pairs": 1131,
+    "ordered_correct": 821.0
+  },
+  {
+    "car": "2024_09_23_10_30_07_anonymous _sedan",
+    "frame": "00675",
+    "normalized_shape_mae": 0.6570816040039062,
+    "shape_correlation": 0.6666176915168762,
+    "ordered_pairs": 1697,
+    "ordered_correct": 1521.0
+  },
+  {
+    "car": "2024_09_23_10_30_07_anonymous _sedan",
+    "frame": "00715",
+    "normalized_shape_mae": 0.9221793413162231,
+    "shape_correlation": 0.35008251667022705,
+    "ordered_pairs": 2803,
+    "ordered_correct": 1964.0
+  },
+  {
+    "car": "2024_09_23_10_30_07_anonymous _sedan",
+    "frame": "00741",
+    "normalized_shape_mae": 0.6633412837982178,
+    "shape_correlation": 0.6386306285858154,
+    "ordered_pairs": 3797,
+    "ordered_correct": 3138.0
+  },
+  {
+    "car": "2024_09_23_10_30_07_anonymous _sedan",
+    "frame": "00747",
+    "normalized_shape_mae": 0.5316044688224792,
+    "shape_correlation": 0.7613732218742371,
+    "ordered_pairs": 3340,
+    "ordered_correct": 3248.0
+  },
+  {
+    "car": "2024_09_23_10_30_07_anonymous _sedan",
+    "frame": "00785",
+    "normalized_shape_mae": 0.4380718469619751,
+    "shape_correlation": 0.7987604737281799,
+    "ordered_pairs": 3259,
+    "ordered_correct": 3120.0
+  },
+  {
+    "car": "2024_09_23_10_30_07_anonymous _sedan",
+    "frame": "00810",
+    "normalized_shape_mae": 0.4687470495700836,
+    "shape_correlation": 0.8013781905174255,
+    "ordered_pairs": 2631,
+    "ordered_correct": 1705.0
+  },
+  {
+    "car": "2024_09_23_10_30_07_anonymous _sedan",
+    "frame": "00817",
+    "normalized_shape_mae": 0.5181892514228821,
+    "shape_correlation": 0.7611169815063477,
+    "ordered_pairs": 3114,
+    "ordered_correct": 2117.0
+  },
+  {
+    "car": "2024_09_23_10_30_07_anonymous _sedan",
+    "frame": "00857",
+    "normalized_shape_mae": 0.6169196367263794,
+    "shape_correlation": 0.6759946942329407,
+    "ordered_pairs": 2492,
+    "ordered_correct": 1938.0
+  },
+  {
+    "car": "2024_09_23_10_30_07_anonymous _sedan",
+    "frame": "00882",
+    "normalized_shape_mae": 1.0201998949050903,
+    "shape_correlation": 0.22679519653320312,
+    "ordered_pairs": 3245,
+    "ordered_correct": 2269.0
+  },
+  {
+    "car": "2024_09_23_10_30_07_anonymous _sedan",
+    "frame": "00889",
+    "normalized_shape_mae": 1.0243854522705078,
+    "shape_correlation": 0.22211523354053497,
+    "ordered_pairs": 2678,
+    "ordered_correct": 1881.0
+  },
+  {
+    "car": "2024_09_23_10_30_07_anonymous _sedan",
+    "frame": "00919",
+    "normalized_shape_mae": 1.125520944595337,
+    "shape_correlation": 0.08490052819252014,
+    "ordered_pairs": 410,
+    "ordered_correct": 358.0
+  },
+  {
+    "car": "2024_09_23_10_30_07_anonymous _sedan",
+    "frame": "00957",
+    "normalized_shape_mae": 0.32556644082069397,
+    "shape_correlation": 0.9028590321540833,
+    "ordered_pairs": 2563,
+    "ordered_correct": 2092.0
+  },
+  {
+    "car": "2024_09_23_10_30_07_anonymous _sedan",
+    "frame": "00989",
+    "normalized_shape_mae": 0.4929482340812683,
+    "shape_correlation": 0.7514260411262512,
+    "ordered_pairs": 2525,
+    "ordered_correct": 1699.0
+  },
+  {
+    "car": "2024_09_23_10_30_07_anonymous _sedan",
+    "frame": "01027",
+    "normalized_shape_mae": 0.32338324189186096,
+    "shape_correlation": 0.9085270762443542,
+    "ordered_pairs": 3244,
+    "ordered_correct": 2900.0
+  },
+  {
+    "car": "2024_09_23_10_30_07_anonymous _sedan",
+    "frame": "01060",
+    "normalized_shape_mae": 0.7088485360145569,
+    "shape_correlation": 0.5835117101669312,
+    "ordered_pairs": 3140,
+    "ordered_correct": 2622.0
+  },
+  {
+    "car": "2024_09_23_10_30_07_anonymous _sedan",
+    "frame": "01098",
+    "normalized_shape_mae": 0.521384060382843,
+    "shape_correlation": 0.7824530601501465,
+    "ordered_pairs": 3123,
+    "ordered_correct": 2788.0
+  },
+  {
+    "car": "2024_09_29_10_41_38_anonymous _suv",
+    "frame": "00000",
+    "normalized_shape_mae": 0.7161980271339417,
+    "shape_correlation": 0.5896095633506775,
+    "ordered_pairs": 2335,
+    "ordered_correct": 2120.0
+  },
+  {
+    "car": "2024_09_29_10_41_38_anonymous _suv",
+    "frame": "00077",
+    "normalized_shape_mae": 0.6105632185935974,
+    "shape_correlation": 0.7392724752426147,
+    "ordered_pairs": 1809,
+    "ordered_correct": 1277.0
+  },
+  {
+    "car": "2024_09_29_10_41_38_anonymous _suv",
+    "frame": "00155",
+    "normalized_shape_mae": 1.1788594722747803,
+    "shape_correlation": -0.19667764008045197,
+    "ordered_pairs": 1907,
+    "ordered_correct": 1160.0
+  },
+  {
+    "car": "2024_09_29_10_41_38_anonymous _suv",
+    "frame": "00231",
+    "normalized_shape_mae": 0.71284419298172,
+    "shape_correlation": 0.6270046830177307,
+    "ordered_pairs": 2276,
+    "ordered_correct": 1967.0
+  },
+  {
+    "car": "2024_09_29_10_41_38_anonymous _suv",
+    "frame": "00308",
+    "normalized_shape_mae": 0.23600894212722778,
+    "shape_correlation": 0.9520070552825928,
+    "ordered_pairs": 2427,
+    "ordered_correct": 1953.0
+  },
+  {
+    "car": "2024_09_29_10_41_38_anonymous _suv",
+    "frame": "00382",
+    "normalized_shape_mae": 0.6481432914733887,
+    "shape_correlation": 0.5112012624740601,
+    "ordered_pairs": 1567,
+    "ordered_correct": 1397.0
+  },
+  {
+    "car": "2024_09_29_10_41_38_anonymous _suv",
+    "frame": "00460",
+    "normalized_shape_mae": 0.33694395422935486,
+    "shape_correlation": 0.9215538501739502,
+    "ordered_pairs": 1794,
+    "ordered_correct": 1174.0
+  },
+  {
+    "car": "2024_09_29_10_41_38_anonymous _suv",
+    "frame": "00541",
+    "normalized_shape_mae": 0.4820520877838135,
+    "shape_correlation": 0.8402376174926758,
+    "ordered_pairs": 3229,
+    "ordered_correct": 2714.0
+  },
+  {
+    "car": "2024_09_29_10_41_38_anonymous _suv",
+    "frame": "00612",
+    "normalized_shape_mae": 0.39813438057899475,
+    "shape_correlation": 0.8800552487373352,
+    "ordered_pairs": 2666,
+    "ordered_correct": 2099.0
+  },
+  {
+    "car": "2024_09_29_10_41_38_anonymous _suv",
+    "frame": "00682",
+    "normalized_shape_mae": 1.535067081451416,
+    "shape_correlation": -0.7035849690437317,
+    "ordered_pairs": 1921,
+    "ordered_correct": 372.0
+  },
+  {
+    "car": "2024_09_29_10_41_38_anonymous _suv",
+    "frame": "00752",
+    "normalized_shape_mae": 0.6828728914260864,
+    "shape_correlation": 0.5824950337409973,
+    "ordered_pairs": 2625,
+    "ordered_correct": 2403.0
+  },
+  {
+    "car": "2024_09_29_10_41_38_anonymous _suv",
+    "frame": "00823",
+    "normalized_shape_mae": 1.0670239925384521,
+    "shape_correlation": 0.13390807807445526,
+    "ordered_pairs": 2156,
+    "ordered_correct": 767.0
+  },
+  {
+    "car": "2024_09_29_10_41_38_anonymous _suv",
+    "frame": "00896",
+    "normalized_shape_mae": 0.7077943682670593,
+    "shape_correlation": 0.6061492562294006,
+    "ordered_pairs": 2985,
+    "ordered_correct": 2307.0
+  },
+  {
+    "car": "2024_09_29_10_41_38_anonymous _suv",
+    "frame": "00974",
+    "normalized_shape_mae": 0.3798229396343231,
+    "shape_correlation": 0.8838035464286804,
+    "ordered_pairs": 2348,
+    "ordered_correct": 2220.0
+  },
+  {
+    "car": "2024_09_29_10_41_38_anonymous _suv",
+    "frame": "01047",
+    "normalized_shape_mae": 1.432088851928711,
+    "shape_correlation": -0.5562178492546082,
+    "ordered_pairs": 1057,
+    "ordered_correct": 396.0
+  },
+  {
+    "car": "2024_09_29_10_41_38_anonymous _suv",
+    "frame": "01117",
+    "normalized_shape_mae": 0.6983643174171448,
+    "shape_correlation": 0.5180497169494629,
+    "ordered_pairs": 2209,
+    "ordered_correct": 2025.0
+  }
+]

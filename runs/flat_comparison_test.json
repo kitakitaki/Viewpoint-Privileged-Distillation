@@ -1,0 +1,79 @@
+{
+  "split": "test",
+  "modes": {
+    "B": {
+      "all": {
+        "observations": 3942,
+        "tracks": 123,
+        "flat_shape_mae_m": 0.554132915993577,
+        "learned_shape_mae_m": 0.6911992355912805,
+        "flat_better_fraction": 0.5669710806697108
+      },
+      "near_under_20m": {
+        "observations": 2219,
+        "tracks": 111,
+        "flat_shape_mae_m": 0.5485551650625405,
+        "learned_shape_mae_m": 0.6820691117161118,
+        "flat_better_fraction": 0.5074357818837314
+      },
+      "middle_20_to_40m": {
+        "observations": 1644,
+        "tracks": 104,
+        "flat_shape_mae_m": 0.534237786547401,
+        "learned_shape_mae_m": 0.6877265549579648,
+        "flat_better_fraction": 0.6697080291970803
+      },
+      "far_40m_plus": {
+        "observations": 79,
+        "tracks": 5,
+        "flat_shape_mae_m": 1.1248243353034877,
+        "learned_shape_mae_m": 1.0199186259731898,
+        "flat_better_fraction": 0.10126582278481013
+      },
+      "large_5000px_plus": {
+        "observations": 1555,
+        "tracks": 99,
+        "flat_shape_mae_m": 0.6217804132167166,
+        "learned_shape_mae_m": 0.6206359629556021,
+        "flat_better_fraction": 0.37684887459807076
+      }
+    },
+    "C": {
+      "all": {
+        "observations": 3942,
+        "tracks": 123,
+        "flat_shape_mae_m": 0.554132915993577,
+        "learned_shape_mae_m": 0.6983771060068134,
+        "flat_better_fraction": 0.665144596651446
+      },
+      "near_under_20m": {
+        "observations": 2219,
+        "tracks": 111,
+        "flat_shape_mae_m": 0.5485551650625405,
+        "learned_shape_mae_m": 0.6914320015917156,
+        "flat_better_fraction": 0.622803064443443
+      },
+      "middle_20_to_40m": {
+        "observations": 1644,
+        "tracks": 104,
+        "flat_shape_mae_m": 0.534237786547401,
+        "learned_shape_mae_m": 0.6924037094972558,
+        "flat_better_fraction": 0.7475669099756691
+      },
+      "far_40m_plus": {
+        "observations": 79,
+        "tracks": 5,
+        "flat_shape_mae_m": 1.1248243353034877,
+        "learned_shape_mae_m": 1.0177625561183905,
+        "flat_better_fraction": 0.13924050632911392
+      },
+      "large_5000px_plus": {
+        "observations": 1555,
+        "tracks": 99,
+        "flat_shape_mae_m": 0.6217804132167166,
+        "learned_shape_mae_m": 0.6522656604193582,
+        "flat_better_fraction": 0.5086816720257235
+      }
+    }
+  }
+}

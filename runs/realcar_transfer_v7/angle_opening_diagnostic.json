@@ -1,0 +1,8 @@
+{
+  "sampled_val_observations": 8,
+  "zero_angle_error_untrained_angle_error_and_prediction_change_mean": [
+    0.1880978224799037,
+    0.30752385407686234,
+    0.2512567676603794
+  ]
+}

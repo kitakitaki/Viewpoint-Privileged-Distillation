@@ -1,0 +1,43 @@
+{
+  "conditions": [
+    {
+      "condition": "30-deg-right",
+      "frames": 837,
+      "raw_observations": 2150,
+      "usable_observations": 2149,
+      "usable_tracks": 37,
+      "minimum_valid_pixels": 329,
+      "maximum_absolute_target_mean_m": 5.517817953659687e-06,
+      "sampled_reference_and_input_crops_exact": true,
+      "sampled_frozen_prior_max_error_m": 0.0001068115234375,
+      "audited_indices": [
+        0,
+        1075,
+        2149
+      ],
+      "angle_input_channels_zero": true,
+      "refiner_scores_computed": false
+    },
+    {
+      "condition": "overcast",
+      "frames": 837,
+      "raw_observations": 3942,
+      "usable_observations": 3942,
+      "usable_tracks": 123,
+      "minimum_valid_pixels": 259,
+      "maximum_absolute_target_mean_m": 7.906451173766982e-06,
+      "sampled_reference_and_input_crops_exact": true,
+      "sampled_frozen_prior_max_error_m": 0.0001964569091796875,
+      "audited_indices": [
+        0,
+        1970,
+        3941
+      ],
+      "angle_input_channels_zero": true,
+      "refiner_scores_computed": false
+    }
+  ],
+  "frozen_prior_sha256": "a14b7db6c1274e19fa51a6267f54ade073c18128de41f8ef09abc4be5b937944",
+  "refiner_scores_computed": false,
+  "scope": "All cached samples checked for finite values, valid masks and target centering; three reference/prior samples per condition independently reconstructed"
+}

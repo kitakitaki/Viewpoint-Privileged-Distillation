@@ -1,0 +1,6 @@
+{
+  "split": "val",
+  "observations": 995,
+  "flat_shape_mae_m": 0.4332401723568164,
+  "flat_gradient_mae_m": 0.03432510133795253
+}

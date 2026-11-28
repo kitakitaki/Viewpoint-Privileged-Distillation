@@ -1,0 +1,6896 @@
+{
+  "source": "scanner PCA long axis + checked front sign + camera poses; derived labels, not author angle ground truth",
+  "convention": "KITTI alpha = atan2(-forward_camera_Z,forward_camera_X)-atan2(centre_camera_X,centre_camera_Z); x right y down z forward",
+  "verified_front_signs": {
+    "2024_09_21_09_23_17_anonymous _sedan": {
+      "forward_sign": 1,
+      "sheet": "axis_views_0.png",
+      "plus_frame": "00000",
+      "minus_frame": "01388"
+    },
+    "2024_09_21_09_48_30_anonymous_SUV": {
+      "forward_sign": 1,
+      "sheet": "axis_views_0.png",
+      "plus_frame": "00000",
+      "minus_frame": "00809"
+    },
+    "2024_09_21_10_39_58_anonymous _sedan": {
+      "forward_sign": 1,
+      "sheet": "axis_views_0.png",
+      "plus_frame": "01101",
+      "minus_frame": "00923"
+    },
+    "2024_09_21_10_42_52_anonymous _sedan": {
+      "forward_sign": 1,
+      "sheet": "axis_views_0.png",
+      "plus_frame": "00000",
+      "minus_frame": "00573"
+    },
+    "2024_09_21_10_46_50_anonymous _SUV": {
+      "forward_sign": 1,
+      "sheet": "axis_views_0.png",
+      "plus_frame": "01154",
+      "minus_frame": "00976"
+    },
+    "2024_09_21_10_51_21_anonymous _SUV": {
+      "forward_sign": 1,
+      "sheet": "axis_views_1.png",
+      "plus_frame": "00000",
+      "minus_frame": "00858"
+    },
+    "2024_09_21_10_56_00_anonymous _SUV": {
+      "forward_sign": 1,
+      "sheet": "axis_views_1.png",
+      "plus_frame": "01226",
+      "minus_frame": "00198"
+    },
+    "2024_09_23_10_30_07_anonymous _sedan": {
+      "forward_sign": 1,
+      "sheet": "axis_views_1.png",
+      "plus_frame": "01098",
+      "minus_frame": "00919"
+    },
+    "2024_09_23_10_45_08_anonymous _sedan": {
+      "forward_sign": 1,
+      "sheet": "axis_views_1.png",
+      "plus_frame": "00000",
+      "minus_frame": "00224"
+    },
+    "2024_09_25_09_33_57_anonymous _mpv": {
+      "forward_sign": 1,
+      "sheet": "axis_views_2.png",
+      "plus_frame": "00000",
+      "minus_frame": "00223"
+    },
+    "2024_09_26_09_10_53_anonymous _suv": {
+      "forward_sign": 1,
+      "sheet": "axis_views_2.png",
+      "plus_frame": "00626",
+      "minus_frame": "00780"
+    },
+    "2024_09_26_09_14_41_anonymous _sedan": {
+      "forward_sign": 1,
+      "sheet": "axis_views_2.png",
+      "plus_frame": "00419",
+      "minus_frame": "00225"
+    },
+    "2024_09_26_09_18_35_anonymous _sedan": {
+      "forward_sign": 1,
+      "sheet": "axis_views_2.png",
+      "plus_frame": "00925",
+      "minus_frame": "00771"
+    },
+    "2024_09_26_09_25_50_anonymous _suv": {
+      "forward_sign": 1,
+      "sheet": "axis_views_3.png",
+      "plus_frame": "01133",
+      "minus_frame": "00229"
+    },
+    "2024_09_26_09_35_15_anonymous _sedan": {
+      "forward_sign": 1,
+      "sheet": "axis_views_3.png",
+      "plus_frame": "00000",
+      "minus_frame": "00198"
+    },
+    "2024_09_26_09_42_48_anonymous _sedan": {
+      "forward_sign": 1,
+      "sheet": "axis_views_3.png",
+      "plus_frame": "00845",
+      "minus_frame": "00649"
+    },
+    "2024_09_26_09_52_41_anonymous _suv": {
+      "forward_sign": 1,
+      "sheet": "axis_views_3.png",
+      "plus_frame": "01041",
+      "minus_frame": "00528"
+    },
+    "2024_09_27_13_53_28_anonymous _sedan": {
+      "forward_sign": 1,
+      "sheet": "axis_views_4.png",
+      "plus_frame": "00000",
+      "minus_frame": "00763"
+    },
+    "2024_09_29_10_35_37_anonymous _suv": {
+      "forward_sign": 1,
+      "sheet": "axis_views_4.png",
+      "plus_frame": "00000",
+      "minus_frame": "01028"
+    },
+    "2024_09_29_10_41_38_anonymous _suv": {
+      "forward_sign": 1,
+      "sheet": "axis_views_4.png",
+      "plus_frame": "00752",
+      "minus_frame": "00231"
+    },
+    "2024_10_04_09_16_53_anonymous _sedan": {
+      "forward_sign": 1,
+      "sheet": "axis_views_4.png",
+      "plus_frame": "00000",
+      "minus_frame": "01003"
+    },
+    "2024_10_04_09_44_13_anonymous _sedan": {
+      "forward_sign": 1,
+      "sheet": "axis_views_4.png",
+      "plus_frame": "00000",
+      "minus_frame": "00718"
+    }
+  },
+  "rows": [
+    {
+      "car": "2024_09_21_09_23_17_anonymous _sedan",
+      "frame": "00000",
+      "split": "train",
+      "alpha_rad": 1.5967412513483927,
+      "forward_camera_cv": [
+        -0.03232912761537103,
+        0.2222910743974467,
+        -0.9744442766681878
+      ],
+      "camera_pitch_deg": 12.834320535695063
+    },
+    {
+      "car": "2024_09_21_09_23_17_anonymous _sedan",
+      "frame": "00042",
+      "split": "train",
+      "alpha_rad": 1.8726031199819158,
+      "forward_camera_cv": [
+        -0.33236861104278187,
+        0.2505768581252637,
+        -0.9092537164933062
+      ],
+      "camera_pitch_deg": 13.840905768991966
+    },
+    {
+      "car": "2024_09_21_09_23_17_anonymous _sedan",
+      "frame": "00093",
+      "split": "train",
+      "alpha_rad": 2.4468186784006494,
+      "forward_camera_cv": [
+        -0.8116103851809257,
+        0.1891046758309332,
+        -0.5527458563544152
+      ],
+      "camera_pitch_deg": 14.612694113410038
+    },
+    {
+      "car": "2024_09_21_09_23_17_anonymous _sedan",
+      "frame": "00146",
+      "split": "train",
+      "alpha_rad": 2.908363140914156,
+      "forward_camera_cv": [
+        -0.9784150986244985,
+        0.0939119168450347,
+        -0.18407743679477961
+      ],
+      "camera_pitch_deg": 16.245676934952442
+    },
+    {
+      "car": "2024_09_21_09_23_17_anonymous _sedan",
+      "frame": "00197",
+      "split": "train",
+      "alpha_rad": -2.8431627223612126,
+      "forward_camera_cv": [
+        -0.9493978041046258,
+        0.0035714946538674894,
+        0.31405573133674364
+      ],
+      "camera_pitch_deg": 14.71582906394833
+    },
+    {
+      "car": "2024_09_21_09_23_17_anonymous _sedan",
+      "frame": "00246",
+      "split": "train",
+      "alpha_rad": -2.479746003695227,
+      "forward_camera_cv": [
+        -0.8174124874406923,
+        -0.10940113022254727,
+        0.5655688842421128
+      ],
+      "camera_pitch_deg": 18.087874192117777
+    },
+    {
+      "car": "2024_09_21_09_23_17_anonymous _sedan",
+      "frame": "00293",
+      "split": "train",
+      "alpha_rad": -1.9540390713052656,
+      "forward_camera_cv": [
+        -0.39729572413835357,
+        -0.2348515993256686,
+        0.8871305880346931
+      ],
+      "camera_pitch_deg": 16.584940927517508
+    },
+    {
+      "car": "2024_09_21_09_23_17_anonymous _sedan",
+      "frame": "00343",
+      "split": "train",
+      "alpha_rad": -1.4229094233637596,
+      "forward_camera_cv": [
+        0.19594517249308807,
+        -0.22646218251963496,
+        0.9541070615405552
+      ],
+      "camera_pitch_deg": 12.703821938390963
+    },
+    {
+      "car": "2024_09_21_09_23_17_anonymous _sedan",
+      "frame": "00393",
+      "split": "train",
+      "alpha_rad": -0.8052999172882753,
+      "forward_camera_cv": [
+        0.722798208065266,
+        -0.19400226574851337,
+        0.6632691534119599
+      ],
+      "camera_pitch_deg": 12.073712130990922
+    },
+    {
+      "car": "2024_09_21_09_23_17_anonymous _sedan",
+      "frame": "00444",
+      "split": "train",
+      "alpha_rad": -0.6157336781744439,
+      "forward_camera_cv": [
+        0.8574326879947826,
+        -0.21247641571372552,
+        0.4686821867718864
+      ],
+      "camera_pitch_deg": 15.963946840664056
+    },
+    {
+      "car": "2024_09_21_09_23_17_anonymous _sedan",
+      "frame": "00493",
+      "split": "train",
+      "alpha_rad": -0.11632920643334851,
+      "forward_camera_cv": [
+        0.9835196918484124,
+        -0.14219524937686592,
+        0.11166728511028991
+      ],
+      "camera_pitch_deg": 13.277196849476603
+    },
+    {
+      "car": "2024_09_21_09_23_17_anonymous _sedan",
+      "frame": "00542",
+      "split": "train",
+      "alpha_rad": 0.59923604849749,
+      "forward_camera_cv": [
+        0.8380966827756313,
+        0.07398627124721678,
+        -0.5404813494304981
+      ],
+      "camera_pitch_deg": 13.342140990474658
+    },
+    {
+      "car": "2024_09_21_09_23_17_anonymous _sedan",
+      "frame": "00592",
+      "split": "train",
+      "alpha_rad": 1.2844809276815445,
+      "forward_camera_cv": [
+        0.2767224873570792,
+        0.20776104561270387,
+        -0.9382216988788634
+      ],
+      "camera_pitch_deg": 13.034635716923866
+    },
+    {
+      "car": "2024_09_21_09_23_17_anonymous _sedan",
+      "frame": "00642",
+      "split": "train",
+      "alpha_rad": 1.927345675852222,
+      "forward_camera_cv": [
+        -0.4988009546183919,
+        0.20359427507512198,
+        -0.8424648103112756
+      ],
+      "camera_pitch_deg": 13.975287634979324
+    },
+    {
+      "car": "2024_09_21_09_23_17_anonymous _sedan",
+      "frame": "00694",
+      "split": "train",
+      "alpha_rad": 2.634931193626897,
+      "forward_camera_cv": [
+        -0.8867082150248327,
+        0.11494244803948966,
+        -0.4478134165308295
+      ],
+      "camera_pitch_deg": 14.92572524536218
+    },
+    {
+      "car": "2024_09_21_09_23_17_anonymous _sedan",
+      "frame": "00745",
+      "split": "train",
+      "alpha_rad": -2.9930613692846406,
+      "forward_camera_cv": [
+        -0.9889900154047562,
+        0.0002871156481791988,
+        0.14798263304494252
+      ],
+      "camera_pitch_deg": 13.816569627007064
+    },
+    {
+      "car": "2024_09_21_09_23_17_anonymous _sedan",
+      "frame": "00792",
+      "split": "train",
+      "alpha_rad": -2.5099282331912627,
+      "forward_camera_cv": [
+        -0.8372236377688757,
+        -0.13389953710980365,
+        0.5302144833495539
+      ],
+      "camera_pitch_deg": 15.856313905810458
+    },
+    {
+      "car": "2024_09_21_09_23_17_anonymous _sedan",
+      "frame": "00845",
+      "split": "train",
+      "alpha_rad": -1.8670675813597422,
+      "forward_camera_cv": [
+        -0.3474439460507848,
+        -0.2624197618207055,
+        0.9002324570016434
+      ],
+      "camera_pitch_deg": 16.464708629854385
+    },
+    {
+      "car": "2024_09_21_09_23_17_anonymous _sedan",
+      "frame": "00896",
+      "split": "train",
+      "alpha_rad": -1.3534759434465173,
+      "forward_camera_cv": [
+        0.40626526330233054,
+        -0.29116685894468014,
+        0.8661236847296946
+      ],
+      "camera_pitch_deg": 16.269466663209943
+    },
+    {
+      "car": "2024_09_21_09_23_17_anonymous _sedan",
+      "frame": "00948",
+      "split": "train",
+      "alpha_rad": -0.7633481575838673,
+      "forward_camera_cv": [
+        0.8466139620234245,
+        -0.09958469499628914,
+        0.5228074505274615
+      ],
+      "camera_pitch_deg": 11.33371783814816
+    },
+    {
+      "car": "2024_09_21_09_23_17_anonymous _sedan",
+      "frame": "01023",
+      "split": "train",
+      "alpha_rad": 0.2573835228987284,
+      "forward_camera_cv": [
+        0.9743449947941045,
+        0.046846532668763846,
+        -0.22012989751188777
+      ],
+      "camera_pitch_deg": 10.118835742361622
+    },
+    {
+      "car": "2024_09_21_09_23_17_anonymous _sedan",
+      "frame": "01077",
+      "split": "train",
+      "alpha_rad": 1.0662095471975939,
+      "forward_camera_cv": [
+        0.5279573423048496,
+        0.16762671426549622,
+        -0.8325638629621415
+      ],
+      "camera_pitch_deg": 11.073698295327773
+    },
+    {
+      "car": "2024_09_21_09_23_17_anonymous _sedan",
+      "frame": "01130",
+      "split": "train",
+      "alpha_rad": 1.8168792682811457,
+      "forward_camera_cv": [
+        -0.39141650318196197,
+        0.20215337255034574,
+        -0.8977344011969444
+      ],
+      "camera_pitch_deg": 12.419792859631238
+    },
+    {
+      "car": "2024_09_21_09_23_17_anonymous _sedan",
+      "frame": "01185",
+      "split": "train",
+      "alpha_rad": 2.591434675568086,
+      "forward_camera_cv": [
+        -0.8622760805846527,
+        0.07383127688953109,
+        -0.5010277761307339
+      ],
+      "camera_pitch_deg": 11.76581800699222
+    },
+    {
+      "car": "2024_09_21_09_23_17_anonymous _sedan",
+      "frame": "01236",
+      "split": "train",
+      "alpha_rad": -3.027685646010234,
+      "forward_camera_cv": [
+        -0.9905274390062844,
+        -0.07864964841953692,
+        0.11255961124410621
+      ],
+      "camera_pitch_deg": 14.00294192088418
+    },
+    {
+      "car": "2024_09_21_09_23_17_anonymous _sedan",
+      "frame": "01287",
+      "split": "train",
+      "alpha_rad": -2.3762648399266744,
+      "forward_camera_cv": [
+        -0.7679165796509364,
+        -0.24357774503278284,
+        0.5924304561695563
+      ],
+      "camera_pitch_deg": 14.947784202395022
+    },
+    {
+      "car": "2024_09_21_09_23_17_anonymous _sedan",
+      "frame": "01336",
+      "split": "train",
+      "alpha_rad": -1.7834178253550934,
+      "forward_camera_cv": [
+        -0.29622729762939803,
+        -0.23951523022164087,
+        0.9245982976405208
+      ],
+      "camera_pitch_deg": 13.023437044165005
+    },
+    {
+      "car": "2024_09_21_09_23_17_anonymous _sedan",
+      "frame": "01388",
+      "split": "train",
+      "alpha_rad": -1.4277358644495954,
+      "forward_camera_cv": [
+        0.20184539116585015,
+        -0.15414948621205196,
+        0.9672105691383603
+      ],
+      "camera_pitch_deg": 10.52724532679482
+    },
+    {
+      "car": "2024_09_21_09_23_17_anonymous _sedan",
+      "frame": "01439",
+      "split": "train",
+      "alpha_rad": -0.8208886789520667,
+      "forward_camera_cv": [
+        0.7401592211041954,
+        -0.07871038542761397,
+        0.6678092205773348
+      ],
+      "camera_pitch_deg": 13.19381018484187
+    },
+    {
+      "car": "2024_09_21_09_23_17_anonymous _sedan",
+      "frame": "01503",
+      "split": "train",
+      "alpha_rad": -0.022672460011774375,
+      "forward_camera_cv": [
+        0.9972267388110772,
+        0.07429330820224635,
+        -0.004399247486258209
+      ],
+      "camera_pitch_deg": 14.325382370533172
+    },
+    {
+      "car": "2024_09_21_09_23_17_anonymous _sedan",
+      "frame": "01558",
+      "split": "train",
+      "alpha_rad": 0.7648988788415095,
+      "forward_camera_cv": [
+        0.7152744029794994,
+        0.13509850350410074,
+        -0.6856608415957978
+      ],
+      "camera_pitch_deg": 8.6817132405479
+    },
+    {
+      "car": "2024_09_21_09_23_17_anonymous _sedan",
+      "frame": "01607",
+      "split": "train",
+      "alpha_rad": 1.5569184899074442,
+      "forward_camera_cv": [
+        -0.05366590032587221,
+        0.23719684629098636,
+        -0.9699782064396851
+      ],
+      "camera_pitch_deg": 13.9019243904519
+    },
+    {
+      "car": "2024_09_21_09_48_30_anonymous_SUV",
+      "frame": "00000",
+      "split": "val",
+      "alpha_rad": 1.5018355809082484,
+      "forward_camera_cv": [
+        0.0454857128502432,
+        0.22797203907684044,
+        -0.9726045616666311
+      ],
+      "camera_pitch_deg": 13.183207560058229
+    },
+    {
+      "car": "2024_09_21_09_48_30_anonymous_SUV",
+      "frame": "00041",
+      "split": "val",
+      "alpha_rad": 1.8656780513087046,
+      "forward_camera_cv": [
+        -0.30128565938814367,
+        0.3118871473386295,
+        -0.9010845407167876
+      ],
+      "camera_pitch_deg": 19.31025370858199
+    },
+    {
+      "car": "2024_09_21_09_48_30_anonymous_SUV",
+      "frame": "00083",
+      "split": "val",
+      "alpha_rad": 2.476824002958901,
+      "forward_camera_cv": [
+        -0.8369619980838425,
+        0.17129020766389771,
+        -0.5197635549992772
+      ],
+      "camera_pitch_deg": 17.829458421340238
+    },
+    {
+      "car": "2024_09_21_09_48_30_anonymous_SUV",
+      "frame": "00124",
+      "split": "val",
+      "alpha_rad": 2.997240126430722,
+      "forward_camera_cv": [
+        -0.9855367499656164,
+        0.12409580656016136,
+        -0.1154016720968877
+      ],
+      "camera_pitch_deg": 17.056983500381577
+    },
+    {
+      "car": "2024_09_21_09_48_30_anonymous_SUV",
+      "frame": "00172",
+      "split": "val",
+      "alpha_rad": -2.770841065857273,
+      "forward_camera_cv": [
+        -0.884464105841863,
+        -0.09326511801028531,
+        0.45719235469755426
+      ],
+      "camera_pitch_deg": 15.347570804379698
+    },
+    {
+      "car": "2024_09_21_09_48_30_anonymous_SUV",
+      "frame": "00213",
+      "split": "val",
+      "alpha_rad": -2.438881701999797,
+      "forward_camera_cv": [
+        -0.7656522067898922,
+        -0.11079206681117641,
+        0.6336418318838027
+      ],
+      "camera_pitch_deg": 19.085338909044868
+    },
+    {
+      "car": "2024_09_21_09_48_30_anonymous_SUV",
+      "frame": "00255",
+      "split": "val",
+      "alpha_rad": -1.8013410056404882,
+      "forward_camera_cv": [
+        -0.30457854842982734,
+        -0.24570253480699247,
+        0.9202510721573566
+      ],
+      "camera_pitch_deg": 16.240305746169636
+    },
+    {
+      "car": "2024_09_21_09_48_30_anonymous_SUV",
+      "frame": "00304",
+      "split": "val",
+      "alpha_rad": -1.1386259873303588,
+      "forward_camera_cv": [
+        0.5517873512842995,
+        -0.18955887937924987,
+        0.8121564696658121
+      ],
+      "camera_pitch_deg": 12.66197075692266
+    },
+    {
+      "car": "2024_09_21_09_48_30_anonymous_SUV",
+      "frame": "00349",
+      "split": "val",
+      "alpha_rad": -0.7235492601643031,
+      "forward_camera_cv": [
+        0.7703163860906478,
+        -0.16695704863014282,
+        0.6154170387228676
+      ],
+      "camera_pitch_deg": 16.073247614750258
+    },
+    {
+      "car": "2024_09_21_09_48_30_anonymous_SUV",
+      "frame": "00432",
+      "split": "val",
+      "alpha_rad": 0.16476170957038055,
+      "forward_camera_cv": [
+        0.9778577006160917,
+        0.11525885327140473,
+        -0.17467037821806444
+      ],
+      "camera_pitch_deg": 16.12160603383461
+    },
+    {
+      "car": "2024_09_21_09_48_30_anonymous_SUV",
+      "frame": "00490",
+      "split": "val",
+      "alpha_rad": 0.3891518729007425,
+      "forward_camera_cv": [
+        0.8754472181005164,
+        0.33287250793692447,
+        -0.35041114848643035
+      ],
+      "camera_pitch_deg": 20.192647862323607
+    },
+    {
+      "car": "2024_09_21_09_48_30_anonymous_SUV",
+      "frame": "00573",
+      "split": "val",
+      "alpha_rad": 1.2919837081162584,
+      "forward_camera_cv": [
+        0.24748132165344422,
+        0.29610055585236233,
+        -0.9225385513650557
+      ],
+      "camera_pitch_deg": 17.394009209994874
+    },
+    {
+      "car": "2024_09_21_09_48_30_anonymous_SUV",
+      "frame": "00617",
+      "split": "val",
+      "alpha_rad": 1.9253136546040155,
+      "forward_camera_cv": [
+        -0.3928647620644282,
+        0.23530022916747764,
+        -0.888983227906213
+      ],
+      "camera_pitch_deg": 14.371134880245144
+    },
+    {
+      "car": "2024_09_21_09_48_30_anonymous_SUV",
+      "frame": "00670",
+      "split": "val",
+      "alpha_rad": 2.697439002624103,
+      "forward_camera_cv": [
+        -0.9069382032719042,
+        0.11551751566181068,
+        -0.4051156739247732
+      ],
+      "camera_pitch_deg": 11.49051069779428
+    },
+    {
+      "car": "2024_09_21_09_48_30_anonymous_SUV",
+      "frame": "00716",
+      "split": "val",
+      "alpha_rad": -2.8926887832299224,
+      "forward_camera_cv": [
+        -0.9720006835505961,
+        -0.006674746730781387,
+        0.23488305509853644
+      ],
+      "camera_pitch_deg": 12.051947830525618
+    },
+    {
+      "car": "2024_09_21_09_48_30_anonymous_SUV",
+      "frame": "00758",
+      "split": "val",
+      "alpha_rad": -2.26873331318152,
+      "forward_camera_cv": [
+        -0.7369494895693434,
+        -0.13614398372373368,
+        0.662095374517918
+      ],
+      "camera_pitch_deg": 14.061304012319827
+    },
+    {
+      "car": "2024_09_21_09_48_30_anonymous_SUV",
+      "frame": "00809",
+      "split": "val",
+      "alpha_rad": -1.5380529722709069,
+      "forward_camera_cv": [
+        -0.05762495954368923,
+        -0.1808138911604184,
+        0.9818277103024419
+      ],
+      "camera_pitch_deg": 10.570739988737722
+    },
+    {
+      "car": "2024_09_21_09_48_30_anonymous_SUV",
+      "frame": "00850",
+      "split": "val",
+      "alpha_rad": -0.9444865372400864,
+      "forward_camera_cv": [
+        0.614261108133575,
+        -0.22535538481365233,
+        0.7562394883584844
+      ],
+      "camera_pitch_deg": 18.13242316909967
+    },
+    {
+      "car": "2024_09_21_09_48_30_anonymous_SUV",
+      "frame": "00892",
+      "split": "val",
+      "alpha_rad": -0.7254666337171392,
+      "forward_camera_cv": [
+        0.8510212667707735,
+        -0.16651549137731494,
+        0.49803141255393857
+      ],
+      "camera_pitch_deg": 17.65022008613338
+    },
+    {
+      "car": "2024_09_21_09_48_30_anonymous_SUV",
+      "frame": "00944",
+      "split": "val",
+      "alpha_rad": -0.21957303061553918,
+      "forward_camera_cv": [
+        0.9906641846030829,
+        -0.019118804137489016,
+        0.13497696323080607
+      ],
+      "camera_pitch_deg": 18.069818525037622
+    },
+    {
+      "car": "2024_09_21_09_48_30_anonymous_SUV",
+      "frame": "01034",
+      "split": "val",
+      "alpha_rad": 0.7030967826267654,
+      "forward_camera_cv": [
+        0.8385533984830084,
+        0.1736083494937305,
+        -0.5164189301801629
+      ],
+      "camera_pitch_deg": 16.006409367010434
+    },
+    {
+      "car": "2024_09_21_09_48_30_anonymous_SUV",
+      "frame": "01077",
+      "split": "val",
+      "alpha_rad": 1.3534131936438758,
+      "forward_camera_cv": [
+        0.30294412020804395,
+        0.26090320041771525,
+        -0.9165993579721982
+      ],
+      "camera_pitch_deg": 15.681376304375359
+    },
+    {
+      "car": "2024_09_21_09_48_30_anonymous_SUV",
+      "frame": "01126",
+      "split": "val",
+      "alpha_rad": 2.2209801405495364,
+      "forward_camera_cv": [
+        -0.5031786290073398,
+        0.28123213498461225,
+        -0.8171411435305487
+      ],
+      "camera_pitch_deg": 16.404568847456517
+    },
+    {
+      "car": "2024_09_21_09_48_30_anonymous_SUV",
+      "frame": "01167",
+      "split": "val",
+      "alpha_rad": 2.960824542577958,
+      "forward_camera_cv": [
+        -0.9720536668084655,
+        0.13316309623056638,
+        -0.19333697967611624
+      ],
+      "camera_pitch_deg": 12.671909822613175
+    },
+    {
+      "car": "2024_09_21_09_48_30_anonymous_SUV",
+      "frame": "01208",
+      "split": "val",
+      "alpha_rad": -2.786207613091606,
+      "forward_camera_cv": [
+        -0.9410448959992856,
+        -0.05854243781966922,
+        0.33317755780963737
+      ],
+      "camera_pitch_deg": 19.244956889774382
+    },
+    {
+      "car": "2024_09_21_09_48_30_anonymous_SUV",
+      "frame": "01255",
+      "split": "val",
+      "alpha_rad": -2.084501161921163,
+      "forward_camera_cv": [
+        -0.6343346400969031,
+        -0.19149399963790262,
+        0.7489654840206287
+      ],
+      "camera_pitch_deg": 18.74962730453731
+    },
+    {
+      "car": "2024_09_21_09_48_30_anonymous_SUV",
+      "frame": "01299",
+      "split": "val",
+      "alpha_rad": -1.5079266229219828,
+      "forward_camera_cv": [
+        0.08011021166408516,
+        -0.2515346799017298,
+        0.9645271602649458
+      ],
+      "camera_pitch_deg": 14.11296562489769
+    },
+    {
+      "car": "2024_09_21_09_48_30_anonymous_SUV",
+      "frame": "01341",
+      "split": "val",
+      "alpha_rad": -0.9633885315637953,
+      "forward_camera_cv": [
+        0.6546179813250863,
+        -0.2221229618511053,
+        0.7225902709182233
+      ],
+      "camera_pitch_deg": 16.021589431400425
+    },
+    {
+      "car": "2024_09_21_09_48_30_anonymous_SUV",
+      "frame": "01389",
+      "split": "val",
+      "alpha_rad": -0.6215487352045037,
+      "forward_camera_cv": [
+        0.8359404774627518,
+        -0.1855228825575842,
+        0.516511927934526
+      ],
+      "camera_pitch_deg": 22.009686547692684
+    },
+    {
+      "car": "2024_09_21_09_48_30_anonymous_SUV",
+      "frame": "01445",
+      "split": "val",
+      "alpha_rad": 0.14013043672612088,
+      "forward_camera_cv": [
+        0.9914673370468118,
+        0.07311723405245428,
+        -0.1079182581579043
+      ],
+      "camera_pitch_deg": 18.842891506755006
+    },
+    {
+      "car": "2024_09_21_09_48_30_anonymous_SUV",
+      "frame": "01509",
+      "split": "val",
+      "alpha_rad": 0.9306800054151242,
+      "forward_camera_cv": [
+        0.6246847348424226,
+        0.4018406977294364,
+        -0.669546850665089
+      ],
+      "camera_pitch_deg": 26.95719069963871
+    },
+    {
+      "car": "2024_09_21_09_48_30_anonymous_SUV",
+      "frame": "01558",
+      "split": "val",
+      "alpha_rad": 1.6293826369197253,
+      "forward_camera_cv": [
+        -0.01959314588915756,
+        0.23267894398321318,
+        -0.9723562194788716
+      ],
+      "camera_pitch_deg": 13.455091761117993
+    },
+    {
+      "car": "2024_09_21_10_39_58_anonymous _sedan",
+      "frame": "00000",
+      "split": "train",
+      "alpha_rad": 1.593520059664989,
+      "forward_camera_cv": [
+        -0.015990597985467564,
+        0.17367019314409257,
+        -0.9846740348004929
+      ],
+      "camera_pitch_deg": 9.99886695851092
+    },
+    {
+      "car": "2024_09_21_10_39_58_anonymous _sedan",
+      "frame": "00031",
+      "split": "train",
+      "alpha_rad": 1.7766407716425987,
+      "forward_camera_cv": [
+        -0.196032369489961,
+        0.2625534736645117,
+        -0.9447945724749792
+      ],
+      "camera_pitch_deg": 15.347498205947659
+    },
+    {
+      "car": "2024_09_21_10_39_58_anonymous _sedan",
+      "frame": "00070",
+      "split": "train",
+      "alpha_rad": 2.462076385231879,
+      "forward_camera_cv": [
+        -0.770849563767858,
+        0.2009745623117269,
+        -0.6044832328843064
+      ],
+      "camera_pitch_deg": 15.468418538246867
+    },
+    {
+      "car": "2024_09_21_10_39_58_anonymous _sedan",
+      "frame": "00107",
+      "split": "train",
+      "alpha_rad": 3.0259076647480976,
+      "forward_camera_cv": [
+        -0.9818991455915405,
+        0.08254791767980595,
+        -0.1704691619638249
+      ],
+      "camera_pitch_deg": 14.026614803393294
+    },
+    {
+      "car": "2024_09_21_10_39_58_anonymous _sedan",
+      "frame": "00141",
+      "split": "train",
+      "alpha_rad": -2.771314443679992,
+      "forward_camera_cv": [
+        -0.9289862178979003,
+        0.003471659394746765,
+        0.3700980719354185
+      ],
+      "camera_pitch_deg": 11.184796562848726
+    },
+    {
+      "car": "2024_09_21_10_39_58_anonymous _sedan",
+      "frame": "00179",
+      "split": "train",
+      "alpha_rad": -2.150740266468096,
+      "forward_camera_cv": [
+        -0.5540816400402888,
+        -0.15044452387837545,
+        0.8187552133747962
+      ],
+      "camera_pitch_deg": 12.849960139864983
+    },
+    {
+      "car": "2024_09_21_10_39_58_anonymous _sedan",
+      "frame": "00217",
+      "split": "train",
+      "alpha_rad": -1.4146397237614265,
+      "forward_camera_cv": [
+        0.12168100104449556,
+        -0.26047677207249753,
+        0.9577815006492023
+      ],
+      "camera_pitch_deg": 14.791264282924242
+    },
+    {
+      "car": "2024_09_21_10_39_58_anonymous _sedan",
+      "frame": "00249",
+      "split": "train",
+      "alpha_rad": -0.7876424055365843,
+      "forward_camera_cv": [
+        0.6731178104943412,
+        -0.2627209033389427,
+        0.6912958717372046
+      ],
+      "camera_pitch_deg": 15.050520287947085
+    },
+    {
+      "car": "2024_09_21_10_39_58_anonymous _sedan",
+      "frame": "00287",
+      "split": "train",
+      "alpha_rad": -0.12424948644017267,
+      "forward_camera_cv": [
+        0.9715672324197374,
+        -0.17138266407205496,
+        0.1633554363348603
+      ],
+      "camera_pitch_deg": 16.37898468089623
+    },
+    {
+      "car": "2024_09_21_10_39_58_anonymous _sedan",
+      "frame": "00326",
+      "split": "train",
+      "alpha_rad": 0.4616377748461673,
+      "forward_camera_cv": [
+        0.8963021609116856,
+        0.1409611379275371,
+        -0.42044288959407483
+      ],
+      "camera_pitch_deg": 12.681327703190119
+    },
+    {
+      "car": "2024_09_21_10_39_58_anonymous _sedan",
+      "frame": "00359",
+      "split": "train",
+      "alpha_rad": 1.037383938182392,
+      "forward_camera_cv": [
+        0.48470450914370933,
+        0.15321247490138562,
+        -0.8611547855132166
+      ],
+      "camera_pitch_deg": 11.209362794871204
+    },
+    {
+      "car": "2024_09_21_10_39_58_anonymous _sedan",
+      "frame": "00399",
+      "split": "train",
+      "alpha_rad": 1.7366681340403003,
+      "forward_camera_cv": [
+        -0.24303865209363137,
+        0.17962681290823285,
+        -0.9532398764620922
+      ],
+      "camera_pitch_deg": 9.947376442005881
+    },
+    {
+      "car": "2024_09_21_10_39_58_anonymous _sedan",
+      "frame": "00439",
+      "split": "train",
+      "alpha_rad": 2.4140637067688675,
+      "forward_camera_cv": [
+        -0.7635576114685896,
+        0.18694378109537155,
+        -0.6180872111935969
+      ],
+      "camera_pitch_deg": 9.776717492759666
+    },
+    {
+      "car": "2024_09_21_10_39_58_anonymous _sedan",
+      "frame": "00469",
+      "split": "train",
+      "alpha_rad": 2.8306928604151196,
+      "forward_camera_cv": [
+        -0.9212753005407065,
+        0.19133613516604708,
+        -0.33858847560288263
+      ],
+      "camera_pitch_deg": 14.094632292329113
+    },
+    {
+      "car": "2024_09_21_10_39_58_anonymous _sedan",
+      "frame": "00504",
+      "split": "train",
+      "alpha_rad": -2.880037808308461,
+      "forward_camera_cv": [
+        -0.9780039804169044,
+        0.0357962817596501,
+        0.2054911658412693
+      ],
+      "camera_pitch_deg": 14.493416425266908
+    },
+    {
+      "car": "2024_09_21_10_39_58_anonymous _sedan",
+      "frame": "00540",
+      "split": "train",
+      "alpha_rad": -2.2518945105319963,
+      "forward_camera_cv": [
+        -0.6543515980797048,
+        -0.1450331142391088,
+        0.7421517256279941
+      ],
+      "camera_pitch_deg": 12.072981358225169
+    },
+    {
+      "car": "2024_09_21_10_39_58_anonymous _sedan",
+      "frame": "00569",
+      "split": "train",
+      "alpha_rad": -1.6998793995257677,
+      "forward_camera_cv": [
+        -0.07707482213064445,
+        -0.2693303161213282,
+        0.9599585865823625
+      ],
+      "camera_pitch_deg": 16.001664612279885
+    },
+    {
+      "car": "2024_09_21_10_39_58_anonymous _sedan",
+      "frame": "00606",
+      "split": "train",
+      "alpha_rad": -0.8452451442831789,
+      "forward_camera_cv": [
+        0.6187905701037683,
+        -0.28904736281539417,
+        0.7304449387699573
+      ],
+      "camera_pitch_deg": 17.19614683195549
+    },
+    {
+      "car": "2024_09_21_10_39_58_anonymous _sedan",
+      "frame": "00642",
+      "split": "train",
+      "alpha_rad": -0.031489893438882935,
+      "forward_camera_cv": [
+        0.9867849539764132,
+        -0.12858675632828306,
+        0.0985939110248312
+      ],
+      "camera_pitch_deg": 13.353284947947941
+    },
+    {
+      "car": "2024_09_21_10_39_58_anonymous _sedan",
+      "frame": "00673",
+      "split": "train",
+      "alpha_rad": 0.5037452735964628,
+      "forward_camera_cv": [
+        0.847061345418708,
+        0.017738468363194038,
+        -0.5311987755022745
+      ],
+      "camera_pitch_deg": 11.173614247356035
+    },
+    {
+      "car": "2024_09_21_10_39_58_anonymous _sedan",
+      "frame": "00711",
+      "split": "train",
+      "alpha_rad": 1.1920049870465679,
+      "forward_camera_cv": [
+        0.3120702275926001,
+        0.277925083391637,
+        -0.9084986588813895
+      ],
+      "camera_pitch_deg": 16.77184360200138
+    },
+    {
+      "car": "2024_09_21_10_39_58_anonymous _sedan",
+      "frame": "00749",
+      "split": "train",
+      "alpha_rad": 1.8809655142428645,
+      "forward_camera_cv": [
+        -0.2997081820242262,
+        0.19641624899911717,
+        -0.933592772102332
+      ],
+      "camera_pitch_deg": 12.065460713454607
+    },
+    {
+      "car": "2024_09_21_10_39_58_anonymous _sedan",
+      "frame": "00781",
+      "split": "train",
+      "alpha_rad": 2.42523333789828,
+      "forward_camera_cv": [
+        -0.655208259050414,
+        0.12662517080318067,
+        -0.7447603755604542
+      ],
+      "camera_pitch_deg": 13.39292563295406
+    },
+    {
+      "car": "2024_09_21_10_39_58_anonymous _sedan",
+      "frame": "00819",
+      "split": "train",
+      "alpha_rad": 2.9751996215777963,
+      "forward_camera_cv": [
+        -0.9845703769479431,
+        0.0578483553796928,
+        -0.16515035819076665
+      ],
+      "camera_pitch_deg": 10.288626041088003
+    },
+    {
+      "car": "2024_09_21_10_39_58_anonymous _sedan",
+      "frame": "00854",
+      "split": "train",
+      "alpha_rad": -2.748666694327013,
+      "forward_camera_cv": [
+        -0.9188400803686511,
+        -0.03286462413276078,
+        0.39325911389991575
+      ],
+      "camera_pitch_deg": 14.9487049948662
+    },
+    {
+      "car": "2024_09_21_10_39_58_anonymous _sedan",
+      "frame": "00886",
+      "split": "train",
+      "alpha_rad": -2.2959335376930876,
+      "forward_camera_cv": [
+        -0.6667498658199926,
+        -0.15950997208728085,
+        0.7280117448207649
+      ],
+      "camera_pitch_deg": 11.92281344568263
+    },
+    {
+      "car": "2024_09_21_10_39_58_anonymous _sedan",
+      "frame": "00923",
+      "split": "train",
+      "alpha_rad": -1.6925227204811877,
+      "forward_camera_cv": [
+        -0.13474298899152798,
+        -0.23233950482349547,
+        0.9632563033858891
+      ],
+      "camera_pitch_deg": 13.964740639613149
+    },
+    {
+      "car": "2024_09_21_10_39_58_anonymous _sedan",
+      "frame": "00960",
+      "split": "train",
+      "alpha_rad": -0.9410806049857858,
+      "forward_camera_cv": [
+        0.5197138914319201,
+        -0.23166839057626176,
+        0.8223302104913901
+      ],
+      "camera_pitch_deg": 16.34535339078544
+    },
+    {
+      "car": "2024_09_21_10_39_58_anonymous _sedan",
+      "frame": "00991",
+      "split": "train",
+      "alpha_rad": -0.3477450789084292,
+      "forward_camera_cv": [
+        0.9341799506670594,
+        -0.08429471671305055,
+        0.3467014929282116
+      ],
+      "camera_pitch_deg": 15.647626476339804
+    },
+    {
+      "car": "2024_09_21_10_39_58_anonymous _sedan",
+      "frame": "01028",
+      "split": "train",
+      "alpha_rad": 0.2707196190280004,
+      "forward_camera_cv": [
+        0.9868135710180449,
+        0.10489624923358862,
+        -0.1232701959198724
+      ],
+      "camera_pitch_deg": 13.896920760397544
+    },
+    {
+      "car": "2024_09_21_10_39_58_anonymous _sedan",
+      "frame": "01064",
+      "split": "train",
+      "alpha_rad": 0.9863695786887403,
+      "forward_camera_cv": [
+        0.5735993496691193,
+        0.17820064922815643,
+        -0.7995175111814192
+      ],
+      "camera_pitch_deg": 8.899255706690107
+    },
+    {
+      "car": "2024_09_21_10_39_58_anonymous _sedan",
+      "frame": "01101",
+      "split": "train",
+      "alpha_rad": 1.5521786696424962,
+      "forward_camera_cv": [
+        0.14800935506260038,
+        0.01789579048302569,
+        -0.9888239498764922
+      ],
+      "camera_pitch_deg": 0.7640983022789698
+    },
+    {
+      "car": "2024_09_21_10_42_52_anonymous _sedan",
+      "frame": "00000",
+      "split": "train",
+      "alpha_rad": 1.5993336541468648,
+      "forward_camera_cv": [
+        -0.05465653053392791,
+        0.24455485232202365,
+        -0.9680936573633774
+      ],
+      "camera_pitch_deg": 14.080662764181627
+    },
+    {
+      "car": "2024_09_21_10_42_52_anonymous _sedan",
+      "frame": "00034",
+      "split": "train",
+      "alpha_rad": 1.846716112746898,
+      "forward_camera_cv": [
+        -0.2798375731814395,
+        0.23727371360130017,
+        -0.9302644788429522
+      ],
+      "camera_pitch_deg": 13.15799671231
+    },
+    {
+      "car": "2024_09_21_10_42_52_anonymous _sedan",
+      "frame": "00065",
+      "split": "train",
+      "alpha_rad": 2.4296963930518705,
+      "forward_camera_cv": [
+        -0.8313864901878242,
+        0.23703556337627657,
+        -0.5026037209956107
+      ],
+      "camera_pitch_deg": 14.983821774457331
+    },
+    {
+      "car": "2024_09_21_10_42_52_anonymous _sedan",
+      "frame": "00110",
+      "split": "train",
+      "alpha_rad": -3.1041567450706062,
+      "forward_camera_cv": [
+        -0.9968190865159793,
+        0.032524907072866927,
+        0.07275915182173813
+      ],
+      "camera_pitch_deg": 16.067372895374902
+    },
+    {
+      "car": "2024_09_21_10_42_52_anonymous _sedan",
+      "frame": "00142",
+      "split": "train",
+      "alpha_rad": -2.633384558254621,
+      "forward_camera_cv": [
+        -0.8792065549142668,
+        -0.10561981686722748,
+        0.4645863149526709
+      ],
+      "camera_pitch_deg": 21.109460148424294
+    },
+    {
+      "car": "2024_09_21_10_42_52_anonymous _sedan",
+      "frame": "00181",
+      "split": "train",
+      "alpha_rad": -2.048300036733232,
+      "forward_camera_cv": [
+        -0.5977098424717916,
+        -0.29748973294214953,
+        0.7444747893543775
+      ],
+      "camera_pitch_deg": 20.876191130912833
+    },
+    {
+      "car": "2024_09_21_10_42_52_anonymous _sedan",
+      "frame": "00211",
+      "split": "train",
+      "alpha_rad": -1.4530691365996746,
+      "forward_camera_cv": [
+        -0.004958257569011065,
+        -0.4171190256892956,
+        0.9088382897526331
+      ],
+      "camera_pitch_deg": 24.65382472402171
+    },
+    {
+      "car": "2024_09_21_10_42_52_anonymous _sedan",
+      "frame": "00250",
+      "split": "train",
+      "alpha_rad": -0.7161243467430037,
+      "forward_camera_cv": [
+        0.7561639954162411,
+        -0.28826244749172564,
+        0.5874698266598649
+      ],
+      "camera_pitch_deg": 23.388035415050123
+    },
+    {
+      "car": "2024_09_21_10_42_52_anonymous _sedan",
+      "frame": "00288",
+      "split": "train",
+      "alpha_rad": -0.09287305273141631,
+      "forward_camera_cv": [
+        0.9940903669525232,
+        -0.07001067511471407,
+        0.08296276018574722
+      ],
+      "camera_pitch_deg": 18.443188893273316
+    },
+    {
+      "car": "2024_09_21_10_42_52_anonymous _sedan",
+      "frame": "00326",
+      "split": "train",
+      "alpha_rad": 0.5626845456776214,
+      "forward_camera_cv": [
+        0.8845633347152625,
+        0.022146781428987357,
+        -0.4658938455927603
+      ],
+      "camera_pitch_deg": 19.547650749243136
+    },
+    {
+      "car": "2024_09_21_10_42_52_anonymous _sedan",
+      "frame": "00365",
+      "split": "train",
+      "alpha_rad": 1.238378924532168,
+      "forward_camera_cv": [
+        0.3926999044577388,
+        0.27342031415538975,
+        -0.8780819428891476
+      ],
+      "camera_pitch_deg": 18.75059564789563
+    },
+    {
+      "car": "2024_09_21_10_42_52_anonymous _sedan",
+      "frame": "00396",
+      "split": "train",
+      "alpha_rad": 1.948571756901456,
+      "forward_camera_cv": [
+        -0.29236627397759163,
+        0.36673311643715933,
+        -0.8831924366056962
+      ],
+      "camera_pitch_deg": 22.25489966883968
+    },
+    {
+      "car": "2024_09_21_10_42_52_anonymous _sedan",
+      "frame": "00435",
+      "split": "train",
+      "alpha_rad": 2.632409424588129,
+      "forward_camera_cv": [
+        -0.9130014824412469,
+        0.17692771527600673,
+        -0.3675932918134448
+      ],
+      "camera_pitch_deg": 19.34309105298718
+    },
+    {
+      "car": "2024_09_21_10_42_52_anonymous _sedan",
+      "frame": "00468",
+      "split": "train",
+      "alpha_rad": -3.1315710243907784,
+      "forward_camera_cv": [
+        -0.9974841846257612,
+        -0.05426438732333091,
+        0.04561496862888967
+      ],
+      "camera_pitch_deg": 18.832051979010384
+    },
+    {
+      "car": "2024_09_21_10_42_52_anonymous _sedan",
+      "frame": "00499",
+      "split": "train",
+      "alpha_rad": -2.6656572502084757,
+      "forward_camera_cv": [
+        -0.8952128340528237,
+        -0.16526395244651712,
+        0.4138621632113435
+      ],
+      "camera_pitch_deg": 20.99473981127044
+    },
+    {
+      "car": "2024_09_21_10_42_52_anonymous _sedan",
+      "frame": "00539",
+      "split": "train",
+      "alpha_rad": -2.1243639751293637,
+      "forward_camera_cv": [
+        -0.5847302164538432,
+        -0.2268206532480857,
+        0.7788727540641828
+      ],
+      "camera_pitch_deg": 19.434410629471223
+    },
+    {
+      "car": "2024_09_21_10_42_52_anonymous _sedan",
+      "frame": "00573",
+      "split": "train",
+      "alpha_rad": -1.5267147681324067,
+      "forward_camera_cv": [
+        -0.006537614895779153,
+        -0.2792538785293309,
+        0.9601950205034244
+      ],
+      "camera_pitch_deg": 16.21725754090103
+    },
+    {
+      "car": "2024_09_21_10_42_52_anonymous _sedan",
+      "frame": "00619",
+      "split": "train",
+      "alpha_rad": -0.6479235033886614,
+      "forward_camera_cv": [
+        0.8208903898928153,
+        -0.1784411444406959,
+        0.5424921184459419
+      ],
+      "camera_pitch_deg": 18.19519221862222
+    },
+    {
+      "car": "2024_09_21_10_42_52_anonymous _sedan",
+      "frame": "00651",
+      "split": "train",
+      "alpha_rad": -0.0650884647188612,
+      "forward_camera_cv": [
+        0.997277427085841,
+        -0.02902557547836903,
+        0.06778759332903177
+      ],
+      "camera_pitch_deg": 15.227499089015106
+    },
+    {
+      "car": "2024_09_21_10_42_52_anonymous _sedan",
+      "frame": "00684",
+      "split": "train",
+      "alpha_rad": 0.5163321149250706,
+      "forward_camera_cv": [
+        0.9152413298145812,
+        0.019907214330364017,
+        -0.4024138525522996
+      ],
+      "camera_pitch_deg": 13.806863312533372
+    },
+    {
+      "car": "2024_09_21_10_42_52_anonymous _sedan",
+      "frame": "00724",
+      "split": "train",
+      "alpha_rad": 1.1249480090208164,
+      "forward_camera_cv": [
+        0.5227944414763446,
+        0.19723867012602014,
+        -0.8293267382882964
+      ],
+      "camera_pitch_deg": 12.929528814303154
+    },
+    {
+      "car": "2024_09_21_10_42_52_anonymous _sedan",
+      "frame": "00757",
+      "split": "train",
+      "alpha_rad": 1.7127290350148956,
+      "forward_camera_cv": [
+        -0.05305063309142387,
+        0.2852596465617547,
+        -0.9569808393711952
+      ],
+      "camera_pitch_deg": 16.685613799246475
+    },
+    {
+      "car": "2024_09_21_10_42_52_anonymous _sedan",
+      "frame": "00795",
+      "split": "train",
+      "alpha_rad": 2.4262166537693393,
+      "forward_camera_cv": [
+        -0.8081724111398846,
+        0.251355669617811,
+        -0.5326139148735436
+      ],
+      "camera_pitch_deg": 21.592840949561104
+    },
+    {
+      "car": "2024_09_21_10_42_52_anonymous _sedan",
+      "frame": "00832",
+      "split": "train",
+      "alpha_rad": 2.9921657464710107,
+      "forward_camera_cv": [
+        -0.9946879805720016,
+        -0.03152412366996271,
+        -0.09798890868739218
+      ],
+      "camera_pitch_deg": 18.372002854527686
+    },
+    {
+      "car": "2024_09_21_10_42_52_anonymous _sedan",
+      "frame": "00873",
+      "split": "train",
+      "alpha_rad": -2.5704095491132737,
+      "forward_camera_cv": [
+        -0.8663444520458649,
+        -0.13350448843702598,
+        0.4812731468724047
+      ],
+      "camera_pitch_deg": 19.183663464913952
+    },
+    {
+      "car": "2024_09_21_10_42_52_anonymous _sedan",
+      "frame": "00903",
+      "split": "train",
+      "alpha_rad": -2.075107822692898,
+      "forward_camera_cv": [
+        -0.5214977198600792,
+        -0.2733559269140923,
+        0.8082799323931154
+      ],
+      "camera_pitch_deg": 20.000749311743466
+    },
+    {
+      "car": "2024_09_21_10_42_52_anonymous _sedan",
+      "frame": "00933",
+      "split": "train",
+      "alpha_rad": -1.4289879970982082,
+      "forward_camera_cv": [
+        -0.005070232695952345,
+        -0.38484826817993467,
+        0.9229659247091603
+      ],
+      "camera_pitch_deg": 22.586753471997746
+    },
+    {
+      "car": "2024_09_21_10_42_52_anonymous _sedan",
+      "frame": "00969",
+      "split": "train",
+      "alpha_rad": -0.646229150994378,
+      "forward_camera_cv": [
+        0.7629912114103767,
+        -0.35524143210413855,
+        0.5400444474254632
+      ],
+      "camera_pitch_deg": 24.464795657674493
+    },
+    {
+      "car": "2024_09_21_10_42_52_anonymous _sedan",
+      "frame": "00998",
+      "split": "train",
+      "alpha_rad": -0.1226785732432922,
+      "forward_camera_cv": [
+        0.9827514904729198,
+        -0.07094998970201416,
+        0.1707793780293504
+      ],
+      "camera_pitch_deg": 19.001897147803806
+    },
+    {
+      "car": "2024_09_21_10_42_52_anonymous _sedan",
+      "frame": "01033",
+      "split": "train",
+      "alpha_rad": 0.45614785077282005,
+      "forward_camera_cv": [
+        0.9455876619458868,
+        0.0603506480465749,
+        -0.31972133636500133
+      ],
+      "camera_pitch_deg": 15.242372003550177
+    },
+    {
+      "car": "2024_09_21_10_42_52_anonymous _sedan",
+      "frame": "01063",
+      "split": "train",
+      "alpha_rad": 0.9255110924450987,
+      "forward_camera_cv": [
+        0.7632222515508381,
+        0.22324603774662286,
+        -0.6063439819202914
+      ],
+      "camera_pitch_deg": 17.60445717320128
+    },
+    {
+      "car": "2024_09_21_10_42_52_anonymous _sedan",
+      "frame": "01100",
+      "split": "train",
+      "alpha_rad": 1.4878226720904526,
+      "forward_camera_cv": [
+        0.1717424921195197,
+        0.2739777392523554,
+        -0.9462772616850837
+      ],
+      "camera_pitch_deg": 16.04761940178778
+    },
+    {
+      "car": "2024_09_21_10_46_50_anonymous _SUV",
+      "frame": "00000",
+      "split": "train",
+      "alpha_rad": 1.552883771168791,
+      "forward_camera_cv": [
+        0.026214791150384747,
+        0.17490846724760137,
+        -0.9842356231069277
+      ],
+      "camera_pitch_deg": 10.05102721674189
+    },
+    {
+      "car": "2024_09_21_10_46_50_anonymous _SUV",
+      "frame": "00031",
+      "split": "train",
+      "alpha_rad": 1.774951763083898,
+      "forward_camera_cv": [
+        -0.20877688158706165,
+        0.12674584621328938,
+        -0.9697151097757593
+      ],
+      "camera_pitch_deg": 6.844572404604098
+    },
+    {
+      "car": "2024_09_21_10_46_50_anonymous _SUV",
+      "frame": "00071",
+      "split": "train",
+      "alpha_rad": 2.459461274439887,
+      "forward_camera_cv": [
+        -0.8191443181056777,
+        0.14244107015517418,
+        -0.5556193823927709
+      ],
+      "camera_pitch_deg": 10.162573090540779
+    },
+    {
+      "car": "2024_09_21_10_46_50_anonymous _SUV",
+      "frame": "00104",
+      "split": "train",
+      "alpha_rad": 2.823505469911794,
+      "forward_camera_cv": [
+        -0.9732154385813649,
+        -0.023441648526945538,
+        -0.2286967616067218
+      ],
+      "camera_pitch_deg": 12.434245196973563
+    },
+    {
+      "car": "2024_09_21_10_46_50_anonymous _SUV",
+      "frame": "00148",
+      "split": "train",
+      "alpha_rad": -2.9075444925884235,
+      "forward_camera_cv": [
+        -0.9844117712502981,
+        -0.07280723889782796,
+        0.1601008818447825
+      ],
+      "camera_pitch_deg": 16.850986483083044
+    },
+    {
+      "car": "2024_09_21_10_46_50_anonymous _SUV",
+      "frame": "00184",
+      "split": "train",
+      "alpha_rad": -2.3547041524655925,
+      "forward_camera_cv": [
+        -0.7895734271458362,
+        -0.173255262564203,
+        0.5886902771251196
+      ],
+      "camera_pitch_deg": 15.296225221864143
+    },
+    {
+      "car": "2024_09_21_10_46_50_anonymous _SUV",
+      "frame": "00214",
+      "split": "train",
+      "alpha_rad": -1.8756125036299574,
+      "forward_camera_cv": [
+        -0.3864706782064399,
+        -0.2312867644205626,
+        0.8928306848561786
+      ],
+      "camera_pitch_deg": 14.734824459855842
+    },
+    {
+      "car": "2024_09_21_10_46_50_anonymous _SUV",
+      "frame": "00253",
+      "split": "train",
+      "alpha_rad": -1.2082956089131336,
+      "forward_camera_cv": [
+        0.31194899546249977,
+        -0.27210127743527174,
+        0.9103013232833261
+      ],
+      "camera_pitch_deg": 14.501317824449828
+    },
+    {
+      "car": "2024_09_21_10_46_50_anonymous _SUV",
+      "frame": "00290",
+      "split": "train",
+      "alpha_rad": -0.6027347031909793,
+      "forward_camera_cv": [
+        0.879618735983214,
+        -0.2008359766185028,
+        0.43120246833161124
+      ],
+      "camera_pitch_deg": 12.975535323752387
+    },
+    {
+      "car": "2024_09_21_10_46_50_anonymous _SUV",
+      "frame": "00323",
+      "split": "train",
+      "alpha_rad": -0.09721502480678144,
+      "forward_camera_cv": [
+        0.9871153777417985,
+        -0.1368684528633856,
+        0.08288633240647225
+      ],
+      "camera_pitch_deg": 13.045515889386278
+    },
+    {
+      "car": "2024_09_21_10_46_50_anonymous _SUV",
+      "frame": "00363",
+      "split": "train",
+      "alpha_rad": 0.4935162078984129,
+      "forward_camera_cv": [
+        0.9324814622489569,
+        0.0045284973724011995,
+        -0.36118917296849784
+      ],
+      "camera_pitch_deg": 13.914977962352584
+    },
+    {
+      "car": "2024_09_21_10_46_50_anonymous _SUV",
+      "frame": "00404",
+      "split": "train",
+      "alpha_rad": 1.2265414773317778,
+      "forward_camera_cv": [
+        0.4019931830982052,
+        0.21735961116709052,
+        -0.889469562489522
+      ],
+      "camera_pitch_deg": 15.08077813334301
+    },
+    {
+      "car": "2024_09_21_10_46_50_anonymous _SUV",
+      "frame": "00438",
+      "split": "train",
+      "alpha_rad": 1.873404887679563,
+      "forward_camera_cv": [
+        -0.20619635364006306,
+        0.28813748530998723,
+        -0.9351254808979769
+      ],
+      "camera_pitch_deg": 16.82924601276331
+    },
+    {
+      "car": "2024_09_21_10_46_50_anonymous _SUV",
+      "frame": "00494",
+      "split": "train",
+      "alpha_rad": 2.7443127930409044,
+      "forward_camera_cv": [
+        -0.9669460179976752,
+        0.02388910740606899,
+        -0.2538591914662742
+      ],
+      "camera_pitch_deg": 14.310765073614194
+    },
+    {
+      "car": "2024_09_21_10_46_50_anonymous _SUV",
+      "frame": "00540",
+      "split": "train",
+      "alpha_rad": -2.920177045783743,
+      "forward_camera_cv": [
+        -0.9726389970775658,
+        -0.11831216159484423,
+        0.1999385968684374
+      ],
+      "camera_pitch_deg": 13.727576775641433
+    },
+    {
+      "car": "2024_09_21_10_46_50_anonymous _SUV",
+      "frame": "00574",
+      "split": "train",
+      "alpha_rad": -2.4136699699413477,
+      "forward_camera_cv": [
+        -0.8690657285784559,
+        -0.18181995949245386,
+        0.46007203125653473
+      ],
+      "camera_pitch_deg": 17.63942958443497
+    },
+    {
+      "car": "2024_09_21_10_46_50_anonymous _SUV",
+      "frame": "00620",
+      "split": "train",
+      "alpha_rad": -1.7639764617882558,
+      "forward_camera_cv": [
+        -0.22542058773764448,
+        -0.2717793230083587,
+        0.9355861312744476
+      ],
+      "camera_pitch_deg": 16.530518630831104
+    },
+    {
+      "car": "2024_09_21_10_46_50_anonymous _SUV",
+      "frame": "00654",
+      "split": "train",
+      "alpha_rad": -1.1799200084541273,
+      "forward_camera_cv": [
+        0.33956507017582827,
+        -0.23611412216095548,
+        0.9104643475158014
+      ],
+      "camera_pitch_deg": 13.302377920979481
+    },
+    {
+      "car": "2024_09_21_10_46_50_anonymous _SUV",
+      "frame": "00695",
+      "split": "train",
+      "alpha_rad": -0.5210133291875616,
+      "forward_camera_cv": [
+        0.8765839814196924,
+        -0.07796442476170064,
+        0.47489144981908676
+      ],
+      "camera_pitch_deg": 10.548307984313354
+    },
+    {
+      "car": "2024_09_21_10_46_50_anonymous _SUV",
+      "frame": "00731",
+      "split": "train",
+      "alpha_rad": 0.1509820131298577,
+      "forward_camera_cv": [
+        0.9951319977045593,
+        -0.03707374378169707,
+        -0.09131017693343804
+      ],
+      "camera_pitch_deg": 13.204518504748991
+    },
+    {
+      "car": "2024_09_21_10_46_50_anonymous _SUV",
+      "frame": "00762",
+      "split": "train",
+      "alpha_rad": 0.668257118635004,
+      "forward_camera_cv": [
+        0.7739333981189724,
+        0.07983420988054288,
+        -0.628214571754756
+      ],
+      "camera_pitch_deg": 11.33850789641012
+    },
+    {
+      "car": "2024_09_21_10_46_50_anonymous _SUV",
+      "frame": "00800",
+      "split": "train",
+      "alpha_rad": 1.4574238534056707,
+      "forward_camera_cv": [
+        0.16884110124163582,
+        0.17769382920234433,
+        -0.9694933325031432
+      ],
+      "camera_pitch_deg": 10.949089090948243
+    },
+    {
+      "car": "2024_09_21_10_46_50_anonymous _SUV",
+      "frame": "00836",
+      "split": "train",
+      "alpha_rad": 2.1738822159267848,
+      "forward_camera_cv": [
+        -0.5162185860500337,
+        0.105166550810989,
+        -0.8499755384939102
+      ],
+      "camera_pitch_deg": 8.996496331893335
+    },
+    {
+      "car": "2024_09_21_10_46_50_anonymous _SUV",
+      "frame": "00866",
+      "split": "train",
+      "alpha_rad": 2.6217606139753116,
+      "forward_camera_cv": [
+        -0.8994839550308037,
+        0.06296389162899085,
+        -0.43239334639288113
+      ],
+      "camera_pitch_deg": 10.758280037206463
+    },
+    {
+      "car": "2024_09_21_10_46_50_anonymous _SUV",
+      "frame": "00903",
+      "split": "train",
+      "alpha_rad": -2.9764040136007384,
+      "forward_camera_cv": [
+        -0.9734398973013139,
+        -0.09765365439487006,
+        0.20707098803792226
+      ],
+      "camera_pitch_deg": 10.998076180578835
+    },
+    {
+      "car": "2024_09_21_10_46_50_anonymous _SUV",
+      "frame": "00943",
+      "split": "train",
+      "alpha_rad": -2.28586740194809,
+      "forward_camera_cv": [
+        -0.8213255590097075,
+        -0.10511134443037154,
+        0.560692108421739
+      ],
+      "camera_pitch_deg": 16.794533512257562
+    },
+    {
+      "car": "2024_09_21_10_46_50_anonymous _SUV",
+      "frame": "00976",
+      "split": "train",
+      "alpha_rad": -1.6429407564953327,
+      "forward_camera_cv": [
+        -0.15793181856845223,
+        -0.2967705082129768,
+        0.9417984989816982
+      ],
+      "camera_pitch_deg": 16.82014808307111
+    },
+    {
+      "car": "2024_09_21_10_46_50_anonymous _SUV",
+      "frame": "01012",
+      "split": "train",
+      "alpha_rad": -0.8760886486817692,
+      "forward_camera_cv": [
+        0.6547709721557387,
+        -0.23963523082056382,
+        0.7168331410917226
+      ],
+      "camera_pitch_deg": 14.066400114758528
+    },
+    {
+      "car": "2024_09_21_10_46_50_anonymous _SUV",
+      "frame": "01048",
+      "split": "train",
+      "alpha_rad": -0.12287748952925116,
+      "forward_camera_cv": [
+        0.9782127758237509,
+        -0.10697455776180255,
+        0.17792105076931725
+      ],
+      "camera_pitch_deg": 12.824252507882807
+    },
+    {
+      "car": "2024_09_21_10_46_50_anonymous _SUV",
+      "frame": "01079",
+      "split": "train",
+      "alpha_rad": 0.44957747583264485,
+      "forward_camera_cv": [
+        0.9310112069276334,
+        -0.051098199269768815,
+        -0.36139577426631786
+      ],
+      "camera_pitch_deg": 17.538253874317036
+    },
+    {
+      "car": "2024_09_21_10_46_50_anonymous _SUV",
+      "frame": "01116",
+      "split": "train",
+      "alpha_rad": 1.1275756284904055,
+      "forward_camera_cv": [
+        0.6609790392590479,
+        0.05567948204955425,
+        -0.7483357118080144
+      ],
+      "camera_pitch_deg": 8.424984634294887
+    },
+    {
+      "car": "2024_09_21_10_46_50_anonymous _SUV",
+      "frame": "01154",
+      "split": "train",
+      "alpha_rad": 1.4946431229080506,
+      "forward_camera_cv": [
+        0.08937074586612885,
+        0.16181027116860297,
+        -0.9827665789833961
+      ],
+      "camera_pitch_deg": 9.218892607208126
+    },
+    {
+      "car": "2024_09_21_10_51_21_anonymous _SUV",
+      "frame": "00000",
+      "split": "train",
+      "alpha_rad": 1.5687745547049583,
+      "forward_camera_cv": [
+        -0.0011605641267847244,
+        0.12687014216491826,
+        -0.9919185849599962
+      ],
+      "camera_pitch_deg": 7.287004114564869
+    },
+    {
+      "car": "2024_09_21_10_51_21_anonymous _SUV",
+      "frame": "00043",
+      "split": "train",
+      "alpha_rad": 1.8708106054248819,
+      "forward_camera_cv": [
+        -0.3114408435473397,
+        0.26754518670300975,
+        -0.9118245379998661
+      ],
+      "camera_pitch_deg": 15.061043114886337
+    },
+    {
+      "car": "2024_09_21_10_51_21_anonymous _SUV",
+      "frame": "00135",
+      "split": "train",
+      "alpha_rad": 2.7218926153684895,
+      "forward_camera_cv": [
+        -0.946907348603786,
+        0.05329958839424598,
+        -0.3170576856779546
+      ],
+      "camera_pitch_deg": 11.71292516349585
+    },
+    {
+      "car": "2024_09_21_10_51_21_anonymous _SUV",
+      "frame": "00176",
+      "split": "train",
+      "alpha_rad": 3.0578872304137983,
+      "forward_camera_cv": [
+        -0.9913043906030238,
+        -0.09244237745177683,
+        -0.09364701655495697
+      ],
+      "camera_pitch_deg": 12.39034862886118
+    },
+    {
+      "car": "2024_09_21_10_51_21_anonymous _SUV",
+      "frame": "00226",
+      "split": "train",
+      "alpha_rad": -2.648111446838134,
+      "forward_camera_cv": [
+        -0.8514646085414163,
+        -0.277040353042263,
+        0.4452599914052293
+      ],
+      "camera_pitch_deg": 14.460398501202523
+    },
+    {
+      "car": "2024_09_21_10_51_21_anonymous _SUV",
+      "frame": "00274",
+      "split": "train",
+      "alpha_rad": -2.0883260456301906,
+      "forward_camera_cv": [
+        -0.5378422424447173,
+        -0.20600196433691476,
+        0.8174893031900471
+      ],
+      "camera_pitch_deg": 14.686565019068883
+    },
+    {
+      "car": "2024_09_21_10_51_21_anonymous _SUV",
+      "frame": "00327",
+      "split": "train",
+      "alpha_rad": -1.28000002563922,
+      "forward_camera_cv": [
+        0.31843867890663535,
+        -0.2938343788912613,
+        0.901253685632299
+      ],
+      "camera_pitch_deg": 17.00681834300981
+    },
+    {
+      "car": "2024_09_21_10_51_21_anonymous _SUV",
+      "frame": "00373",
+      "split": "train",
+      "alpha_rad": -0.6107301473975755,
+      "forward_camera_cv": [
+        0.8462215289825697,
+        -0.20251131120936622,
+        0.4928469412419337
+      ],
+      "camera_pitch_deg": 15.823473869322374
+    },
+    {
+      "car": "2024_09_21_10_51_21_anonymous _SUV",
+      "frame": "00426",
+      "split": "train",
+      "alpha_rad": -0.17857709508233258,
+      "forward_camera_cv": [
+        0.9820115263640817,
+        0.01074140822887448,
+        0.18851465916213256
+      ],
+      "camera_pitch_deg": 10.699296518869243
+    },
+    {
+      "car": "2024_09_21_10_51_21_anonymous _SUV",
+      "frame": "00484",
+      "split": "train",
+      "alpha_rad": 0.4843256880153851,
+      "forward_camera_cv": [
+        0.8834035352465062,
+        0.2509998790375339,
+        -0.3957234219478906
+      ],
+      "camera_pitch_deg": 15.877211343523365
+    },
+    {
+      "car": "2024_09_21_10_51_21_anonymous _SUV",
+      "frame": "00527",
+      "split": "train",
+      "alpha_rad": 1.1234772680985232,
+      "forward_camera_cv": [
+        0.45404385878834114,
+        0.11947686288954786,
+        -0.8829321726148271
+      ],
+      "camera_pitch_deg": 8.481859394351964
+    },
+    {
+      "car": "2024_09_21_10_51_21_anonymous _SUV",
+      "frame": "00576",
+      "split": "train",
+      "alpha_rad": 1.899567947877907,
+      "forward_camera_cv": [
+        -0.2837512079730581,
+        0.12417565724435857,
+        -0.9508235544534503
+      ],
+      "camera_pitch_deg": 6.347364879165978
+    },
+    {
+      "car": "2024_09_21_10_51_21_anonymous _SUV",
+      "frame": "00670",
+      "split": "train",
+      "alpha_rad": 2.6926818070194787,
+      "forward_camera_cv": [
+        -0.9536871763643628,
+        0.019370279533461203,
+        -0.30017560785958775
+      ],
+      "camera_pitch_deg": 6.125341407324422
+    },
+    {
+      "car": "2024_09_21_10_51_21_anonymous _SUV",
+      "frame": "00714",
+      "split": "train",
+      "alpha_rad": 2.9314954474557036,
+      "forward_camera_cv": [
+        -0.9790398960937944,
+        -0.03581494121455313,
+        -0.2004947116288779
+      ],
+      "camera_pitch_deg": 7.651808337815777
+    },
+    {
+      "car": "2024_09_21_10_51_21_anonymous _SUV",
+      "frame": "00762",
+      "split": "train",
+      "alpha_rad": -2.9342284339266564,
+      "forward_camera_cv": [
+        -0.9733269217324697,
+        -0.17416289487078013,
+        0.14933724630813672
+      ],
+      "camera_pitch_deg": 11.441293685270606
+    },
+    {
+      "car": "2024_09_21_10_51_21_anonymous _SUV",
+      "frame": "00807",
+      "split": "train",
+      "alpha_rad": -2.458263200477558,
+      "forward_camera_cv": [
+        -0.822066990897459,
+        -0.17953345029374093,
+        0.5403457020118082
+      ],
+      "camera_pitch_deg": 10.394283380651668
+    },
+    {
+      "car": "2024_09_21_10_51_21_anonymous _SUV",
+      "frame": "00858",
+      "split": "train",
+      "alpha_rad": -1.5585967789699064,
+      "forward_camera_cv": [
+        -0.02720229078788114,
+        -0.19504398368962853,
+        0.9804171323380197
+      ],
+      "camera_pitch_deg": 11.251322390214057
+    },
+    {
+      "car": "2024_09_21_10_51_21_anonymous _SUV",
+      "frame": "00904",
+      "split": "train",
+      "alpha_rad": -0.7104212230175551,
+      "forward_camera_cv": [
+        0.7539810409767413,
+        -0.17080793311353587,
+        0.6343005176166188
+      ],
+      "camera_pitch_deg": 13.754621436695832
+    },
+    {
+      "car": "2024_09_21_10_51_21_anonymous _SUV",
+      "frame": "00970",
+      "split": "train",
+      "alpha_rad": 0.042202249568102285,
+      "forward_camera_cv": [
+        0.9862326980898914,
+        0.1563511573892899,
+        -0.05384489398476264
+      ],
+      "camera_pitch_deg": 12.487771577092055
+    },
+    {
+      "car": "2024_09_21_10_51_21_anonymous _SUV",
+      "frame": "01022",
+      "split": "train",
+      "alpha_rad": 0.5264684504015671,
+      "forward_camera_cv": [
+        0.8994640832700278,
+        0.16411501852445348,
+        -0.40500678116098104
+      ],
+      "camera_pitch_deg": 11.013098847348594
+    },
+    {
+      "car": "2024_09_21_10_51_21_anonymous _SUV",
+      "frame": "01067",
+      "split": "train",
+      "alpha_rad": 1.337472936408251,
+      "forward_camera_cv": [
+        0.3220083081059919,
+        0.15115297150912965,
+        -0.9345926326520404
+      ],
+      "camera_pitch_deg": 9.327342386059003
+    },
+    {
+      "car": "2024_09_21_10_51_21_anonymous _SUV",
+      "frame": "01114",
+      "split": "train",
+      "alpha_rad": 2.213064917562026,
+      "forward_camera_cv": [
+        -0.5179504045259066,
+        0.1392493110066045,
+        -0.8440005539672315
+      ],
+      "camera_pitch_deg": 6.867697452257134
+    },
+    {
+      "car": "2024_09_21_10_51_21_anonymous _SUV",
+      "frame": "01159",
+      "split": "train",
+      "alpha_rad": 2.6785712208782986,
+      "forward_camera_cv": [
+        -0.9280306686311074,
+        0.039807775900802506,
+        -0.37037057066909784
+      ],
+      "camera_pitch_deg": 11.302619675899704
+    },
+    {
+      "car": "2024_09_21_10_51_21_anonymous _SUV",
+      "frame": "01205",
+      "split": "train",
+      "alpha_rad": 3.111296861443307,
+      "forward_camera_cv": [
+        -0.9934371365662606,
+        -0.09642157797625614,
+        -0.06152487224157353
+      ],
+      "camera_pitch_deg": 9.174076554778408
+    },
+    {
+      "car": "2024_09_21_10_51_21_anonymous _SUV",
+      "frame": "01247",
+      "split": "train",
+      "alpha_rad": -2.638553508159832,
+      "forward_camera_cv": [
+        -0.9269492958103227,
+        -0.16100027363208635,
+        0.3388859190951454
+      ],
+      "camera_pitch_deg": 14.840442570342345
+    },
+    {
+      "car": "2024_09_21_10_51_21_anonymous _SUV",
+      "frame": "01294",
+      "split": "train",
+      "alpha_rad": -1.796892597180639,
+      "forward_camera_cv": [
+        -0.36587472143213307,
+        -0.20532665519278473,
+        0.9077316422046393
+      ],
+      "camera_pitch_deg": 14.748157007076255
+    },
+    {
+      "car": "2024_09_21_10_51_21_anonymous _SUV",
+      "frame": "01336",
+      "split": "train",
+      "alpha_rad": -0.919598961398376,
+      "forward_camera_cv": [
+        0.5822270175446254,
+        -0.243190574734252,
+        0.7758027046270157
+      ],
+      "camera_pitch_deg": 15.630775815066222
+    },
+    {
+      "car": "2024_09_21_10_51_21_anonymous _SUV",
+      "frame": "01396",
+      "split": "train",
+      "alpha_rad": 0.13631965810146832,
+      "forward_camera_cv": [
+        0.9919815086826501,
+        0.060165612917528206,
+        -0.11114224787860402
+      ],
+      "camera_pitch_deg": 13.1277869187868
+    },
+    {
+      "car": "2024_09_21_10_51_21_anonymous _SUV",
+      "frame": "01438",
+      "split": "train",
+      "alpha_rad": 0.6258491509908924,
+      "forward_camera_cv": [
+        0.864342030198862,
+        0.06276203387502405,
+        -0.4989726407601153
+      ],
+      "camera_pitch_deg": 11.06048807294905
+    },
+    {
+      "car": "2024_09_21_10_51_21_anonymous _SUV",
+      "frame": "01487",
+      "split": "train",
+      "alpha_rad": 1.5593326743963827,
+      "forward_camera_cv": [
+        0.06444866143538255,
+        0.1329085197969302,
+        -0.9890305547494337
+      ],
+      "camera_pitch_deg": 7.600902593250528
+    },
+    {
+      "car": "2024_09_21_10_56_00_anonymous _SUV",
+      "frame": "00036",
+      "split": "train",
+      "alpha_rad": 2.0062220468626824,
+      "forward_camera_cv": [
+        -0.5016591553214006,
+        0.29371238115725873,
+        -0.8136774744975813
+      ],
+      "camera_pitch_deg": 15.890620431674296
+    },
+    {
+      "car": "2024_09_21_10_56_00_anonymous _SUV",
+      "frame": "00076",
+      "split": "train",
+      "alpha_rad": 2.6745831722110505,
+      "forward_camera_cv": [
+        -0.9124790940718565,
+        0.16600530322269352,
+        -0.37393038024941405
+      ],
+      "camera_pitch_deg": 15.95837725546345
+    },
+    {
+      "car": "2024_09_21_10_56_00_anonymous _SUV",
+      "frame": "00116",
+      "split": "train",
+      "alpha_rad": -3.009434006138792,
+      "forward_camera_cv": [
+        -0.9987741011627307,
+        0.012078852645615243,
+        0.04800274129328416
+      ],
+      "camera_pitch_deg": 18.356090976231368
+    },
+    {
+      "car": "2024_09_21_10_56_00_anonymous _SUV",
+      "frame": "00161",
+      "split": "train",
+      "alpha_rad": -2.3880332247692726,
+      "forward_camera_cv": [
+        -0.782598979103595,
+        -0.09142836708564195,
+        0.6157755916488991
+      ],
+      "camera_pitch_deg": 15.006105922834415
+    },
+    {
+      "car": "2024_09_21_10_56_00_anonymous _SUV",
+      "frame": "00198",
+      "split": "train",
+      "alpha_rad": -1.8491053074090245,
+      "forward_camera_cv": [
+        -0.4668015500340308,
+        -0.23014820729029842,
+        0.8538898579534437
+      ],
+      "camera_pitch_deg": 17.85999689879827
+    },
+    {
+      "car": "2024_09_21_10_56_00_anonymous _SUV",
+      "frame": "00234",
+      "split": "train",
+      "alpha_rad": -1.2022404369091984,
+      "forward_camera_cv": [
+        0.44237982483446614,
+        -0.25719469027830133,
+        0.8591569456446722
+      ],
+      "camera_pitch_deg": 15.033128967588999
+    },
+    {
+      "car": "2024_09_21_10_56_00_anonymous _SUV",
+      "frame": "00272",
+      "split": "train",
+      "alpha_rad": -0.5930934512205763,
+      "forward_camera_cv": [
+        0.8643607965334762,
+        -0.16307419402543083,
+        0.47569624057778004
+      ],
+      "camera_pitch_deg": 16.250575160181217
+    },
+    {
+      "car": "2024_09_21_10_56_00_anonymous _SUV",
+      "frame": "00321",
+      "split": "train",
+      "alpha_rad": 0.19932003962608694,
+      "forward_camera_cv": [
+        0.9808181308276865,
+        -0.02074493707797055,
+        -0.1938175415785513
+      ],
+      "camera_pitch_deg": 14.566146408846866
+    },
+    {
+      "car": "2024_09_21_10_56_00_anonymous _SUV",
+      "frame": "00358",
+      "split": "train",
+      "alpha_rad": 0.8170391511359176,
+      "forward_camera_cv": [
+        0.8412893519211575,
+        0.18524886196713508,
+        -0.5078531856167701
+      ],
+      "camera_pitch_deg": 23.070089276760072
+    },
+    {
+      "car": "2024_09_21_10_56_00_anonymous _SUV",
+      "frame": "00396",
+      "split": "train",
+      "alpha_rad": 1.2961031888229977,
+      "forward_camera_cv": [
+        0.4361439194545409,
+        0.30228757166573755,
+        -0.84758513166731
+      ],
+      "camera_pitch_deg": 21.20183508548163
+    },
+    {
+      "car": "2024_09_21_10_56_00_anonymous _SUV",
+      "frame": "00434",
+      "split": "train",
+      "alpha_rad": 1.825438428296564,
+      "forward_camera_cv": [
+        -0.3977676785164477,
+        0.30589307537863364,
+        -0.8649913729923558
+      ],
+      "camera_pitch_deg": 19.662975868120764
+    },
+    {
+      "car": "2024_09_21_10_56_00_anonymous _SUV",
+      "frame": "00471",
+      "split": "train",
+      "alpha_rad": 2.535925330917802,
+      "forward_camera_cv": [
+        -0.8909416347793835,
+        0.13360297014077843,
+        -0.43401968384822875
+      ],
+      "camera_pitch_deg": 15.938474712387722
+    },
+    {
+      "car": "2024_09_21_10_56_00_anonymous _SUV",
+      "frame": "00509",
+      "split": "train",
+      "alpha_rad": -3.1110196357450386,
+      "forward_camera_cv": [
+        -0.9994245223042265,
+        0.03239361079378418,
+        0.01004892242920341
+      ],
+      "camera_pitch_deg": 15.357810977675001
+    },
+    {
+      "car": "2024_09_21_10_56_00_anonymous _SUV",
+      "frame": "00545",
+      "split": "train",
+      "alpha_rad": -2.614089057874241,
+      "forward_camera_cv": [
+        -0.9263726740738228,
+        -0.0419792111718731,
+        0.37426081246918236
+      ],
+      "camera_pitch_deg": 14.967153489576093
+    },
+    {
+      "car": "2024_09_21_10_56_00_anonymous _SUV",
+      "frame": "00583",
+      "split": "train",
+      "alpha_rad": -2.0602638583163158,
+      "forward_camera_cv": [
+        -0.6083566052990859,
+        -0.1970274081720562,
+        0.7688187005190258
+      ],
+      "camera_pitch_deg": 16.017855152853656
+    },
+    {
+      "car": "2024_09_21_10_56_00_anonymous _SUV",
+      "frame": "00625",
+      "split": "train",
+      "alpha_rad": -1.282533676751528,
+      "forward_camera_cv": [
+        0.3715036626129813,
+        -0.3128423386479012,
+        0.8741363892109182
+      ],
+      "camera_pitch_deg": 18.520928670498062
+    },
+    {
+      "car": "2024_09_21_10_56_00_anonymous _SUV",
+      "frame": "00664",
+      "split": "train",
+      "alpha_rad": -0.6250528930871553,
+      "forward_camera_cv": [
+        0.8823707424269646,
+        -0.21135061807557393,
+        0.4204195428856881
+      ],
+      "camera_pitch_deg": 17.066619823856332
+    },
+    {
+      "car": "2024_09_21_10_56_00_anonymous _SUV",
+      "frame": "00700",
+      "split": "train",
+      "alpha_rad": -0.004194931117833387,
+      "forward_camera_cv": [
+        0.9910107744543136,
+        -0.12410022557344524,
+        -0.04996367800016335
+      ],
+      "camera_pitch_deg": 17.02257364666568
+    },
+    {
+      "car": "2024_09_21_10_56_00_anonymous _SUV",
+      "frame": "00738",
+      "split": "train",
+      "alpha_rad": 0.629665785082967,
+      "forward_camera_cv": [
+        0.8316053281337535,
+        0.09875762995910724,
+        -0.5465155685256999
+      ],
+      "camera_pitch_deg": 17.612260879837613
+    },
+    {
+      "car": "2024_09_21_10_56_00_anonymous _SUV",
+      "frame": "00775",
+      "split": "train",
+      "alpha_rad": 1.111908632213648,
+      "forward_camera_cv": [
+        0.5185419328538663,
+        0.2448042020101392,
+        -0.8192587705286272
+      ],
+      "camera_pitch_deg": 17.93294166968914
+    },
+    {
+      "car": "2024_09_21_10_56_00_anonymous _SUV",
+      "frame": "00812",
+      "split": "train",
+      "alpha_rad": 1.7129901859224652,
+      "forward_camera_cv": [
+        -0.09957870806027663,
+        0.3412883780982493,
+        -0.9346689210186799
+      ],
+      "camera_pitch_deg": 19.796901172847132
+    },
+    {
+      "car": "2024_09_21_10_56_00_anonymous _SUV",
+      "frame": "00852",
+      "split": "train",
+      "alpha_rad": 2.407522528193182,
+      "forward_camera_cv": [
+        -0.7866847413834104,
+        0.2008519265624336,
+        -0.5837683399544168
+      ],
+      "camera_pitch_deg": 18.088343031935782
+    },
+    {
+      "car": "2024_09_21_10_56_00_anonymous _SUV",
+      "frame": "00895",
+      "split": "train",
+      "alpha_rad": 3.1294335197442154,
+      "forward_camera_cv": [
+        -0.9977782793277414,
+        0.06509177214904749,
+        0.01419328160197017
+      ],
+      "camera_pitch_deg": 14.654083815390194
+    },
+    {
+      "car": "2024_09_21_10_56_00_anonymous _SUV",
+      "frame": "00938",
+      "split": "train",
+      "alpha_rad": -2.5077952607592318,
+      "forward_camera_cv": [
+        -0.9062413983585007,
+        0.003262135249481428,
+        0.42274794164576246
+      ],
+      "camera_pitch_deg": 12.87787741567593
+    },
+    {
+      "car": "2024_09_21_10_56_00_anonymous _SUV",
+      "frame": "00977",
+      "split": "train",
+      "alpha_rad": -1.8994337053806472,
+      "forward_camera_cv": [
+        -0.4064967371861028,
+        -0.27529060189203836,
+        0.8711918345909194
+      ],
+      "camera_pitch_deg": 18.070578291346322
+    },
+    {
+      "car": "2024_09_21_10_56_00_anonymous _SUV",
+      "frame": "01014",
+      "split": "train",
+      "alpha_rad": -1.209615087020339,
+      "forward_camera_cv": [
+        0.45989429041735486,
+        -0.32466549011650936,
+        0.8264922872566495
+      ],
+      "camera_pitch_deg": 20.710902315836194
+    },
+    {
+      "car": "2024_09_21_10_56_00_anonymous _SUV",
+      "frame": "01056",
+      "split": "train",
+      "alpha_rad": -0.47602597533611163,
+      "forward_camera_cv": [
+        0.9203875320051451,
+        -0.1932649459574763,
+        0.3399048234170147
+      ],
+      "camera_pitch_deg": 20.724165286096486
+    },
+    {
+      "car": "2024_09_21_10_56_00_anonymous _SUV",
+      "frame": "01102",
+      "split": "train",
+      "alpha_rad": 0.31312144858831975,
+      "forward_camera_cv": [
+        0.9592654556111936,
+        0.053758209377824884,
+        -0.27734373606876167
+      ],
+      "camera_pitch_deg": 17.60905229019875
+    },
+    {
+      "car": "2024_09_21_10_56_00_anonymous _SUV",
+      "frame": "01142",
+      "split": "train",
+      "alpha_rad": 0.9419979326797371,
+      "forward_camera_cv": [
+        0.7627722158049565,
+        0.2887424115168124,
+        -0.5786243104169884
+      ],
+      "camera_pitch_deg": 27.85714592198003
+    },
+    {
+      "car": "2024_09_21_10_56_00_anonymous _SUV",
+      "frame": "01181",
+      "split": "train",
+      "alpha_rad": 1.3421002196255372,
+      "forward_camera_cv": [
+        0.3946997800735985,
+        0.3620436597616751,
+        -0.844474021546755
+      ],
+      "camera_pitch_deg": 22.27196680747708
+    },
+    {
+      "car": "2024_09_21_10_56_00_anonymous _SUV",
+      "frame": "01226",
+      "split": "train",
+      "alpha_rad": 1.6370191887878012,
+      "forward_camera_cv": [
+        -0.04343749556507498,
+        0.23079472598421705,
+        -0.9720322690365635
+      ],
+      "camera_pitch_deg": 13.352899726977155
+    },
+    {
+      "car": "2024_09_23_10_30_07_anonymous _sedan",
+      "frame": "00000",
+      "split": "test",
+      "alpha_rad": 1.6504365325392258,
+      "forward_camera_cv": [
+        -0.0924706762225732,
+        0.2523628497881377,
+        -0.9632039433951666
+      ],
+      "camera_pitch_deg": 14.694577508532968
+    },
+    {
+      "car": "2024_09_23_10_30_07_anonymous _sedan",
+      "frame": "00033",
+      "split": "test",
+      "alpha_rad": 1.6469391248852738,
+      "forward_camera_cv": [
+        -0.1016810905921303,
+        0.23322638594315898,
+        -0.9670916984260127
+      ],
+      "camera_pitch_deg": 13.440124564457408
+    },
+    {
+      "car": "2024_09_23_10_30_07_anonymous _sedan",
+      "frame": "00064",
+      "split": "test",
+      "alpha_rad": 2.133209643584528,
+      "forward_camera_cv": [
+        -0.6131125571144369,
+        0.25177973053881786,
+        -0.748798903535723
+      ],
+      "camera_pitch_deg": 19.857345629105044
+    },
+    {
+      "car": "2024_09_23_10_30_07_anonymous _sedan",
+      "frame": "00070",
+      "split": "test",
+      "alpha_rad": 2.2418876507171355,
+      "forward_camera_cv": [
+        -0.6901043933684747,
+        0.2204075163242104,
+        -0.6893304064372191
+      ],
+      "camera_pitch_deg": 18.80915739865069
+    },
+    {
+      "car": "2024_09_23_10_30_07_anonymous _sedan",
+      "frame": "00102",
+      "split": "test",
+      "alpha_rad": 2.905607121013942,
+      "forward_camera_cv": [
+        -0.988980055550469,
+        0.035286950748590395,
+        -0.1437810864151896
+      ],
+      "camera_pitch_deg": 18.37473954320506
+    },
+    {
+      "car": "2024_09_23_10_30_07_anonymous _sedan",
+      "frame": "00135",
+      "split": "test",
+      "alpha_rad": -2.7332333204483583,
+      "forward_camera_cv": [
+        -0.9115995304162761,
+        -0.13582332720506368,
+        0.38799219909743365
+      ],
+      "camera_pitch_deg": 19.100840738209918
+    },
+    {
+      "car": "2024_09_23_10_30_07_anonymous _sedan",
+      "frame": "00142",
+      "split": "test",
+      "alpha_rad": -2.6000671773611788,
+      "forward_camera_cv": [
+        -0.8299248362379372,
+        -0.1839254798456072,
+        0.5266838715410964
+      ],
+      "camera_pitch_deg": 18.135749032311573
+    },
+    {
+      "car": "2024_09_23_10_30_07_anonymous _sedan",
+      "frame": "00176",
+      "split": "test",
+      "alpha_rad": -1.9592400533737517,
+      "forward_camera_cv": [
+        -0.39563715162665447,
+        -0.2662250155209701,
+        0.8789739453677029
+      ],
+      "camera_pitch_deg": 17.89340615964301
+    },
+    {
+      "car": "2024_09_23_10_30_07_anonymous _sedan",
+      "frame": "00209",
+      "split": "test",
+      "alpha_rad": -1.3736124574140538,
+      "forward_camera_cv": [
+        0.18003151381470703,
+        -0.29391202192519733,
+        0.9387247122651882
+      ],
+      "camera_pitch_deg": 17.217000391758127
+    },
+    {
+      "car": "2024_09_23_10_30_07_anonymous _sedan",
+      "frame": "00223",
+      "split": "test",
+      "alpha_rad": -1.1399718698608265,
+      "forward_camera_cv": [
+        0.44853688413698634,
+        -0.29538064158464655,
+        0.8435429604309015
+      ],
+      "camera_pitch_deg": 18.367754865589916
+    },
+    {
+      "car": "2024_09_23_10_30_07_anonymous _sedan",
+      "frame": "00242",
+      "split": "test",
+      "alpha_rad": -0.8331662028522824,
+      "forward_camera_cv": [
+        0.67797804949542,
+        -0.19946214351924912,
+        0.7075029505165253
+      ],
+      "camera_pitch_deg": 17.807015332843616
+    },
+    {
+      "car": "2024_09_23_10_30_07_anonymous _sedan",
+      "frame": "00280",
+      "split": "test",
+      "alpha_rad": -0.35167954520484507,
+      "forward_camera_cv": [
+        0.9798586878209294,
+        -0.02514662604183092,
+        0.1981019113199777
+      ],
+      "camera_pitch_deg": 18.555997751357808
+    },
+    {
+      "car": "2024_09_23_10_30_07_anonymous _sedan",
+      "frame": "00300",
+      "split": "test",
+      "alpha_rad": -0.07855508563288453,
+      "forward_camera_cv": [
+        0.9984255464185412,
+        0.05258631113140419,
+        0.01951576466482907
+      ],
+      "camera_pitch_deg": 19.825893491261766
+    },
+    {
+      "car": "2024_09_23_10_30_07_anonymous _sedan",
+      "frame": "00319",
+      "split": "test",
+      "alpha_rad": 0.2122344008744837,
+      "forward_camera_cv": [
+        0.9786510235184279,
+        0.12317561087764788,
+        -0.16452891097730576
+      ],
+      "camera_pitch_deg": 19.548203405185482
+    },
+    {
+      "car": "2024_09_23_10_30_07_anonymous _sedan",
+      "frame": "00365",
+      "split": "test",
+      "alpha_rad": 0.9480474237827917,
+      "forward_camera_cv": [
+        0.6595755424490977,
+        0.26676981236180797,
+        -0.7027045814599218
+      ],
+      "camera_pitch_deg": 18.995863551776445
+    },
+    {
+      "car": "2024_09_23_10_30_07_anonymous _sedan",
+      "frame": "00377",
+      "split": "test",
+      "alpha_rad": 1.154355900976716,
+      "forward_camera_cv": [
+        0.44223424051321214,
+        0.2771016148094898,
+        -0.853020089270277
+      ],
+      "camera_pitch_deg": 17.33961321090736
+    },
+    {
+      "car": "2024_09_23_10_30_07_anonymous _sedan",
+      "frame": "00397",
+      "split": "test",
+      "alpha_rad": 1.4923186077491162,
+      "forward_camera_cv": [
+        0.07700545181526347,
+        0.2924399458459625,
+        -0.953178270490679
+      ],
+      "camera_pitch_deg": 17.07605836609969
+    },
+    {
+      "car": "2024_09_23_10_30_07_anonymous _sedan",
+      "frame": "00436",
+      "split": "test",
+      "alpha_rad": 2.303192253958422,
+      "forward_camera_cv": [
+        -0.6802352497758246,
+        0.21596444290695999,
+        -0.7004563453263944
+      ],
+      "camera_pitch_deg": 14.73379687586976
+    },
+    {
+      "car": "2024_09_23_10_30_07_anonymous _sedan",
+      "frame": "00448",
+      "split": "test",
+      "alpha_rad": 2.594363035268877,
+      "forward_camera_cv": [
+        -0.8553383494856197,
+        0.1627379896606197,
+        -0.4918459678297104
+      ],
+      "camera_pitch_deg": 16.72624011215017
+    },
+    {
+      "car": "2024_09_23_10_30_07_anonymous _sedan",
+      "frame": "00466",
+      "split": "test",
+      "alpha_rad": 3.006444630540463,
+      "forward_camera_cv": [
+        -0.9930310206382706,
+        0.05022874291536526,
+        -0.10661225002097138
+      ],
+      "camera_pitch_deg": 15.31020896512887
+    },
+    {
+      "car": "2024_09_23_10_30_07_anonymous _sedan",
+      "frame": "00498",
+      "split": "test",
+      "alpha_rad": -2.622229064235821,
+      "forward_camera_cv": [
+        -0.8904475618214551,
+        -0.09307284161752724,
+        0.44546645618401576
+      ],
+      "camera_pitch_deg": 16.44475491971202
+    },
+    {
+      "car": "2024_09_23_10_30_07_anonymous _sedan",
+      "frame": "00518",
+      "split": "test",
+      "alpha_rad": -2.2339313842190838,
+      "forward_camera_cv": [
+        -0.6642867183239021,
+        -0.22465650774535997,
+        0.7129181912924873
+      ],
+      "camera_pitch_deg": 18.325703433619495
+    },
+    {
+      "car": "2024_09_23_10_30_07_anonymous _sedan",
+      "frame": "00537",
+      "split": "test",
+      "alpha_rad": -1.838118266312037,
+      "forward_camera_cv": [
+        -0.3125224640389769,
+        -0.25483510270671234,
+        0.9150893661893568
+      ],
+      "camera_pitch_deg": 15.962597054523672
+    },
+    {
+      "car": "2024_09_23_10_30_07_anonymous _sedan",
+      "frame": "00570",
+      "split": "test",
+      "alpha_rad": -1.2538483385244616,
+      "forward_camera_cv": [
+        0.310053351957024,
+        -0.26695282422952804,
+        0.912470785591313
+      ],
+      "camera_pitch_deg": 15.602320973725487
+    },
+    {
+      "car": "2024_09_23_10_30_07_anonymous _sedan",
+      "frame": "00597",
+      "split": "test",
+      "alpha_rad": -0.8537506787466763,
+      "forward_camera_cv": [
+        0.6861529111763173,
+        -0.1488595818505663,
+        0.7120637444641229
+      ],
+      "camera_pitch_deg": 14.511993979554411
+    },
+    {
+      "car": "2024_09_23_10_30_07_anonymous _sedan",
+      "frame": "00610",
+      "split": "test",
+      "alpha_rad": -0.7222734084979742,
+      "forward_camera_cv": [
+        0.7703974352595253,
+        -0.13883833186466168,
+        0.6222633556139507
+      ],
+      "camera_pitch_deg": 13.93875704184324
+    },
+    {
+      "car": "2024_09_23_10_30_07_anonymous _sedan",
+      "frame": "00643",
+      "split": "test",
+      "alpha_rad": -0.27301045990510525,
+      "forward_camera_cv": [
+        0.9717055646790103,
+        -0.09142273144682787,
+        0.21778406158291144
+      ],
+      "camera_pitch_deg": 17.136237634856805
+    },
+    {
+      "car": "2024_09_23_10_30_07_anonymous _sedan",
+      "frame": "00669",
+      "split": "test",
+      "alpha_rad": 0.0693006615940314,
+      "forward_camera_cv": [
+        0.9932031557994956,
+        0.10601523772103656,
+        -0.04804117263147467
+      ],
+      "camera_pitch_deg": 20.62325893947857
+    },
+    {
+      "car": "2024_09_23_10_30_07_anonymous _sedan",
+      "frame": "00675",
+      "split": "test",
+      "alpha_rad": 0.16971496092221156,
+      "forward_camera_cv": [
+        0.9703921783383906,
+        0.1711702782193411,
+        -0.17041046080052366
+      ],
+      "camera_pitch_deg": 21.53530806052802
+    },
+    {
+      "car": "2024_09_23_10_30_07_anonymous _sedan",
+      "frame": "00715",
+      "split": "test",
+      "alpha_rad": 0.8177623302007238,
+      "forward_camera_cv": [
+        0.7560445247218288,
+        0.18460044078379,
+        -0.6279483311969967
+      ],
+      "camera_pitch_deg": 18.798504029645525
+    },
+    {
+      "car": "2024_09_23_10_30_07_anonymous _sedan",
+      "frame": "00741",
+      "split": "test",
+      "alpha_rad": 1.1994558888913283,
+      "forward_camera_cv": [
+        0.496806055308868,
+        0.2955655070663954,
+        -0.815980750708582
+      ],
+      "camera_pitch_deg": 19.45906540682599
+    },
+    {
+      "car": "2024_09_23_10_30_07_anonymous _sedan",
+      "frame": "00747",
+      "split": "test",
+      "alpha_rad": 1.3001557758499647,
+      "forward_camera_cv": [
+        0.4023404702351284,
+        0.2779165291011401,
+        -0.8722868554678218
+      ],
+      "camera_pitch_deg": 17.802390036567
+    },
+    {
+      "car": "2024_09_23_10_30_07_anonymous _sedan",
+      "frame": "00785",
+      "split": "test",
+      "alpha_rad": 2.014061091736101,
+      "forward_camera_cv": [
+        -0.38680792778288536,
+        0.24315025315513814,
+        -0.889526541747272
+      ],
+      "camera_pitch_deg": 14.722546737183551
+    },
+    {
+      "car": "2024_09_23_10_30_07_anonymous _sedan",
+      "frame": "00810",
+      "split": "test",
+      "alpha_rad": 2.5672767041768636,
+      "forward_camera_cv": [
+        -0.8373359151090902,
+        0.1411762653792053,
+        -0.5281453950073833
+      ],
+      "camera_pitch_deg": 15.812108363380908
+    },
+    {
+      "car": "2024_09_23_10_30_07_anonymous _sedan",
+      "frame": "00817",
+      "split": "test",
+      "alpha_rad": 2.6997756013157357,
+      "forward_camera_cv": [
+        -0.9071667220083319,
+        0.11414206285356407,
+        -0.4049937684641539
+      ],
+      "camera_pitch_deg": 15.437890450686739
+    },
+    {
+      "car": "2024_09_23_10_30_07_anonymous _sedan",
+      "frame": "00857",
+      "split": "test",
+      "alpha_rad": -2.787682568679982,
+      "forward_camera_cv": [
+        -0.9660116628065619,
+        -0.06894962865139406,
+        0.2491326649595416
+      ],
+      "camera_pitch_deg": 15.414574000591553
+    },
+    {
+      "car": "2024_09_23_10_30_07_anonymous _sedan",
+      "frame": "00882",
+      "split": "test",
+      "alpha_rad": -2.270937051702496,
+      "forward_camera_cv": [
+        -0.7342999709549629,
+        -0.17274776860032126,
+        0.6564767547170738
+      ],
+      "camera_pitch_deg": 17.5428007482895
+    },
+    {
+      "car": "2024_09_23_10_30_07_anonymous _sedan",
+      "frame": "00889",
+      "split": "test",
+      "alpha_rad": -2.141978792614676,
+      "forward_camera_cv": [
+        -0.6119957486585614,
+        -0.21081055338556626,
+        0.7622465998687574
+      ],
+      "camera_pitch_deg": 17.665319273138834
+    },
+    {
+      "car": "2024_09_23_10_30_07_anonymous _sedan",
+      "frame": "00919",
+      "split": "test",
+      "alpha_rad": -1.5269046827174337,
+      "forward_camera_cv": [
+        0.00746398723170158,
+        -0.26682369284650176,
+        0.9637163328648354
+      ],
+      "camera_pitch_deg": 15.436894891204128
+    },
+    {
+      "car": "2024_09_23_10_30_07_anonymous _sedan",
+      "frame": "00957",
+      "split": "test",
+      "alpha_rad": -0.8348159713639388,
+      "forward_camera_cv": [
+        0.650373263653494,
+        -0.22673469370834354,
+        0.7249867877695718
+      ],
+      "camera_pitch_deg": 18.923038792651788
+    },
+    {
+      "car": "2024_09_23_10_30_07_anonymous _sedan",
+      "frame": "00989",
+      "split": "test",
+      "alpha_rad": -0.2983019284995291,
+      "forward_camera_cv": [
+        0.9673431966028221,
+        -0.1128594108038771,
+        0.22695779039342262
+      ],
+      "camera_pitch_deg": 20.619055429756212
+    },
+    {
+      "car": "2024_09_23_10_30_07_anonymous _sedan",
+      "frame": "01027",
+      "split": "test",
+      "alpha_rad": 0.44154127379043956,
+      "forward_camera_cv": [
+        0.9197830489670314,
+        0.10202066455781,
+        -0.3789337502485187
+      ],
+      "camera_pitch_deg": 21.43810566060161
+    },
+    {
+      "car": "2024_09_23_10_30_07_anonymous _sedan",
+      "frame": "01060",
+      "split": "test",
+      "alpha_rad": 1.0644078988212007,
+      "forward_camera_cv": [
+        0.6634171314077703,
+        0.20402969268369192,
+        -0.7198954672691418
+      ],
+      "camera_pitch_deg": 18.184564389209836
+    },
+    {
+      "car": "2024_09_23_10_30_07_anonymous _sedan",
+      "frame": "01098",
+      "split": "test",
+      "alpha_rad": 1.7083975847710218,
+      "forward_camera_cv": [
+        -0.13524068151247048,
+        0.18740362887282097,
+        -0.9729283445233423
+      ],
+      "camera_pitch_deg": 11.30646975797151
+    },
+    {
+      "car": "2024_09_23_10_45_08_anonymous _sedan",
+      "frame": "00000",
+      "split": "val",
+      "alpha_rad": 1.7171740543489775,
+      "forward_camera_cv": [
+        -0.12998183987069106,
+        0.23506182182084104,
+        -0.9632499382211828
+      ],
+      "camera_pitch_deg": 13.841761334711972
+    },
+    {
+      "car": "2024_09_23_10_45_08_anonymous _sedan",
+      "frame": "00143",
+      "split": "val",
+      "alpha_rad": -2.6603505487085357,
+      "forward_camera_cv": [
+        -0.9016155213441412,
+        -0.13014845514158369,
+        0.4124935480670001
+      ],
+      "camera_pitch_deg": 15.498396497201831
+    },
+    {
+      "car": "2024_09_23_10_45_08_anonymous _sedan",
+      "frame": "00148",
+      "split": "val",
+      "alpha_rad": -2.552548474967848,
+      "forward_camera_cv": [
+        -0.8306815773486237,
+        -0.12483311392950015,
+        0.5425723656738949
+      ],
+      "camera_pitch_deg": 15.530838686526465
+    },
+    {
+      "car": "2024_09_23_10_45_08_anonymous _sedan",
+      "frame": "00224",
+      "split": "val",
+      "alpha_rad": -1.1713278248248247,
+      "forward_camera_cv": [
+        0.4114650269618268,
+        -0.28217196622955376,
+        0.8666460155587327
+      ],
+      "camera_pitch_deg": 17.456356216820804
+    },
+    {
+      "car": "2024_09_23_10_45_08_anonymous _sedan",
+      "frame": "00300",
+      "split": "val",
+      "alpha_rad": 0.11991630155601629,
+      "forward_camera_cv": [
+        0.9844675172269246,
+        0.041258688443937916,
+        -0.1706504113024383
+      ],
+      "camera_pitch_deg": 19.54578622889673
+    },
+    {
+      "car": "2024_09_23_10_45_08_anonymous _sedan",
+      "frame": "00375",
+      "split": "val",
+      "alpha_rad": 1.2011957825619348,
+      "forward_camera_cv": [
+        0.4282373398153093,
+        0.3391789220543129,
+        -0.8375980180767839
+      ],
+      "camera_pitch_deg": 21.82100223729415
+    },
+    {
+      "car": "2024_09_23_10_45_08_anonymous _sedan",
+      "frame": "00393",
+      "split": "val",
+      "alpha_rad": 1.5052300295513967,
+      "forward_camera_cv": [
+        0.07844775723088124,
+        0.3648757341803004,
+        -0.9277453963917446
+      ],
+      "camera_pitch_deg": 21.4362730377866
+    },
+    {
+      "car": "2024_09_23_10_45_08_anonymous _sedan",
+      "frame": "00520",
+      "split": "val",
+      "alpha_rad": -2.3398328115877756,
+      "forward_camera_cv": [
+        -0.752255115702033,
+        -0.26767125550009996,
+        0.6020499978876602
+      ],
+      "camera_pitch_deg": 15.85353235957808
+    },
+    {
+      "car": "2024_09_23_10_45_08_anonymous _sedan",
+      "frame": "00593",
+      "split": "val",
+      "alpha_rad": -0.939956425843248,
+      "forward_camera_cv": [
+        0.6828933584857384,
+        -0.20672885611069772,
+        0.7006566674319034
+      ],
+      "camera_pitch_deg": 19.104521709910664
+    },
+    {
+      "car": "2024_09_23_10_45_08_anonymous _sedan",
+      "frame": "00669",
+      "split": "val",
+      "alpha_rad": 0.24620778659589948,
+      "forward_camera_cv": [
+        0.9525174417754798,
+        0.15793707765616655,
+        -0.26031940563856826
+      ],
+      "camera_pitch_deg": 17.810977149594798
+    },
+    {
+      "car": "2024_09_23_10_45_08_anonymous _sedan",
+      "frame": "00748",
+      "split": "val",
+      "alpha_rad": 1.4861099047323285,
+      "forward_camera_cv": [
+        0.22463864399067213,
+        0.3754642956598044,
+        -0.8992019189659737
+      ],
+      "camera_pitch_deg": 21.039872722799828
+    },
+    {
+      "car": "2024_09_23_10_45_08_anonymous _sedan",
+      "frame": "00969",
+      "split": "val",
+      "alpha_rad": -0.8366657483590563,
+      "forward_camera_cv": [
+        0.672298039511674,
+        -0.1563435010302358,
+        0.7235826754263682
+      ],
+      "camera_pitch_deg": 17.85424541982221
+    },
+    {
+      "car": "2024_09_23_10_45_08_anonymous _sedan",
+      "frame": "01049",
+      "split": "val",
+      "alpha_rad": 0.6602658466990675,
+      "forward_camera_cv": [
+        0.8053127157183424,
+        0.24157807425191796,
+        -0.5413975794980077
+      ],
+      "camera_pitch_deg": 21.365687777060497
+    },
+    {
+      "car": "2024_09_23_10_45_08_anonymous _sedan",
+      "frame": "01124",
+      "split": "val",
+      "alpha_rad": 1.7538044393181653,
+      "forward_camera_cv": [
+        -0.2861480659347277,
+        0.31388236022878546,
+        -0.9053159936609756
+      ],
+      "camera_pitch_deg": 19.39917428588763
+    },
+    {
+      "car": "2024_09_25_09_33_57_anonymous _mpv",
+      "frame": "00000",
+      "split": "train",
+      "alpha_rad": 1.6066862546672367,
+      "forward_camera_cv": [
+        -0.07895798003881599,
+        0.21929681233703083,
+        -0.972458003516153
+      ],
+      "camera_pitch_deg": 12.522043995467437
+    },
+    {
+      "car": "2024_09_25_09_33_57_anonymous _mpv",
+      "frame": "00075",
+      "split": "train",
+      "alpha_rad": 2.4212473971940627,
+      "forward_camera_cv": [
+        -0.7371019210818726,
+        0.22428334417282048,
+        -0.6374776137706517
+      ],
+      "camera_pitch_deg": 13.670996978968123
+    },
+    {
+      "car": "2024_09_25_09_33_57_anonymous _mpv",
+      "frame": "00145",
+      "split": "train",
+      "alpha_rad": -2.709719196873729,
+      "forward_camera_cv": [
+        -0.9240185151630518,
+        -0.03277412569212515,
+        0.38094050788095063
+      ],
+      "camera_pitch_deg": 13.673413326360192
+    },
+    {
+      "car": "2024_09_25_09_33_57_anonymous _mpv",
+      "frame": "00223",
+      "split": "train",
+      "alpha_rad": -1.4567802210575265,
+      "forward_camera_cv": [
+        0.15793177478964837,
+        -0.20603633045150965,
+        0.9657156306988554
+      ],
+      "camera_pitch_deg": 11.10471878142407
+    },
+    {
+      "car": "2024_09_25_09_33_57_anonymous _mpv",
+      "frame": "00366",
+      "split": "train",
+      "alpha_rad": 1.0350516195507329,
+      "forward_camera_cv": [
+        0.5229767184985116,
+        0.14889738436064515,
+        -0.8392407119199423
+      ],
+      "camera_pitch_deg": 15.01092862711635
+    },
+    {
+      "car": "2024_09_25_09_33_57_anonymous _mpv",
+      "frame": "00439",
+      "split": "train",
+      "alpha_rad": 2.547588007836341,
+      "forward_camera_cv": [
+        -0.8546967380943901,
+        0.18383263154072216,
+        -0.4854883393033154
+      ],
+      "camera_pitch_deg": 12.558428113822156
+    },
+    {
+      "car": "2024_09_25_09_33_57_anonymous _mpv",
+      "frame": "00506",
+      "split": "train",
+      "alpha_rad": -2.402890765390159,
+      "forward_camera_cv": [
+        -0.8010652230537976,
+        -0.038567835867590924,
+        0.597333455940234
+      ],
+      "camera_pitch_deg": 13.030297803301005
+    },
+    {
+      "car": "2024_09_25_09_33_57_anonymous _mpv",
+      "frame": "00585",
+      "split": "train",
+      "alpha_rad": -1.1138945851711826,
+      "forward_camera_cv": [
+        0.49648421154499717,
+        -0.21963208869961692,
+        0.8398006826355409
+      ],
+      "camera_pitch_deg": 9.95388187433104
+    },
+    {
+      "car": "2024_09_25_09_33_57_anonymous _mpv",
+      "frame": "00655",
+      "split": "train",
+      "alpha_rad": -0.07400915192958117,
+      "forward_camera_cv": [
+        0.9905961211439734,
+        -0.13653092052170854,
+        0.008870855334129124
+      ],
+      "camera_pitch_deg": 14.250348065746593
+    },
+    {
+      "car": "2024_09_25_09_33_57_anonymous _mpv",
+      "frame": "00729",
+      "split": "train",
+      "alpha_rad": 0.745535799452398,
+      "forward_camera_cv": [
+        0.7999807100385705,
+        -0.022367052495737144,
+        -0.5996086523495915
+      ],
+      "camera_pitch_deg": 12.858620135701813
+    },
+    {
+      "car": "2024_09_25_09_33_57_anonymous _mpv",
+      "frame": "00803",
+      "split": "train",
+      "alpha_rad": 2.2341000803188837,
+      "forward_camera_cv": [
+        -0.647772839924891,
+        0.23907600448184946,
+        -0.7233484553645244
+      ],
+      "camera_pitch_deg": 12.66285193858867
+    },
+    {
+      "car": "2024_09_25_09_33_57_anonymous _mpv",
+      "frame": "00871",
+      "split": "train",
+      "alpha_rad": -2.628347825252542,
+      "forward_camera_cv": [
+        -0.8912247863567362,
+        0.04870856495648002,
+        0.4509388989862412
+      ],
+      "camera_pitch_deg": 11.64330508914438
+    },
+    {
+      "car": "2024_09_25_09_33_57_anonymous _mpv",
+      "frame": "00944",
+      "split": "train",
+      "alpha_rad": -1.3276432339579756,
+      "forward_camera_cv": [
+        0.3415572104435212,
+        -0.23535419038740646,
+        0.9099159853771215
+      ],
+      "camera_pitch_deg": 12.03766217579336
+    },
+    {
+      "car": "2024_09_25_09_33_57_anonymous _mpv",
+      "frame": "01010",
+      "split": "train",
+      "alpha_rad": 0.10069387721619413,
+      "forward_camera_cv": [
+        0.9890699876734796,
+        -0.14310927984098923,
+        0.035502502528904134
+      ],
+      "camera_pitch_deg": 13.738729134012296
+    },
+    {
+      "car": "2024_09_25_09_33_57_anonymous _mpv",
+      "frame": "01084",
+      "split": "train",
+      "alpha_rad": 1.5997700470155414,
+      "forward_camera_cv": [
+        -0.028911063774027412,
+        0.28470226980977437,
+        -0.9581799384640085
+      ],
+      "camera_pitch_deg": 16.45587903354527
+    },
+    {
+      "car": "2024_09_26_09_10_53_anonymous _suv",
+      "frame": "00000",
+      "split": "train",
+      "alpha_rad": 1.607027630961034,
+      "forward_camera_cv": [
+        -0.0016970166787400875,
+        0.26081157696256124,
+        -0.965388229293059
+      ],
+      "camera_pitch_deg": 15.117531531141003
+    },
+    {
+      "car": "2024_09_26_09_10_53_anonymous _suv",
+      "frame": "00024",
+      "split": "train",
+      "alpha_rad": 1.6129711141794503,
+      "forward_camera_cv": [
+        0.028577841355687063,
+        0.2698704659952445,
+        -0.9624726044802351
+      ],
+      "camera_pitch_deg": 15.685524702921489
+    },
+    {
+      "car": "2024_09_26_09_10_53_anonymous _suv",
+      "frame": "00057",
+      "split": "train",
+      "alpha_rad": 2.1659018723682273,
+      "forward_camera_cv": [
+        -0.5543183860696351,
+        0.2904045357838988,
+        -0.7799976773105061
+      ],
+      "camera_pitch_deg": 19.075627289030457
+    },
+    {
+      "car": "2024_09_26_09_10_53_anonymous _suv",
+      "frame": "00090",
+      "split": "train",
+      "alpha_rad": 2.8263974067330446,
+      "forward_camera_cv": [
+        -0.9362726117485471,
+        0.14465451994455503,
+        -0.3201073580386151
+      ],
+      "camera_pitch_deg": 16.877549072153837
+    },
+    {
+      "car": "2024_09_26_09_10_53_anonymous _suv",
+      "frame": "00123",
+      "split": "train",
+      "alpha_rad": -2.85635904303841,
+      "forward_camera_cv": [
+        -0.975062290241144,
+        0.04046991391293886,
+        0.21821035055512417
+      ],
+      "camera_pitch_deg": 14.095060106115241
+    },
+    {
+      "car": "2024_09_26_09_10_53_anonymous _suv",
+      "frame": "00148",
+      "split": "train",
+      "alpha_rad": -2.411911330396736,
+      "forward_camera_cv": [
+        -0.8312809585742785,
+        -0.12455912643817932,
+        0.541716898362879
+      ],
+      "camera_pitch_deg": 17.322725537645386
+    },
+    {
+      "car": "2024_09_26_09_10_53_anonymous _suv",
+      "frame": "00177",
+      "split": "train",
+      "alpha_rad": -1.8952055212514827,
+      "forward_camera_cv": [
+        -0.3616385715536857,
+        -0.24070834020917434,
+        0.9007092148623308
+      ],
+      "camera_pitch_deg": 16.753817737198865
+    },
+    {
+      "car": "2024_09_26_09_10_53_anonymous _suv",
+      "frame": "00208",
+      "split": "train",
+      "alpha_rad": -1.2692725466198682,
+      "forward_camera_cv": [
+        0.3470579765286439,
+        -0.21789966783547104,
+        0.9121791187480902
+      ],
+      "camera_pitch_deg": 13.467236507079745
+    },
+    {
+      "car": "2024_09_26_09_10_53_anonymous _suv",
+      "frame": "00239",
+      "split": "train",
+      "alpha_rad": -0.5613625517465344,
+      "forward_camera_cv": [
+        0.8596122444244523,
+        -0.148723804371181,
+        0.48882305219924793
+      ],
+      "camera_pitch_deg": 13.744363961818166
+    },
+    {
+      "car": "2024_09_26_09_10_53_anonymous _suv",
+      "frame": "00265",
+      "split": "train",
+      "alpha_rad": 0.009229049598368887,
+      "forward_camera_cv": [
+        0.9975226318224694,
+        -0.0669033276971799,
+        0.021737798351944712
+      ],
+      "camera_pitch_deg": 14.597652946070788
+    },
+    {
+      "car": "2024_09_26_09_10_53_anonymous _suv",
+      "frame": "00298",
+      "split": "train",
+      "alpha_rad": 0.7054141469600446,
+      "forward_camera_cv": [
+        0.7942207792183799,
+        0.09244185954299575,
+        -0.6005563991692504
+      ],
+      "camera_pitch_deg": 13.462695104108757
+    },
+    {
+      "car": "2024_09_26_09_10_53_anonymous _suv",
+      "frame": "00330",
+      "split": "train",
+      "alpha_rad": 1.3560395538215444,
+      "forward_camera_cv": [
+        0.16294860640553233,
+        0.23203472308359158,
+        -0.9589617643417003
+      ],
+      "camera_pitch_deg": 14.03128331866637
+    },
+    {
+      "car": "2024_09_26_09_10_53_anonymous _suv",
+      "frame": "00362",
+      "split": "train",
+      "alpha_rad": 2.1065163928225092,
+      "forward_camera_cv": [
+        -0.5385385102422225,
+        0.21912739026480985,
+        -0.813608945034686
+      ],
+      "camera_pitch_deg": 13.10016850950357
+    },
+    {
+      "car": "2024_09_26_09_10_53_anonymous _suv",
+      "frame": "00395",
+      "split": "train",
+      "alpha_rad": 2.788727162437497,
+      "forward_camera_cv": [
+        -0.9214353584364466,
+        0.11503774669697729,
+        -0.37111102084088915
+      ],
+      "camera_pitch_deg": 13.804178321904999
+    },
+    {
+      "car": "2024_09_26_09_10_53_anonymous _suv",
+      "frame": "00419",
+      "split": "train",
+      "alpha_rad": -2.9863888740916535,
+      "forward_camera_cv": [
+        -0.9958501819894426,
+        0.023282022231244343,
+        0.08798042362976913
+      ],
+      "camera_pitch_deg": 13.452713626161035
+    },
+    {
+      "car": "2024_09_26_09_10_53_anonymous _suv",
+      "frame": "00449",
+      "split": "train",
+      "alpha_rad": -2.4091362280043715,
+      "forward_camera_cv": [
+        -0.8262265989522177,
+        -0.1215077119641549,
+        0.5500776821486169
+      ],
+      "camera_pitch_deg": 16.21673294108922
+    },
+    {
+      "car": "2024_09_26_09_10_53_anonymous _suv",
+      "frame": "00479",
+      "split": "train",
+      "alpha_rad": -1.8177782625907815,
+      "forward_camera_cv": [
+        -0.2741626801259119,
+        -0.2715649174360847,
+        0.9225439418762521
+      ],
+      "camera_pitch_deg": 16.986954227500018
+    },
+    {
+      "car": "2024_09_26_09_10_53_anonymous _suv",
+      "frame": "00509",
+      "split": "train",
+      "alpha_rad": -1.138455293216284,
+      "forward_camera_cv": [
+        0.4600790763285716,
+        -0.2863898094375894,
+        0.8404214305095086
+      ],
+      "camera_pitch_deg": 16.264514604961256
+    },
+    {
+      "car": "2024_09_26_09_10_53_anonymous _suv",
+      "frame": "00535",
+      "split": "train",
+      "alpha_rad": -0.5489129682451391,
+      "forward_camera_cv": [
+        0.8923585214985984,
+        -0.2117177406499473,
+        0.39858721668836694
+      ],
+      "camera_pitch_deg": 15.042938374842285
+    },
+    {
+      "car": "2024_09_26_09_10_53_anonymous _suv",
+      "frame": "00567",
+      "split": "train",
+      "alpha_rad": 0.21432120481232222,
+      "forward_camera_cv": [
+        0.9718670723721191,
+        -0.0342780402125902,
+        -0.23302236842134538
+      ],
+      "camera_pitch_deg": 17.227215311180224
+    },
+    {
+      "car": "2024_09_26_09_10_53_anonymous _suv",
+      "frame": "00596",
+      "split": "train",
+      "alpha_rad": 0.9343639037106681,
+      "forward_camera_cv": [
+        0.6304183212135657,
+        0.17479874445549376,
+        -0.756318786399638
+      ],
+      "camera_pitch_deg": 17.135295955608527
+    },
+    {
+      "car": "2024_09_26_09_10_53_anonymous _suv",
+      "frame": "00626",
+      "split": "train",
+      "alpha_rad": 1.615043261592645,
+      "forward_camera_cv": [
+        -0.02500924320248142,
+        0.2551408542762873,
+        -0.9665803410356757
+      ],
+      "camera_pitch_deg": 14.685634749061002
+    },
+    {
+      "car": "2024_09_26_09_10_53_anonymous _suv",
+      "frame": "00656",
+      "split": "train",
+      "alpha_rad": 2.293396124920679,
+      "forward_camera_cv": [
+        -0.6816948532658702,
+        0.22868269717145298,
+        -0.694979360112314
+      ],
+      "camera_pitch_deg": 15.309219326558404
+    },
+    {
+      "car": "2024_09_26_09_10_53_anonymous _suv",
+      "frame": "00682",
+      "split": "train",
+      "alpha_rad": 2.820979333335113,
+      "forward_camera_cv": [
+        -0.9378759276289631,
+        0.09199556270206365,
+        -0.33455263980361044
+      ],
+      "camera_pitch_deg": 14.63006226048323
+    },
+    {
+      "car": "2024_09_26_09_10_53_anonymous _suv",
+      "frame": "00716",
+      "split": "train",
+      "alpha_rad": -2.836771155181046,
+      "forward_camera_cv": [
+        -0.9625140421466528,
+        0.029820890524294107,
+        0.2695875326088164
+      ],
+      "camera_pitch_deg": 14.491033714859768
+    },
+    {
+      "car": "2024_09_26_09_10_53_anonymous _suv",
+      "frame": "00748",
+      "split": "train",
+      "alpha_rad": -2.2747657158230163,
+      "forward_camera_cv": [
+        -0.6967467750529086,
+        -0.10388343766387498,
+        0.7097549973480525
+      ],
+      "camera_pitch_deg": 14.080777192887776
+    },
+    {
+      "car": "2024_09_26_09_10_53_anonymous _suv",
+      "frame": "00780",
+      "split": "train",
+      "alpha_rad": -1.6990041465958365,
+      "forward_camera_cv": [
+        -0.0866846677552944,
+        -0.2433850259864395,
+        0.9660484122922048
+      ],
+      "camera_pitch_deg": 14.165129416035485
+    },
+    {
+      "car": "2024_09_26_09_10_53_anonymous _suv",
+      "frame": "00806",
+      "split": "train",
+      "alpha_rad": -1.2188517484331818,
+      "forward_camera_cv": [
+        0.3485877261625006,
+        -0.2953156211522153,
+        0.8895365178714028
+      ],
+      "camera_pitch_deg": 15.924302435580605
+    },
+    {
+      "car": "2024_09_26_09_10_53_anonymous _suv",
+      "frame": "00836",
+      "split": "train",
+      "alpha_rad": -0.4911897978764903,
+      "forward_camera_cv": [
+        0.898527769531837,
+        -0.15175299230254508,
+        0.4118480832124283
+      ],
+      "camera_pitch_deg": 15.195787044893429
+    },
+    {
+      "car": "2024_09_26_09_10_53_anonymous _suv",
+      "frame": "00867",
+      "split": "train",
+      "alpha_rad": 0.22922856493186686,
+      "forward_camera_cv": [
+        0.9671862944889478,
+        -0.041943290602980944,
+        -0.2505823225144117
+      ],
+      "camera_pitch_deg": 15.795229883868474
+    },
+    {
+      "car": "2024_09_26_09_10_53_anonymous _suv",
+      "frame": "00900",
+      "split": "train",
+      "alpha_rad": 0.9494199444702439,
+      "forward_camera_cv": [
+        0.6799643726894992,
+        0.19329888377668453,
+        -0.7073076170648053
+      ],
+      "camera_pitch_deg": 18.820388721063676
+    },
+    {
+      "car": "2024_09_26_09_10_53_anonymous _suv",
+      "frame": "00932",
+      "split": "train",
+      "alpha_rad": 1.5586108634349922,
+      "forward_camera_cv": [
+        0.013896995036324473,
+        0.28167856632116356,
+        -0.9594081261128377
+      ],
+      "camera_pitch_deg": 16.36099554422907
+    },
+    {
+      "car": "2024_09_26_09_14_41_anonymous _sedan",
+      "frame": "00000",
+      "split": "train",
+      "alpha_rad": 1.3943250480241787,
+      "forward_camera_cv": [
+        0.30786156173594587,
+        0.33385534730689964,
+        -0.8909331908813926
+      ],
+      "camera_pitch_deg": 20.210562416407754
+    },
+    {
+      "car": "2024_09_26_09_14_41_anonymous _sedan",
+      "frame": "00225",
+      "split": "train",
+      "alpha_rad": -1.5342885882828678,
+      "forward_camera_cv": [
+        0.19730361828655119,
+        -0.28554841078456095,
+        0.9378344117472168
+      ],
+      "camera_pitch_deg": 16.429552876256057
+    },
+    {
+      "car": "2024_09_26_09_14_41_anonymous _sedan",
+      "frame": "00261",
+      "split": "train",
+      "alpha_rad": -0.8332962018649793,
+      "forward_camera_cv": [
+        0.7444874961766548,
+        -0.17888740040416348,
+        0.6432243716914893
+      ],
+      "camera_pitch_deg": 17.86288885433038
+    },
+    {
+      "car": "2024_09_26_09_14_41_anonymous _sedan",
+      "frame": "00329",
+      "split": "train",
+      "alpha_rad": -0.2652986787887495,
+      "forward_camera_cv": [
+        0.9775100455182459,
+        -0.11156780222380977,
+        0.17895982768258828
+      ],
+      "camera_pitch_deg": 17.0867335685711
+    },
+    {
+      "car": "2024_09_26_09_14_41_anonymous _sedan",
+      "frame": "00359",
+      "split": "train",
+      "alpha_rad": 0.3945052341638895,
+      "forward_camera_cv": [
+        0.939366322882208,
+        -0.028551491040287313,
+        -0.34172476565960475
+      ],
+      "camera_pitch_deg": 15.924664676531266
+    },
+    {
+      "car": "2024_09_26_09_14_41_anonymous _sedan",
+      "frame": "00389",
+      "split": "train",
+      "alpha_rad": 0.9926613108176872,
+      "forward_camera_cv": [
+        0.5500353525090469,
+        0.1887359916941039,
+        -0.8135353442614788
+      ],
+      "camera_pitch_deg": 14.821798264203256
+    },
+    {
+      "car": "2024_09_26_09_14_41_anonymous _sedan",
+      "frame": "00419",
+      "split": "train",
+      "alpha_rad": 1.5669320817697463,
+      "forward_camera_cv": [
+        0.02875412636096858,
+        0.2830053178131796,
+        -0.9586871646999866
+      ],
+      "camera_pitch_deg": 16.507995320515914
+    },
+    {
+      "car": "2024_09_26_09_14_41_anonymous _sedan",
+      "frame": "00639",
+      "split": "train",
+      "alpha_rad": -0.34886700781163404,
+      "forward_camera_cv": [
+        0.9479536880981159,
+        -0.1596131638548493,
+        0.2755128767342279
+      ],
+      "camera_pitch_deg": 14.581222475322253
+    },
+    {
+      "car": "2024_09_26_09_14_41_anonymous _sedan",
+      "frame": "00958",
+      "split": "train",
+      "alpha_rad": -0.11538908597774389,
+      "forward_camera_cv": [
+        0.9916415100326075,
+        -0.05949461825531055,
+        0.11448778747784069
+      ],
+      "camera_pitch_deg": 12.654641403549766
+    },
+    {
+      "car": "2024_09_26_09_14_41_anonymous _sedan",
+      "frame": "01031",
+      "split": "train",
+      "alpha_rad": 1.3157424018178117,
+      "forward_camera_cv": [
+        0.28905744864745386,
+        0.27270301840842265,
+        -0.917648521516813
+      ],
+      "camera_pitch_deg": 15.872361354341415
+    },
+    {
+      "car": "2024_09_26_09_18_35_anonymous _sedan",
+      "frame": "00000",
+      "split": "train",
+      "alpha_rad": 1.749957967775549,
+      "forward_camera_cv": [
+        -0.14475279257472612,
+        0.22747595735031195,
+        -0.9629647434647592
+      ],
+      "camera_pitch_deg": 13.407826692903988
+    },
+    {
+      "car": "2024_09_26_09_18_35_anonymous _sedan",
+      "frame": "00025",
+      "split": "train",
+      "alpha_rad": 1.707927616935451,
+      "forward_camera_cv": [
+        -0.09581189414789738,
+        0.25074579640029626,
+        -0.9632997336450154
+      ],
+      "camera_pitch_deg": 14.480989928381575
+    },
+    {
+      "car": "2024_09_26_09_18_35_anonymous _sedan",
+      "frame": "00057",
+      "split": "train",
+      "alpha_rad": 2.250593115974368,
+      "forward_camera_cv": [
+        -0.6133481266444527,
+        0.24182107508566694,
+        -0.751881990614145
+      ],
+      "camera_pitch_deg": 14.0011548062074
+    },
+    {
+      "car": "2024_09_26_09_18_35_anonymous _sedan",
+      "frame": "00088",
+      "split": "train",
+      "alpha_rad": 2.8424546460784046,
+      "forward_camera_cv": [
+        -0.9472226275884353,
+        0.11672432804936722,
+        -0.2985707584126268
+      ],
+      "camera_pitch_deg": 13.592490572068808
+    },
+    {
+      "car": "2024_09_26_09_18_35_anonymous _sedan",
+      "frame": "00114",
+      "split": "train",
+      "alpha_rad": -2.9679341613536696,
+      "forward_camera_cv": [
+        -0.994030115969405,
+        0.10503581435845852,
+        0.029521189634158868
+      ],
+      "camera_pitch_deg": 16.409711361000426
+    },
+    {
+      "car": "2024_09_26_09_18_35_anonymous _sedan",
+      "frame": "00145",
+      "split": "train",
+      "alpha_rad": -2.4248612231035747,
+      "forward_camera_cv": [
+        -0.8208080567485434,
+        -0.06346684492281077,
+        0.5676671279274248
+      ],
+      "camera_pitch_deg": 13.810787111819002
+    },
+    {
+      "car": "2024_09_26_09_18_35_anonymous _sedan",
+      "frame": "00177",
+      "split": "train",
+      "alpha_rad": -1.8682663248278557,
+      "forward_camera_cv": [
+        -0.4531346891833742,
+        -0.18571097119023922,
+        0.8718831366944088
+      ],
+      "camera_pitch_deg": 15.299972893845034
+    },
+    {
+      "car": "2024_09_26_09_18_35_anonymous _sedan",
+      "frame": "00202",
+      "split": "train",
+      "alpha_rad": -1.3134179634111627,
+      "forward_camera_cv": [
+        0.23252464457526578,
+        -0.2421441031880435,
+        0.9419651681902366
+      ],
+      "camera_pitch_deg": 13.542319563328427
+    },
+    {
+      "car": "2024_09_26_09_18_35_anonymous _sedan",
+      "frame": "00233",
+      "split": "train",
+      "alpha_rad": -0.5414138618192645,
+      "forward_camera_cv": [
+        0.8141741542178151,
+        -0.20656217403033791,
+        0.542634751436368
+      ],
+      "camera_pitch_deg": 16.21783193483959
+    },
+    {
+      "car": "2024_09_26_09_18_35_anonymous _sedan",
+      "frame": "00264",
+      "split": "train",
+      "alpha_rad": 0.19922591233928222,
+      "forward_camera_cv": [
+        0.9837002831202671,
+        -0.05028627909192664,
+        -0.1726411220847911
+      ],
+      "camera_pitch_deg": 14.120174005646758
+    },
+    {
+      "car": "2024_09_26_09_18_35_anonymous _sedan",
+      "frame": "00295",
+      "split": "train",
+      "alpha_rad": 0.8778934049104953,
+      "forward_camera_cv": [
+        0.757390416160684,
+        0.05377127400970324,
+        -0.6507444598165983
+      ],
+      "camera_pitch_deg": 15.031643804659218
+    },
+    {
+      "car": "2024_09_26_09_18_35_anonymous _sedan",
+      "frame": "00319",
+      "split": "train",
+      "alpha_rad": 1.3653615631726799,
+      "forward_camera_cv": [
+        0.2247483151300539,
+        0.2462021756088714,
+        -0.9428003961620274
+      ],
+      "camera_pitch_deg": 15.55688367415734
+    },
+    {
+      "car": "2024_09_26_09_18_35_anonymous _sedan",
+      "frame": "00348",
+      "split": "train",
+      "alpha_rad": 2.0755244826759323,
+      "forward_camera_cv": [
+        -0.47854801786235146,
+        0.24469035925627006,
+        -0.8432783089483721
+      ],
+      "camera_pitch_deg": 14.267428071675333
+    },
+    {
+      "car": "2024_09_26_09_18_35_anonymous _sedan",
+      "frame": "00380",
+      "split": "train",
+      "alpha_rad": 2.882495390307237,
+      "forward_camera_cv": [
+        -0.9426788444234402,
+        0.11351048222434199,
+        -0.31380249563838475
+      ],
+      "camera_pitch_deg": 14.112604683640198
+    },
+    {
+      "car": "2024_09_26_09_18_35_anonymous _sedan",
+      "frame": "00405",
+      "split": "train",
+      "alpha_rad": -2.86295261899643,
+      "forward_camera_cv": [
+        -0.9817928624365687,
+        0.02514758079488308,
+        0.18828216449604154
+      ],
+      "camera_pitch_deg": 13.065310004575933
+    },
+    {
+      "car": "2024_09_26_09_18_35_anonymous _sedan",
+      "frame": "00436",
+      "split": "train",
+      "alpha_rad": -2.263383648394492,
+      "forward_camera_cv": [
+        -0.7188443014999658,
+        -0.14495855686470283,
+        0.679889500631467
+      ],
+      "camera_pitch_deg": 16.52373428921163
+    },
+    {
+      "car": "2024_09_26_09_18_35_anonymous _sedan",
+      "frame": "00468",
+      "split": "train",
+      "alpha_rad": -1.640235207191631,
+      "forward_camera_cv": [
+        -0.25873795451372594,
+        -0.2771235794165422,
+        0.9253415456132567
+      ],
+      "camera_pitch_deg": 16.653561689987573
+    },
+    {
+      "car": "2024_09_26_09_18_35_anonymous _sedan",
+      "frame": "00499",
+      "split": "train",
+      "alpha_rad": -0.9435930967013249,
+      "forward_camera_cv": [
+        0.6213527421979891,
+        -0.2758177083702515,
+        0.733379292839674
+      ],
+      "camera_pitch_deg": 17.701024055477646
+    },
+    {
+      "car": "2024_09_26_09_18_35_anonymous _sedan",
+      "frame": "00525",
+      "split": "train",
+      "alpha_rad": -0.34978184040492666,
+      "forward_camera_cv": [
+        0.9455894859919927,
+        -0.15549435285144345,
+        0.2858008449049496
+      ],
+      "camera_pitch_deg": 16.491128600678714
+    },
+    {
+      "car": "2024_09_26_09_18_35_anonymous _sedan",
+      "frame": "00558",
+      "split": "train",
+      "alpha_rad": 0.3548157630210591,
+      "forward_camera_cv": [
+        0.9540153050203329,
+        0.03235034196810141,
+        -0.2980068359257496
+      ],
+      "camera_pitch_deg": 15.093185960718342
+    },
+    {
+      "car": "2024_09_26_09_18_35_anonymous _sedan",
+      "frame": "00590",
+      "split": "train",
+      "alpha_rad": 1.063879629225592,
+      "forward_camera_cv": [
+        0.6027273919376513,
+        0.1565770581783229,
+        -0.7824342434475042
+      ],
+      "camera_pitch_deg": 16.317750446809093
+    },
+    {
+      "car": "2024_09_26_09_18_35_anonymous _sedan",
+      "frame": "00616",
+      "split": "train",
+      "alpha_rad": 1.6907293702106505,
+      "forward_camera_cv": [
+        -0.01604917204068243,
+        0.2547838506655416,
+        -0.966864706580349
+      ],
+      "camera_pitch_deg": 14.666633040658406
+    },
+    {
+      "car": "2024_09_26_09_18_35_anonymous _sedan",
+      "frame": "00651",
+      "split": "train",
+      "alpha_rad": 2.4215683550504044,
+      "forward_camera_cv": [
+        -0.6729733606797774,
+        0.24676064678091733,
+        -0.6972920176031844
+      ],
+      "camera_pitch_deg": 15.316986079171087
+    },
+    {
+      "car": "2024_09_26_09_18_35_anonymous _sedan",
+      "frame": "00684",
+      "split": "train",
+      "alpha_rad": 3.064824025002744,
+      "forward_camera_cv": [
+        -0.9621079343512607,
+        0.15401577282696421,
+        -0.22500502658047858
+      ],
+      "camera_pitch_deg": 16.837782408837217
+    },
+    {
+      "car": "2024_09_26_09_18_35_anonymous _sedan",
+      "frame": "00716",
+      "split": "train",
+      "alpha_rad": -2.659954594817476,
+      "forward_camera_cv": [
+        -0.8797332342770073,
+        -0.08464431378631712,
+        0.46787247285455164
+      ],
+      "camera_pitch_deg": 14.095302182172597
+    },
+    {
+      "car": "2024_09_26_09_18_35_anonymous _sedan",
+      "frame": "00740",
+      "split": "train",
+      "alpha_rad": -2.246218533838882,
+      "forward_camera_cv": [
+        -0.6659086327700179,
+        -0.14990611141445392,
+        0.7308171846401764
+      ],
+      "camera_pitch_deg": 14.167342241815494
+    },
+    {
+      "car": "2024_09_26_09_18_35_anonymous _sedan",
+      "frame": "00771",
+      "split": "train",
+      "alpha_rad": -1.6815478885133426,
+      "forward_camera_cv": [
+        -0.22498450740551992,
+        -0.22978621228666657,
+        0.9468791219139042
+      ],
+      "camera_pitch_deg": 14.606782691925513
+    },
+    {
+      "car": "2024_09_26_09_18_35_anonymous _sedan",
+      "frame": "00805",
+      "split": "train",
+      "alpha_rad": -0.9787763178322426,
+      "forward_camera_cv": [
+        0.625418409217618,
+        -0.25756504902645594,
+        0.7365540138796145
+      ],
+      "camera_pitch_deg": 16.99398365181889
+    },
+    {
+      "car": "2024_09_26_09_18_35_anonymous _sedan",
+      "frame": "00830",
+      "split": "train",
+      "alpha_rad": -0.3336002375820214,
+      "forward_camera_cv": [
+        0.9293194022466715,
+        -0.20564671733960377,
+        0.3067162544725877
+      ],
+      "camera_pitch_deg": 17.332425787570514
+    },
+    {
+      "car": "2024_09_26_09_18_35_anonymous _sedan",
+      "frame": "00862",
+      "split": "train",
+      "alpha_rad": 0.37411341072839066,
+      "forward_camera_cv": [
+        0.9598600372360736,
+        -0.012831139441807249,
+        -0.280185500153368
+      ],
+      "camera_pitch_deg": 17.42604178356151
+    },
+    {
+      "car": "2024_09_26_09_18_35_anonymous _sedan",
+      "frame": "00893",
+      "split": "train",
+      "alpha_rad": 1.0169412380989031,
+      "forward_camera_cv": [
+        0.5497535754729294,
+        0.25170104382889713,
+        -0.7965034160485817
+      ],
+      "camera_pitch_deg": 17.40228524483948
+    },
+    {
+      "car": "2024_09_26_09_18_35_anonymous _sedan",
+      "frame": "00925",
+      "split": "train",
+      "alpha_rad": 1.5784405926219214,
+      "forward_camera_cv": [
+        -0.09464767080727922,
+        0.22943802493556217,
+        -0.968710396025326
+      ],
+      "camera_pitch_deg": 13.418052945907483
+    },
+    {
+      "car": "2024_09_26_09_25_50_anonymous _suv",
+      "frame": "00000",
+      "split": "train",
+      "alpha_rad": 1.5090978203296572,
+      "forward_camera_cv": [
+        0.0303006705638022,
+        0.26193077377755286,
+        -0.9646108364044035
+      ],
+      "camera_pitch_deg": 15.207674299614627
+    },
+    {
+      "car": "2024_09_26_09_25_50_anonymous _suv",
+      "frame": "00033",
+      "split": "train",
+      "alpha_rad": 1.5737200405164256,
+      "forward_camera_cv": [
+        -0.09107768747596853,
+        0.2319073040995837,
+        -0.9684647088663886
+      ],
+      "camera_pitch_deg": 13.156792878574908
+    },
+    {
+      "car": "2024_09_26_09_25_50_anonymous _suv",
+      "frame": "00110",
+      "split": "train",
+      "alpha_rad": 2.6374948015023403,
+      "forward_camera_cv": [
+        -0.8745642748302921,
+        0.12508635022045753,
+        -0.4684985974533083
+      ],
+      "camera_pitch_deg": 14.609540747300432
+    },
+    {
+      "car": "2024_09_26_09_25_50_anonymous _suv",
+      "frame": "00149",
+      "split": "train",
+      "alpha_rad": -3.123949825596945,
+      "forward_camera_cv": [
+        -0.9998422203958968,
+        0.017489780365496727,
+        0.003101752966281901
+      ],
+      "camera_pitch_deg": 16.077176630090708
+    },
+    {
+      "car": "2024_09_26_09_25_50_anonymous _suv",
+      "frame": "00193",
+      "split": "train",
+      "alpha_rad": -2.5422881378273945,
+      "forward_camera_cv": [
+        -0.921114476468675,
+        0.03925476163749908,
+        0.38730770548464627
+      ],
+      "camera_pitch_deg": 14.391035827574528
+    },
+    {
+      "car": "2024_09_26_09_25_50_anonymous _suv",
+      "frame": "00229",
+      "split": "train",
+      "alpha_rad": -1.8391701195980472,
+      "forward_camera_cv": [
+        -0.3593703689881001,
+        -0.25003006881561146,
+        0.8990761814466506
+      ],
+      "camera_pitch_deg": 17.665683059828897
+    },
+    {
+      "car": "2024_09_26_09_25_50_anonymous _suv",
+      "frame": "00295",
+      "split": "train",
+      "alpha_rad": -0.48799000220642197,
+      "forward_camera_cv": [
+        0.8902376908362749,
+        -0.20810093727786852,
+        0.40518018116604293
+      ],
+      "camera_pitch_deg": 13.894393919933483
+    },
+    {
+      "car": "2024_09_26_09_25_50_anonymous _suv",
+      "frame": "00331",
+      "split": "train",
+      "alpha_rad": 0.13036196013500595,
+      "forward_camera_cv": [
+        0.993927871320267,
+        -0.0957422232098275,
+        -0.05422977978421689
+      ],
+      "camera_pitch_deg": 11.745677661560412
+    },
+    {
+      "car": "2024_09_26_09_25_50_anonymous _suv",
+      "frame": "00505",
+      "split": "train",
+      "alpha_rad": 2.9116497917273407,
+      "forward_camera_cv": [
+        -0.963561208649189,
+        0.11658712952304924,
+        -0.24074351946881087
+      ],
+      "camera_pitch_deg": 15.874138368304788
+    },
+    {
+      "car": "2024_09_26_09_25_50_anonymous _suv",
+      "frame": "00551",
+      "split": "train",
+      "alpha_rad": -2.669700258849674,
+      "forward_camera_cv": [
+        -0.9385886574407081,
+        -0.04455180652917748,
+        0.34215004573388597
+      ],
+      "camera_pitch_deg": 18.550808615206584
+    },
+    {
+      "car": "2024_09_26_09_25_50_anonymous _suv",
+      "frame": "00587",
+      "split": "train",
+      "alpha_rad": -2.0383180071238653,
+      "forward_camera_cv": [
+        -0.5400579634966458,
+        -0.21935586889462177,
+        0.8125395957770528
+      ],
+      "camera_pitch_deg": 17.844199614393826
+    },
+    {
+      "car": "2024_09_26_09_25_50_anonymous _suv",
+      "frame": "00621",
+      "split": "train",
+      "alpha_rad": -1.2485182536151203,
+      "forward_camera_cv": [
+        0.3742866652907698,
+        -0.29642754810035477,
+        0.8786581788511222
+      ],
+      "camera_pitch_deg": 15.125342514537499
+    },
+    {
+      "car": "2024_09_26_09_25_50_anonymous _suv",
+      "frame": "00653",
+      "split": "train",
+      "alpha_rad": -0.6172349329725131,
+      "forward_camera_cv": [
+        0.8162286603363245,
+        -0.24653200306600648,
+        0.5224872446251498
+      ],
+      "camera_pitch_deg": 16.574365231288997
+    },
+    {
+      "car": "2024_09_26_09_25_50_anonymous _suv",
+      "frame": "00757",
+      "split": "train",
+      "alpha_rad": 1.059546853872525,
+      "forward_camera_cv": [
+        0.5521376870385655,
+        0.15676515147924983,
+        -0.8188827510543081
+      ],
+      "camera_pitch_deg": 11.720845887388263
+    },
+    {
+      "car": "2024_09_26_09_25_50_anonymous _suv",
+      "frame": "00794",
+      "split": "train",
+      "alpha_rad": 1.7835583408260418,
+      "forward_camera_cv": [
+        -0.3955063683232272,
+        0.14896167948071898,
+        -0.9063030428694172
+      ],
+      "camera_pitch_deg": 11.016815492636015
+    },
+    {
+      "car": "2024_09_26_09_25_50_anonymous _suv",
+      "frame": "00883",
+      "split": "train",
+      "alpha_rad": -3.065299499631615,
+      "forward_camera_cv": [
+        -0.998111220457429,
+        0.05873786901965952,
+        0.017997031123092977
+      ],
+      "camera_pitch_deg": 17.761839980574067
+    },
+    {
+      "car": "2024_09_26_09_25_50_anonymous _suv",
+      "frame": "00914",
+      "split": "train",
+      "alpha_rad": -2.565539751736498,
+      "forward_camera_cv": [
+        -0.9106043996929342,
+        0.02700310708029488,
+        0.4123960916771313
+      ],
+      "camera_pitch_deg": 16.852403107866436
+    },
+    {
+      "car": "2024_09_26_09_25_50_anonymous _suv",
+      "frame": "00953",
+      "split": "train",
+      "alpha_rad": -1.8473302676118688,
+      "forward_camera_cv": [
+        -0.33826259579000206,
+        -0.24889388245456012,
+        0.9075407817249347
+      ],
+      "camera_pitch_deg": 17.336076705865732
+    },
+    {
+      "car": "2024_09_26_09_25_50_anonymous _suv",
+      "frame": "00993",
+      "split": "train",
+      "alpha_rad": -1.0609939037152853,
+      "forward_camera_cv": [
+        0.5063738078838974,
+        -0.29885816131312826,
+        0.8088691307280842
+      ],
+      "camera_pitch_deg": 15.746410703178087
+    },
+    {
+      "car": "2024_09_26_09_25_50_anonymous _suv",
+      "frame": "01023",
+      "split": "train",
+      "alpha_rad": -0.5302477476752024,
+      "forward_camera_cv": [
+        0.8806175786214064,
+        -0.17657231098352183,
+        0.4396986044840497
+      ],
+      "camera_pitch_deg": 10.982184577045981
+    },
+    {
+      "car": "2024_09_26_09_25_50_anonymous _suv",
+      "frame": "01059",
+      "split": "train",
+      "alpha_rad": 0.15787702222343844,
+      "forward_camera_cv": [
+        0.9922847325379869,
+        -0.06507761008908702,
+        -0.10552736493595952
+      ],
+      "camera_pitch_deg": 8.77006065355563
+    },
+    {
+      "car": "2024_09_26_09_25_50_anonymous _suv",
+      "frame": "01133",
+      "split": "train",
+      "alpha_rad": 1.4645101052828164,
+      "forward_camera_cv": [
+        0.0034264786215252307,
+        0.1870580264266803,
+        -0.9823428399026132
+      ],
+      "camera_pitch_deg": 10.779807138365944
+    },
+    {
+      "car": "2024_09_26_09_35_15_anonymous _sedan",
+      "frame": "00000",
+      "split": "train",
+      "alpha_rad": 1.5701782698509772,
+      "forward_camera_cv": [
+        -0.027394940003255125,
+        0.2661355162800876,
+        -0.9635463105673496
+      ],
+      "camera_pitch_deg": 15.450007607460492
+    },
+    {
+      "car": "2024_09_26_09_35_15_anonymous _sedan",
+      "frame": "00024",
+      "split": "train",
+      "alpha_rad": 1.5784810589851026,
+      "forward_camera_cv": [
+        -0.03283292668142329,
+        0.29016605695783815,
+        -0.956412930774678
+      ],
+      "camera_pitch_deg": 16.83982513539066
+    },
+    {
+      "car": "2024_09_26_09_35_15_anonymous _sedan",
+      "frame": "00054",
+      "split": "train",
+      "alpha_rad": 2.0558843669247833,
+      "forward_camera_cv": [
+        -0.5195188981373714,
+        0.2704673436358203,
+        -0.8105230377036907
+      ],
+      "camera_pitch_deg": 17.741829255216036
+    },
+    {
+      "car": "2024_09_26_09_35_15_anonymous _sedan",
+      "frame": "00084",
+      "split": "train",
+      "alpha_rad": 2.5960201373970646,
+      "forward_camera_cv": [
+        -0.8529500564106007,
+        0.18110734841315299,
+        -0.48956760965820073
+      ],
+      "camera_pitch_deg": 17.798977186411424
+    },
+    {
+      "car": "2024_09_26_09_35_15_anonymous _sedan",
+      "frame": "00114",
+      "split": "train",
+      "alpha_rad": 3.07766842069018,
+      "forward_camera_cv": [
+        -0.9878210128509091,
+        0.15183331341252868,
+        -0.03400609538569478
+      ],
+      "camera_pitch_deg": 20.248070302385436
+    },
+    {
+      "car": "2024_09_26_09_35_15_anonymous _sedan",
+      "frame": "00138",
+      "split": "train",
+      "alpha_rad": -2.726581889292949,
+      "forward_camera_cv": [
+        -0.9374164127372466,
+        -0.0034801319160743457,
+        0.34819326092559183
+      ],
+      "camera_pitch_deg": 21.131186476452932
+    },
+    {
+      "car": "2024_09_26_09_35_15_anonymous _sedan",
+      "frame": "00169",
+      "split": "train",
+      "alpha_rad": -2.1456896654088293,
+      "forward_camera_cv": [
+        -0.6308335979888123,
+        -0.1725716975242044,
+        0.7564839693503571
+      ],
+      "camera_pitch_deg": 17.500398722792777
+    },
+    {
+      "car": "2024_09_26_09_35_15_anonymous _sedan",
+      "frame": "00198",
+      "split": "train",
+      "alpha_rad": -1.4721722978950564,
+      "forward_camera_cv": [
+        0.10971567988263721,
+        -0.2717724627504446,
+        0.9560869207359172
+      ],
+      "camera_pitch_deg": 15.090782506570243
+    },
+    {
+      "car": "2024_09_26_09_35_15_anonymous _sedan",
+      "frame": "00228",
+      "split": "train",
+      "alpha_rad": -0.7571592659810784,
+      "forward_camera_cv": [
+        0.8053605549333441,
+        -0.22737073221210072,
+        0.547445925885901
+      ],
+      "camera_pitch_deg": 14.615605767510838
+    },
+    {
+      "car": "2024_09_26_09_35_15_anonymous _sedan",
+      "frame": "00251",
+      "split": "train",
+      "alpha_rad": -0.21837489933355966,
+      "forward_camera_cv": [
+        0.9751079411076593,
+        -0.17193257134461534,
+        0.14001424841831162
+      ],
+      "camera_pitch_deg": 14.350813573852077
+    },
+    {
+      "car": "2024_09_26_09_35_15_anonymous _sedan",
+      "frame": "00282",
+      "split": "train",
+      "alpha_rad": 0.45913338697353245,
+      "forward_camera_cv": [
+        0.905501436039939,
+        -0.005190904333257345,
+        -0.4243115297580339
+      ],
+      "camera_pitch_deg": 11.181277076388989
+    },
+    {
+      "car": "2024_09_26_09_35_15_anonymous _sedan",
+      "frame": "00313",
+      "split": "train",
+      "alpha_rad": 1.1403336533972683,
+      "forward_camera_cv": [
+        0.4766296661822418,
+        0.14575334163437603,
+        -0.866937181170425
+      ],
+      "camera_pitch_deg": 11.007725320524514
+    },
+    {
+      "car": "2024_09_26_09_35_15_anonymous _sedan",
+      "frame": "00344",
+      "split": "train",
+      "alpha_rad": 1.841908183975146,
+      "forward_camera_cv": [
+        -0.3526542493348683,
+        0.24344959439361935,
+        -0.9035304915767051
+      ],
+      "camera_pitch_deg": 13.629282425506986
+    },
+    {
+      "car": "2024_09_26_09_35_15_anonymous _sedan",
+      "frame": "00374",
+      "split": "train",
+      "alpha_rad": 2.513699542874896,
+      "forward_camera_cv": [
+        -0.8664280560693388,
+        0.1338233919750198,
+        -0.4810341085676657
+      ],
+      "camera_pitch_deg": 12.307637209717203
+    },
+    {
+      "car": "2024_09_26_09_35_15_anonymous _sedan",
+      "frame": "00398",
+      "split": "train",
+      "alpha_rad": 2.981637232992242,
+      "forward_camera_cv": [
+        -0.9850191861787234,
+        0.11385464666710955,
+        -0.12951605053806903
+      ],
+      "camera_pitch_deg": 16.92066525375547
+    },
+    {
+      "car": "2024_09_26_09_35_15_anonymous _sedan",
+      "frame": "00434",
+      "split": "train",
+      "alpha_rad": -2.5247744094276166,
+      "forward_camera_cv": [
+        -0.8914065702821583,
+        0.07210742286935985,
+        0.4474316035598535
+      ],
+      "camera_pitch_deg": 12.218261143466929
+    },
+    {
+      "car": "2024_09_26_09_35_15_anonymous _sedan",
+      "frame": "00465",
+      "split": "train",
+      "alpha_rad": -1.8937263398599553,
+      "forward_camera_cv": [
+        -0.3820854430656209,
+        -0.18936861769131436,
+        0.90451661351622
+      ],
+      "camera_pitch_deg": 13.962811299065464
+    },
+    {
+      "car": "2024_09_26_09_35_15_anonymous _sedan",
+      "frame": "00498",
+      "split": "train",
+      "alpha_rad": -1.222265111298087,
+      "forward_camera_cv": [
+        0.4663881503805901,
+        -0.2657878753506798,
+        0.8437055286777749
+      ],
+      "camera_pitch_deg": 14.049157438979343
+    },
+    {
+      "car": "2024_09_26_09_35_15_anonymous _sedan",
+      "frame": "00523",
+      "split": "train",
+      "alpha_rad": -0.6183855079083257,
+      "forward_camera_cv": [
+        0.8567051148863654,
+        -0.20204164255755333,
+        0.4745900449041049
+      ],
+      "camera_pitch_deg": 15.032278533741536
+    },
+    {
+      "car": "2024_09_26_09_35_15_anonymous _sedan",
+      "frame": "00553",
+      "split": "train",
+      "alpha_rad": 0.1148325045438514,
+      "forward_camera_cv": [
+        0.9937770648827879,
+        -0.05314148494846159,
+        -0.09789382583701924
+      ],
+      "camera_pitch_deg": 14.025030785874625
+    },
+    {
+      "car": "2024_09_26_09_35_15_anonymous _sedan",
+      "frame": "00585",
+      "split": "train",
+      "alpha_rad": 0.7944529411570675,
+      "forward_camera_cv": [
+        0.7740912271878289,
+        0.07478521273837826,
+        -0.6286416230600965
+      ],
+      "camera_pitch_deg": 13.767989350270126
+    },
+    {
+      "car": "2024_09_26_09_35_15_anonymous _sedan",
+      "frame": "00617",
+      "split": "train",
+      "alpha_rad": 1.4565087714617824,
+      "forward_camera_cv": [
+        0.14326323454330447,
+        0.2332393197632703,
+        -0.9618083077236412
+      ],
+      "camera_pitch_deg": 14.454948745278468
+    },
+    {
+      "car": "2024_09_26_09_35_15_anonymous _sedan",
+      "frame": "00647",
+      "split": "train",
+      "alpha_rad": 2.120453799263882,
+      "forward_camera_cv": [
+        -0.5769016668182008,
+        0.19463773113735006,
+        -0.7932848002897355
+      ],
+      "camera_pitch_deg": 11.402941606591316
+    },
+    {
+      "car": "2024_09_26_09_35_15_anonymous _sedan",
+      "frame": "00672",
+      "split": "train",
+      "alpha_rad": 2.644310268042746,
+      "forward_camera_cv": [
+        -0.8855561784757644,
+        0.16963946538384353,
+        -0.4324500040847195
+      ],
+      "camera_pitch_deg": 19.397856375343867
+    },
+    {
+      "car": "2024_09_26_09_35_15_anonymous _sedan",
+      "frame": "00709",
+      "split": "train",
+      "alpha_rad": -2.907081204399387,
+      "forward_camera_cv": [
+        -0.9835316629289519,
+        0.04678918287179422,
+        0.1745748741695146
+      ],
+      "camera_pitch_deg": 19.52054031499981
+    },
+    {
+      "car": "2024_09_26_09_35_15_anonymous _sedan",
+      "frame": "00742",
+      "split": "train",
+      "alpha_rad": -2.224238801073552,
+      "forward_camera_cv": [
+        -0.7152263236585674,
+        -0.08614043788321529,
+        0.6935641596671137
+      ],
+      "camera_pitch_deg": 16.34558650128193
+    },
+    {
+      "car": "2024_09_26_09_35_15_anonymous _sedan",
+      "frame": "00775",
+      "split": "train",
+      "alpha_rad": -1.5375515635522516,
+      "forward_camera_cv": [
+        -0.01954462579383767,
+        -0.30723984297831897,
+        0.9514315669908714
+      ],
+      "camera_pitch_deg": 17.87973202174406
+    },
+    {
+      "car": "2024_09_26_09_35_15_anonymous _sedan",
+      "frame": "00798",
+      "split": "train",
+      "alpha_rad": -0.9618002343390475,
+      "forward_camera_cv": [
+        0.6431589900557656,
+        -0.2916821928634263,
+        0.7080027989051713
+      ],
+      "camera_pitch_deg": 17.985793896424635
+    },
+    {
+      "car": "2024_09_26_09_35_15_anonymous _sedan",
+      "frame": "00829",
+      "split": "train",
+      "alpha_rad": -0.3036794846737269,
+      "forward_camera_cv": [
+        0.9606009008098636,
+        -0.11535582851401764,
+        0.2528615931712419
+      ],
+      "camera_pitch_deg": 15.406226203392022
+    },
+    {
+      "car": "2024_09_26_09_35_15_anonymous _sedan",
+      "frame": "00859",
+      "split": "train",
+      "alpha_rad": 0.35538949018294536,
+      "forward_camera_cv": [
+        0.9631158736081594,
+        -0.02294978814340853,
+        -0.2681069698831167
+      ],
+      "camera_pitch_deg": 14.372801524309544
+    },
+    {
+      "car": "2024_09_26_09_35_15_anonymous _sedan",
+      "frame": "00891",
+      "split": "train",
+      "alpha_rad": 1.006019006191274,
+      "forward_camera_cv": [
+        0.641184970231078,
+        0.16156453493592693,
+        -0.7501859908576214
+      ],
+      "camera_pitch_deg": 15.903881270457147
+    },
+    {
+      "car": "2024_09_26_09_35_15_anonymous _sedan",
+      "frame": "00922",
+      "split": "train",
+      "alpha_rad": 1.5363097352375183,
+      "forward_camera_cv": [
+        0.03163546870567323,
+        0.2672064857358239,
+        -0.9631198876195772
+      ],
+      "camera_pitch_deg": 15.422860136442933
+    },
+    {
+      "car": "2024_09_26_09_42_48_anonymous _sedan",
+      "frame": "00000",
+      "split": "train",
+      "alpha_rad": 1.5766655044869633,
+      "forward_camera_cv": [
+        -0.01256370496959872,
+        0.36020060477161364,
+        -0.9327901002913581
+      ],
+      "camera_pitch_deg": 21.119545865019607
+    },
+    {
+      "car": "2024_09_26_09_42_48_anonymous _sedan",
+      "frame": "00031",
+      "split": "train",
+      "alpha_rad": 1.6958644466366815,
+      "forward_camera_cv": [
+        -0.06872068795044044,
+        0.3845030345026429,
+        -0.9205621136998361
+      ],
+      "camera_pitch_deg": 22.665227310061212
+    },
+    {
+      "car": "2024_09_26_09_42_48_anonymous _sedan",
+      "frame": "00070",
+      "split": "train",
+      "alpha_rad": 2.072316500603633,
+      "forward_camera_cv": [
+        -0.6220091335439172,
+        0.2528800721177569,
+        -0.7410505781144238
+      ],
+      "camera_pitch_deg": 28.646756108214905
+    },
+    {
+      "car": "2024_09_26_09_42_48_anonymous _sedan",
+      "frame": "00100",
+      "split": "train",
+      "alpha_rad": 2.46950984894053,
+      "forward_camera_cv": [
+        -0.8140153085880221,
+        0.20159362026723446,
+        -0.5447374677655237
+      ],
+      "camera_pitch_deg": 23.953122884518876
+    },
+    {
+      "car": "2024_09_26_09_42_48_anonymous _sedan",
+      "frame": "00181",
+      "split": "train",
+      "alpha_rad": -2.583973606702845,
+      "forward_camera_cv": [
+        -0.8803057154094913,
+        -0.1682741434297486,
+        0.44355983204750105
+      ],
+      "camera_pitch_deg": 22.8718403191564
+    },
+    {
+      "car": "2024_09_26_09_42_48_anonymous _sedan",
+      "frame": "00217",
+      "split": "train",
+      "alpha_rad": -1.8513242440585829,
+      "forward_camera_cv": [
+        -0.3704951265020356,
+        -0.2646132258960596,
+        0.8903442133509004
+      ],
+      "camera_pitch_deg": 20.28324251444423
+    },
+    {
+      "car": "2024_09_26_09_42_48_anonymous _sedan",
+      "frame": "00249",
+      "split": "train",
+      "alpha_rad": -1.1424902036268925,
+      "forward_camera_cv": [
+        0.40954430591145435,
+        -0.3146567272178237,
+        0.8563085185876611
+      ],
+      "camera_pitch_deg": 18.044651102472148
+    },
+    {
+      "car": "2024_09_26_09_42_48_anonymous _sedan",
+      "frame": "00287",
+      "split": "train",
+      "alpha_rad": -0.31175291234152425,
+      "forward_camera_cv": [
+        0.9413425512852419,
+        -0.1555193843754237,
+        0.29947889630560387
+      ],
+      "camera_pitch_deg": 16.28104151936531
+    },
+    {
+      "car": "2024_09_26_09_42_48_anonymous _sedan",
+      "frame": "00326",
+      "split": "train",
+      "alpha_rad": 0.38848549490599915,
+      "forward_camera_cv": [
+        0.944996039845615,
+        0.01739203846606036,
+        -0.32661847405873234
+      ],
+      "camera_pitch_deg": 18.711473224692757
+    },
+    {
+      "car": "2024_09_26_09_42_48_anonymous _sedan",
+      "frame": "00358",
+      "split": "train",
+      "alpha_rad": 0.9030031663662148,
+      "forward_camera_cv": [
+        0.6833814861000266,
+        0.2779418066386912,
+        -0.6750836551646859
+      ],
+      "camera_pitch_deg": 13.67179481020219
+    },
+    {
+      "car": "2024_09_26_09_42_48_anonymous _sedan",
+      "frame": "00415",
+      "split": "train",
+      "alpha_rad": 1.5696142679839202,
+      "forward_camera_cv": [
+        0.06734300780977355,
+        0.2640042081633162,
+        -0.9621675875880684
+      ],
+      "camera_pitch_deg": 15.51161589215485
+    },
+    {
+      "car": "2024_09_26_09_42_48_anonymous _sedan",
+      "frame": "00452",
+      "split": "train",
+      "alpha_rad": 1.9510372824412536,
+      "forward_camera_cv": [
+        -0.4318987689911883,
+        0.19260506970228947,
+        -0.881116495945716
+      ],
+      "camera_pitch_deg": 15.16352248660564
+    },
+    {
+      "car": "2024_09_26_09_42_48_anonymous _sedan",
+      "frame": "00499",
+      "split": "train",
+      "alpha_rad": 2.1924541849515697,
+      "forward_camera_cv": [
+        -0.6716195646188469,
+        0.3001100372592643,
+        -0.6773928834692486
+      ],
+      "camera_pitch_deg": 22.87394748842604
+    },
+    {
+      "car": "2024_09_26_09_42_48_anonymous _sedan",
+      "frame": "00535",
+      "split": "train",
+      "alpha_rad": 2.650434050730591,
+      "forward_camera_cv": [
+        -0.9016173642466256,
+        0.16969264910916143,
+        -0.39785689137813113
+      ],
+      "camera_pitch_deg": 21.575054449669132
+    },
+    {
+      "car": "2024_09_26_09_42_48_anonymous _sedan",
+      "frame": "00618",
+      "split": "train",
+      "alpha_rad": -2.31114621450033,
+      "forward_camera_cv": [
+        -0.7967262663273478,
+        -0.1298919270670299,
+        0.590216087610892
+      ],
+      "camera_pitch_deg": 20.846915298534256
+    },
+    {
+      "car": "2024_09_26_09_42_48_anonymous _sedan",
+      "frame": "00649",
+      "split": "train",
+      "alpha_rad": -1.6575330703867854,
+      "forward_camera_cv": [
+        -0.14708943472963631,
+        -0.2928329472217949,
+        0.9447820870446683
+      ],
+      "camera_pitch_deg": 18.192663264914444
+    },
+    {
+      "car": "2024_09_26_09_42_48_anonymous _sedan",
+      "frame": "00685",
+      "split": "train",
+      "alpha_rad": -0.8751978522925804,
+      "forward_camera_cv": [
+        0.6622076183176606,
+        -0.28110247874907224,
+        0.6945949596439333
+      ],
+      "camera_pitch_deg": 14.902509409928651
+    },
+    {
+      "car": "2024_09_26_09_42_48_anonymous _sedan",
+      "frame": "00715",
+      "split": "train",
+      "alpha_rad": -0.29613044326285215,
+      "forward_camera_cv": [
+        0.9339783278331462,
+        -0.15620754332983355,
+        0.3213771496162409
+      ],
+      "camera_pitch_deg": 14.654279726040967
+    },
+    {
+      "car": "2024_09_26_09_42_48_anonymous _sedan",
+      "frame": "00760",
+      "split": "train",
+      "alpha_rad": 0.4983462703992403,
+      "forward_camera_cv": [
+        0.9301438542344878,
+        0.0030414872917380736,
+        -0.3671820369947139
+      ],
+      "camera_pitch_deg": 19.347486876155667
+    },
+    {
+      "car": "2024_09_26_09_42_48_anonymous _sedan",
+      "frame": "00799",
+      "split": "train",
+      "alpha_rad": 1.0118465968422312,
+      "forward_camera_cv": [
+        0.5903823733374558,
+        0.22841176409318087,
+        -0.7741293763052854
+      ],
+      "camera_pitch_deg": 11.60489841537881
+    },
+    {
+      "car": "2024_09_26_09_42_48_anonymous _sedan",
+      "frame": "00845",
+      "split": "train",
+      "alpha_rad": 1.4112699726597417,
+      "forward_camera_cv": [
+        0.13453804189332008,
+        0.18052943611093872,
+        -0.974324539842146
+      ],
+      "camera_pitch_deg": 10.406890732685053
+    },
+    {
+      "car": "2024_09_26_09_42_48_anonymous _sedan",
+      "frame": "00887",
+      "split": "train",
+      "alpha_rad": 1.8673484255676391,
+      "forward_camera_cv": [
+        -0.36585994756273466,
+        0.21932291690638753,
+        -0.9044576105832409
+      ],
+      "camera_pitch_deg": 13.437531515816005
+    },
+    {
+      "car": "2024_09_26_09_42_48_anonymous _sedan",
+      "frame": "00926",
+      "split": "train",
+      "alpha_rad": 2.058504074232367,
+      "forward_camera_cv": [
+        -0.49044540018315025,
+        0.2943303980129836,
+        -0.8202637214183421
+      ],
+      "camera_pitch_deg": 18.299125007034952
+    },
+    {
+      "car": "2024_09_26_09_42_48_anonymous _sedan",
+      "frame": "00958",
+      "split": "train",
+      "alpha_rad": 2.41086935208817,
+      "forward_camera_cv": [
+        -0.7754049488434078,
+        0.25472166604746493,
+        -0.5778093312291782
+      ],
+      "camera_pitch_deg": 20.848411752704195
+    },
+    {
+      "car": "2024_09_26_09_42_48_anonymous _sedan",
+      "frame": "01032",
+      "split": "train",
+      "alpha_rad": -2.5319336063990976,
+      "forward_camera_cv": [
+        -0.8938785045816008,
+        -0.020753194062935087,
+        0.44782823009007006
+      ],
+      "camera_pitch_deg": 20.706997582700826
+    },
+    {
+      "car": "2024_09_26_09_42_48_anonymous _sedan",
+      "frame": "01074",
+      "split": "train",
+      "alpha_rad": -1.845164405569585,
+      "forward_camera_cv": [
+        -0.4210710985328488,
+        -0.20533767274634818,
+        0.8834790342640926
+      ],
+      "camera_pitch_deg": 17.795930246067673
+    },
+    {
+      "car": "2024_09_26_09_42_48_anonymous _sedan",
+      "frame": "01107",
+      "split": "train",
+      "alpha_rad": -1.1894862168799272,
+      "forward_camera_cv": [
+        0.42568782257801807,
+        -0.3580508181791589,
+        0.8310170821346101
+      ],
+      "camera_pitch_deg": 18.621786131502034
+    },
+    {
+      "car": "2024_09_26_09_42_48_anonymous _sedan",
+      "frame": "01148",
+      "split": "train",
+      "alpha_rad": -0.41301945478827096,
+      "forward_camera_cv": [
+        0.8827008830124456,
+        -0.28537691731908177,
+        0.37336142967041164
+      ],
+      "camera_pitch_deg": 18.57499951377851
+    },
+    {
+      "car": "2024_09_26_09_42_48_anonymous _sedan",
+      "frame": "01185",
+      "split": "train",
+      "alpha_rad": 0.21546105527445555,
+      "forward_camera_cv": [
+        0.9706005789126475,
+        -0.05648931628720924,
+        -0.23397255668021197
+      ],
+      "camera_pitch_deg": 18.122713663232517
+    },
+    {
+      "car": "2024_09_26_09_42_48_anonymous _sedan",
+      "frame": "01224",
+      "split": "train",
+      "alpha_rad": 0.7532379130960439,
+      "forward_camera_cv": [
+        0.8424451834607732,
+        0.04927298158280971,
+        -0.5365240634589895
+      ],
+      "camera_pitch_deg": 14.076026689342418
+    },
+    {
+      "car": "2024_09_26_09_42_48_anonymous _sedan",
+      "frame": "01283",
+      "split": "train",
+      "alpha_rad": 1.288976867427193,
+      "forward_camera_cv": [
+        0.30821089664864754,
+        0.20800478178265586,
+        -0.9282993345354923
+      ],
+      "camera_pitch_deg": 11.62061015110609
+    },
+    {
+      "car": "2024_09_26_09_42_48_anonymous _sedan",
+      "frame": "01321",
+      "split": "train",
+      "alpha_rad": 1.5954463133169434,
+      "forward_camera_cv": [
+        -0.0024249719620151487,
+        0.259048043013305,
+        -0.9658612021570466
+      ],
+      "camera_pitch_deg": 15.013483219487341
+    },
+    {
+      "car": "2024_09_26_09_52_41_anonymous _suv",
+      "frame": "00000",
+      "split": "train",
+      "alpha_rad": 1.5404642684001297,
+      "forward_camera_cv": [
+        0.027462402126957275,
+        0.3132052598554753,
+        -0.9492881832044735
+      ],
+      "camera_pitch_deg": 18.22216641370461
+    },
+    {
+      "car": "2024_09_26_09_52_41_anonymous _suv",
+      "frame": "00030",
+      "split": "train",
+      "alpha_rad": 1.5659999396876378,
+      "forward_camera_cv": [
+        0.11350423627451452,
+        0.32471846939282023,
+        -0.938975243708687
+      ],
+      "camera_pitch_deg": 19.594925083206387
+    },
+    {
+      "car": "2024_09_26_09_52_41_anonymous _suv",
+      "frame": "00061",
+      "split": "train",
+      "alpha_rad": 2.0994654763435547,
+      "forward_camera_cv": [
+        -0.5351727643693508,
+        0.3092369594059626,
+        -0.7861059323043527
+      ],
+      "camera_pitch_deg": 19.671679863453402
+    },
+    {
+      "car": "2024_09_26_09_52_41_anonymous _suv",
+      "frame": "00091",
+      "split": "train",
+      "alpha_rad": 2.5690027121831887,
+      "forward_camera_cv": [
+        -0.8200258141631895,
+        0.21281738908968725,
+        -0.5312874598013285
+      ],
+      "camera_pitch_deg": 17.281161389593706
+    },
+    {
+      "car": "2024_09_26_09_52_41_anonymous _suv",
+      "frame": "00128",
+      "split": "train",
+      "alpha_rad": -2.983122330854929,
+      "forward_camera_cv": [
+        -0.9987305307103763,
+        0.020995550701535817,
+        0.04578579775643296
+      ],
+      "camera_pitch_deg": 12.048721182560678
+    },
+    {
+      "car": "2024_09_26_09_52_41_anonymous _suv",
+      "frame": "00161",
+      "split": "train",
+      "alpha_rad": -2.3875100199814145,
+      "forward_camera_cv": [
+        -0.860513491029124,
+        -0.06080915517546437,
+        0.5057852705306615
+      ],
+      "camera_pitch_deg": 15.095992677793639
+    },
+    {
+      "car": "2024_09_26_09_52_41_anonymous _suv",
+      "frame": "00190",
+      "split": "train",
+      "alpha_rad": -1.75343799972616,
+      "forward_camera_cv": [
+        -0.304874021817068,
+        -0.18129272783688466,
+        0.9349783471208052
+      ],
+      "camera_pitch_deg": 12.256354647630305
+    },
+    {
+      "car": "2024_09_26_09_52_41_anonymous _suv",
+      "frame": "00227",
+      "split": "train",
+      "alpha_rad": -0.961430822229158,
+      "forward_camera_cv": [
+        0.5301631151125312,
+        -0.24643805596447038,
+        0.8112923774460106
+      ],
+      "camera_pitch_deg": 13.612050163580642
+    },
+    {
+      "car": "2024_09_26_09_52_41_anonymous _suv",
+      "frame": "00258",
+      "split": "train",
+      "alpha_rad": -0.2974338620450067,
+      "forward_camera_cv": [
+        0.9358432174060197,
+        -0.1487252827718542,
+        0.3194967791952545
+      ],
+      "camera_pitch_deg": 12.040561323533414
+    },
+    {
+      "car": "2024_09_26_09_52_41_anonymous _suv",
+      "frame": "00294",
+      "split": "train",
+      "alpha_rad": 0.39781796234243405,
+      "forward_camera_cv": [
+        0.9437156556345372,
+        -0.07019425431972784,
+        -0.3232234920032931
+      ],
+      "camera_pitch_deg": 12.396102239588007
+    },
+    {
+      "car": "2024_09_26_09_52_41_anonymous _suv",
+      "frame": "00324",
+      "split": "train",
+      "alpha_rad": 0.8616101328038983,
+      "forward_camera_cv": [
+        0.7017365385621614,
+        0.06776701094791593,
+        -0.7092062174563355
+      ],
+      "camera_pitch_deg": 13.461639874543097
+    },
+    {
+      "car": "2024_09_26_09_52_41_anonymous _suv",
+      "frame": "00360",
+      "split": "train",
+      "alpha_rad": 1.5511909374360082,
+      "forward_camera_cv": [
+        0.05698240334653201,
+        0.2027208807363117,
+        -0.9775772981511263
+      ],
+      "camera_pitch_deg": 11.968655788529862
+    },
+    {
+      "car": "2024_09_26_09_52_41_anonymous _suv",
+      "frame": "00391",
+      "split": "train",
+      "alpha_rad": 2.110077633164385,
+      "forward_camera_cv": [
+        -0.5757754612403305,
+        0.21117085736501984,
+        -0.7898666660694108
+      ],
+      "camera_pitch_deg": 12.768299010881787
+    },
+    {
+      "car": "2024_09_26_09_52_41_anonymous _suv",
+      "frame": "00424",
+      "split": "train",
+      "alpha_rad": 2.5337166962831463,
+      "forward_camera_cv": [
+        -0.830813719070188,
+        0.1987824528025103,
+        -0.5198403494727573
+      ],
+      "camera_pitch_deg": 16.998336777733037
+    },
+    {
+      "car": "2024_09_26_09_52_41_anonymous _suv",
+      "frame": "00467",
+      "split": "train",
+      "alpha_rad": -2.959160308241673,
+      "forward_camera_cv": [
+        -0.9961446044055006,
+        0.020619891845035626,
+        0.08526762600802058
+      ],
+      "camera_pitch_deg": 8.528970518200058
+    },
+    {
+      "car": "2024_09_26_09_52_41_anonymous _suv",
+      "frame": "00498",
+      "split": "train",
+      "alpha_rad": -2.3489683248673776,
+      "forward_camera_cv": [
+        -0.7598067924964302,
+        -0.02766398130987705,
+        0.6495600576802947
+      ],
+      "camera_pitch_deg": 9.562324076284817
+    },
+    {
+      "car": "2024_09_26_09_52_41_anonymous _suv",
+      "frame": "00528",
+      "split": "train",
+      "alpha_rad": -1.6525964967381834,
+      "forward_camera_cv": [
+        -0.18164377757304637,
+        -0.17585403472157232,
+        0.9675126456514964
+      ],
+      "camera_pitch_deg": 10.477168451835734
+    },
+    {
+      "car": "2024_09_26_09_52_41_anonymous _suv",
+      "frame": "00560",
+      "split": "train",
+      "alpha_rad": -0.9700372510191334,
+      "forward_camera_cv": [
+        0.6533336893299694,
+        -0.19529904969757875,
+        0.7314460206728105
+      ],
+      "camera_pitch_deg": 10.298480961880106
+    },
+    {
+      "car": "2024_09_26_09_52_41_anonymous _suv",
+      "frame": "00608",
+      "split": "train",
+      "alpha_rad": 0.08791461845517157,
+      "forward_camera_cv": [
+        0.994571953527142,
+        -0.10396775478002163,
+        -0.0041618343573913315
+      ],
+      "camera_pitch_deg": 12.22567952853933
+    },
+    {
+      "car": "2024_09_26_09_52_41_anonymous _suv",
+      "frame": "00639",
+      "split": "train",
+      "alpha_rad": 0.6406814985868543,
+      "forward_camera_cv": [
+        0.871029484397665,
+        0.010690730362775873,
+        -0.49111445663920017
+      ],
+      "camera_pitch_deg": 13.744262883538541
+    },
+    {
+      "car": "2024_09_26_09_52_41_anonymous _suv",
+      "frame": "00668",
+      "split": "train",
+      "alpha_rad": 1.1569930530871002,
+      "forward_camera_cv": [
+        0.494174696699937,
+        0.1584001068689665,
+        -0.8548103975924859
+      ],
+      "camera_pitch_deg": 11.022429255554911
+    },
+    {
+      "car": "2024_09_26_09_52_41_anonymous _suv",
+      "frame": "00705",
+      "split": "train",
+      "alpha_rad": 1.7485299517553317,
+      "forward_camera_cv": [
+        -0.17613191463812075,
+        0.17653741493093353,
+        -0.9684069292836287
+      ],
+      "camera_pitch_deg": 9.729355459089058
+    },
+    {
+      "car": "2024_09_26_09_52_41_anonymous _suv",
+      "frame": "00735",
+      "split": "train",
+      "alpha_rad": 2.1993719051271245,
+      "forward_camera_cv": [
+        -0.5129680539766226,
+        0.19363981128112234,
+        -0.8362818942397235
+      ],
+      "camera_pitch_deg": 10.146252848432834
+    },
+    {
+      "car": "2024_09_26_09_52_41_anonymous _suv",
+      "frame": "00777",
+      "split": "train",
+      "alpha_rad": 2.885345247801186,
+      "forward_camera_cv": [
+        -0.9524361661617057,
+        0.11400148149353813,
+        -0.282610923336496
+      ],
+      "camera_pitch_deg": 12.4986562284266
+    },
+    {
+      "car": "2024_09_26_09_52_41_anonymous _suv",
+      "frame": "00806",
+      "split": "train",
+      "alpha_rad": -2.820096866928429,
+      "forward_camera_cv": [
+        -0.9755807492923964,
+        0.03165241714198174,
+        0.2173478270852869
+      ],
+      "camera_pitch_deg": 10.58952563233695
+    },
+    {
+      "car": "2024_09_26_09_52_41_anonymous _suv",
+      "frame": "00842",
+      "split": "train",
+      "alpha_rad": -2.095143866324428,
+      "forward_camera_cv": [
+        -0.6053866124738841,
+        -0.13004100134056812,
+        0.785236392080236
+      ],
+      "camera_pitch_deg": 12.595126193241716
+    },
+    {
+      "car": "2024_09_26_09_52_41_anonymous _suv",
+      "frame": "00876",
+      "split": "train",
+      "alpha_rad": -1.4606374477159476,
+      "forward_camera_cv": [
+        0.003550587382155749,
+        -0.1598572798811202,
+        0.9871335931891887
+      ],
+      "camera_pitch_deg": 9.157912269456489
+    },
+    {
+      "car": "2024_09_26_09_52_41_anonymous _suv",
+      "frame": "00945",
+      "split": "train",
+      "alpha_rad": -0.16991422786577712,
+      "forward_camera_cv": [
+        0.9562906420158171,
+        -0.19371977928595513,
+        0.21904538901399262
+      ],
+      "camera_pitch_deg": 12.878629731086866
+    },
+    {
+      "car": "2024_09_26_09_52_41_anonymous _suv",
+      "frame": "00976",
+      "split": "train",
+      "alpha_rad": 0.3752033912106425,
+      "forward_camera_cv": [
+        0.9539147294325598,
+        -0.04621692662712265,
+        -0.29649741734194146
+      ],
+      "camera_pitch_deg": 10.652766397516922
+    },
+    {
+      "car": "2024_09_26_09_52_41_anonymous _suv",
+      "frame": "01005",
+      "split": "train",
+      "alpha_rad": 0.885931955505229,
+      "forward_camera_cv": [
+        0.7627398687250656,
+        0.07834474897441818,
+        -0.6419421737551025
+      ],
+      "camera_pitch_deg": 11.468085124216131
+    },
+    {
+      "car": "2024_09_26_09_52_41_anonymous _suv",
+      "frame": "01041",
+      "split": "train",
+      "alpha_rad": 1.4904932900598236,
+      "forward_camera_cv": [
+        0.05907145510194894,
+        0.1421240133588831,
+        -0.9880847775746409
+      ],
+      "camera_pitch_deg": 8.183970148421512
+    },
+    {
+      "car": "2024_09_27_13_53_28_anonymous _sedan",
+      "frame": "00000",
+      "split": "train",
+      "alpha_rad": 1.5888090988178465,
+      "forward_camera_cv": [
+        -0.05165134920371628,
+        0.26968241204107285,
+        -0.9615630168098226
+      ],
+      "camera_pitch_deg": 15.606020996719003
+    },
+    {
+      "car": "2024_09_27_13_53_28_anonymous _sedan",
+      "frame": "00084",
+      "split": "train",
+      "alpha_rad": 2.203095968823417,
+      "forward_camera_cv": [
+        -0.6354961675085244,
+        0.2914036676860798,
+        -0.7150024799404806
+      ],
+      "camera_pitch_deg": 20.668629206515234
+    },
+    {
+      "car": "2024_09_27_13_53_28_anonymous _sedan",
+      "frame": "00185",
+      "split": "train",
+      "alpha_rad": -3.0988386567984287,
+      "forward_camera_cv": [
+        -0.9852892901608268,
+        0.15010083223189696,
+        -0.08169823248896041
+      ],
+      "camera_pitch_deg": 18.565454236504372
+    },
+    {
+      "car": "2024_09_27_13_53_28_anonymous _sedan",
+      "frame": "00277",
+      "split": "train",
+      "alpha_rad": -1.9075347625200545,
+      "forward_camera_cv": [
+        -0.42029794386462405,
+        -0.2751233930658876,
+        0.864671376080573
+      ],
+      "camera_pitch_deg": 20.75047924508781
+    },
+    {
+      "car": "2024_09_27_13_53_28_anonymous _sedan",
+      "frame": "00355",
+      "split": "train",
+      "alpha_rad": -0.8690356035158546,
+      "forward_camera_cv": [
+        0.707784921051525,
+        -0.23921875222773603,
+        0.6646915154054777
+      ],
+      "camera_pitch_deg": 25.670882484302687
+    },
+    {
+      "car": "2024_09_27_13_53_28_anonymous _sedan",
+      "frame": "00487",
+      "split": "train",
+      "alpha_rad": 0.8498851082904094,
+      "forward_camera_cv": [
+        0.7721790917998826,
+        0.20704124274065225,
+        -0.6007272947411162
+      ],
+      "camera_pitch_deg": 23.621182216273436
+    },
+    {
+      "car": "2024_09_27_13_53_28_anonymous _sedan",
+      "frame": "00568",
+      "split": "train",
+      "alpha_rad": 2.239055212732069,
+      "forward_camera_cv": [
+        -0.7120033462588957,
+        0.15239212028223068,
+        -0.6854397726960428
+      ],
+      "camera_pitch_deg": 22.317622877709212
+    },
+    {
+      "car": "2024_09_27_13_53_28_anonymous _sedan",
+      "frame": "00684",
+      "split": "train",
+      "alpha_rad": -2.751933936330232,
+      "forward_camera_cv": [
+        -0.9472320277145468,
+        -0.004105518138725235,
+        0.32052234022264947
+      ],
+      "camera_pitch_deg": 15.710383163982739
+    },
+    {
+      "car": "2024_09_27_13_53_28_anonymous _sedan",
+      "frame": "00763",
+      "split": "train",
+      "alpha_rad": -1.529379455498818,
+      "forward_camera_cv": [
+        0.038932721904581274,
+        -0.3904845395744966,
+        0.9197858231240099
+      ],
+      "camera_pitch_deg": 22.351060069610664
+    },
+    {
+      "car": "2024_09_27_13_53_28_anonymous _sedan",
+      "frame": "00846",
+      "split": "train",
+      "alpha_rad": -0.15749802294327564,
+      "forward_camera_cv": [
+        0.9675120747735576,
+        -0.18316506325710927,
+        0.17427300397925655
+      ],
+      "camera_pitch_deg": 20.30658038429767
+    },
+    {
+      "car": "2024_09_27_13_53_28_anonymous _sedan",
+      "frame": "00995",
+      "split": "train",
+      "alpha_rad": 1.3723683991623163,
+      "forward_camera_cv": [
+        0.30853300825212987,
+        0.3229940711192545,
+        -0.8946966344577826
+      ],
+      "camera_pitch_deg": 21.908535473474767
+    },
+    {
+      "car": "2024_09_27_13_53_28_anonymous _sedan",
+      "frame": "01106",
+      "split": "train",
+      "alpha_rad": 2.9057847247808692,
+      "forward_camera_cv": [
+        -0.9508167355832381,
+        0.2434224856939204,
+        -0.1915541263797459
+      ],
+      "camera_pitch_deg": 20.77189055882287
+    },
+    {
+      "car": "2024_09_27_13_53_28_anonymous _sedan",
+      "frame": "01183",
+      "split": "train",
+      "alpha_rad": -2.214634632677762,
+      "forward_camera_cv": [
+        -0.7524129885233087,
+        0.03326252747783163,
+        0.6578510810113674
+      ],
+      "camera_pitch_deg": 19.138781988782775
+    },
+    {
+      "car": "2024_09_27_13_53_28_anonymous _sedan",
+      "frame": "01264",
+      "split": "train",
+      "alpha_rad": -0.9914912835584138,
+      "forward_camera_cv": [
+        0.6145456164837131,
+        -0.3264738867894034,
+        0.7181563153766715
+      ],
+      "camera_pitch_deg": 26.507569000170996
+    },
+    {
+      "car": "2024_09_27_13_53_28_anonymous _sedan",
+      "frame": "01342",
+      "split": "train",
+      "alpha_rad": 0.1432643337266712,
+      "forward_camera_cv": [
+        0.9884673042134706,
+        -0.11566492512486203,
+        -0.09774526727875152
+      ],
+      "camera_pitch_deg": 18.02150018241119
+    },
+    {
+      "car": "2024_09_27_13_53_28_anonymous _sedan",
+      "frame": "01460",
+      "split": "train",
+      "alpha_rad": 1.5384500300563317,
+      "forward_camera_cv": [
+        0.09327274172926645,
+        0.32599147059528044,
+        -0.9407601311312304
+      ],
+      "camera_pitch_deg": 19.142057120853117
+    },
+    {
+      "car": "2024_09_29_10_35_37_anonymous _suv",
+      "frame": "00000",
+      "split": "train",
+      "alpha_rad": 1.4749403160259762,
+      "forward_camera_cv": [
+        0.050070247093289305,
+        0.2618924674546138,
+        -0.9637974249962112
+      ],
+      "camera_pitch_deg": 15.259915041802609
+    },
+    {
+      "car": "2024_09_29_10_35_37_anonymous _suv",
+      "frame": "00069",
+      "split": "train",
+      "alpha_rad": 2.257819156546802,
+      "forward_camera_cv": [
+        -0.6560638674826647,
+        0.24457198918773926,
+        -0.7139780979836643
+      ],
+      "camera_pitch_deg": 17.60189900669238
+    },
+    {
+      "car": "2024_09_29_10_35_37_anonymous _suv",
+      "frame": "00136",
+      "split": "train",
+      "alpha_rad": -2.931671385049905,
+      "forward_camera_cv": [
+        -0.98566592257379,
+        0.07813136640722866,
+        0.14952670868569645
+      ],
+      "camera_pitch_deg": 14.343651585801824
+    },
+    {
+      "car": "2024_09_29_10_35_37_anonymous _suv",
+      "frame": "00207",
+      "split": "train",
+      "alpha_rad": -2.057667003582563,
+      "forward_camera_cv": [
+        -0.4858181228904772,
+        -0.20142062460329002,
+        0.8505354366663674
+      ],
+      "camera_pitch_deg": 17.479407295481025
+    },
+    {
+      "car": "2024_09_29_10_35_37_anonymous _suv",
+      "frame": "00314",
+      "split": "train",
+      "alpha_rad": -0.6198120527067652,
+      "forward_camera_cv": [
+        0.8579021008343628,
+        -0.2505741164304676,
+        0.44857202558406806
+      ],
+      "camera_pitch_deg": 18.220803762527822
+    },
+    {
+      "car": "2024_09_29_10_35_37_anonymous _suv",
+      "frame": "00387",
+      "split": "train",
+      "alpha_rad": 0.6258433045174416,
+      "forward_camera_cv": [
+        0.8502911902797569,
+        0.06307494645335421,
+        -0.5225192734802608
+      ],
+      "camera_pitch_deg": 18.319783773213242
+    },
+    {
+      "car": "2024_09_29_10_35_37_anonymous _suv",
+      "frame": "00460",
+      "split": "train",
+      "alpha_rad": 1.886666540089317,
+      "forward_camera_cv": [
+        -0.38982256913558544,
+        0.2914477330500692,
+        -0.873554026784825
+      ],
+      "camera_pitch_deg": 17.048385354623544
+    },
+    {
+      "car": "2024_09_29_10_35_37_anonymous _suv",
+      "frame": "00530",
+      "split": "train",
+      "alpha_rad": 3.089380561101224,
+      "forward_camera_cv": [
+        -0.977470613481684,
+        0.1953726696392054,
+        -0.0798802674178632
+      ],
+      "camera_pitch_deg": 16.40985020541035
+    },
+    {
+      "car": "2024_09_29_10_35_37_anonymous _suv",
+      "frame": "00600",
+      "split": "train",
+      "alpha_rad": -2.107808315913251,
+      "forward_camera_cv": [
+        -0.5406378295608496,
+        -0.135584203676915,
+        0.830257584848394
+      ],
+      "camera_pitch_deg": 13.6805667386638
+    },
+    {
+      "car": "2024_09_29_10_35_37_anonymous _suv",
+      "frame": "00705",
+      "split": "train",
+      "alpha_rad": -0.38782470097107735,
+      "forward_camera_cv": [
+        0.8993545565335976,
+        -0.258312868391555,
+        0.3527548699886235
+      ],
+      "camera_pitch_deg": 19.172503416168393
+    },
+    {
+      "car": "2024_09_29_10_35_37_anonymous _suv",
+      "frame": "00774",
+      "split": "train",
+      "alpha_rad": 0.9772629039007259,
+      "forward_camera_cv": [
+        0.6468699353090142,
+        0.14204405088596217,
+        -0.7492548822698522
+      ],
+      "camera_pitch_deg": 17.983723954298515
+    },
+    {
+      "car": "2024_09_29_10_35_37_anonymous _suv",
+      "frame": "00844",
+      "split": "train",
+      "alpha_rad": 2.3301566476282654,
+      "forward_camera_cv": [
+        -0.7305562812489316,
+        0.2492375839873373,
+        -0.6357422345418535
+      ],
+      "camera_pitch_deg": 19.218198783019833
+    },
+    {
+      "car": "2024_09_29_10_35_37_anonymous _suv",
+      "frame": "00907",
+      "split": "train",
+      "alpha_rad": -2.959816181853354,
+      "forward_camera_cv": [
+        -0.9900325833541334,
+        0.024888285843121236,
+        0.13862232823363566
+      ],
+      "camera_pitch_deg": 14.086274239414575
+    },
+    {
+      "car": "2024_09_29_10_35_37_anonymous _suv",
+      "frame": "01028",
+      "split": "train",
+      "alpha_rad": -1.1413968444114142,
+      "forward_camera_cv": [
+        0.5994631229431627,
+        -0.32930990439851754,
+        0.7295198020647019
+      ],
+      "camera_pitch_deg": 21.431476040979884
+    },
+    {
+      "car": "2024_09_29_10_35_37_anonymous _suv",
+      "frame": "01098",
+      "split": "train",
+      "alpha_rad": 0.14673615842839435,
+      "forward_camera_cv": [
+        0.9879358512143117,
+        -0.08154925392844967,
+        -0.13165304862877258
+      ],
+      "camera_pitch_deg": 18.256906837983006
+    },
+    {
+      "car": "2024_09_29_10_35_37_anonymous _suv",
+      "frame": "01169",
+      "split": "train",
+      "alpha_rad": 1.4209265238524598,
+      "forward_camera_cv": [
+        0.15391681081339906,
+        0.30973292766599225,
+        -0.9382831208987863
+      ],
+      "camera_pitch_deg": 18.220280636743773
+    },
+    {
+      "car": "2024_09_29_10_41_38_anonymous _suv",
+      "frame": "00000",
+      "split": "test",
+      "alpha_rad": 1.5739901487025718,
+      "forward_camera_cv": [
+        0.04662103068343454,
+        0.2728250097911222,
+        -0.9609333148253922
+      ],
+      "camera_pitch_deg": 15.91191738430338
+    },
+    {
+      "car": "2024_09_29_10_41_38_anonymous _suv",
+      "frame": "00077",
+      "split": "test",
+      "alpha_rad": 2.543030866246557,
+      "forward_camera_cv": [
+        -0.840201440419051,
+        0.20909972449294967,
+        -0.5003384839417468
+      ],
+      "camera_pitch_deg": 13.356340412597199
+    },
+    {
+      "car": "2024_09_29_10_41_38_anonymous _suv",
+      "frame": "00155",
+      "split": "test",
+      "alpha_rad": -2.7305080314220205,
+      "forward_camera_cv": [
+        -0.9372115761437908,
+        0.024394695088891007,
+        0.34790694208707085
+      ],
+      "camera_pitch_deg": 14.074597244571715
+    },
+    {
+      "car": "2024_09_29_10_41_38_anonymous _suv",
+      "frame": "00231",
+      "split": "test",
+      "alpha_rad": -1.4664661633256877,
+      "forward_camera_cv": [
+        0.11863771924250077,
+        -0.33248822796150984,
+        0.9356156644323443
+      ],
+      "camera_pitch_deg": 18.67926144579389
+    },
+    {
+      "car": "2024_09_29_10_41_38_anonymous _suv",
+      "frame": "00308",
+      "split": "test",
+      "alpha_rad": -0.22063238131097368,
+      "forward_camera_cv": [
+        0.9601603874083163,
+        -0.1464230019605073,
+        0.23801753723910918
+      ],
+      "camera_pitch_deg": 15.60910410470669
+    },
+    {
+      "car": "2024_09_29_10_41_38_anonymous _suv",
+      "frame": "00382",
+      "split": "test",
+      "alpha_rad": 1.1483407023568717,
+      "forward_camera_cv": [
+        0.4086496169313354,
+        0.2258061900194177,
+        -0.8843171754657568
+      ],
+      "camera_pitch_deg": 17.059852018453093
+    },
+    {
+      "car": "2024_09_29_10_41_38_anonymous _suv",
+      "frame": "00460",
+      "split": "test",
+      "alpha_rad": 2.5803442937687198,
+      "forward_camera_cv": [
+        -0.8268753437763635,
+        0.220661120113584,
+        -0.5172869696364294
+      ],
+      "camera_pitch_deg": 15.536058054479819
+    },
+    {
+      "car": "2024_09_29_10_41_38_anonymous _suv",
+      "frame": "00541",
+      "split": "test",
+      "alpha_rad": -2.153068698773097,
+      "forward_camera_cv": [
+        -0.643462727871887,
+        -0.11549878651845756,
+        0.7567137982555273
+      ],
+      "camera_pitch_deg": 14.36935896171526
+    },
+    {
+      "car": "2024_09_29_10_41_38_anonymous _suv",
+      "frame": "00612",
+      "split": "test",
+      "alpha_rad": -0.8951254875414751,
+      "forward_camera_cv": [
+        0.6857277921498813,
+        -0.28382382031200293,
+        0.6702397933416636
+      ],
+      "camera_pitch_deg": 16.55314967035898
+    },
+    {
+      "car": "2024_09_29_10_41_38_anonymous _suv",
+      "frame": "00682",
+      "split": "test",
+      "alpha_rad": 0.31629365401904425,
+      "forward_camera_cv": [
+        0.9635180373276292,
+        -0.07752372052063608,
+        -0.2561696159156238
+      ],
+      "camera_pitch_deg": 16.322696733124648
+    },
+    {
+      "car": "2024_09_29_10_41_38_anonymous _suv",
+      "frame": "00752",
+      "split": "test",
+      "alpha_rad": 1.6173507371595859,
+      "forward_camera_cv": [
+        -0.17365815220166292,
+        0.26097106686583915,
+        -0.9495982508828639
+      ],
+      "camera_pitch_deg": 14.442939651189517
+    },
+    {
+      "car": "2024_09_29_10_41_38_anonymous _suv",
+      "frame": "00823",
+      "split": "test",
+      "alpha_rad": 3.0063808466587467,
+      "forward_camera_cv": [
+        -0.9690337422055237,
+        0.1605168520834884,
+        -0.18763802765711443
+      ],
+      "camera_pitch_deg": 16.10467302655156
+    },
+    {
+      "car": "2024_09_29_10_41_38_anonymous _suv",
+      "frame": "00896",
+      "split": "test",
+      "alpha_rad": -2.253500361058492,
+      "forward_camera_cv": [
+        -0.7084695240376646,
+        -0.14267013925425182,
+        0.6911701938614808
+      ],
+      "camera_pitch_deg": 16.46964084397245
+    },
+    {
+      "car": "2024_09_29_10_41_38_anonymous _suv",
+      "frame": "00974",
+      "split": "test",
+      "alpha_rad": -1.1355949384229662,
+      "forward_camera_cv": [
+        0.52639471718848,
+        -0.301543564417206,
+        0.7949717711983033
+      ],
+      "camera_pitch_deg": 18.052592648824618
+    },
+    {
+      "car": "2024_09_29_10_41_38_anonymous _suv",
+      "frame": "01047",
+      "split": "test",
+      "alpha_rad": 0.16511047580852584,
+      "forward_camera_cv": [
+        0.9853722735663377,
+        -0.10159013258901166,
+        -0.13682451642399096
+      ],
+      "camera_pitch_deg": 15.26103719478174
+    },
+    {
+      "car": "2024_09_29_10_41_38_anonymous _suv",
+      "frame": "01117",
+      "split": "test",
+      "alpha_rad": 1.5351167124330412,
+      "forward_camera_cv": [
+        -0.032342898037858336,
+        0.26614522475391394,
+        -0.9633901335739761
+      ],
+      "camera_pitch_deg": 15.442138461024397
+    },
+    {
+      "car": "2024_10_04_09_16_53_anonymous _sedan",
+      "frame": "00000",
+      "split": "train",
+      "alpha_rad": 1.553587340027042,
+      "forward_camera_cv": [
+        -0.014304211062192485,
+        0.32052190769654415,
+        -0.9471330165768357
+      ],
+      "camera_pitch_deg": 18.69508986074498
+    },
+    {
+      "car": "2024_10_04_09_16_53_anonymous _sedan",
+      "frame": "00142",
+      "split": "train",
+      "alpha_rad": 2.9669492966051147,
+      "forward_camera_cv": [
+        -0.9680690848524763,
+        0.1339811709463689,
+        -0.21187525306595248
+      ],
+      "camera_pitch_deg": 22.655923543174147
+    },
+    {
+      "car": "2024_10_04_09_16_53_anonymous _sedan",
+      "frame": "00219",
+      "split": "train",
+      "alpha_rad": -2.329173352158241,
+      "forward_camera_cv": [
+        -0.6725257538210901,
+        -0.16544912871374798,
+        0.7213429506549628
+      ],
+      "camera_pitch_deg": 17.469683132858925
+    },
+    {
+      "car": "2024_10_04_09_16_53_anonymous _sedan",
+      "frame": "00279",
+      "split": "train",
+      "alpha_rad": -0.8225937926645711,
+      "forward_camera_cv": [
+        0.6847735245165446,
+        -0.3325989304285183,
+        0.6484311537404244
+      ],
+      "camera_pitch_deg": 17.757246334231557
+    },
+    {
+      "car": "2024_10_04_09_16_53_anonymous _sedan",
+      "frame": "00345",
+      "split": "train",
+      "alpha_rad": 0.8004711806097422,
+      "forward_camera_cv": [
+        0.6136859188426967,
+        0.1912147250721924,
+        -0.7660459637178986
+      ],
+      "camera_pitch_deg": 17.913085777215823
+    },
+    {
+      "car": "2024_10_04_09_16_53_anonymous _sedan",
+      "frame": "00439",
+      "split": "train",
+      "alpha_rad": 2.36469806049292,
+      "forward_camera_cv": [
+        -0.6787265051603635,
+        0.2475241776566604,
+        -0.6914202222585815
+      ],
+      "camera_pitch_deg": 24.917844822150528
+    },
+    {
+      "car": "2024_10_04_09_16_53_anonymous _sedan",
+      "frame": "00510",
+      "split": "train",
+      "alpha_rad": 2.8660222119613663,
+      "forward_camera_cv": [
+        -0.9351815754104787,
+        0.2536240620495459,
+        -0.24720464739372722
+      ],
+      "camera_pitch_deg": 17.68929851224851
+    },
+    {
+      "car": "2024_10_04_09_16_53_anonymous _sedan",
+      "frame": "00665",
+      "split": "train",
+      "alpha_rad": -0.5717699273523678,
+      "forward_camera_cv": [
+        0.8210103466254448,
+        -0.27972632889103255,
+        0.4976897526924997
+      ],
+      "camera_pitch_deg": 17.1614735580585
+    },
+    {
+      "car": "2024_10_04_09_16_53_anonymous _sedan",
+      "frame": "00732",
+      "split": "train",
+      "alpha_rad": 0.9162332518058534,
+      "forward_camera_cv": [
+        0.559722227983121,
+        0.16623762883693857,
+        -0.8118348359797652
+      ],
+      "camera_pitch_deg": 16.87704230145188
+    },
+    {
+      "car": "2024_10_04_09_16_53_anonymous _sedan",
+      "frame": "00813",
+      "split": "train",
+      "alpha_rad": 2.3363589306329597,
+      "forward_camera_cv": [
+        -0.7009065087534845,
+        0.2410705741001546,
+        -0.6712785167667823
+      ],
+      "camera_pitch_deg": 21.535699063937766
+    },
+    {
+      "car": "2024_10_04_09_16_53_anonymous _sedan",
+      "frame": "00898",
+      "split": "train",
+      "alpha_rad": -2.9800458506181995,
+      "forward_camera_cv": [
+        -0.9859006615432491,
+        0.07963279152703531,
+        0.14716769888544737
+      ],
+      "camera_pitch_deg": 18.07617156578463
+    },
+    {
+      "car": "2024_10_04_09_16_53_anonymous _sedan",
+      "frame": "01003",
+      "split": "train",
+      "alpha_rad": -1.5727504284851923,
+      "forward_camera_cv": [
+        -0.02158431281292081,
+        -0.3710401454453698,
+        0.9283659221738696
+      ],
+      "camera_pitch_deg": 21.73063286819241
+    },
+    {
+      "car": "2024_10_04_09_16_53_anonymous _sedan",
+      "frame": "01078",
+      "split": "train",
+      "alpha_rad": 0.16649750702381774,
+      "forward_camera_cv": [
+        0.9900898150772475,
+        -0.13877116818428048,
+        -0.02155388441323869
+      ],
+      "camera_pitch_deg": 17.27706450273244
+    },
+    {
+      "car": "2024_10_04_09_16_53_anonymous _sedan",
+      "frame": "01146",
+      "split": "train",
+      "alpha_rad": 1.5120688214337223,
+      "forward_camera_cv": [
+        0.0648114157782198,
+        0.32301952402685175,
+        -0.9441703556473534
+      ],
+      "camera_pitch_deg": 18.751360228327044
+    },
+    {
+      "car": "2024_10_04_09_44_13_anonymous _sedan",
+      "frame": "00000",
+      "split": "val",
+      "alpha_rad": 1.5058843345631632,
+      "forward_camera_cv": [
+        0.03338673238289615,
+        0.2671758181831008,
+        -0.9630693243275049
+      ],
+      "camera_pitch_deg": 15.498139560239013
+    },
+    {
+      "car": "2024_10_04_09_44_13_anonymous _sedan",
+      "frame": "00079",
+      "split": "val",
+      "alpha_rad": 2.20355108739671,
+      "forward_camera_cv": [
+        -0.6321203031492331,
+        0.17757923084069596,
+        -0.7542477078112738
+      ],
+      "camera_pitch_deg": 18.827020352057062
+    },
+    {
+      "car": "2024_10_04_09_44_13_anonymous _sedan",
+      "frame": "00159",
+      "split": "val",
+      "alpha_rad": -3.0952277546156153,
+      "forward_camera_cv": [
+        -0.9983774306447093,
+        0.05012109280796344,
+        0.02703295723551713
+      ],
+      "camera_pitch_deg": 17.53452548693649
+    },
+    {
+      "car": "2024_10_04_09_44_13_anonymous _sedan",
+      "frame": "00278",
+      "split": "val",
+      "alpha_rad": -1.9908225059479565,
+      "forward_camera_cv": [
+        -0.5246331792374925,
+        -0.21770633900614955,
+        0.8230213667429881
+      ],
+      "camera_pitch_deg": 20.238553714416074
+    },
+    {
+      "car": "2024_10_04_09_44_13_anonymous _sedan",
+      "frame": "00371",
+      "split": "val",
+      "alpha_rad": -0.4598792222716067,
+      "forward_camera_cv": [
+        0.8983672014636783,
+        -0.230113238461906,
+        0.374145039544173
+      ],
+      "camera_pitch_deg": 19.6859445580208
+    },
+    {
+      "car": "2024_10_04_09_44_13_anonymous _sedan",
+      "frame": "00446",
+      "split": "val",
+      "alpha_rad": 0.7026607529023803,
+      "forward_camera_cv": [
+        0.8097136484708348,
+        0.1890872369207452,
+        -0.5555269607971628
+      ],
+      "camera_pitch_deg": 25.675118759768278
+    },
+    {
+      "car": "2024_10_04_09_44_13_anonymous _sedan",
+      "frame": "00513",
+      "split": "val",
+      "alpha_rad": 1.8800021248956873,
+      "forward_camera_cv": [
+        -0.33792869978592777,
+        0.26889192354355823,
+        -0.9019431818857924
+      ],
+      "camera_pitch_deg": 17.17469153188288
+    },
+    {
+      "car": "2024_10_04_09_44_13_anonymous _sedan",
+      "frame": "00592",
+      "split": "val",
+      "alpha_rad": 2.7724390540704755,
+      "forward_camera_cv": [
+        -0.9293423609675471,
+        0.19928909607159778,
+        -0.3108164752222071
+      ],
+      "camera_pitch_deg": 21.649057433262293
+    },
+    {
+      "car": "2024_10_04_09_44_13_anonymous _sedan",
+      "frame": "00718",
+      "split": "val",
+      "alpha_rad": -1.554128554328409,
+      "forward_camera_cv": [
+        -0.06767337686640576,
+        -0.3558357056042906,
+        0.9320953992273944
+      ],
+      "camera_pitch_deg": 21.12980068504301
+    },
+    {
+      "car": "2024_10_04_09_44_13_anonymous _sedan",
+      "frame": "00811",
+      "split": "val",
+      "alpha_rad": 0.010000618064723918,
+      "forward_camera_cv": [
+        0.9980296308903749,
+        -0.06227316973536729,
+        -0.007690040526420805
+      ],
+      "camera_pitch_deg": 17.8027971439121
+    },
+    {
+      "car": "2024_10_04_09_44_13_anonymous _sedan",
+      "frame": "00880",
+      "split": "val",
+      "alpha_rad": 1.0882815476962446,
+      "forward_camera_cv": [
+        0.6035628564834257,
+        0.21767699788185427,
+        -0.7670261264492774
+      ],
+      "camera_pitch_deg": 21.489720237935362
+    },
+    {
+      "car": "2024_10_04_09_44_13_anonymous _sedan",
+      "frame": "00959",
+      "split": "val",
+      "alpha_rad": 2.3959301886920517,
+      "forward_camera_cv": [
+        -0.801561333692484,
+        0.14735511313430347,
+        -0.5794707604932039
+      ],
+      "camera_pitch_deg": 21.066489127899953
+    },
+    {
+      "car": "2024_10_04_09_44_13_anonymous _sedan",
+      "frame": "01074",
+      "split": "val",
+      "alpha_rad": -2.253517909230241,
+      "forward_camera_cv": [
+        -0.7157441617986623,
+        -0.29595081639104986,
+        0.6325532976353649
+      ],
+      "camera_pitch_deg": 25.00578286396477
+    },
+    {
+      "car": "2024_10_04_09_44_13_anonymous _sedan",
+      "frame": "01148",
+      "split": "val",
+      "alpha_rad": -0.899290853462613,
+      "forward_camera_cv": [
+        0.7264609277683897,
+        -0.22025376151630366,
+        0.6509554692917086
+      ],
+      "camera_pitch_deg": 23.260088376023326
+    },
+    {
+      "car": "2024_10_04_09_44_13_anonymous _sedan",
+      "frame": "01215",
+      "split": "val",
+      "alpha_rad": 0.16537483385196428,
+      "forward_camera_cv": [
+        0.9896388763485039,
+        -0.01287679066756016,
+        -0.1430005667883171
+      ],
+      "camera_pitch_deg": 18.291042750974796
+    },
+    {
+      "car": "2024_10_04_09_44_13_anonymous _sedan",
+      "frame": "01301",
+      "split": "val",
+      "alpha_rad": 1.5388668181313576,
+      "forward_camera_cv": [
+        -0.02954047070795411,
+        0.36036567745472187,
+        -0.9323433861089829
+      ],
+      "camera_pitch_deg": 21.155638581755294
+    }
+  ]
+}

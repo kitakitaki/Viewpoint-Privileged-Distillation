@@ -1,0 +1,19 @@
+{
+  "seed": 42,
+  "source": "vkitti",
+  "coordinate_weight": 0.1,
+  "epochs": 15,
+  "project_auxiliary_gradient": false,
+  "primary_batch": 16,
+  "auxiliary_batch": 8,
+  "auxiliary_images": 3382,
+  "learning_rate": 0.0003,
+  "geometry_distillation_weight": 0.1,
+  "affinity_weight": 0.5,
+  "coordinate_reference_length": 4.5,
+  "angle_head": false,
+  "rays": false,
+  "inference": "one five-input shape network; training coordinate head removed",
+  "selection": "Scene18 depth shape only; existing v8 test conditions are reported diagnostics, not fresh confirmation",
+  "source_sha256": "49de972eaf0cf1ab51be662a3a54531bd1ac40b6b0ca5953b5270dcb20b3193a"
+}

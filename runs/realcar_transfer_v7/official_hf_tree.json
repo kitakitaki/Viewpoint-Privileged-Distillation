@@ -1,0 +1,26 @@
+[
+  {
+    "type": "file",
+    "oid": "5ccde4ecff5c792b08927793d48bdd38120fce45",
+    "size": 2559,
+    "path": ".gitattributes"
+  },
+  {
+    "type": "file",
+    "oid": "154df8298fab5ecf322016157858e08cd1bccbe1",
+    "size": 28,
+    "path": "README.md"
+  },
+  {
+    "type": "file",
+    "oid": "8c632bcf8a7857e12d2c7a170305f2dcee62c70d",
+    "size": 170680583,
+    "lfs": {
+      "oid": "9109844bdf4f614407df06e9087bff7cd5b739dfd0d11701df8b886b4b1d1632",
+      "size": 170680583,
+      "pointerSize": 134
+    },
+    "xetHash": "752ab281a038f0596725f322a4d657525f0811e7424164634539142176ba4fb4",
+    "path": "annotation200.xlsx"
+  }
+]

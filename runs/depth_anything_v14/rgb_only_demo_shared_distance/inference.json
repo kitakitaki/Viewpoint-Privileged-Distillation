@@ -1,0 +1,37 @@
+{
+  "image": "data/kitti_confirmation_v13/training/image_2/000009.png",
+  "seed": 42,
+  "mean_mode": "shared_distance",
+  "vehicles": [
+    {
+      "id": 1,
+      "class_name": "car",
+      "score": 0.9874947667121887,
+      "box": [
+        595,
+        170,
+        663,
+        238
+      ],
+      "mean_offset_m": -2.7729814052581787
+    }
+  ],
+  "shape_checkpoints": [
+    {
+      "path": "runs\\depth_anything_v14\\exports\\studentD_seed42\\depth_only.pt",
+      "sha256": "d83df93999927b3dba0615fed7591b82eb08863457af3f6328357aeb40e2581a"
+    },
+    {
+      "path": "runs\\depth_anything_v14\\exports\\aux_real_seed42\\depth_only.pt",
+      "sha256": "1842387bbbc8452ea194c13c21ae873612e607fc14d4639ddc3de1b76945d1e2"
+    }
+  ],
+  "coefficient": 0.25,
+  "input_channels": 5,
+  "ground_truth_read": false,
+  "angle_network": false,
+  "angle_input": false,
+  "camera_intrinsics_input": false,
+  "background_unchanged": true,
+  "native_predicted_mask_centering": true
+}

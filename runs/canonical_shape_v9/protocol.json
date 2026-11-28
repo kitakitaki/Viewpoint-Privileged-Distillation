@@ -1,0 +1,54 @@
+{
+  "created_local": "2026-11-26",
+  "question": "Do dense length-normalized vehicle-frame coordinates transfer real shape knowledge into an angle-free road depth student?",
+  "data": {
+    "real_source": "data/realcar_v9",
+    "canonical_train_images": 466,
+    "canonical_train_cars": 18,
+    "canonical_val_images": 83,
+    "canonical_test_images": 60
+  },
+  "axes": [
+    "left",
+    "up",
+    "forward"
+  ],
+  "normalization": "4.5 * object-frame coordinates / vehicle length; common scan scale cancels",
+  "road_convention": {
+    "rotation_matrix_order": "Rz @ Ry @ Rx",
+    "translation_anchor": "bottom-center",
+    "audit_training_tracks": 120
+  },
+  "inference": "one RGB,D0/80,mask network; no angle/ray/coordinate head at inference",
+  "training": {
+    "seed42_pilot": true,
+    "sources": [
+      "none",
+      "real",
+      "vkitti"
+    ],
+    "epochs": 15,
+    "batch_primary": 16,
+    "batch_auxiliary": 8,
+    "learning_rate": 0.0003,
+    "geometry_teacher": "frozen v5 D",
+    "geometry_weight": 0.1,
+    "affinity_weight": 0.5,
+    "coordinate_weight": 0.1,
+    "coordinate_loss": "masked 3-channel L1 plus twice adjacent gradient loss",
+    "initialization": "same v5 B teacher"
+  },
+  "next_candidate_if_needed": "gradient-conflict projection, same algorithm and budget for both auxiliary sources",
+  "selection": "Scene18 only; freeze before seeds 7,123",
+  "reported_diagnostics": [
+    "Scene20 clone Camera0",
+    "Scene20 clone Camera1",
+    "Scene20 15-deg-right Camera0, already used in v8"
+  ],
+  "fresh_confirmation": [
+    "Scene20 30-deg-right Camera0; no refiner scores inspected",
+    "Scene20 overcast Camera0; no refiner scores inspected"
+  ],
+  "success": "three-seed real mean beats original and both matched no-real controls on road shape error, inspect seed consistency and fresh condition; retain predicted-mask and full-depth metrics",
+  "reference": "https://openaccess.thecvf.com/content_CVPR_2019/html/Wang_Normalized_Object_Coordinate_Space_for_Category-Level_6D_Object_Pose_and_CVPR_2019_paper.html"
+}

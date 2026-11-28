@@ -1,0 +1,63 @@
+{
+  "created_utc": "2026-11-27T13:34:23.667574+00:00",
+  "purpose": "external general-depth comparison and matched refinement on a strong frozen prior",
+  "prior": "official DA-V2 Metric Outdoor Base, input518 max_depth80, no test-GT scale/shift alignment",
+  "external_models": [
+    "original DepthNet",
+    "existing v12 whole-image refinement, seeds42/7/123",
+    "DA-V2 metric Small",
+    "DA-V2 metric Base"
+  ],
+  "cohort": "same fixed 627 cars/264 images/279410 points in v13; all models evaluated at recovered original-image laser pixels",
+  "primary_metrics": [
+    "vehicle-instance equal absolute MAE/m",
+    "vehicle-instance equal centered shape MAE/m"
+  ],
+  "secondary": [
+    "mean distance error/m",
+    "AbsRel",
+    "per-instance RMSE/m",
+    "normalized shape MAE",
+    "depth-order accuracy"
+  ],
+  "strong_prior_recipe": "zero-initialized additive shape residual preserving DA prior; same architecture and masks across arms",
+  "teachers": [
+    "B no angle",
+    "D true alpha"
+  ],
+  "students": [
+    "direct",
+    "B distill",
+    "D distill"
+  ],
+  "real_adaptation": [
+    "no auxiliary shape loss",
+    "extra road relative shapes",
+    "jointly reprojected real RGB-D relative shapes"
+  ],
+  "seeds": [
+    42,
+    7,
+    123
+  ],
+  "epochs": 15,
+  "batch_primary": 16,
+  "batch_auxiliary": 8,
+  "learning_rate": 0.0003,
+  "head_learning_rate": 0.0001,
+  "KD_geometry_weight": 0.1,
+  "affinity_weight": 0.5,
+  "auxiliary_shape_weight": 0.1,
+  "view_head_weight": 0.05,
+  "fusion": 0.25,
+  "shared_mean_offset": "trained on DA road priors only, including zero initialization as validation candidate; shared/frozen between shape comparisons",
+  "selection": "lowest Scene18 validation metric including epoch0; fusion .25 fixed from previous recipe; no KITTI training or tuning",
+  "virtual_scene_role": "official DA metric training list contains Scene18 and Scene20; virtual figures are in-domain diagnostics",
+  "test_role": "existing KITTI diagnostic cohort, no new independent cohort claim",
+  "source_hashes": {
+    "prepare_depth_anything_v14.py": "a97a73e69f1f2aa8321fd3619b091425dfe543da08c4865c743bb33056cca7b1",
+    "prepare_reprojected_real_v12.py": "54767ef6f897e373adc7de5e2a1819f77c7f6c6110c44a3a3c235320fba04f7f",
+    "depth_anything_v14.py": "5a88c3f4a748320e5f3a3e5d92ef53b4225097fd710985e165be65499fe78781"
+  },
+  "training_source_sha256": "111fa653ea0e1757ac38c43f0ed92519c368c59949126c8e7a6f439390350df2"
+}

@@ -1,0 +1,17 @@
+{
+  "cars": 627,
+  "images": 264,
+  "points": 279410,
+  "absolute_mae_m": 2.550434257496487,
+  "shape_mae_m": 0.32701622486779947,
+  "mean_distance_error_m": 2.505802282305996,
+  "absrel": 0.14001260386509568,
+  "rmse_m": 2.6334408397594706,
+  "normalized_shape_mae": 0.4712408504892955,
+  "depth_order_accuracy": 0.8212287250633523,
+  "averaging": "vehicle-instance equal; same fixed reference pixels; raw metres without GT alignment",
+  "model": "ours_seed123",
+  "output_resolution": "original image; current refiner uses deployment PIL residual paste",
+  "test_GT_alignment": false,
+  "cohort": "runs/kitti_confirmation_v13/vehicles.json"
+}

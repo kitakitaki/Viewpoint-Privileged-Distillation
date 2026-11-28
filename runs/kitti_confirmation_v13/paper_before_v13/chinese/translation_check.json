@@ -1,0 +1,32 @@
+{
+  "source": "../paper.tex",
+  "translation": "paper_zh.tex",
+  "source_sha256": "351a0408dd154d2dcc5acda72db2a9d56ea429c07c9fcf2466cb5f6ba3b67464",
+  "translation_sha256": "881b7d918873ec9fb2b91268b2f8a55267a53949f47c57ca860e83ea0f84675d",
+  "equations_identical": 12,
+  "structure_counts": {
+    "sections": [
+      5,
+      5
+    ],
+    "subsections": [
+      13,
+      13
+    ],
+    "tables": [
+      7,
+      7
+    ],
+    "figures": [
+      1,
+      1
+    ],
+    "references": [
+      6,
+      6
+    ]
+  },
+  "decimal_multisets_identical": true,
+  "decimal_occurrences": 239,
+  "official_class_unchanged": true
+}

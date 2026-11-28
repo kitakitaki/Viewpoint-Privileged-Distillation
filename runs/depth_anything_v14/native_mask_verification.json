@@ -1,0 +1,7 @@
+{
+  "cars": 627,
+  "images": 264,
+  "original_mask_pixels_match": true,
+  "original_boxes_and_scores_match": true,
+  "detector_unchanged": true
+}

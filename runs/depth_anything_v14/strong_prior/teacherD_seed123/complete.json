@@ -1,0 +1,6 @@
+{
+  "kind": "teacherD",
+  "seed": 123,
+  "epochs": 15,
+  "best_validation_shape_mae_m": 0.3244179760091868
+}

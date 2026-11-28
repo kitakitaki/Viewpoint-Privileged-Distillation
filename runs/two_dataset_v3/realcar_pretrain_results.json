@@ -1,0 +1,38 @@
+{
+  "B": {
+    "val": {
+      "standardized_shape_mae": 0.6570547488518059,
+      "flat_mae": 0.7263457966037095,
+      "rois": 64
+    },
+    "test": {
+      "standardized_shape_mae": 0.7065093425805109,
+      "flat_mae": 0.7666760777172289,
+      "rois": 57
+    }
+  },
+  "C": {
+    "val": {
+      "standardized_shape_mae": 0.6659622173756361,
+      "flat_mae": 0.7263457966037095,
+      "rois": 64
+    },
+    "test": {
+      "standardized_shape_mae": 0.7115551871165895,
+      "flat_mae": 0.7666760777172289,
+      "rois": 57
+    }
+  },
+  "D": {
+    "val": {
+      "standardized_shape_mae": 0.6663240832276642,
+      "flat_mae": 0.7263457966037095,
+      "rois": 64
+    },
+    "test": {
+      "standardized_shape_mae": 0.7122455108584019,
+      "flat_mae": 0.7666760777172289,
+      "rois": 57
+    }
+  }
+}

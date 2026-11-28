@@ -1,0 +1,9 @@
+{
+  "maximum_3d_inverse_error": 5.329070518200751e-15,
+  "maximum_angle_error_rad": 4.440892098500626e-16,
+  "training_cars": 18,
+  "images": 12,
+  "held_out_car_leakage": false,
+  "inference_uses_renderer": false,
+  "depth_input": "frozen RGB depth network on composite scene; no measured depth input"
+}

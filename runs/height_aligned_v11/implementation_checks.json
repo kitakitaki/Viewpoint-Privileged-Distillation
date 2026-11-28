@@ -1,0 +1,6 @@
+{
+  "inverse_reconstruction": true,
+  "horizontal_camera_identity": true,
+  "common_scale_cancellation": true,
+  "inference_metadata_required": false
+}

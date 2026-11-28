@@ -1,0 +1,26 @@
+{
+  "baseline": {
+    "frames": 120,
+    "observations": 565,
+    "shape_mae_m": 0.9274580294677482,
+    "difference8_mae_m": 0.6217504428617194,
+    "full_absrel": 0.2786142625319208,
+    "full_rmse_m": 8.593575139414694
+  },
+  "plain": {
+    "frames": 120,
+    "observations": 565,
+    "shape_mae_m": 0.9164471976797205,
+    "difference8_mae_m": 0.6177322761477095,
+    "full_absrel": 0.2785994572669872,
+    "full_rmse_m": 8.593245278019936
+  },
+  "angle": {
+    "frames": 120,
+    "observations": 565,
+    "shape_mae_m": 0.9149672268256381,
+    "difference8_mae_m": 0.615870828603485,
+    "full_absrel": 0.2787257626453919,
+    "full_rmse_m": 8.593922819985686
+  }
+}

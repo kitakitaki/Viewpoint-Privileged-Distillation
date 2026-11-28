@@ -1,0 +1,1452 @@
+{
+  "source": "https://europe.naverlabs.com/proxy-virtual-worlds-vkitti-2/",
+  "archive": "vkitti_2.0.3_textgt.tar.gz",
+  "md5": "855f7f37746e5508f094e522c9cf41f4",
+  "angle_bin_edges_deg": [
+    -180,
+    -135,
+    -90,
+    -45,
+    0,
+    45,
+    90,
+    135,
+    180
+  ],
+  "scene_conditions": {
+    "Scene01/15-deg-left": {
+      "pose_rows": 14244,
+      "camera_0": 7121,
+      "pose_bbox_match": 14244,
+      "alpha_outside_pi": 1891,
+      "camera_1": 7123,
+      "bbox_rows": 14244,
+      "pose_without_bbox": 0,
+      "bbox_without_pose": 0,
+      "track_ids": 92,
+      "angle_bin_counts": [
+        914,
+        3519,
+        700,
+        788,
+        216,
+        837,
+        5080,
+        2190
+      ],
+      "vehicle_class_counts": {
+        "Car": 13424,
+        "Van": 568,
+        "Truck": 252
+      },
+      "raw_alpha_min": -3.737987,
+      "raw_alpha_max": 3.441271
+    },
+    "Scene01/15-deg-right": {
+      "pose_rows": 13069,
+      "camera_0": 6563,
+      "pose_bbox_match": 13069,
+      "alpha_outside_pi": 554,
+      "camera_1": 6506,
+      "bbox_rows": 13069,
+      "pose_without_bbox": 0,
+      "bbox_without_pose": 0,
+      "track_ids": 90,
+      "angle_bin_counts": [
+        764,
+        3157,
+        669,
+        968,
+        124,
+        655,
+        4594,
+        2138
+      ],
+      "vehicle_class_counts": {
+        "Car": 12216,
+        "Van": 596,
+        "Truck": 257
+      },
+      "raw_alpha_min": -3.901629,
+      "raw_alpha_max": 3.703013
+    },
+    "Scene01/30-deg-left": {
+      "pose_rows": 13579,
+      "camera_0": 6738,
+      "pose_bbox_match": 13579,
+      "alpha_outside_pi": 1507,
+      "camera_1": 6841,
+      "bbox_rows": 13579,
+      "pose_without_bbox": 0,
+      "bbox_without_pose": 0,
+      "track_ids": 83,
+      "angle_bin_counts": [
+        949,
+        3559,
+        710,
+        155,
+        228,
+        989,
+        5227,
+        1762
+      ],
+      "vehicle_class_counts": {
+        "Car": 12962,
+        "Van": 459,
+        "Truck": 158
+      },
+      "raw_alpha_min": -3.703629,
+      "raw_alpha_max": 3.419656
+    },
+    "Scene01/30-deg-right": {
+      "pose_rows": 11732,
+      "camera_0": 5906,
+      "pose_bbox_match": 11732,
+      "alpha_outside_pi": 503,
+      "camera_1": 5826,
+      "bbox_rows": 11732,
+      "pose_without_bbox": 0,
+      "bbox_without_pose": 0,
+      "track_ids": 84,
+      "angle_bin_counts": [
+        646,
+        3130,
+        619,
+        968,
+        61,
+        458,
+        3653,
+        2197
+      ],
+      "vehicle_class_counts": {
+        "Car": 10942,
+        "Van": 544,
+        "Truck": 246
+      },
+      "raw_alpha_min": -3.845974,
+      "raw_alpha_max": 3.738512
+    },
+    "Scene01/clone": {
+      "pose_rows": 13900,
+      "camera_0": 6947,
+      "pose_bbox_match": 13900,
+      "alpha_outside_pi": 806,
+      "camera_1": 6953,
+      "bbox_rows": 13900,
+      "pose_without_bbox": 0,
+      "bbox_without_pose": 0,
+      "track_ids": 93,
+      "angle_bin_counts": [
+        871,
+        3272,
+        691,
+        966,
+        206,
+        770,
+        4959,
+        2165
+      ],
+      "vehicle_class_counts": {
+        "Car": 12997,
+        "Van": 640,
+        "Truck": 263
+      },
+      "raw_alpha_min": -4.003657,
+      "raw_alpha_max": 3.543089
+    },
+    "Scene01/fog": {
+      "pose_rows": 13900,
+      "camera_0": 6947,
+      "pose_bbox_match": 13900,
+      "alpha_outside_pi": 806,
+      "camera_1": 6953,
+      "bbox_rows": 13900,
+      "pose_without_bbox": 0,
+      "bbox_without_pose": 0,
+      "track_ids": 93,
+      "angle_bin_counts": [
+        871,
+        3272,
+        691,
+        966,
+        206,
+        770,
+        4959,
+        2165
+      ],
+      "vehicle_class_counts": {
+        "Car": 12997,
+        "Van": 640,
+        "Truck": 263
+      },
+      "raw_alpha_min": -4.003657,
+      "raw_alpha_max": 3.543089
+    },
+    "Scene01/morning": {
+      "pose_rows": 13900,
+      "camera_0": 6947,
+      "pose_bbox_match": 13900,
+      "alpha_outside_pi": 806,
+      "camera_1": 6953,
+      "bbox_rows": 13900,
+      "pose_without_bbox": 0,
+      "bbox_without_pose": 0,
+      "track_ids": 93,
+      "angle_bin_counts": [
+        871,
+        3272,
+        691,
+        966,
+        206,
+        770,
+        4959,
+        2165
+      ],
+      "vehicle_class_counts": {
+        "Car": 12997,
+        "Van": 640,
+        "Truck": 263
+      },
+      "raw_alpha_min": -4.003657,
+      "raw_alpha_max": 3.543089
+    },
+    "Scene01/overcast": {
+      "pose_rows": 13900,
+      "camera_0": 6947,
+      "pose_bbox_match": 13900,
+      "alpha_outside_pi": 806,
+      "camera_1": 6953,
+      "bbox_rows": 13900,
+      "pose_without_bbox": 0,
+      "bbox_without_pose": 0,
+      "track_ids": 93,
+      "angle_bin_counts": [
+        871,
+        3272,
+        691,
+        966,
+        206,
+        770,
+        4959,
+        2165
+      ],
+      "vehicle_class_counts": {
+        "Car": 12997,
+        "Van": 640,
+        "Truck": 263
+      },
+      "raw_alpha_min": -4.003657,
+      "raw_alpha_max": 3.543089
+    },
+    "Scene01/rain": {
+      "pose_rows": 13900,
+      "camera_0": 6947,
+      "pose_bbox_match": 13900,
+      "alpha_outside_pi": 806,
+      "camera_1": 6953,
+      "bbox_rows": 13900,
+      "pose_without_bbox": 0,
+      "bbox_without_pose": 0,
+      "track_ids": 93,
+      "angle_bin_counts": [
+        871,
+        3272,
+        691,
+        966,
+        206,
+        770,
+        4959,
+        2165
+      ],
+      "vehicle_class_counts": {
+        "Car": 12997,
+        "Van": 640,
+        "Truck": 263
+      },
+      "raw_alpha_min": -4.003657,
+      "raw_alpha_max": 3.543089
+    },
+    "Scene01/sunset": {
+      "pose_rows": 13900,
+      "camera_0": 6947,
+      "pose_bbox_match": 13900,
+      "alpha_outside_pi": 806,
+      "camera_1": 6953,
+      "bbox_rows": 13900,
+      "pose_without_bbox": 0,
+      "bbox_without_pose": 0,
+      "track_ids": 93,
+      "angle_bin_counts": [
+        871,
+        3272,
+        691,
+        966,
+        206,
+        770,
+        4959,
+        2165
+      ],
+      "vehicle_class_counts": {
+        "Car": 12997,
+        "Van": 640,
+        "Truck": 263
+      },
+      "raw_alpha_min": -4.003657,
+      "raw_alpha_max": 3.543089
+    },
+    "Scene02/15-deg-left": {
+      "pose_rows": 3015,
+      "camera_0": 1505,
+      "pose_bbox_match": 3015,
+      "camera_1": 1510,
+      "alpha_outside_pi": 304,
+      "bbox_rows": 3015,
+      "pose_without_bbox": 0,
+      "bbox_without_pose": 0,
+      "track_ids": 16,
+      "angle_bin_counts": [
+        16,
+        190,
+        174,
+        54,
+        60,
+        38,
+        1836,
+        647
+      ],
+      "vehicle_class_counts": {
+        "Car": 2769,
+        "Van": 100,
+        "Truck": 146
+      },
+      "raw_alpha_min": -3.602491,
+      "raw_alpha_max": 2.845129
+    },
+    "Scene02/15-deg-right": {
+      "pose_rows": 3151,
+      "camera_0": 1576,
+      "pose_bbox_match": 3151,
+      "camera_1": 1575,
+      "alpha_outside_pi": 91,
+      "bbox_rows": 3151,
+      "pose_without_bbox": 0,
+      "bbox_without_pose": 0,
+      "track_ids": 15,
+      "angle_bin_counts": [
+        50,
+        190,
+        173,
+        54,
+        60,
+        38,
+        1780,
+        806
+      ],
+      "vehicle_class_counts": {
+        "Car": 2791,
+        "Van": 209,
+        "Truck": 151
+      },
+      "raw_alpha_min": -3.566721,
+      "raw_alpha_max": 3.119818
+    },
+    "Scene02/30-deg-left": {
+      "pose_rows": 2765,
+      "camera_0": 1376,
+      "pose_bbox_match": 2765,
+      "camera_1": 1389,
+      "alpha_outside_pi": 149,
+      "bbox_rows": 2765,
+      "pose_without_bbox": 0,
+      "bbox_without_pose": 0,
+      "track_ids": 16,
+      "angle_bin_counts": [
+        14,
+        151,
+        173,
+        54,
+        60,
+        38,
+        1830,
+        445
+      ],
+      "vehicle_class_counts": {
+        "Car": 2573,
+        "Van": 69,
+        "Truck": 123
+      },
+      "raw_alpha_min": -3.717995,
+      "raw_alpha_max": 2.926968
+    },
+    "Scene02/30-deg-right": {
+      "pose_rows": 2875,
+      "camera_0": 1438,
+      "pose_bbox_match": 2875,
+      "camera_1": 1437,
+      "alpha_outside_pi": 13,
+      "bbox_rows": 2875,
+      "pose_without_bbox": 0,
+      "bbox_without_pose": 0,
+      "track_ids": 13,
+      "angle_bin_counts": [
+        45,
+        156,
+        155,
+        34,
+        0,
+        0,
+        1720,
+        765
+      ],
+      "vehicle_class_counts": {
+        "Car": 2554,
+        "Van": 193,
+        "Truck": 128
+      },
+      "raw_alpha_min": -3.292447,
+      "raw_alpha_max": 3.142921
+    },
+    "Scene02/clone": {
+      "pose_rows": 3246,
+      "camera_0": 1621,
+      "pose_bbox_match": 3246,
+      "camera_1": 1625,
+      "alpha_outside_pi": 479,
+      "bbox_rows": 3246,
+      "pose_without_bbox": 0,
+      "bbox_without_pose": 0,
+      "track_ids": 17,
+      "angle_bin_counts": [
+        34,
+        190,
+        174,
+        54,
+        60,
+        38,
+        1835,
+        861
+      ],
+      "vehicle_class_counts": {
+        "Car": 2859,
+        "Van": 219,
+        "Truck": 168
+      },
+      "raw_alpha_min": -3.748644,
+      "raw_alpha_max": 2.950511
+    },
+    "Scene02/fog": {
+      "pose_rows": 3246,
+      "camera_0": 1621,
+      "pose_bbox_match": 3246,
+      "camera_1": 1625,
+      "alpha_outside_pi": 479,
+      "bbox_rows": 3246,
+      "pose_without_bbox": 0,
+      "bbox_without_pose": 0,
+      "track_ids": 17,
+      "angle_bin_counts": [
+        34,
+        190,
+        174,
+        54,
+        60,
+        38,
+        1835,
+        861
+      ],
+      "vehicle_class_counts": {
+        "Car": 2859,
+        "Van": 219,
+        "Truck": 168
+      },
+      "raw_alpha_min": -3.748644,
+      "raw_alpha_max": 2.950511
+    },
+    "Scene02/morning": {
+      "pose_rows": 3246,
+      "camera_0": 1621,
+      "pose_bbox_match": 3246,
+      "camera_1": 1625,
+      "alpha_outside_pi": 479,
+      "bbox_rows": 3246,
+      "pose_without_bbox": 0,
+      "bbox_without_pose": 0,
+      "track_ids": 17,
+      "angle_bin_counts": [
+        34,
+        190,
+        174,
+        54,
+        60,
+        38,
+        1835,
+        861
+      ],
+      "vehicle_class_counts": {
+        "Car": 2859,
+        "Van": 219,
+        "Truck": 168
+      },
+      "raw_alpha_min": -3.748644,
+      "raw_alpha_max": 2.950511
+    },
+    "Scene02/overcast": {
+      "pose_rows": 3246,
+      "camera_0": 1621,
+      "pose_bbox_match": 3246,
+      "camera_1": 1625,
+      "alpha_outside_pi": 479,
+      "bbox_rows": 3246,
+      "pose_without_bbox": 0,
+      "bbox_without_pose": 0,
+      "track_ids": 17,
+      "angle_bin_counts": [
+        34,
+        190,
+        174,
+        54,
+        60,
+        38,
+        1835,
+        861
+      ],
+      "vehicle_class_counts": {
+        "Car": 2859,
+        "Van": 219,
+        "Truck": 168
+      },
+      "raw_alpha_min": -3.748644,
+      "raw_alpha_max": 2.950511
+    },
+    "Scene02/rain": {
+      "pose_rows": 3246,
+      "camera_0": 1621,
+      "pose_bbox_match": 3246,
+      "camera_1": 1625,
+      "alpha_outside_pi": 479,
+      "bbox_rows": 3246,
+      "pose_without_bbox": 0,
+      "bbox_without_pose": 0,
+      "track_ids": 17,
+      "angle_bin_counts": [
+        34,
+        190,
+        174,
+        54,
+        60,
+        38,
+        1835,
+        861
+      ],
+      "vehicle_class_counts": {
+        "Car": 2859,
+        "Van": 219,
+        "Truck": 168
+      },
+      "raw_alpha_min": -3.748644,
+      "raw_alpha_max": 2.950511
+    },
+    "Scene02/sunset": {
+      "pose_rows": 3246,
+      "camera_0": 1621,
+      "pose_bbox_match": 3246,
+      "camera_1": 1625,
+      "alpha_outside_pi": 479,
+      "bbox_rows": 3246,
+      "pose_without_bbox": 0,
+      "bbox_without_pose": 0,
+      "track_ids": 17,
+      "angle_bin_counts": [
+        34,
+        190,
+        174,
+        54,
+        60,
+        38,
+        1835,
+        861
+      ],
+      "vehicle_class_counts": {
+        "Car": 2859,
+        "Van": 219,
+        "Truck": 168
+      },
+      "raw_alpha_min": -3.748644,
+      "raw_alpha_max": 2.950511
+    },
+    "Scene06/15-deg-left": {
+      "pose_rows": 1389,
+      "camera_0": 688,
+      "pose_bbox_match": 1389,
+      "camera_1": 701,
+      "bbox_rows": 1389,
+      "pose_without_bbox": 0,
+      "bbox_without_pose": 0,
+      "track_ids": 15,
+      "angle_bin_counts": [
+        166,
+        1031,
+        0,
+        0,
+        0,
+        0,
+        176,
+        16
+      ],
+      "vehicle_class_counts": {
+        "Car": 981,
+        "Truck": 205,
+        "Van": 203
+      },
+      "raw_alpha_min": -2.824801,
+      "raw_alpha_max": 2.895674
+    },
+    "Scene06/15-deg-right": {
+      "pose_rows": 1474,
+      "camera_0": 738,
+      "pose_bbox_match": 1474,
+      "camera_1": 736,
+      "alpha_outside_pi": 6,
+      "bbox_rows": 1474,
+      "pose_without_bbox": 0,
+      "bbox_without_pose": 0,
+      "track_ids": 15,
+      "angle_bin_counts": [
+        234,
+        1086,
+        0,
+        0,
+        0,
+        0,
+        139,
+        15
+      ],
+      "vehicle_class_counts": {
+        "Car": 1079,
+        "Truck": 173,
+        "Van": 222
+      },
+      "raw_alpha_min": -3.244606,
+      "raw_alpha_max": 2.740923
+    },
+    "Scene06/30-deg-left": {
+      "pose_rows": 951,
+      "camera_0": 463,
+      "pose_bbox_match": 951,
+      "camera_1": 488,
+      "bbox_rows": 951,
+      "pose_without_bbox": 0,
+      "bbox_without_pose": 0,
+      "track_ids": 15,
+      "angle_bin_counts": [
+        0,
+        754,
+        0,
+        0,
+        0,
+        0,
+        181,
+        16
+      ],
+      "vehicle_class_counts": {
+        "Car": 604,
+        "Truck": 188,
+        "Van": 159
+      },
+      "raw_alpha_min": -2.282618,
+      "raw_alpha_max": 2.90371
+    },
+    "Scene06/30-deg-right": {
+      "pose_rows": 1407,
+      "camera_0": 705,
+      "pose_bbox_match": 1407,
+      "camera_1": 702,
+      "alpha_outside_pi": 6,
+      "bbox_rows": 1407,
+      "pose_without_bbox": 0,
+      "bbox_without_pose": 0,
+      "track_ids": 14,
+      "angle_bin_counts": [
+        234,
+        1086,
+        0,
+        0,
+        0,
+        0,
+        79,
+        8
+      ],
+      "vehicle_class_counts": {
+        "Car": 1072,
+        "Truck": 144,
+        "Van": 191
+      },
+      "raw_alpha_min": -3.244746,
+      "raw_alpha_max": 2.651468
+    },
+    "Scene06/clone": {
+      "pose_rows": 1501,
+      "camera_0": 749,
+      "pose_bbox_match": 1501,
+      "camera_1": 752,
+      "alpha_outside_pi": 6,
+      "bbox_rows": 1501,
+      "pose_without_bbox": 0,
+      "bbox_without_pose": 0,
+      "track_ids": 15,
+      "angle_bin_counts": [
+        231,
+        1081,
+        0,
+        0,
+        0,
+        0,
+        168,
+        21
+      ],
+      "vehicle_class_counts": {
+        "Car": 1077,
+        "Truck": 202,
+        "Van": 222
+      },
+      "raw_alpha_min": -3.244489,
+      "raw_alpha_max": 2.853637
+    },
+    "Scene06/fog": {
+      "pose_rows": 1501,
+      "camera_0": 749,
+      "pose_bbox_match": 1501,
+      "camera_1": 752,
+      "alpha_outside_pi": 6,
+      "bbox_rows": 1501,
+      "pose_without_bbox": 0,
+      "bbox_without_pose": 0,
+      "track_ids": 15,
+      "angle_bin_counts": [
+        231,
+        1081,
+        0,
+        0,
+        0,
+        0,
+        168,
+        21
+      ],
+      "vehicle_class_counts": {
+        "Car": 1077,
+        "Truck": 202,
+        "Van": 222
+      },
+      "raw_alpha_min": -3.244489,
+      "raw_alpha_max": 2.853637
+    },
+    "Scene06/morning": {
+      "pose_rows": 1501,
+      "camera_0": 749,
+      "pose_bbox_match": 1501,
+      "camera_1": 752,
+      "alpha_outside_pi": 6,
+      "bbox_rows": 1501,
+      "pose_without_bbox": 0,
+      "bbox_without_pose": 0,
+      "track_ids": 15,
+      "angle_bin_counts": [
+        231,
+        1081,
+        0,
+        0,
+        0,
+        0,
+        168,
+        21
+      ],
+      "vehicle_class_counts": {
+        "Car": 1077,
+        "Truck": 202,
+        "Van": 222
+      },
+      "raw_alpha_min": -3.244489,
+      "raw_alpha_max": 2.853637
+    },
+    "Scene06/overcast": {
+      "pose_rows": 1501,
+      "camera_0": 749,
+      "pose_bbox_match": 1501,
+      "camera_1": 752,
+      "alpha_outside_pi": 6,
+      "bbox_rows": 1501,
+      "pose_without_bbox": 0,
+      "bbox_without_pose": 0,
+      "track_ids": 15,
+      "angle_bin_counts": [
+        231,
+        1081,
+        0,
+        0,
+        0,
+        0,
+        168,
+        21
+      ],
+      "vehicle_class_counts": {
+        "Car": 1077,
+        "Truck": 202,
+        "Van": 222
+      },
+      "raw_alpha_min": -3.244489,
+      "raw_alpha_max": 2.853637
+    },
+    "Scene06/rain": {
+      "pose_rows": 1501,
+      "camera_0": 749,
+      "pose_bbox_match": 1501,
+      "camera_1": 752,
+      "alpha_outside_pi": 6,
+      "bbox_rows": 1501,
+      "pose_without_bbox": 0,
+      "bbox_without_pose": 0,
+      "track_ids": 15,
+      "angle_bin_counts": [
+        231,
+        1081,
+        0,
+        0,
+        0,
+        0,
+        168,
+        21
+      ],
+      "vehicle_class_counts": {
+        "Car": 1077,
+        "Truck": 202,
+        "Van": 222
+      },
+      "raw_alpha_min": -3.244489,
+      "raw_alpha_max": 2.853637
+    },
+    "Scene06/sunset": {
+      "pose_rows": 1501,
+      "camera_0": 749,
+      "pose_bbox_match": 1501,
+      "camera_1": 752,
+      "alpha_outside_pi": 6,
+      "bbox_rows": 1501,
+      "pose_without_bbox": 0,
+      "bbox_without_pose": 0,
+      "track_ids": 15,
+      "angle_bin_counts": [
+        231,
+        1081,
+        0,
+        0,
+        0,
+        0,
+        168,
+        21
+      ],
+      "vehicle_class_counts": {
+        "Car": 1077,
+        "Truck": 202,
+        "Van": 222
+      },
+      "raw_alpha_min": -3.244489,
+      "raw_alpha_max": 2.853637
+    },
+    "Scene18/15-deg-left": {
+      "pose_rows": 2826,
+      "camera_0": 1413,
+      "pose_bbox_match": 2826,
+      "camera_1": 1413,
+      "bbox_rows": 2826,
+      "pose_without_bbox": 0,
+      "bbox_without_pose": 0,
+      "track_ids": 21,
+      "angle_bin_counts": [
+        0,
+        275,
+        1981,
+        8,
+        0,
+        0,
+        547,
+        15
+      ],
+      "vehicle_class_counts": {
+        "Car": 2708,
+        "Van": 118
+      },
+      "raw_alpha_min": -1.623939,
+      "raw_alpha_max": 2.455506
+    },
+    "Scene18/15-deg-right": {
+      "pose_rows": 2741,
+      "camera_0": 1383,
+      "pose_bbox_match": 2741,
+      "camera_1": 1358,
+      "bbox_rows": 2741,
+      "pose_without_bbox": 0,
+      "bbox_without_pose": 0,
+      "track_ids": 21,
+      "angle_bin_counts": [
+        0,
+        278,
+        1969,
+        0,
+        0,
+        0,
+        494,
+        0
+      ],
+      "vehicle_class_counts": {
+        "Car": 2638,
+        "Van": 103
+      },
+      "raw_alpha_min": -1.624119,
+      "raw_alpha_max": 2.152612
+    },
+    "Scene18/30-deg-left": {
+      "pose_rows": 2826,
+      "camera_0": 1413,
+      "pose_bbox_match": 2826,
+      "camera_1": 1413,
+      "bbox_rows": 2826,
+      "pose_without_bbox": 0,
+      "bbox_without_pose": 0,
+      "track_ids": 21,
+      "angle_bin_counts": [
+        0,
+        272,
+        1982,
+        10,
+        0,
+        0,
+        546,
+        16
+      ],
+      "vehicle_class_counts": {
+        "Car": 2708,
+        "Van": 118
+      },
+      "raw_alpha_min": -1.623688,
+      "raw_alpha_max": 2.462645
+    },
+    "Scene18/30-deg-right": {
+      "pose_rows": 2107,
+      "camera_0": 1069,
+      "pose_bbox_match": 2107,
+      "camera_1": 1038,
+      "bbox_rows": 2107,
+      "pose_without_bbox": 0,
+      "bbox_without_pose": 0,
+      "track_ids": 21,
+      "angle_bin_counts": [
+        0,
+        280,
+        1568,
+        0,
+        0,
+        0,
+        259,
+        0
+      ],
+      "vehicle_class_counts": {
+        "Car": 2050,
+        "Van": 57
+      },
+      "raw_alpha_min": -1.62404,
+      "raw_alpha_max": 1.858196
+    },
+    "Scene18/clone": {
+      "pose_rows": 2826,
+      "camera_0": 1413,
+      "pose_bbox_match": 2826,
+      "camera_1": 1413,
+      "bbox_rows": 2826,
+      "pose_without_bbox": 0,
+      "bbox_without_pose": 0,
+      "track_ids": 21,
+      "angle_bin_counts": [
+        0,
+        276,
+        1988,
+        0,
+        0,
+        0,
+        548,
+        14
+      ],
+      "vehicle_class_counts": {
+        "Car": 2708,
+        "Van": 118
+      },
+      "raw_alpha_min": -1.624085,
+      "raw_alpha_max": 2.447352
+    },
+    "Scene18/fog": {
+      "pose_rows": 2826,
+      "camera_0": 1413,
+      "pose_bbox_match": 2826,
+      "camera_1": 1413,
+      "bbox_rows": 2826,
+      "pose_without_bbox": 0,
+      "bbox_without_pose": 0,
+      "track_ids": 21,
+      "angle_bin_counts": [
+        0,
+        276,
+        1988,
+        0,
+        0,
+        0,
+        548,
+        14
+      ],
+      "vehicle_class_counts": {
+        "Car": 2708,
+        "Van": 118
+      },
+      "raw_alpha_min": -1.624085,
+      "raw_alpha_max": 2.447352
+    },
+    "Scene18/morning": {
+      "pose_rows": 2826,
+      "camera_0": 1413,
+      "pose_bbox_match": 2826,
+      "camera_1": 1413,
+      "bbox_rows": 2826,
+      "pose_without_bbox": 0,
+      "bbox_without_pose": 0,
+      "track_ids": 21,
+      "angle_bin_counts": [
+        0,
+        276,
+        1988,
+        0,
+        0,
+        0,
+        548,
+        14
+      ],
+      "vehicle_class_counts": {
+        "Car": 2708,
+        "Van": 118
+      },
+      "raw_alpha_min": -1.624085,
+      "raw_alpha_max": 2.447352
+    },
+    "Scene18/overcast": {
+      "pose_rows": 2826,
+      "camera_0": 1413,
+      "pose_bbox_match": 2826,
+      "camera_1": 1413,
+      "bbox_rows": 2826,
+      "pose_without_bbox": 0,
+      "bbox_without_pose": 0,
+      "track_ids": 21,
+      "angle_bin_counts": [
+        0,
+        276,
+        1988,
+        0,
+        0,
+        0,
+        548,
+        14
+      ],
+      "vehicle_class_counts": {
+        "Car": 2708,
+        "Van": 118
+      },
+      "raw_alpha_min": -1.624085,
+      "raw_alpha_max": 2.447352
+    },
+    "Scene18/rain": {
+      "pose_rows": 2826,
+      "camera_0": 1413,
+      "pose_bbox_match": 2826,
+      "camera_1": 1413,
+      "bbox_rows": 2826,
+      "pose_without_bbox": 0,
+      "bbox_without_pose": 0,
+      "track_ids": 21,
+      "angle_bin_counts": [
+        0,
+        276,
+        1988,
+        0,
+        0,
+        0,
+        548,
+        14
+      ],
+      "vehicle_class_counts": {
+        "Car": 2708,
+        "Van": 118
+      },
+      "raw_alpha_min": -1.624085,
+      "raw_alpha_max": 2.447352
+    },
+    "Scene18/sunset": {
+      "pose_rows": 2826,
+      "camera_0": 1413,
+      "pose_bbox_match": 2826,
+      "camera_1": 1413,
+      "bbox_rows": 2826,
+      "pose_without_bbox": 0,
+      "bbox_without_pose": 0,
+      "track_ids": 21,
+      "angle_bin_counts": [
+        0,
+        276,
+        1988,
+        0,
+        0,
+        0,
+        548,
+        14
+      ],
+      "vehicle_class_counts": {
+        "Car": 2708,
+        "Van": 118
+      },
+      "raw_alpha_min": -1.624085,
+      "raw_alpha_max": 2.447352
+    },
+    "Scene20/15-deg-left": {
+      "pose_rows": 33609,
+      "camera_0": 16636,
+      "pose_bbox_match": 33609,
+      "camera_1": 16973,
+      "bbox_rows": 33609,
+      "pose_without_bbox": 0,
+      "bbox_without_pose": 0,
+      "track_ids": 127,
+      "angle_bin_counts": [
+        0,
+        12224,
+        20633,
+        599,
+        13,
+        5,
+        62,
+        73
+      ],
+      "vehicle_class_counts": {
+        "Car": 30313,
+        "Van": 3006,
+        "Truck": 290
+      },
+      "raw_alpha_min": -2.280464,
+      "raw_alpha_max": 2.636038
+    },
+    "Scene20/15-deg-right": {
+      "pose_rows": 31805,
+      "camera_0": 15776,
+      "pose_bbox_match": 31805,
+      "camera_1": 16029,
+      "bbox_rows": 31805,
+      "pose_without_bbox": 0,
+      "bbox_without_pose": 0,
+      "track_ids": 124,
+      "angle_bin_counts": [
+        5,
+        12663,
+        19089,
+        17,
+        10,
+        1,
+        20,
+        0
+      ],
+      "vehicle_class_counts": {
+        "Car": 28823,
+        "Van": 2698,
+        "Truck": 284
+      },
+      "raw_alpha_min": -2.704375,
+      "raw_alpha_max": 2.045398
+    },
+    "Scene20/30-deg-left": {
+      "pose_rows": 34243,
+      "camera_0": 16941,
+      "pose_bbox_match": 34243,
+      "camera_1": 17302,
+      "bbox_rows": 34243,
+      "pose_without_bbox": 0,
+      "bbox_without_pose": 0,
+      "track_ids": 127,
+      "angle_bin_counts": [
+        0,
+        12600,
+        20586,
+        871,
+        17,
+        5,
+        62,
+        102
+      ],
+      "vehicle_class_counts": {
+        "Car": 30853,
+        "Van": 3100,
+        "Truck": 290
+      },
+      "raw_alpha_min": -2.067754,
+      "raw_alpha_max": 2.912501
+    },
+    "Scene20/30-deg-right": {
+      "pose_rows": 25858,
+      "camera_0": 12879,
+      "pose_bbox_match": 25858,
+      "camera_1": 12979,
+      "bbox_rows": 25858,
+      "pose_without_bbox": 0,
+      "bbox_without_pose": 0,
+      "track_ids": 93,
+      "angle_bin_counts": [
+        5,
+        12716,
+        13134,
+        3,
+        0,
+        0,
+        0,
+        0
+      ],
+      "vehicle_class_counts": {
+        "Car": 23727,
+        "Van": 1875,
+        "Truck": 256
+      },
+      "raw_alpha_min": -2.701348,
+      "raw_alpha_max": -0.7503698
+    },
+    "Scene20/clone": {
+      "pose_rows": 33065,
+      "camera_0": 16388,
+      "pose_bbox_match": 33065,
+      "camera_1": 16677,
+      "bbox_rows": 33065,
+      "pose_without_bbox": 0,
+      "bbox_without_pose": 0,
+      "track_ids": 127,
+      "angle_bin_counts": [
+        4,
+        12148,
+        20606,
+        233,
+        13,
+        5,
+        56,
+        0
+      ],
+      "vehicle_class_counts": {
+        "Car": 29877,
+        "Van": 2898,
+        "Truck": 290
+      },
+      "raw_alpha_min": -2.636138,
+      "raw_alpha_max": 2.333966
+    },
+    "Scene20/fog": {
+      "pose_rows": 33065,
+      "camera_0": 16388,
+      "pose_bbox_match": 33065,
+      "camera_1": 16677,
+      "bbox_rows": 33065,
+      "pose_without_bbox": 0,
+      "bbox_without_pose": 0,
+      "track_ids": 127,
+      "angle_bin_counts": [
+        4,
+        12148,
+        20606,
+        233,
+        13,
+        5,
+        56,
+        0
+      ],
+      "vehicle_class_counts": {
+        "Car": 29877,
+        "Van": 2898,
+        "Truck": 290
+      },
+      "raw_alpha_min": -2.636138,
+      "raw_alpha_max": 2.333966
+    },
+    "Scene20/morning": {
+      "pose_rows": 33065,
+      "camera_0": 16388,
+      "pose_bbox_match": 33065,
+      "camera_1": 16677,
+      "bbox_rows": 33065,
+      "pose_without_bbox": 0,
+      "bbox_without_pose": 0,
+      "track_ids": 127,
+      "angle_bin_counts": [
+        4,
+        12148,
+        20606,
+        233,
+        13,
+        5,
+        56,
+        0
+      ],
+      "vehicle_class_counts": {
+        "Car": 29877,
+        "Van": 2898,
+        "Truck": 290
+      },
+      "raw_alpha_min": -2.636138,
+      "raw_alpha_max": 2.333966
+    },
+    "Scene20/overcast": {
+      "pose_rows": 33065,
+      "camera_0": 16388,
+      "pose_bbox_match": 33065,
+      "camera_1": 16677,
+      "bbox_rows": 33065,
+      "pose_without_bbox": 0,
+      "bbox_without_pose": 0,
+      "track_ids": 127,
+      "angle_bin_counts": [
+        4,
+        12148,
+        20606,
+        233,
+        13,
+        5,
+        56,
+        0
+      ],
+      "vehicle_class_counts": {
+        "Car": 29877,
+        "Van": 2898,
+        "Truck": 290
+      },
+      "raw_alpha_min": -2.636138,
+      "raw_alpha_max": 2.333966
+    },
+    "Scene20/rain": {
+      "pose_rows": 33065,
+      "camera_0": 16388,
+      "pose_bbox_match": 33065,
+      "camera_1": 16677,
+      "bbox_rows": 33065,
+      "pose_without_bbox": 0,
+      "bbox_without_pose": 0,
+      "track_ids": 127,
+      "angle_bin_counts": [
+        4,
+        12148,
+        20606,
+        233,
+        13,
+        5,
+        56,
+        0
+      ],
+      "vehicle_class_counts": {
+        "Car": 29877,
+        "Van": 2898,
+        "Truck": 290
+      },
+      "raw_alpha_min": -2.636138,
+      "raw_alpha_max": 2.333966
+    },
+    "Scene20/sunset": {
+      "pose_rows": 33065,
+      "camera_0": 16388,
+      "pose_bbox_match": 33065,
+      "camera_1": 16677,
+      "bbox_rows": 33065,
+      "pose_without_bbox": 0,
+      "bbox_without_pose": 0,
+      "track_ids": 127,
+      "angle_bin_counts": [
+        4,
+        12148,
+        20606,
+        233,
+        13,
+        5,
+        56,
+        0
+      ],
+      "vehicle_class_counts": {
+        "Car": 29877,
+        "Van": 2898,
+        "Truck": 290
+      },
+      "raw_alpha_min": -2.636138,
+      "raw_alpha_max": 2.333966
+    }
+  },
+  "scene_totals": {
+    "Scene01": {
+      "pose_rows": 136024,
+      "camera_0": 68010,
+      "pose_bbox_match": 136024,
+      "alpha_outside_pi": 9291,
+      "camera_1": 68014,
+      "bbox_rows": 136024,
+      "pose_without_bbox": 0,
+      "bbox_without_pose": 0,
+      "track_ids": 907
+    },
+    "Scene02": {
+      "pose_rows": 31282,
+      "camera_0": 15621,
+      "pose_bbox_match": 31282,
+      "camera_1": 15661,
+      "alpha_outside_pi": 3431,
+      "bbox_rows": 31282,
+      "pose_without_bbox": 0,
+      "bbox_without_pose": 0,
+      "track_ids": 162
+    },
+    "Scene06": {
+      "pose_rows": 14227,
+      "camera_0": 7088,
+      "pose_bbox_match": 14227,
+      "camera_1": 7139,
+      "bbox_rows": 14227,
+      "pose_without_bbox": 0,
+      "bbox_without_pose": 0,
+      "track_ids": 149,
+      "alpha_outside_pi": 48
+    },
+    "Scene18": {
+      "pose_rows": 27456,
+      "camera_0": 13756,
+      "pose_bbox_match": 27456,
+      "camera_1": 13700,
+      "bbox_rows": 27456,
+      "pose_without_bbox": 0,
+      "bbox_without_pose": 0,
+      "track_ids": 210
+    },
+    "Scene20": {
+      "pose_rows": 323905,
+      "camera_0": 160560,
+      "pose_bbox_match": 323905,
+      "camera_1": 163345,
+      "bbox_rows": 323905,
+      "pose_without_bbox": 0,
+      "bbox_without_pose": 0,
+      "track_ids": 1233
+    }
+  },
+  "totals": {
+    "pose_rows": 532894,
+    "camera_0": 265035,
+    "pose_bbox_match": 532894,
+    "alpha_outside_pi": 12770,
+    "camera_1": 267859,
+    "bbox_rows": 532894,
+    "pose_without_bbox": 0,
+    "bbox_without_pose": 0,
+    "track_ids": 2661
+  }
+}

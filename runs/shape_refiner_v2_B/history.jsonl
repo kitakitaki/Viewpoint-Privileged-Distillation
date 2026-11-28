@@ -1,0 +1,15 @@
+{"mode": "B", "epoch": 1, "train_loss": 0.5400475238291722, "refined_shape_mae_m": 0.32396858615342095, "flat_shape_mae_m": 0.4332398866588746}
+{"mode": "B", "epoch": 2, "train_loss": 0.4131037359530071, "refined_shape_mae_m": 0.3210997570399663, "flat_shape_mae_m": 0.4332398866588746}
+{"mode": "B", "epoch": 3, "train_loss": 0.3566732700422125, "refined_shape_mae_m": 0.32881972648989616, "flat_shape_mae_m": 0.4332398866588746}
+{"mode": "B", "epoch": 4, "train_loss": 0.3145830648125343, "refined_shape_mae_m": 0.2726124771800473, "flat_shape_mae_m": 0.4332398866588746}
+{"mode": "B", "epoch": 5, "train_loss": 0.28209234935776245, "refined_shape_mae_m": 0.29612990099581044, "flat_shape_mae_m": 0.4332398866588746}
+{"mode": "B", "epoch": 6, "train_loss": 0.2724969183217804, "refined_shape_mae_m": 0.31024782468550766, "flat_shape_mae_m": 0.4332398866588746}
+{"mode": "B", "epoch": 7, "train_loss": 0.24489985399369923, "refined_shape_mae_m": 0.293477028907843, "flat_shape_mae_m": 0.4332398866588746}
+{"mode": "B", "epoch": 8, "train_loss": 0.23781490480562426, "refined_shape_mae_m": 0.28929598186932615, "flat_shape_mae_m": 0.4332398866588746}
+{"mode": "B", "epoch": 9, "train_loss": 0.21953066621186598, "refined_shape_mae_m": 0.26593548524095184, "flat_shape_mae_m": 0.4332398866588746}
+{"mode": "B", "epoch": 10, "train_loss": 0.20939966987045305, "refined_shape_mae_m": 0.26045519763500846, "flat_shape_mae_m": 0.4332398866588746}
+{"mode": "B", "epoch": 11, "train_loss": 0.20607627105881582, "refined_shape_mae_m": 0.26362886243504496, "flat_shape_mae_m": 0.4332398866588746}
+{"mode": "B", "epoch": 12, "train_loss": 0.19053214194499096, "refined_shape_mae_m": 0.2654055330584097, "flat_shape_mae_m": 0.4332398866588746}
+{"mode": "B", "epoch": 13, "train_loss": 0.190613560027109, "refined_shape_mae_m": 0.25349806473407915, "flat_shape_mae_m": 0.4332398866588746}
+{"mode": "B", "epoch": 14, "train_loss": 0.1902158760096667, "refined_shape_mae_m": 0.26294835789419296, "flat_shape_mae_m": 0.4332398866588746}
+{"mode": "B", "epoch": 15, "train_loss": 0.1842983272980969, "refined_shape_mae_m": 0.26377565783621676, "flat_shape_mae_m": 0.4332398866588746}

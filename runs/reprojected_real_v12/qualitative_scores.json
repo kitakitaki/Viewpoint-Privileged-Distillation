@@ -1,0 +1,110 @@
+[
+  {
+    "split": "test",
+    "index": 0,
+    "scene": "Scene20",
+    "frame": 0,
+    "track_id": "0",
+    "road_mae_m": 0.17572572827339172,
+    "real_mae_m": 0.16941604018211365
+  },
+  {
+    "split": "test",
+    "index": 1274,
+    "scene": "Scene20",
+    "frame": 209,
+    "track_id": "12",
+    "road_mae_m": 0.2428468018770218,
+    "real_mae_m": 0.24331197142601013
+  },
+  {
+    "split": "test",
+    "index": 2463,
+    "scene": "Scene20",
+    "frame": 418,
+    "track_id": "12",
+    "road_mae_m": 0.3815750479698181,
+    "real_mae_m": 0.39040449261665344
+  },
+  {
+    "split": "test",
+    "index": 3656,
+    "scene": "Scene20",
+    "frame": 627,
+    "track_id": "12",
+    "road_mae_m": 0.30653050541877747,
+    "real_mae_m": 0.2872457802295685
+  },
+  {
+    "split": "view30right",
+    "index": 3,
+    "scene": "Scene20",
+    "frame": 0,
+    "track_id": 16,
+    "road_mae_m": 0.24668042361736298,
+    "real_mae_m": 0.25842806696891785
+  },
+  {
+    "split": "view30right",
+    "index": 740,
+    "scene": "Scene20",
+    "frame": 209,
+    "track_id": 38,
+    "road_mae_m": 1.380435585975647,
+    "real_mae_m": 1.3895426988601685
+  },
+  {
+    "split": "view30right",
+    "index": 1329,
+    "scene": "Scene20",
+    "frame": 418,
+    "track_id": 12,
+    "road_mae_m": 0.5578194856643677,
+    "real_mae_m": 0.5671778321266174
+  },
+  {
+    "split": "view30right",
+    "index": 1839,
+    "scene": "Scene20",
+    "frame": 627,
+    "track_id": 12,
+    "road_mae_m": 0.14678801596164703,
+    "real_mae_m": 0.15017011761665344
+  },
+  {
+    "split": "overcast",
+    "index": 0,
+    "scene": "Scene20",
+    "frame": 0,
+    "track_id": 0,
+    "road_mae_m": 0.17884929478168488,
+    "real_mae_m": 0.17324942350387573
+  },
+  {
+    "split": "overcast",
+    "index": 1274,
+    "scene": "Scene20",
+    "frame": 209,
+    "track_id": 12,
+    "road_mae_m": 0.22991648316383362,
+    "real_mae_m": 0.2312120795249939
+  },
+  {
+    "split": "overcast",
+    "index": 2463,
+    "scene": "Scene20",
+    "frame": 418,
+    "track_id": 12,
+    "road_mae_m": 0.30065059661865234,
+    "real_mae_m": 0.30595993995666504
+  },
+  {
+    "split": "overcast",
+    "index": 3656,
+    "scene": "Scene20",
+    "frame": 627,
+    "track_id": 12,
+    "road_mae_m": 0.3337848484516144,
+    "real_mae_m": 0.33040574193000793
+  }
+]

@@ -1,0 +1,50 @@
+{
+  "selected": null,
+  "head_trials": [
+    {
+      "tag": "relativehead_none_l0_seed42",
+      "source": "none",
+      "seed": 42,
+      "strength": 0,
+      "initial_validation_shape_mae_m": 0.16103517543805304,
+      "best_validation_shape_mae_m": 0.16103517543805304
+    },
+    {
+      "tag": "relativehead_real_l0.05_seed42",
+      "source": "real",
+      "seed": 42,
+      "strength": 0.05,
+      "initial_validation_shape_mae_m": 0.16103517543805304,
+      "best_validation_shape_mae_m": 0.16103517543805304
+    },
+    {
+      "tag": "relativehead_vkitti_l0.05_seed42",
+      "source": "vkitti",
+      "seed": 42,
+      "strength": 0.05,
+      "initial_validation_shape_mae_m": 0.16103517543805304,
+      "best_validation_shape_mae_m": 0.16103517543805304
+    }
+  ],
+  "feature_trials": [
+    {
+      "tag": "featurereplay_real_b0.05_center_seed42",
+      "source": "real",
+      "seed": 42,
+      "strength": 0.05,
+      "centered": true,
+      "initial_validation_shape_mae_m": 0.16103517543805304,
+      "best_validation_shape_mae_m": 0.16103517543805304
+    },
+    {
+      "tag": "featurereplay_vkitti_b0.05_center_seed42",
+      "source": "vkitti",
+      "seed": 42,
+      "strength": 0.05,
+      "centered": true,
+      "initial_validation_shape_mae_m": 0.16103517543805304,
+      "best_validation_shape_mae_m": 0.16103517543805304
+    }
+  ],
+  "decision": "Scene18 only; road test scores not computed"
+}

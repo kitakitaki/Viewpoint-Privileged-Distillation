@@ -1,0 +1,20 @@
+{
+  "mode": "D",
+  "version": 2,
+  "split": "test",
+  "with_mean_offset": false,
+  "frames": 837,
+  "vehicle_observations": 3942,
+  "baseline_shape_mae_m": 2.97974050516271,
+  "refined_shape_mae_m": 0.274240681158299,
+  "baseline_gradient_mae_m": 0.3193922487122041,
+  "refined_gradient_mae_m": 0.03765466066423703,
+  "baseline_difference8_mae_m": 1.9095892599414805,
+  "refined_difference8_mae_m": 0.1430252775566899,
+  "baseline_mean_abs_error_m": 5.8990269478500545,
+  "refined_mean_abs_error_m": 5.899026922112168,
+  "baseline_absrel": 0.27788025642799646,
+  "refined_absrel": 0.2839881648504107,
+  "baseline_rmse_m": 8.7792975941396,
+  "refined_rmse_m": 8.612728124271262
+}

@@ -1,0 +1,214 @@
+{
+  "archive_md5": "c79684c6344e50663587b8da848535e7",
+  "sample": "Scene01/clone/frames/instanceSegmentation/Camera_0/instancegt_00000.png",
+  "image_mode": "P",
+  "image_size": [
+    1242,
+    375
+  ],
+  "bbox_vehicles": 40,
+  "mask_vehicle_ids": 40,
+  "pixel_count_matches": 40,
+  "comparison": [
+    {
+      "trackID": 0,
+      "bbox_number_pixels": 75554,
+      "mask_pixels": 75554
+    },
+    {
+      "trackID": 1,
+      "bbox_number_pixels": 5433,
+      "mask_pixels": 5433
+    },
+    {
+      "trackID": 2,
+      "bbox_number_pixels": 2109,
+      "mask_pixels": 2109
+    },
+    {
+      "trackID": 3,
+      "bbox_number_pixels": 2534,
+      "mask_pixels": 2534
+    },
+    {
+      "trackID": 4,
+      "bbox_number_pixels": 459,
+      "mask_pixels": 459
+    },
+    {
+      "trackID": 5,
+      "bbox_number_pixels": 357,
+      "mask_pixels": 357
+    },
+    {
+      "trackID": 6,
+      "bbox_number_pixels": 219,
+      "mask_pixels": 219
+    },
+    {
+      "trackID": 7,
+      "bbox_number_pixels": 293,
+      "mask_pixels": 293
+    },
+    {
+      "trackID": 9,
+      "bbox_number_pixels": 71,
+      "mask_pixels": 71
+    },
+    {
+      "trackID": 10,
+      "bbox_number_pixels": 80,
+      "mask_pixels": 80
+    },
+    {
+      "trackID": 11,
+      "bbox_number_pixels": 115,
+      "mask_pixels": 115
+    },
+    {
+      "trackID": 13,
+      "bbox_number_pixels": 196,
+      "mask_pixels": 196
+    },
+    {
+      "trackID": 14,
+      "bbox_number_pixels": 43,
+      "mask_pixels": 43
+    },
+    {
+      "trackID": 16,
+      "bbox_number_pixels": 60,
+      "mask_pixels": 60
+    },
+    {
+      "trackID": 17,
+      "bbox_number_pixels": 103,
+      "mask_pixels": 103
+    },
+    {
+      "trackID": 18,
+      "bbox_number_pixels": 9,
+      "mask_pixels": 9
+    },
+    {
+      "trackID": 19,
+      "bbox_number_pixels": 22,
+      "mask_pixels": 22
+    },
+    {
+      "trackID": 20,
+      "bbox_number_pixels": 13,
+      "mask_pixels": 13
+    },
+    {
+      "trackID": 21,
+      "bbox_number_pixels": 5,
+      "mask_pixels": 5
+    },
+    {
+      "trackID": 22,
+      "bbox_number_pixels": 15,
+      "mask_pixels": 15
+    },
+    {
+      "trackID": 23,
+      "bbox_number_pixels": 25,
+      "mask_pixels": 25
+    },
+    {
+      "trackID": 24,
+      "bbox_number_pixels": 2,
+      "mask_pixels": 2
+    },
+    {
+      "trackID": 25,
+      "bbox_number_pixels": 5,
+      "mask_pixels": 5
+    },
+    {
+      "trackID": 26,
+      "bbox_number_pixels": 22,
+      "mask_pixels": 22
+    },
+    {
+      "trackID": 27,
+      "bbox_number_pixels": 1,
+      "mask_pixels": 1
+    },
+    {
+      "trackID": 32,
+      "bbox_number_pixels": 8,
+      "mask_pixels": 8
+    },
+    {
+      "trackID": 33,
+      "bbox_number_pixels": 11,
+      "mask_pixels": 11
+    },
+    {
+      "trackID": 34,
+      "bbox_number_pixels": 16,
+      "mask_pixels": 16
+    },
+    {
+      "trackID": 35,
+      "bbox_number_pixels": 12,
+      "mask_pixels": 12
+    },
+    {
+      "trackID": 36,
+      "bbox_number_pixels": 6,
+      "mask_pixels": 6
+    },
+    {
+      "trackID": 37,
+      "bbox_number_pixels": 1,
+      "mask_pixels": 1
+    },
+    {
+      "trackID": 38,
+      "bbox_number_pixels": 16,
+      "mask_pixels": 16
+    },
+    {
+      "trackID": 39,
+      "bbox_number_pixels": 12,
+      "mask_pixels": 12
+    },
+    {
+      "trackID": 40,
+      "bbox_number_pixels": 2,
+      "mask_pixels": 2
+    },
+    {
+      "trackID": 41,
+      "bbox_number_pixels": 8,
+      "mask_pixels": 8
+    },
+    {
+      "trackID": 42,
+      "bbox_number_pixels": 2,
+      "mask_pixels": 2
+    },
+    {
+      "trackID": 43,
+      "bbox_number_pixels": 1,
+      "mask_pixels": 1
+    },
+    {
+      "trackID": 89,
+      "bbox_number_pixels": 295,
+      "mask_pixels": 295
+    },
+    {
+      "trackID": 90,
+      "bbox_number_pixels": 6,
+      "mask_pixels": 6
+    },
+    {
+      "trackID": 97,
+      "bbox_number_pixels": 79,
+      "mask_pixels": 79
+    }
+  ]
+}

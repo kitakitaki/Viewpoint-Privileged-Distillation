@@ -1,0 +1,11 @@
+{
+  "seed": 42,
+  "source": "real",
+  "pretrain_steps": 560,
+  "road_teacher_epochs": 15,
+  "student_epochs": 15,
+  "initial": "runs\\realcar_transfer_v7\\pretrain_expanded_car_seed42\\last.pt",
+  "initial_sha256": "dfa9cc533ea111f934a7c3971ee4f8c4387e07ce647a96c538444579cf91f77f",
+  "recipe": "Existing v5 transported-affinity student; full FP32 road training; no real absolute angles",
+  "zero_angle_opening": true
+}

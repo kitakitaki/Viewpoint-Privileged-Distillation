@@ -1,0 +1,12 @@
+{
+  "G": {
+    "encoder_gradient": 0.2524425685405731,
+    "decoder_gradient": 0.0
+  },
+  "S": {
+    "encoder_gradient": 0.9411370754241943,
+    "decoder_gradient": 1.0880119800567627
+  },
+  "depth_path_equal_with_auxiliary_head": true,
+  "depth_path_equal_after_removing_angle_heads": true
+}

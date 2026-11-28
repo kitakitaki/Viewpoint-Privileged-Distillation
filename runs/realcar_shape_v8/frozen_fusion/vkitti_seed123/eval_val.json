@@ -1,0 +1,19 @@
+{
+  "seed": 123,
+  "source": "vkitti",
+  "split": "val",
+  "observations": 995,
+  "tracks": 20,
+  "coefficient": 0.25,
+  "networks": 2,
+  "inference_inputs": [
+    "RGB",
+    "D0/80",
+    "mask"
+  ],
+  "angle_input": false,
+  "compute_device": "cuda",
+  "shape_mae_m": 0.16267381656783908,
+  "difference1_mae_m": 0.026053680253949895,
+  "difference8_mae_m": 0.09352357245270332
+}

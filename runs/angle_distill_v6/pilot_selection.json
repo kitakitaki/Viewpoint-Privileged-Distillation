@@ -1,0 +1,49 @@
+{
+  "trials": [
+    {
+      "tag": "student_centerD_f0.1_l0.1_seed42_initB_flip",
+      "mode": "D",
+      "seed": 42,
+      "initialize": "B",
+      "warped": true,
+      "centered": true,
+      "feature_strength": 0.1,
+      "strength": 0.1,
+      "best_validation_shape_mae_m": 0.1645965934997827
+    },
+    {
+      "tag": "student_centerD_f0.3_l0.1_seed42_initB_flip",
+      "mode": "D",
+      "seed": 42,
+      "initialize": "B",
+      "warped": true,
+      "centered": true,
+      "feature_strength": 0.3,
+      "strength": 0.1,
+      "best_validation_shape_mae_m": 0.16272078981651134
+    },
+    {
+      "tag": "student_centerB_f0.3_l0.1_seed42_initB_flip",
+      "mode": "B",
+      "seed": 42,
+      "initialize": "B",
+      "warped": true,
+      "centered": true,
+      "feature_strength": 0.3,
+      "strength": 0.1,
+      "best_validation_shape_mae_m": 0.16715446665658423
+    }
+  ],
+  "selected": {
+    "tag": "student_centerD_f0.3_l0.1_seed42_initB_flip",
+    "mode": "D",
+    "seed": 42,
+    "initialize": "B",
+    "warped": true,
+    "centered": true,
+    "feature_strength": 0.3,
+    "strength": 0.1,
+    "best_validation_shape_mae_m": 0.16272078981651134
+  },
+  "selection": "Scene18 validation only"
+}

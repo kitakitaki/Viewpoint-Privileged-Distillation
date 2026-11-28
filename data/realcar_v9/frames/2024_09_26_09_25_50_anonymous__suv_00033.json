@@ -1,0 +1,24 @@
+{
+  "car": "2024_09_26_09_25_50_anonymous _suv",
+  "split": "train",
+  "frame": "00033",
+  "rgb_path": "data\\3drealcar_sample\\HQ200\\2024_09_26_09_25_50_anonymous _suv\\frame_00033.jpg",
+  "accepted": true,
+  "file": "data\\realcar_v9\\frames\\2024_09_26_09_25_50_anonymous__suv_00033.npz",
+  "box": [
+    433,
+    59,
+    1611,
+    1237
+  ],
+  "score": 0.9654320478439331,
+  "valid_pixels": 1263,
+  "mask_pixels": 7201,
+  "depth_mean": 2.223602533340454,
+  "depth_std": 0.023208145052194595,
+  "camera_position": [
+    1.409218668937683,
+    0.6454210877418518,
+    4.177114486694336
+  ]
+}

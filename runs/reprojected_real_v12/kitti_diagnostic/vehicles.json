@@ -1,0 +1,2382 @@
+[
+  {
+    "frame": "000094",
+    "object_id": 0,
+    "file": "data\\kitti_real_evaluation\\rois\\000094_00.npz",
+    "points": 272,
+    "pairs": 3568,
+    "box": [
+      652,
+      178,
+      749,
+      275
+    ],
+    "mask_pixels": 3855,
+    "detector_score": 0.8338724970817566,
+    "iou": 0.7719086185602448,
+    "alpha_rad": -1.72,
+    "occlusion": 0,
+    "truncation": 0.0,
+    "car_length_m": 4.36
+  },
+  {
+    "frame": "000284",
+    "object_id": 2,
+    "file": "data\\kitti_real_evaluation\\rois\\000284_02.npz",
+    "points": 953,
+    "pairs": 2730,
+    "box": [
+      109,
+      95,
+      397,
+      383
+    ],
+    "mask_pixels": 15573,
+    "detector_score": 0.9985002279281616,
+    "iou": 0.7773494805278706,
+    "alpha_rad": -2.65,
+    "occlusion": 1,
+    "truncation": 0.0,
+    "car_length_m": 4.01
+  },
+  {
+    "frame": "000284",
+    "object_id": 0,
+    "file": "data\\kitti_real_evaluation\\rois\\000284_00.npz",
+    "points": 469,
+    "pairs": 3478,
+    "box": [
+      672,
+      156,
+      807,
+      290
+    ],
+    "mask_pixels": 5616,
+    "detector_score": 0.996101975440979,
+    "iou": 0.9326754694292421,
+    "alpha_rad": -1.84,
+    "occlusion": 0,
+    "truncation": 0.0,
+    "car_length_m": 3.45
+  },
+  {
+    "frame": "000284",
+    "object_id": 5,
+    "file": "data\\kitti_real_evaluation\\rois\\000284_05.npz",
+    "points": 111,
+    "pairs": 2932,
+    "box": [
+      642,
+      170,
+      711,
+      239
+    ],
+    "mask_pixels": 1873,
+    "detector_score": 0.9863643050193787,
+    "iou": 0.8570352616595129,
+    "alpha_rad": -1.73,
+    "occlusion": 1,
+    "truncation": 0.0,
+    "car_length_m": 4.15
+  },
+  {
+    "frame": "000378",
+    "object_id": 2,
+    "file": "data\\kitti_real_evaluation\\rois\\000378_02.npz",
+    "points": 711,
+    "pairs": 2578,
+    "box": [
+      589,
+      91,
+      811,
+      313
+    ],
+    "mask_pixels": 7960,
+    "detector_score": 0.9884217381477356,
+    "iou": 0.8985808821261665,
+    "alpha_rad": -0.14,
+    "occlusion": 0,
+    "truncation": 0.0,
+    "car_length_m": 4.23
+  },
+  {
+    "frame": "000378",
+    "object_id": 0,
+    "file": "data\\kitti_real_evaluation\\rois\\000378_00.npz",
+    "points": 131,
+    "pairs": 3449,
+    "box": [
+      356,
+      136,
+      496,
+      277
+    ],
+    "mask_pixels": 2955,
+    "detector_score": 0.9836618304252625,
+    "iou": 0.7828771114211103,
+    "alpha_rad": 2.39,
+    "occlusion": 2,
+    "truncation": 0.0,
+    "car_length_m": 4.22
+  },
+  {
+    "frame": "000757",
+    "object_id": 3,
+    "file": "data\\kitti_real_evaluation\\rois\\000757_03.npz",
+    "points": 527,
+    "pairs": 3645,
+    "box": [
+      991,
+      110,
+      1185,
+      304
+    ],
+    "mask_pixels": 10187,
+    "detector_score": 0.997585654258728,
+    "iou": 0.9460010614079774,
+    "alpha_rad": 1.89,
+    "occlusion": 0,
+    "truncation": 0.0,
+    "car_length_m": 3.28
+  },
+  {
+    "frame": "000757",
+    "object_id": 4,
+    "file": "data\\kitti_real_evaluation\\rois\\000757_04.npz",
+    "points": 201,
+    "pairs": 3571,
+    "box": [
+      914,
+      130,
+      1055,
+      271
+    ],
+    "mask_pixels": 5468,
+    "detector_score": 0.9972437620162964,
+    "iou": 0.7769380380084483,
+    "alpha_rad": 2.03,
+    "occlusion": 1,
+    "truncation": 0.0,
+    "car_length_m": 2.97
+  },
+  {
+    "frame": "000757",
+    "object_id": 8,
+    "file": "data\\kitti_real_evaluation\\rois\\000757_08.npz",
+    "points": 492,
+    "pairs": 3404,
+    "box": [
+      693,
+      154,
+      825,
+      285
+    ],
+    "mask_pixels": 6820,
+    "detector_score": 0.9919147491455078,
+    "iou": 0.8432792610764971,
+    "alpha_rad": -1.72,
+    "occlusion": 0,
+    "truncation": 0.0,
+    "car_length_m": 3.93
+  },
+  {
+    "frame": "000757",
+    "object_id": 10,
+    "file": "data\\kitti_real_evaluation\\rois\\000757_10.npz",
+    "points": 319,
+    "pairs": 3642,
+    "box": [
+      421,
+      154,
+      534,
+      266
+    ],
+    "mask_pixels": 4327,
+    "detector_score": 0.9907962083816528,
+    "iou": 0.8657301075263835,
+    "alpha_rad": 1.83,
+    "occlusion": 0,
+    "truncation": 0.0,
+    "car_length_m": 3.98
+  },
+  {
+    "frame": "000757",
+    "object_id": 1,
+    "file": "data\\kitti_real_evaluation\\rois\\000757_01.npz",
+    "points": 1078,
+    "pairs": 3630,
+    "box": [
+      47,
+      73,
+      449,
+      475
+    ],
+    "mask_pixels": 33935,
+    "detector_score": 0.9848819375038147,
+    "iou": 0.835563261081792,
+    "alpha_rad": 2.04,
+    "occlusion": 1,
+    "truncation": 0.0,
+    "car_length_m": 4.17
+  },
+  {
+    "frame": "000757",
+    "object_id": 5,
+    "file": "data\\kitti_real_evaluation\\rois\\000757_05.npz",
+    "points": 88,
+    "pairs": 3445,
+    "box": [
+      878,
+      147,
+      977,
+      246
+    ],
+    "mask_pixels": 2027,
+    "detector_score": 0.9742380976676941,
+    "iou": 0.5729188617998359,
+    "alpha_rad": 2.17,
+    "occlusion": 2,
+    "truncation": 0.0,
+    "car_length_m": 3.49
+  },
+  {
+    "frame": "000757",
+    "object_id": 6,
+    "file": "data\\kitti_real_evaluation\\rois\\000757_06.npz",
+    "points": 61,
+    "pairs": 2752,
+    "box": [
+      812,
+      107,
+      983,
+      278
+    ],
+    "mask_pixels": 1871,
+    "detector_score": 0.9078192114830017,
+    "iou": 0.7249443595168835,
+    "alpha_rad": 2.24,
+    "occlusion": 2,
+    "truncation": 0.0,
+    "car_length_m": 3.65
+  },
+  {
+    "frame": "000852",
+    "object_id": 0,
+    "file": "data\\kitti_real_evaluation\\rois\\000852_00.npz",
+    "points": 191,
+    "pairs": 3456,
+    "box": [
+      394,
+      165,
+      509,
+      280
+    ],
+    "mask_pixels": 4598,
+    "detector_score": 0.9968985319137573,
+    "iou": 0.9433483562436236,
+    "alpha_rad": 1.75,
+    "occlusion": 0,
+    "truncation": 0.0,
+    "car_length_m": 3.76
+  },
+  {
+    "frame": "000946",
+    "object_id": 2,
+    "file": "data\\kitti_real_evaluation\\rois\\000946_02.npz",
+    "points": 76,
+    "pairs": 3734,
+    "box": [
+      459,
+      166,
+      518,
+      225
+    ],
+    "mask_pixels": 1274,
+    "detector_score": 0.9191715717315674,
+    "iou": 0.7889724806074706,
+    "alpha_rad": 1.89,
+    "occlusion": 1,
+    "truncation": 0.0,
+    "car_length_m": 4.01
+  },
+  {
+    "frame": "001041",
+    "object_id": 0,
+    "file": "data\\kitti_real_evaluation\\rois\\001041_00.npz",
+    "points": 1681,
+    "pairs": 3560,
+    "box": [
+      34,
+      68,
+      477,
+      511
+    ],
+    "mask_pixels": 40299,
+    "detector_score": 0.9946200847625732,
+    "iou": 0.9018240300931841,
+    "alpha_rad": 1.93,
+    "occlusion": 0,
+    "truncation": 0.16,
+    "car_length_m": 4.11
+  },
+  {
+    "frame": "001136",
+    "object_id": 3,
+    "file": "data\\kitti_real_evaluation\\rois\\001136_03.npz",
+    "points": 339,
+    "pairs": 3649,
+    "box": [
+      281,
+      142,
+      449,
+      309
+    ],
+    "mask_pixels": 7201,
+    "detector_score": 0.9967381358146667,
+    "iou": 0.8920639353838489,
+    "alpha_rad": 1.99,
+    "occlusion": 1,
+    "truncation": 0.0,
+    "car_length_m": 4.09
+  },
+  {
+    "frame": "001136",
+    "object_id": 2,
+    "file": "data\\kitti_real_evaluation\\rois\\001136_02.npz",
+    "points": 1040,
+    "pairs": 3627,
+    "box": [
+      728,
+      130,
+      943,
+      345
+    ],
+    "mask_pixels": 13286,
+    "detector_score": 0.9954543113708496,
+    "iou": 0.8380800037831664,
+    "alpha_rad": 1.24,
+    "occlusion": 0,
+    "truncation": 0.0,
+    "car_length_m": 3.61
+  },
+  {
+    "frame": "001136",
+    "object_id": 4,
+    "file": "data\\kitti_real_evaluation\\rois\\001136_04.npz",
+    "points": 224,
+    "pairs": 3610,
+    "box": [
+      692,
+      161,
+      796,
+      265
+    ],
+    "mask_pixels": 3176,
+    "detector_score": 0.9942162036895752,
+    "iou": 0.6662741443613148,
+    "alpha_rad": -1.82,
+    "occlusion": 1,
+    "truncation": 0.0,
+    "car_length_m": 3.89
+  },
+  {
+    "frame": "001136",
+    "object_id": 6,
+    "file": "data\\kitti_real_evaluation\\rois\\001136_06.npz",
+    "points": 119,
+    "pairs": 3322,
+    "box": [
+      660,
+      164,
+      731,
+      235
+    ],
+    "mask_pixels": 1738,
+    "detector_score": 0.9927076697349548,
+    "iou": 0.7986075820653262,
+    "alpha_rad": -1.75,
+    "occlusion": 1,
+    "truncation": 0.0,
+    "car_length_m": 3.54
+  },
+  {
+    "frame": "001230",
+    "object_id": 0,
+    "file": "data\\kitti_real_evaluation\\rois\\001230_00.npz",
+    "points": 334,
+    "pairs": 3668,
+    "box": [
+      -31,
+      137,
+      281,
+      450
+    ],
+    "mask_pixels": 29656,
+    "detector_score": 0.9984750151634216,
+    "iou": 0.8828150721717144,
+    "alpha_rad": 2.17,
+    "occlusion": 0,
+    "truncation": 0.46,
+    "car_length_m": 3.86
+  },
+  {
+    "frame": "001230",
+    "object_id": 4,
+    "file": "data\\kitti_real_evaluation\\rois\\001230_04.npz",
+    "points": 164,
+    "pairs": 3128,
+    "box": [
+      826,
+      74,
+      1036,
+      284
+    ],
+    "mask_pixels": 7378,
+    "detector_score": 0.9966391324996948,
+    "iou": 0.9239558166926325,
+    "alpha_rad": 2.73,
+    "occlusion": 0,
+    "truncation": 0.0,
+    "car_length_m": 3.99
+  },
+  {
+    "frame": "001230",
+    "object_id": 3,
+    "file": "data\\kitti_real_evaluation\\rois\\001230_03.npz",
+    "points": 124,
+    "pairs": 3698,
+    "box": [
+      405,
+      179,
+      472,
+      245
+    ],
+    "mask_pixels": 1737,
+    "detector_score": 0.9955458641052246,
+    "iou": 0.6049053092205713,
+    "alpha_rad": 1.81,
+    "occlusion": 1,
+    "truncation": 0.0,
+    "car_length_m": 4.02
+  },
+  {
+    "frame": "001230",
+    "object_id": 1,
+    "file": "data\\kitti_real_evaluation\\rois\\001230_01.npz",
+    "points": 601,
+    "pairs": 3724,
+    "box": [
+      215,
+      163,
+      380,
+      328
+    ],
+    "mask_pixels": 8620,
+    "detector_score": 0.9910350441932678,
+    "iou": 0.6633050649778496,
+    "alpha_rad": 2.01,
+    "occlusion": 1,
+    "truncation": 0.0,
+    "car_length_m": 3.85
+  },
+  {
+    "frame": "001230",
+    "object_id": 9,
+    "file": "data\\kitti_real_evaluation\\rois\\001230_09.npz",
+    "points": 34,
+    "pairs": 2472,
+    "box": [
+      773,
+      123,
+      886,
+      236
+    ],
+    "mask_pixels": 2103,
+    "detector_score": 0.980749249458313,
+    "iou": 0.7631301598744722,
+    "alpha_rad": 2.86,
+    "occlusion": 2,
+    "truncation": 0.0,
+    "car_length_m": 3.69
+  },
+  {
+    "frame": "001230",
+    "object_id": 2,
+    "file": "data\\kitti_real_evaluation\\rois\\001230_02.npz",
+    "points": 254,
+    "pairs": 3714,
+    "box": [
+      343,
+      183,
+      429,
+      269
+    ],
+    "mask_pixels": 3130,
+    "detector_score": 0.9737473130226135,
+    "iou": 0.6165847786548346,
+    "alpha_rad": 1.87,
+    "occlusion": 2,
+    "truncation": 0.0,
+    "car_length_m": 3.71
+  },
+  {
+    "frame": "001230",
+    "object_id": 11,
+    "file": "data\\kitti_real_evaluation\\rois\\001230_11.npz",
+    "points": 37,
+    "pairs": 3444,
+    "box": [
+      658,
+      160,
+      728,
+      231
+    ],
+    "mask_pixels": 1369,
+    "detector_score": 0.9736034274101257,
+    "iou": 0.7843861854734582,
+    "alpha_rad": -1.69,
+    "occlusion": 1,
+    "truncation": 0.0,
+    "car_length_m": 3.87
+  },
+  {
+    "frame": "001230",
+    "object_id": 6,
+    "file": "data\\kitti_real_evaluation\\rois\\001230_06.npz",
+    "points": 35,
+    "pairs": 2056,
+    "box": [
+      761,
+      69,
+      977,
+      285
+    ],
+    "mask_pixels": 4844,
+    "detector_score": 0.7798091769218445,
+    "iou": 0.641429130816289,
+    "alpha_rad": 2.8,
+    "occlusion": 2,
+    "truncation": 0.0,
+    "car_length_m": 3.43
+  },
+  {
+    "frame": "001325",
+    "object_id": 1,
+    "file": "data\\kitti_real_evaluation\\rois\\001325_01.npz",
+    "points": 228,
+    "pairs": 3618,
+    "box": [
+      448,
+      164,
+      532,
+      248
+    ],
+    "mask_pixels": 2930,
+    "detector_score": 0.9911842942237854,
+    "iou": 0.8908362381407937,
+    "alpha_rad": 1.75,
+    "occlusion": 0,
+    "truncation": 0.0,
+    "car_length_m": 3.98
+  },
+  {
+    "frame": "001514",
+    "object_id": 5,
+    "file": "data\\kitti_real_evaluation\\rois\\001514_05.npz",
+    "points": 270,
+    "pairs": 3334,
+    "box": [
+      385,
+      160,
+      491,
+      266
+    ],
+    "mask_pixels": 3311,
+    "detector_score": 0.9871102571487427,
+    "iou": 0.8669711900235,
+    "alpha_rad": -1.36,
+    "occlusion": 0,
+    "truncation": 0.0,
+    "car_length_m": 4.49
+  },
+  {
+    "frame": "001514",
+    "object_id": 4,
+    "file": "data\\kitti_real_evaluation\\rois\\001514_04.npz",
+    "points": 143,
+    "pairs": 3488,
+    "box": [
+      301,
+      162,
+      394,
+      255
+    ],
+    "mask_pixels": 2365,
+    "detector_score": 0.9862008690834045,
+    "iou": 0.8434269447044187,
+    "alpha_rad": -1.24,
+    "occlusion": 1,
+    "truncation": 0.0,
+    "car_length_m": 3.4
+  },
+  {
+    "frame": "001514",
+    "object_id": 3,
+    "file": "data\\kitti_real_evaluation\\rois\\001514_03.npz",
+    "points": 115,
+    "pairs": 3518,
+    "box": [
+      224,
+      154,
+      350,
+      280
+    ],
+    "mask_pixels": 2669,
+    "detector_score": 0.955432653427124,
+    "iou": 0.5224592514109022,
+    "alpha_rad": -1.15,
+    "occlusion": 2,
+    "truncation": 0.0,
+    "car_length_m": 3.86
+  },
+  {
+    "frame": "001893",
+    "object_id": 2,
+    "file": "data\\kitti_real_evaluation\\rois\\001893_02.npz",
+    "points": 1258,
+    "pairs": 3485,
+    "box": [
+      -37,
+      71,
+      353,
+      461
+    ],
+    "mask_pixels": 35134,
+    "detector_score": 0.9958645105361938,
+    "iou": 0.9084563794432483,
+    "alpha_rad": -1.06,
+    "occlusion": 0,
+    "truncation": 0.01,
+    "car_length_m": 3.95
+  },
+  {
+    "frame": "001893",
+    "object_id": 6,
+    "file": "data\\kitti_real_evaluation\\rois\\001893_06.npz",
+    "points": 103,
+    "pairs": 3329,
+    "box": [
+      302,
+      171,
+      372,
+      240
+    ],
+    "mask_pixels": 1812,
+    "detector_score": 0.9900144338607788,
+    "iou": 0.6819360801221879,
+    "alpha_rad": -1.23,
+    "occlusion": 1,
+    "truncation": 0.0,
+    "car_length_m": 3.44
+  },
+  {
+    "frame": "002083",
+    "object_id": 3,
+    "file": "data\\kitti_real_evaluation\\rois\\002083_03.npz",
+    "points": 101,
+    "pairs": 3146,
+    "box": [
+      563,
+      165,
+      624,
+      226
+    ],
+    "mask_pixels": 1859,
+    "detector_score": 0.9769635796546936,
+    "iou": 0.835668351804124,
+    "alpha_rad": -1.56,
+    "occlusion": 0,
+    "truncation": 0.0,
+    "car_length_m": 4.5
+  },
+  {
+    "frame": "002177",
+    "object_id": 0,
+    "file": "data\\kitti_real_evaluation\\rois\\002177_00.npz",
+    "points": 1205,
+    "pairs": 3743,
+    "box": [
+      -24,
+      124,
+      303,
+      451
+    ],
+    "mask_pixels": 31300,
+    "detector_score": 0.997201681137085,
+    "iou": 0.8941816010514868,
+    "alpha_rad": 2.21,
+    "occlusion": 0,
+    "truncation": 0.39,
+    "car_length_m": 4.13
+  },
+  {
+    "frame": "002177",
+    "object_id": 2,
+    "file": "data\\kitti_real_evaluation\\rois\\002177_02.npz",
+    "points": 1174,
+    "pairs": 3186,
+    "box": [
+      749,
+      76,
+      1132,
+      459
+    ],
+    "mask_pixels": 37020,
+    "detector_score": 0.9965859651565552,
+    "iou": 0.8352268880334421,
+    "alpha_rad": -1.94,
+    "occlusion": 1,
+    "truncation": 0.0,
+    "car_length_m": 4.04
+  },
+  {
+    "frame": "002177",
+    "object_id": 3,
+    "file": "data\\kitti_real_evaluation\\rois\\002177_03.npz",
+    "points": 439,
+    "pairs": 3722,
+    "box": [
+      239,
+      158,
+      402,
+      320
+    ],
+    "mask_pixels": 8437,
+    "detector_score": 0.9957161545753479,
+    "iou": 0.8069479628986053,
+    "alpha_rad": 1.96,
+    "occlusion": 1,
+    "truncation": 0.0,
+    "car_length_m": 3.58
+  },
+  {
+    "frame": "002177",
+    "object_id": 5,
+    "file": "data\\kitti_real_evaluation\\rois\\002177_05.npz",
+    "points": 145,
+    "pairs": 3668,
+    "box": [
+      390,
+      163,
+      487,
+      260
+    ],
+    "mask_pixels": 3067,
+    "detector_score": 0.9952379465103149,
+    "iou": 0.8179778014304191,
+    "alpha_rad": 1.89,
+    "occlusion": 1,
+    "truncation": 0.0,
+    "car_length_m": 4.09
+  },
+  {
+    "frame": "002177",
+    "object_id": 4,
+    "file": "data\\kitti_real_evaluation\\rois\\002177_04.npz",
+    "points": 373,
+    "pairs": 3651,
+    "box": [
+      691,
+      157,
+      805,
+      271
+    ],
+    "mask_pixels": 4153,
+    "detector_score": 0.9862958788871765,
+    "iou": 0.7829847696541036,
+    "alpha_rad": 1.33,
+    "occlusion": 1,
+    "truncation": 0.0,
+    "car_length_m": 3.61
+  },
+  {
+    "frame": "002177",
+    "object_id": 6,
+    "file": "data\\kitti_real_evaluation\\rois\\002177_06.npz",
+    "points": 49,
+    "pairs": 3533,
+    "box": [
+      673,
+      174,
+      737,
+      238
+    ],
+    "mask_pixels": 1248,
+    "detector_score": 0.9741098284721375,
+    "iou": 0.6552533228375322,
+    "alpha_rad": -1.77,
+    "occlusion": 2,
+    "truncation": 0.0,
+    "car_length_m": 3.89
+  },
+  {
+    "frame": "002272",
+    "object_id": 2,
+    "file": "data\\kitti_real_evaluation\\rois\\002272_02.npz",
+    "points": 382,
+    "pairs": 3331,
+    "box": [
+      259,
+      123,
+      509,
+      374
+    ],
+    "mask_pixels": 16660,
+    "detector_score": 0.9986618757247925,
+    "iou": 0.8869434205415416,
+    "alpha_rad": 1.84,
+    "occlusion": 0,
+    "truncation": 0.0,
+    "car_length_m": 3.74
+  },
+  {
+    "frame": "002272",
+    "object_id": 3,
+    "file": "data\\kitti_real_evaluation\\rois\\002272_03.npz",
+    "points": 125,
+    "pairs": 3054,
+    "box": [
+      664,
+      175,
+      727,
+      238
+    ],
+    "mask_pixels": 1580,
+    "detector_score": 0.9954509139060974,
+    "iou": 0.8668219947803807,
+    "alpha_rad": -1.67,
+    "occlusion": 0,
+    "truncation": 0.0,
+    "car_length_m": 3.81
+  },
+  {
+    "frame": "002272",
+    "object_id": 1,
+    "file": "data\\kitti_real_evaluation\\rois\\002272_01.npz",
+    "points": 1457,
+    "pairs": 3638,
+    "box": [
+      740,
+      106,
+      1107,
+      472
+    ],
+    "mask_pixels": 32274,
+    "detector_score": 0.9952653646469116,
+    "iou": 0.846739219639565,
+    "alpha_rad": 1.22,
+    "occlusion": 0,
+    "truncation": 0.14,
+    "car_length_m": 4.19
+  },
+  {
+    "frame": "002461",
+    "object_id": 0,
+    "file": "data\\kitti_real_evaluation\\rois\\002461_00.npz",
+    "points": 164,
+    "pairs": 3183,
+    "box": [
+      695,
+      168,
+      770,
+      243
+    ],
+    "mask_pixels": 2200,
+    "detector_score": 0.9957233667373657,
+    "iou": 0.8539271080115165,
+    "alpha_rad": -1.51,
+    "occlusion": 0,
+    "truncation": 0.0,
+    "car_length_m": 3.84
+  },
+  {
+    "frame": "002461",
+    "object_id": 1,
+    "file": "data\\kitti_real_evaluation\\rois\\002461_01.npz",
+    "points": 662,
+    "pairs": 3665,
+    "box": [
+      -17,
+      148,
+      203,
+      368
+    ],
+    "mask_pixels": 12922,
+    "detector_score": 0.9953847527503967,
+    "iou": 0.8774976766514786,
+    "alpha_rad": -1.1,
+    "occlusion": 0,
+    "truncation": 0.27,
+    "car_length_m": 3.83
+  },
+  {
+    "frame": "002745",
+    "object_id": 2,
+    "file": "data\\kitti_real_evaluation\\rois\\002745_02.npz",
+    "points": 72,
+    "pairs": 3405,
+    "box": [
+      337,
+      170,
+      454,
+      287
+    ],
+    "mask_pixels": 3030,
+    "detector_score": 0.9629167318344116,
+    "iou": 0.6530994513118736,
+    "alpha_rad": 1.86,
+    "occlusion": 1,
+    "truncation": 0.0,
+    "car_length_m": 4.92
+  },
+  {
+    "frame": "002840",
+    "object_id": 2,
+    "file": "data\\kitti_real_evaluation\\rois\\002840_02.npz",
+    "points": 135,
+    "pairs": 3597,
+    "box": [
+      -14,
+      143,
+      139,
+      296
+    ],
+    "mask_pixels": 3310,
+    "detector_score": 0.9901626110076904,
+    "iou": 0.7943317306597089,
+    "alpha_rad": 2.23,
+    "occlusion": 0,
+    "truncation": 0.05,
+    "car_length_m": 4.7
+  },
+  {
+    "frame": "002840",
+    "object_id": 1,
+    "file": "data\\kitti_real_evaluation\\rois\\002840_01.npz",
+    "points": 40,
+    "pairs": 3230,
+    "box": [
+      821,
+      146,
+      933,
+      258
+    ],
+    "mask_pixels": 2544,
+    "detector_score": 0.9533094167709351,
+    "iou": 0.7361868006641172,
+    "alpha_rad": -2.79,
+    "occlusion": 2,
+    "truncation": 0.0,
+    "car_length_m": 3.48
+  },
+  {
+    "frame": "002935",
+    "object_id": 4,
+    "file": "data\\kitti_real_evaluation\\rois\\002935_04.npz",
+    "points": 616,
+    "pairs": 3680,
+    "box": [
+      788,
+      120,
+      1073,
+      405
+    ],
+    "mask_pixels": 21206,
+    "detector_score": 0.9979641437530518,
+    "iou": 0.857169020935423,
+    "alpha_rad": 1.23,
+    "occlusion": 1,
+    "truncation": 0.0,
+    "car_length_m": 4.53
+  },
+  {
+    "frame": "002935",
+    "object_id": 3,
+    "file": "data\\kitti_real_evaluation\\rois\\002935_03.npz",
+    "points": 371,
+    "pairs": 3617,
+    "box": [
+      742,
+      171,
+      850,
+      278
+    ],
+    "mask_pixels": 4181,
+    "detector_score": 0.8903073668479919,
+    "iou": 0.6525951785149003,
+    "alpha_rad": -1.81,
+    "occlusion": 1,
+    "truncation": 0.0,
+    "car_length_m": 4.26
+  },
+  {
+    "frame": "002935",
+    "object_id": 1,
+    "file": "data\\kitti_real_evaluation\\rois\\002935_01.npz",
+    "points": 1242,
+    "pairs": 3599,
+    "box": [
+      370,
+      123,
+      560,
+      313
+    ],
+    "mask_pixels": 14347,
+    "detector_score": 0.7512622475624084,
+    "iou": 0.8416305141839504,
+    "alpha_rad": 1.77,
+    "occlusion": 0,
+    "truncation": 0.0,
+    "car_length_m": 4.2
+  },
+  {
+    "frame": "002935",
+    "object_id": 7,
+    "file": "data\\kitti_real_evaluation\\rois\\002935_07.npz",
+    "points": 39,
+    "pairs": 3072,
+    "box": [
+      730,
+      171,
+      819,
+      260
+    ],
+    "mask_pixels": 1565,
+    "detector_score": 0.5469655394554138,
+    "iou": 0.6876757677616943,
+    "alpha_rad": -1.77,
+    "occlusion": 2,
+    "truncation": 0.0,
+    "car_length_m": 3.37
+  },
+  {
+    "frame": "003029",
+    "object_id": 1,
+    "file": "data\\kitti_real_evaluation\\rois\\003029_01.npz",
+    "points": 47,
+    "pairs": 3398,
+    "box": [
+      267,
+      156,
+      362,
+      251
+    ],
+    "mask_pixels": 2501,
+    "detector_score": 0.9663442969322205,
+    "iou": 0.8941771619594091,
+    "alpha_rad": 1.95,
+    "occlusion": 0,
+    "truncation": 0.0,
+    "car_length_m": 4.33
+  },
+  {
+    "frame": "003124",
+    "object_id": 5,
+    "file": "data\\kitti_real_evaluation\\rois\\003124_05.npz",
+    "points": 151,
+    "pairs": 3659,
+    "box": [
+      84,
+      160,
+      184,
+      261
+    ],
+    "mask_pixels": 3088,
+    "detector_score": 0.9829522371292114,
+    "iou": 0.6809095055436036,
+    "alpha_rad": 1.91,
+    "occlusion": 1,
+    "truncation": 0.0,
+    "car_length_m": 3.69
+  },
+  {
+    "frame": "003219",
+    "object_id": 12,
+    "file": "data\\kitti_real_evaluation\\rois\\003219_12.npz",
+    "points": 34,
+    "pairs": 2854,
+    "box": [
+      782,
+      165,
+      882,
+      265
+    ],
+    "mask_pixels": 3085,
+    "detector_score": 0.9907442927360535,
+    "iou": 0.5418066838986207,
+    "alpha_rad": -0.38,
+    "occlusion": 2,
+    "truncation": 0.0,
+    "car_length_m": 2.81
+  },
+  {
+    "frame": "003219",
+    "object_id": 8,
+    "file": "data\\kitti_real_evaluation\\rois\\003219_08.npz",
+    "points": 1610,
+    "pairs": 3412,
+    "box": [
+      763,
+      30,
+      1284,
+      550
+    ],
+    "mask_pixels": 52687,
+    "detector_score": 0.988564133644104,
+    "iou": 0.9549436539961694,
+    "alpha_rad": -1.99,
+    "occlusion": 0,
+    "truncation": 0.35,
+    "car_length_m": 3.38
+  },
+  {
+    "frame": "003219",
+    "object_id": 15,
+    "file": "data\\kitti_real_evaluation\\rois\\003219_15.npz",
+    "points": 47,
+    "pairs": 2535,
+    "box": [
+      709,
+      150,
+      807,
+      248
+    ],
+    "mask_pixels": 2085,
+    "detector_score": 0.962432861328125,
+    "iou": 0.6398099820958095,
+    "alpha_rad": -0.25,
+    "occlusion": 2,
+    "truncation": 0.0,
+    "car_length_m": 3.82
+  },
+  {
+    "frame": "003219",
+    "object_id": 6,
+    "file": "data\\kitti_real_evaluation\\rois\\003219_06.npz",
+    "points": 38,
+    "pairs": 2094,
+    "box": [
+      306,
+      125,
+      457,
+      276
+    ],
+    "mask_pixels": 3010,
+    "detector_score": 0.9053680300712585,
+    "iou": 0.6863620217491776,
+    "alpha_rad": 0.27,
+    "occlusion": 2,
+    "truncation": 0.0,
+    "car_length_m": 4.37
+  },
+  {
+    "frame": "003219",
+    "object_id": 9,
+    "file": "data\\kitti_real_evaluation\\rois\\003219_09.npz",
+    "points": 432,
+    "pairs": 3037,
+    "box": [
+      808,
+      20,
+      1251,
+      463
+    ],
+    "mask_pixels": 17914,
+    "detector_score": 0.8725217580795288,
+    "iou": 0.8141540978150204,
+    "alpha_rad": -0.46,
+    "occlusion": 2,
+    "truncation": 0.0,
+    "car_length_m": 3.94
+  },
+  {
+    "frame": "003313",
+    "object_id": 0,
+    "file": "data\\kitti_real_evaluation\\rois\\003313_00.npz",
+    "points": 629,
+    "pairs": 3647,
+    "box": [
+      381,
+      152,
+      542,
+      313
+    ],
+    "mask_pixels": 7880,
+    "detector_score": 0.9929627776145935,
+    "iou": 0.8299056167524537,
+    "alpha_rad": 1.89,
+    "occlusion": 0,
+    "truncation": 0.0,
+    "car_length_m": 3.64
+  },
+  {
+    "frame": "003408",
+    "object_id": 2,
+    "file": "data\\kitti_real_evaluation\\rois\\003408_02.npz",
+    "points": 1080,
+    "pairs": 3369,
+    "box": [
+      694,
+      36,
+      1184,
+      526
+    ],
+    "mask_pixels": 49266,
+    "detector_score": 0.995832622051239,
+    "iou": 0.9092734214396291,
+    "alpha_rad": -1.93,
+    "occlusion": 1,
+    "truncation": 0.29,
+    "car_length_m": 4.14
+  },
+  {
+    "frame": "003408",
+    "object_id": 1,
+    "file": "data\\kitti_real_evaluation\\rois\\003408_01.npz",
+    "points": 1018,
+    "pairs": 3665,
+    "box": [
+      259,
+      138,
+      505,
+      384
+    ],
+    "mask_pixels": 15850,
+    "detector_score": 0.9869217872619629,
+    "iou": 0.8938726218094619,
+    "alpha_rad": 1.85,
+    "occlusion": 1,
+    "truncation": 0.0,
+    "car_length_m": 4.1
+  },
+  {
+    "frame": "003503",
+    "object_id": 1,
+    "file": "data\\kitti_real_evaluation\\rois\\003503_01.npz",
+    "points": 340,
+    "pairs": 3642,
+    "box": [
+      459,
+      164,
+      559,
+      264
+    ],
+    "mask_pixels": 3648,
+    "detector_score": 0.996316134929657,
+    "iou": 0.8620378345562184,
+    "alpha_rad": 1.68,
+    "occlusion": 0,
+    "truncation": 0.0,
+    "car_length_m": 4.42
+  },
+  {
+    "frame": "003503",
+    "object_id": 2,
+    "file": "data\\kitti_real_evaluation\\rois\\003503_02.npz",
+    "points": 351,
+    "pairs": 3637,
+    "box": [
+      663,
+      159,
+      801,
+      297
+    ],
+    "mask_pixels": 6276,
+    "detector_score": 0.9933702945709229,
+    "iou": 0.9052820403440943,
+    "alpha_rad": 1.39,
+    "occlusion": 0,
+    "truncation": 0.0,
+    "car_length_m": 3.92
+  },
+  {
+    "frame": "003692",
+    "object_id": 1,
+    "file": "data\\kitti_real_evaluation\\rois\\003692_01.npz",
+    "points": 90,
+    "pairs": 3377,
+    "box": [
+      -12,
+      161,
+      111,
+      284
+    ],
+    "mask_pixels": 3498,
+    "detector_score": 0.9950138926506042,
+    "iou": 0.8263499011354642,
+    "alpha_rad": 2.22,
+    "occlusion": 1,
+    "truncation": 0.02,
+    "car_length_m": 2.47
+  },
+  {
+    "frame": "003882",
+    "object_id": 2,
+    "file": "data\\kitti_real_evaluation\\rois\\003882_02.npz",
+    "points": 216,
+    "pairs": 3604,
+    "box": [
+      698,
+      168,
+      785,
+      255
+    ],
+    "mask_pixels": 2523,
+    "detector_score": 0.9886077642440796,
+    "iou": 0.6716083422150273,
+    "alpha_rad": -1.76,
+    "occlusion": 1,
+    "truncation": 0.0,
+    "car_length_m": 3.57
+  },
+  {
+    "frame": "003882",
+    "object_id": 1,
+    "file": "data\\kitti_real_evaluation\\rois\\003882_01.npz",
+    "points": 728,
+    "pairs": 3354,
+    "box": [
+      734,
+      149,
+      900,
+      314
+    ],
+    "mask_pixels": 10141,
+    "detector_score": 0.9872851967811584,
+    "iou": 0.7863891166012441,
+    "alpha_rad": -1.7,
+    "occlusion": 0,
+    "truncation": 0.0,
+    "car_length_m": 3.52
+  },
+  {
+    "frame": "003976",
+    "object_id": 0,
+    "file": "data\\kitti_real_evaluation\\rois\\003976_00.npz",
+    "points": 213,
+    "pairs": 2781,
+    "box": [
+      568,
+      164,
+      646,
+      242
+    ],
+    "mask_pixels": 2608,
+    "detector_score": 0.955254316329956,
+    "iou": 0.9032649623558853,
+    "alpha_rad": -1.55,
+    "occlusion": 0,
+    "truncation": 0.0,
+    "car_length_m": 3.2
+  },
+  {
+    "frame": "004071",
+    "object_id": 2,
+    "file": "data\\kitti_real_evaluation\\rois\\004071_02.npz",
+    "points": 1125,
+    "pairs": 3543,
+    "box": [
+      804,
+      99,
+      1102,
+      398
+    ],
+    "mask_pixels": 25146,
+    "detector_score": 0.9989938139915466,
+    "iou": 0.8442948243878371,
+    "alpha_rad": -1.25,
+    "occlusion": 1,
+    "truncation": 0.0,
+    "car_length_m": 4.18
+  },
+  {
+    "frame": "004071",
+    "object_id": 3,
+    "file": "data\\kitti_real_evaluation\\rois\\004071_03.npz",
+    "points": 639,
+    "pairs": 3502,
+    "box": [
+      735,
+      127,
+      923,
+      316
+    ],
+    "mask_pixels": 8649,
+    "detector_score": 0.9956594109535217,
+    "iou": 0.7258451856657744,
+    "alpha_rad": -1.13,
+    "occlusion": 1,
+    "truncation": 0.0,
+    "car_length_m": 3.94
+  },
+  {
+    "frame": "004071",
+    "object_id": 0,
+    "file": "data\\kitti_real_evaluation\\rois\\004071_00.npz",
+    "points": 134,
+    "pairs": 2993,
+    "box": [
+      586,
+      166,
+      644,
+      223
+    ],
+    "mask_pixels": 1431,
+    "detector_score": 0.9762932062149048,
+    "iou": 0.8050629796301171,
+    "alpha_rad": -1.59,
+    "occlusion": 0,
+    "truncation": 0.0,
+    "car_length_m": 3.69
+  },
+  {
+    "frame": "004166",
+    "object_id": 9,
+    "file": "data\\kitti_real_evaluation\\rois\\004166_09.npz",
+    "points": 152,
+    "pairs": 3617,
+    "box": [
+      1140,
+      141,
+      1253,
+      254
+    ],
+    "mask_pixels": 4374,
+    "detector_score": 0.9969437718391418,
+    "iou": 0.8533584857350741,
+    "alpha_rad": -1.06,
+    "occlusion": 0,
+    "truncation": 0.37,
+    "car_length_m": 3.35
+  },
+  {
+    "frame": "004166",
+    "object_id": 1,
+    "file": "data\\kitti_real_evaluation\\rois\\004166_01.npz",
+    "points": 1276,
+    "pairs": 3611,
+    "box": [
+      120,
+      92,
+      500,
+      471
+    ],
+    "mask_pixels": 37243,
+    "detector_score": 0.9959102869033813,
+    "iou": 0.8178248167689244,
+    "alpha_rad": 1.94,
+    "occlusion": 1,
+    "truncation": 0.18,
+    "car_length_m": 4.19
+  },
+  {
+    "frame": "004166",
+    "object_id": 6,
+    "file": "data\\kitti_real_evaluation\\rois\\004166_06.npz",
+    "points": 232,
+    "pairs": 3307,
+    "box": [
+      828,
+      140,
+      1006,
+      318
+    ],
+    "mask_pixels": 4510,
+    "detector_score": 0.9787687659263611,
+    "iou": 0.7621153333257844,
+    "alpha_rad": -1.45,
+    "occlusion": 2,
+    "truncation": 0.0,
+    "car_length_m": 3.31
+  },
+  {
+    "frame": "004166",
+    "object_id": 8,
+    "file": "data\\kitti_real_evaluation\\rois\\004166_08.npz",
+    "points": 252,
+    "pairs": 3480,
+    "box": [
+      748,
+      104,
+      912,
+      269
+    ],
+    "mask_pixels": 3988,
+    "detector_score": 0.9765589237213135,
+    "iou": 0.9050899113239532,
+    "alpha_rad": -3.12,
+    "occlusion": 1,
+    "truncation": 0.0,
+    "car_length_m": 4.72
+  },
+  {
+    "frame": "004166",
+    "object_id": 3,
+    "file": "data\\kitti_real_evaluation\\rois\\004166_03.npz",
+    "points": 355,
+    "pairs": 3536,
+    "box": [
+      427,
+      149,
+      551,
+      274
+    ],
+    "mask_pixels": 5376,
+    "detector_score": 0.9208943247795105,
+    "iou": 0.8322685083829513,
+    "alpha_rad": 1.77,
+    "occlusion": 1,
+    "truncation": 0.0,
+    "car_length_m": 3.34
+  },
+  {
+    "frame": "004260",
+    "object_id": 1,
+    "file": "data\\kitti_real_evaluation\\rois\\004260_01.npz",
+    "points": 576,
+    "pairs": 3665,
+    "box": [
+      688,
+      127,
+      948,
+      387
+    ],
+    "mask_pixels": 19777,
+    "detector_score": 0.9984167814254761,
+    "iou": 0.8294567191717086,
+    "alpha_rad": 1.28,
+    "occlusion": 0,
+    "truncation": 0.0,
+    "car_length_m": 4.28
+  },
+  {
+    "frame": "004260",
+    "object_id": 2,
+    "file": "data\\kitti_real_evaluation\\rois\\004260_02.npz",
+    "points": 308,
+    "pairs": 3492,
+    "box": [
+      417,
+      154,
+      524,
+      261
+    ],
+    "mask_pixels": 4082,
+    "detector_score": 0.9963967204093933,
+    "iou": 0.8819583301927906,
+    "alpha_rad": 1.74,
+    "occlusion": 0,
+    "truncation": 0.0,
+    "car_length_m": 3.95
+  },
+  {
+    "frame": "004260",
+    "object_id": 0,
+    "file": "data\\kitti_real_evaluation\\rois\\004260_00.npz",
+    "points": 1229,
+    "pairs": 3608,
+    "box": [
+      182,
+      109,
+      462,
+      389
+    ],
+    "mask_pixels": 24161,
+    "detector_score": 0.9960106611251831,
+    "iou": 0.943675734155976,
+    "alpha_rad": 1.88,
+    "occlusion": 0,
+    "truncation": 0.0,
+    "car_length_m": 3.59
+  },
+  {
+    "frame": "004260",
+    "object_id": 3,
+    "file": "data\\kitti_real_evaluation\\rois\\004260_03.npz",
+    "points": 190,
+    "pairs": 3548,
+    "box": [
+      666,
+      178,
+      741,
+      253
+    ],
+    "mask_pixels": 2333,
+    "detector_score": 0.9881243109703064,
+    "iou": 0.6745992158434775,
+    "alpha_rad": -1.71,
+    "occlusion": 2,
+    "truncation": 0.0,
+    "car_length_m": 3.84
+  },
+  {
+    "frame": "004355",
+    "object_id": 0,
+    "file": "data\\kitti_real_evaluation\\rois\\004355_00.npz",
+    "points": 293,
+    "pairs": 2995,
+    "box": [
+      608,
+      163,
+      694,
+      249
+    ],
+    "mask_pixels": 3417,
+    "detector_score": 0.9938549399375916,
+    "iou": 0.9506366163456083,
+    "alpha_rad": -1.59,
+    "occlusion": 0,
+    "truncation": 0.0,
+    "car_length_m": 3.54
+  },
+  {
+    "frame": "004355",
+    "object_id": 3,
+    "file": "data\\kitti_real_evaluation\\rois\\004355_03.npz",
+    "points": 89,
+    "pairs": 3449,
+    "box": [
+      1126,
+      103,
+      1255,
+      232
+    ],
+    "mask_pixels": 5131,
+    "detector_score": 0.993053138256073,
+    "iou": 0.841399107912623,
+    "alpha_rad": -0.94,
+    "occlusion": 0,
+    "truncation": 0.4,
+    "car_length_m": 3.84
+  },
+  {
+    "frame": "004355",
+    "object_id": 4,
+    "file": "data\\kitti_real_evaluation\\rois\\004355_04.npz",
+    "points": 105,
+    "pairs": 3165,
+    "box": [
+      1025,
+      102,
+      1157,
+      234
+    ],
+    "mask_pixels": 4688,
+    "detector_score": 0.9902509450912476,
+    "iou": 0.5900143493696125,
+    "alpha_rad": -0.84,
+    "occlusion": 0,
+    "truncation": 0.0,
+    "car_length_m": 3.64
+  },
+  {
+    "frame": "004355",
+    "object_id": 1,
+    "file": "data\\kitti_real_evaluation\\rois\\004355_01.npz",
+    "points": 147,
+    "pairs": 3305,
+    "box": [
+      524,
+      152,
+      606,
+      235
+    ],
+    "mask_pixels": 2942,
+    "detector_score": 0.9886382222175598,
+    "iou": 0.8873701129964469,
+    "alpha_rad": -1.44,
+    "occlusion": 0,
+    "truncation": 0.0,
+    "car_length_m": 4.26
+  },
+  {
+    "frame": "004450",
+    "object_id": 0,
+    "file": "data\\kitti_real_evaluation\\rois\\004450_00.npz",
+    "points": 518,
+    "pairs": 3571,
+    "box": [
+      1013,
+      89,
+      1267,
+      343
+    ],
+    "mask_pixels": 12161,
+    "detector_score": 0.9988688826560974,
+    "iou": 0.8905833726852866,
+    "alpha_rad": 2.94,
+    "occlusion": 0,
+    "truncation": 0.38,
+    "car_length_m": 4.16
+  },
+  {
+    "frame": "004544",
+    "object_id": 3,
+    "file": "data\\kitti_real_evaluation\\rois\\004544_03.npz",
+    "points": 1404,
+    "pairs": 3729,
+    "box": [
+      -32,
+      106,
+      302,
+      440
+    ],
+    "mask_pixels": 34216,
+    "detector_score": 0.9970510005950928,
+    "iou": 0.9359187475808622,
+    "alpha_rad": 2.13,
+    "occlusion": 0,
+    "truncation": 0.25,
+    "car_length_m": 3.93
+  },
+  {
+    "frame": "004544",
+    "object_id": 0,
+    "file": "data\\kitti_real_evaluation\\rois\\004544_00.npz",
+    "points": 87,
+    "pairs": 3365,
+    "box": [
+      505,
+      161,
+      574,
+      229
+    ],
+    "mask_pixels": 1801,
+    "detector_score": 0.9485436677932739,
+    "iou": 0.8593394541824547,
+    "alpha_rad": -1.45,
+    "occlusion": 0,
+    "truncation": 0.0,
+    "car_length_m": 4.03
+  },
+  {
+    "frame": "004639",
+    "object_id": 1,
+    "file": "data\\kitti_real_evaluation\\rois\\004639_01.npz",
+    "points": 1084,
+    "pairs": 3335,
+    "box": [
+      710,
+      122,
+      963,
+      375
+    ],
+    "mask_pixels": 22997,
+    "detector_score": 0.9982201457023621,
+    "iou": 0.788549188860766,
+    "alpha_rad": -1.85,
+    "occlusion": 0,
+    "truncation": 0.0,
+    "car_length_m": 3.76
+  },
+  {
+    "frame": "004639",
+    "object_id": 2,
+    "file": "data\\kitti_real_evaluation\\rois\\004639_02.npz",
+    "points": 190,
+    "pairs": 3385,
+    "box": [
+      667,
+      172,
+      748,
+      254
+    ],
+    "mask_pixels": 2417,
+    "detector_score": 0.9949723482131958,
+    "iou": 0.822265457174576,
+    "alpha_rad": -1.7,
+    "occlusion": 0,
+    "truncation": 0.0,
+    "car_length_m": 3.56
+  },
+  {
+    "frame": "004734",
+    "object_id": 1,
+    "file": "data\\kitti_real_evaluation\\rois\\004734_01.npz",
+    "points": 646,
+    "pairs": 3421,
+    "box": [
+      730,
+      130,
+      896,
+      296
+    ],
+    "mask_pixels": 7494,
+    "detector_score": 0.9809026718139648,
+    "iou": 0.8904529388854867,
+    "alpha_rad": -1.81,
+    "occlusion": 0,
+    "truncation": 0.0,
+    "car_length_m": 4.36
+  },
+  {
+    "frame": "004828",
+    "object_id": 0,
+    "file": "data\\kitti_real_evaluation\\rois\\004828_00.npz",
+    "points": 280,
+    "pairs": 3579,
+    "box": [
+      339,
+      154,
+      457,
+      271
+    ],
+    "mask_pixels": 3850,
+    "detector_score": 0.9990493655204773,
+    "iou": 0.9191537956080326,
+    "alpha_rad": 1.91,
+    "occlusion": 0,
+    "truncation": 0.0,
+    "car_length_m": 3.61
+  },
+  {
+    "frame": "004923",
+    "object_id": 0,
+    "file": "data\\kitti_real_evaluation\\rois\\004923_00.npz",
+    "points": 266,
+    "pairs": 3571,
+    "box": [
+      183,
+      121,
+      356,
+      294
+    ],
+    "mask_pixels": 4764,
+    "detector_score": 0.9821256399154663,
+    "iou": 0.8609335910859579,
+    "alpha_rad": -0.64,
+    "occlusion": 1,
+    "truncation": 0.0,
+    "car_length_m": 3.86
+  },
+  {
+    "frame": "005112",
+    "object_id": 5,
+    "file": "data\\kitti_real_evaluation\\rois\\005112_05.npz",
+    "points": 92,
+    "pairs": 3599,
+    "box": [
+      167,
+      145,
+      290,
+      268
+    ],
+    "mask_pixels": 4194,
+    "detector_score": 0.9926106333732605,
+    "iou": 0.794485899025261,
+    "alpha_rad": 1.96,
+    "occlusion": 1,
+    "truncation": 0.0,
+    "car_length_m": 4.54
+  },
+  {
+    "frame": "005112",
+    "object_id": 2,
+    "file": "data\\kitti_real_evaluation\\rois\\005112_02.npz",
+    "points": 145,
+    "pairs": 3406,
+    "box": [
+      1059,
+      104,
+      1214,
+      259
+    ],
+    "mask_pixels": 4253,
+    "detector_score": 0.9877719879150391,
+    "iou": 0.6479520924619613,
+    "alpha_rad": -0.53,
+    "occlusion": 1,
+    "truncation": 0.14,
+    "car_length_m": 4.45
+  },
+  {
+    "frame": "005396",
+    "object_id": 1,
+    "file": "data\\kitti_real_evaluation\\rois\\005396_01.npz",
+    "points": 67,
+    "pairs": 2855,
+    "box": [
+      565,
+      168,
+      618,
+      221
+    ],
+    "mask_pixels": 1355,
+    "detector_score": 0.8968141078948975,
+    "iou": 0.7600769002782015,
+    "alpha_rad": -1.56,
+    "occlusion": 0,
+    "truncation": 0.0,
+    "car_length_m": 4.5
+  },
+  {
+    "frame": "005586",
+    "object_id": 0,
+    "file": "data\\kitti_real_evaluation\\rois\\005586_00.npz",
+    "points": 780,
+    "pairs": 3593,
+    "box": [
+      294,
+      140,
+      499,
+      344
+    ],
+    "mask_pixels": 11338,
+    "detector_score": 0.9974623918533325,
+    "iou": 0.9019581259944647,
+    "alpha_rad": 1.87,
+    "occlusion": 0,
+    "truncation": 0.0,
+    "car_length_m": 4.47
+  },
+  {
+    "frame": "005775",
+    "object_id": 0,
+    "file": "data\\kitti_real_evaluation\\rois\\005775_00.npz",
+    "points": 270,
+    "pairs": 3356,
+    "box": [
+      185,
+      146,
+      360,
+      321
+    ],
+    "mask_pixels": 7656,
+    "detector_score": 0.9983510971069336,
+    "iou": 0.9247615349810028,
+    "alpha_rad": -1.09,
+    "occlusion": 0,
+    "truncation": 0.0,
+    "car_length_m": 3.17
+  },
+  {
+    "frame": "005775",
+    "object_id": 1,
+    "file": "data\\kitti_real_evaluation\\rois\\005775_01.npz",
+    "points": 313,
+    "pairs": 3584,
+    "box": [
+      75,
+      155,
+      237,
+      317
+    ],
+    "mask_pixels": 6268,
+    "detector_score": 0.9885669946670532,
+    "iou": 0.6261277995491416,
+    "alpha_rad": -0.92,
+    "occlusion": 1,
+    "truncation": 0.0,
+    "car_length_m": 4.28
+  },
+  {
+    "frame": "005965",
+    "object_id": 0,
+    "file": "data\\kitti_real_evaluation\\rois\\005965_00.npz",
+    "points": 164,
+    "pairs": 3005,
+    "box": [
+      890,
+      97,
+      1039,
+      246
+    ],
+    "mask_pixels": 3112,
+    "detector_score": 0.9829498529434204,
+    "iou": 0.8281071364669307,
+    "alpha_rad": 2.62,
+    "occlusion": 1,
+    "truncation": 0.0,
+    "car_length_m": 4.1
+  },
+  {
+    "frame": "006154",
+    "object_id": 0,
+    "file": "data\\kitti_real_evaluation\\rois\\006154_00.npz",
+    "points": 248,
+    "pairs": 2629,
+    "box": [
+      557,
+      163,
+      637,
+      243
+    ],
+    "mask_pixels": 2906,
+    "detector_score": 0.9963020086288452,
+    "iou": 0.9069788235266794,
+    "alpha_rad": -1.57,
+    "occlusion": 0,
+    "truncation": 0.0,
+    "car_length_m": 3.84
+  },
+  {
+    "frame": "006438",
+    "object_id": 3,
+    "file": "data\\kitti_real_evaluation\\rois\\006438_03.npz",
+    "points": 1215,
+    "pairs": 3575,
+    "box": [
+      225,
+      94,
+      557,
+      426
+    ],
+    "mask_pixels": 26414,
+    "detector_score": 0.9967934489250183,
+    "iou": 0.9408774677657938,
+    "alpha_rad": -0.97,
+    "occlusion": 0,
+    "truncation": 0.0,
+    "car_length_m": 3.44
+  },
+  {
+    "frame": "006533",
+    "object_id": 1,
+    "file": "data\\kitti_real_evaluation\\rois\\006533_01.npz",
+    "points": 64,
+    "pairs": 3033,
+    "box": [
+      302,
+      153,
+      408,
+      259
+    ],
+    "mask_pixels": 3436,
+    "detector_score": 0.8561537265777588,
+    "iou": 0.8463217731168448,
+    "alpha_rad": 1.88,
+    "occlusion": 1,
+    "truncation": 0.0,
+    "car_length_m": 4.02
+  },
+  {
+    "frame": "006627",
+    "object_id": 3,
+    "file": "data\\kitti_real_evaluation\\rois\\006627_03.npz",
+    "points": 165,
+    "pairs": 3600,
+    "box": [
+      444,
+      161,
+      518,
+      235
+    ],
+    "mask_pixels": 2359,
+    "detector_score": 0.8298643827438354,
+    "iou": 0.9223638890793833,
+    "alpha_rad": 1.73,
+    "occlusion": 0,
+    "truncation": 0.0,
+    "car_length_m": 3.83
+  },
+  {
+    "frame": "006817",
+    "object_id": 1,
+    "file": "data\\kitti_real_evaluation\\rois\\006817_01.npz",
+    "points": 790,
+    "pairs": 3557,
+    "box": [
+      319,
+      147,
+      535,
+      363
+    ],
+    "mask_pixels": 13000,
+    "detector_score": 0.9983494281768799,
+    "iou": 0.8641578596722477,
+    "alpha_rad": 1.93,
+    "occlusion": 0,
+    "truncation": 0.0,
+    "car_length_m": 3.5
+  },
+  {
+    "frame": "006911",
+    "object_id": 0,
+    "file": "data\\kitti_real_evaluation\\rois\\006911_00.npz",
+    "points": 253,
+    "pairs": 3600,
+    "box": [
+      187,
+      124,
+      352,
+      289
+    ],
+    "mask_pixels": 4402,
+    "detector_score": 0.98763507604599,
+    "iou": 0.7928404335678434,
+    "alpha_rad": -0.62,
+    "occlusion": 0,
+    "truncation": 0.0,
+    "car_length_m": 3.86
+  },
+  {
+    "frame": "007006",
+    "object_id": 0,
+    "file": "data\\kitti_real_evaluation\\rois\\007006_00.npz",
+    "points": 506,
+    "pairs": 3004,
+    "box": [
+      525,
+      142,
+      735,
+      352
+    ],
+    "mask_pixels": 20078,
+    "detector_score": 0.9878731966018677,
+    "iou": 0.9100097407834477,
+    "alpha_rad": -1.59,
+    "occlusion": 0,
+    "truncation": 0.0,
+    "car_length_m": 3.05
+  },
+  {
+    "frame": "007006",
+    "object_id": 2,
+    "file": "data\\kitti_real_evaluation\\rois\\007006_02.npz",
+    "points": 360,
+    "pairs": 3632,
+    "box": [
+      71,
+      122,
+      263,
+      314
+    ],
+    "mask_pixels": 7518,
+    "detector_score": 0.9843920469284058,
+    "iou": 0.8750997255703317,
+    "alpha_rad": 2.08,
+    "occlusion": 0,
+    "truncation": 0.0,
+    "car_length_m": 4.31
+  },
+  {
+    "frame": "007101",
+    "object_id": 15,
+    "file": "data\\kitti_real_evaluation\\rois\\007101_15.npz",
+    "points": 76,
+    "pairs": 3274,
+    "box": [
+      90,
+      165,
+      178,
+      253
+    ],
+    "mask_pixels": 2282,
+    "detector_score": 0.9977173805236816,
+    "iou": 0.5339787355803922,
+    "alpha_rad": 2.13,
+    "occlusion": 1,
+    "truncation": 0.0,
+    "car_length_m": 4.09
+  },
+  {
+    "frame": "007101",
+    "object_id": 2,
+    "file": "data\\kitti_real_evaluation\\rois\\007101_02.npz",
+    "points": 860,
+    "pairs": 3097,
+    "box": [
+      267,
+      135,
+      528,
+      396
+    ],
+    "mask_pixels": 19788,
+    "detector_score": 0.9966163039207458,
+    "iou": 0.8560692494608336,
+    "alpha_rad": -1.31,
+    "occlusion": 1,
+    "truncation": 0.0,
+    "car_length_m": 3.76
+  },
+  {
+    "frame": "007101",
+    "object_id": 12,
+    "file": "data\\kitti_real_evaluation\\rois\\007101_12.npz",
+    "points": 265,
+    "pairs": 3221,
+    "box": [
+      650,
+      164,
+      747,
+      260
+    ],
+    "mask_pixels": 3765,
+    "detector_score": 0.9911391139030457,
+    "iou": 0.9308602019286396,
+    "alpha_rad": -1.68,
+    "occlusion": 0,
+    "truncation": 0.0,
+    "car_length_m": 3.7
+  },
+  {
+    "frame": "007101",
+    "object_id": 3,
+    "file": "data\\kitti_real_evaluation\\rois\\007101_03.npz",
+    "points": 385,
+    "pairs": 3653,
+    "box": [
+      188,
+      135,
+      354,
+      301
+    ],
+    "mask_pixels": 6720,
+    "detector_score": 0.967945396900177,
+    "iou": 0.5800761974832209,
+    "alpha_rad": 1.03,
+    "occlusion": 1,
+    "truncation": 0.0,
+    "car_length_m": 4.2
+  },
+  {
+    "frame": "007101",
+    "object_id": 7,
+    "file": "data\\kitti_real_evaluation\\rois\\007101_07.npz",
+    "points": 58,
+    "pairs": 3286,
+    "box": [
+      404,
+      146,
+      508,
+      250
+    ],
+    "mask_pixels": 1064,
+    "detector_score": 0.7139058113098145,
+    "iou": 0.6387977292100221,
+    "alpha_rad": -2.21,
+    "occlusion": 2,
+    "truncation": 0.0,
+    "car_length_m": 3.63
+  },
+  {
+    "frame": "007195",
+    "object_id": 4,
+    "file": "data\\kitti_real_evaluation\\rois\\007195_04.npz",
+    "points": 1633,
+    "pairs": 2504,
+    "box": [
+      682,
+      27,
+      1083,
+      428
+    ],
+    "mask_pixels": 25750,
+    "detector_score": 0.9981310963630676,
+    "iou": 0.8637127430092184,
+    "alpha_rad": -0.36,
+    "occlusion": 1,
+    "truncation": 0.0,
+    "car_length_m": 4.14
+  },
+  {
+    "frame": "007195",
+    "object_id": 1,
+    "file": "data\\kitti_real_evaluation\\rois\\007195_01.npz",
+    "points": 689,
+    "pairs": 3630,
+    "box": [
+      368,
+      162,
+      520,
+      314
+    ],
+    "mask_pixels": 8855,
+    "detector_score": 0.9977830052375793,
+    "iou": 0.7563710125169533,
+    "alpha_rad": 1.8,
+    "occlusion": 1,
+    "truncation": 0.0,
+    "car_length_m": 3.68
+  },
+  {
+    "frame": "007195",
+    "object_id": 7,
+    "file": "data\\kitti_real_evaluation\\rois\\007195_07.npz",
+    "points": 202,
+    "pairs": 3068,
+    "box": [
+      631,
+      142,
+      737,
+      248
+    ],
+    "mask_pixels": 2792,
+    "detector_score": 0.9464905858039856,
+    "iou": 0.634281476844236,
+    "alpha_rad": -0.05,
+    "occlusion": 1,
+    "truncation": 0.0,
+    "car_length_m": 4.12
+  },
+  {
+    "frame": "007480",
+    "object_id": 2,
+    "file": "data\\kitti_real_evaluation\\rois\\007480_02.npz",
+    "points": 221,
+    "pairs": 2502,
+    "box": [
+      109,
+      89,
+      373,
+      353
+    ],
+    "mask_pixels": 16471,
+    "detector_score": 0.9941133856773376,
+    "iou": 0.6877138322632614,
+    "alpha_rad": 0.4,
+    "occlusion": 2,
+    "truncation": 0.0,
+    "car_length_m": 4.37
+  },
+  {
+    "frame": "007480",
+    "object_id": 10,
+    "file": "data\\kitti_real_evaluation\\rois\\007480_10.npz",
+    "points": 127,
+    "pairs": 2851,
+    "box": [
+      342,
+      124,
+      486,
+      268
+    ],
+    "mask_pixels": 2388,
+    "detector_score": 0.9698237776756287,
+    "iou": 0.5827616993068818,
+    "alpha_rad": -2.9,
+    "occlusion": 1,
+    "truncation": 0.0,
+    "car_length_m": 4.44
+  },
+  {
+    "frame": "007480",
+    "object_id": 9,
+    "file": "data\\kitti_real_evaluation\\rois\\007480_09.npz",
+    "points": 127,
+    "pairs": 2665,
+    "box": [
+      737,
+      137,
+      885,
+      284
+    ],
+    "mask_pixels": 5944,
+    "detector_score": 0.9200595617294312,
+    "iou": 0.6485307736188177,
+    "alpha_rad": -0.33,
+    "occlusion": 2,
+    "truncation": 0.0,
+    "car_length_m": 3.82
+  }
+]

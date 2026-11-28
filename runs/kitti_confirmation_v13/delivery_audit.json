@@ -1,0 +1,38 @@
+{
+  "verified": true,
+  "experiment": {
+    "selected_frames": 400,
+    "original_frame_overlap": 0,
+    "sampling_reproduced": true,
+    "frozen_checkpoint_hashes_verified": 12,
+    "matched_score_records": 12,
+    "cars": 627,
+    "images": 264,
+    "laser_points": 279410,
+    "cache_input_channels": 5,
+    "angle_or_GT_inputs": false,
+    "paired_bootstrap_recomputed": true,
+    "final_analysis_sha256": "57b44007246a765a48f2042e875b5b1fb1a5a27feb28bff0ae7518aa134e6f5b",
+    "result_rule_passed": true,
+    "verified": true
+  },
+  "pdfs": {
+    "english": {
+      "path": "manuscript/build/paper.pdf",
+      "pages": 5,
+      "sha256": "d89a9c900d592dc36d21749d7987d8afc57f95f86697245696801b3df48ecc43"
+    },
+    "chinese": {
+      "path": "manuscript/\u8bba\u6587\u4e2d\u6587\u7248.pdf",
+      "pages": 5,
+      "sha256": "bdfd0a44cf8d8b2a20daadd7bdb76a0e22bdcf357f6a12b79258545333ff3bae"
+    }
+  },
+  "bilingual_equations": 12,
+  "bilingual_tables": 7,
+  "compile_warnings": 0,
+  "rendered_visual_review": true,
+  "historical_papers_preserved": true,
+  "automatic_shutdown_enabled": false,
+  "new_training": false
+}

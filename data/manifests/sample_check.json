@@ -1,0 +1,9 @@
+{
+  "sampled_frames": 20,
+  "checked_vehicle_masks": 90,
+  "mean_valid_depth_fraction_to_80m": 0.7608451959205583,
+  "rgb_depth_mask_shape": [
+    375,
+    1242
+  ]
+}

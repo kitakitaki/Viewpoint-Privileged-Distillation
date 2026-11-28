@@ -1,0 +1,23 @@
+[
+  {
+    "tag": "canonical_none_l0.1_seed42",
+    "source": "none",
+    "seed": 42,
+    "projected": false,
+    "best_validation_shape_mae_m": 0.165517390317204
+  },
+  {
+    "tag": "canonical_real_l0.1_seed42",
+    "source": "real",
+    "seed": 42,
+    "projected": false,
+    "best_validation_shape_mae_m": 0.1679040097561314
+  },
+  {
+    "tag": "canonical_vkitti_l0.1_seed42",
+    "source": "vkitti",
+    "seed": 42,
+    "projected": false,
+    "best_validation_shape_mae_m": 0.15942490521687358
+  }
+]

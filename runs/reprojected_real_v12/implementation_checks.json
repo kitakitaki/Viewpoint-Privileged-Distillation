@@ -1,0 +1,18 @@
+{
+  "training_source_hashes_match": true,
+  "cars": 18,
+  "images": 466,
+  "held_out_car_leakage": false,
+  "original_view_order_and_angles_preserved": true,
+  "maximum_measured_coordinate_discrepancy": 1.1919942766169811e-07,
+  "measured_points_override_appearance_fill": true,
+  "maximum_absolute_valid_target_mean": 4.566994903143495e-06,
+  "confident_coverage_quantiles": [
+    0.4626499513505217,
+    0.6931814487220584,
+    0.8132574391042343
+  ],
+  "minimum_valid_pixels": 304,
+  "resampled_placements": 2,
+  "input_channels": "RGB,D0/80,mask plus two zero compatibility channels; no angle or target depth input"
+}

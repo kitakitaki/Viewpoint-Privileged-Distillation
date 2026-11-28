@@ -1,0 +1,12 @@
+{
+  "val": {
+    "shape_mae_m": 0.43455047933603336,
+    "difference8_mae_m": 0.16963719942838834,
+    "vehicle_observations": 237
+  },
+  "test": {
+    "shape_mae_m": 0.5542615572340309,
+    "difference8_mae_m": 0.19927641101906785,
+    "vehicle_observations": 565
+  }
+}

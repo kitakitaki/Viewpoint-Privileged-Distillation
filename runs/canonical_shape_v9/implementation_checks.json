@@ -1,0 +1,21 @@
+{
+  "road_max_xyz_reconstruction_error": [
+    3.5244062956962807e-07,
+    2.7338823471723117e-07,
+    8.513262486076201e-07
+  ],
+  "real_max_xyz_reconstruction_error": [
+    3.4407745497233577e-07,
+    1.6145938785960823e-07,
+    2.1377096515173832e-07
+  ],
+  "unknown_common_scale_cancellation": true,
+  "horizontal_reflection_negates_left_coordinate": true,
+  "invalid_labels_zero": true,
+  "front_axis_signs_verified": true,
+  "convention": {
+    "matrix_order": "zyx",
+    "anchor": "bottom",
+    "mean_normalized_box_violation": 0.0021497105337586263
+  }
+}

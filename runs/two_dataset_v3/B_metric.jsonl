@@ -1,0 +1,12 @@
+{"epoch": 1, "loss": 2.678183992703756, "val_shape_mae": 0.9879195953575138, "unit": "metres"}
+{"epoch": 2, "loss": 2.6220877123814, "val_shape_mae": 1.080673544102633, "unit": "metres"}
+{"epoch": 3, "loss": 2.605210881607205, "val_shape_mae": 1.0358654908430627, "unit": "metres"}
+{"epoch": 4, "loss": 2.5587042102626727, "val_shape_mae": 0.9769539947165605, "unit": "metres"}
+{"epoch": 5, "loss": 2.559607381914176, "val_shape_mae": 0.9891325806474087, "unit": "metres"}
+{"epoch": 6, "loss": 2.5118868280859554, "val_shape_mae": 0.9247250773916683, "unit": "metres"}
+{"epoch": 7, "loss": 2.4749241155736588, "val_shape_mae": 0.9664075109000984, "unit": "metres"}
+{"epoch": 8, "loss": 2.4807575239854702, "val_shape_mae": 0.9616167883244519, "unit": "metres"}
+{"epoch": 9, "loss": 2.442195354723463, "val_shape_mae": 0.9155772360797706, "unit": "metres"}
+{"epoch": 10, "loss": 2.4635390791238523, "val_shape_mae": 0.9116951548903557, "unit": "metres"}
+{"epoch": 11, "loss": 2.447607907594419, "val_shape_mae": 0.919772600778476, "unit": "metres"}
+{"epoch": 12, "loss": 2.4421685022466324, "val_shape_mae": 0.9410421962393877, "unit": "metres"}

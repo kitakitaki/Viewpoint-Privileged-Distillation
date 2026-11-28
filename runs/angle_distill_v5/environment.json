@@ -1,0 +1,7 @@
+{
+  "torch": "2.5.1",
+  "cuda": "12.1",
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "student_angles": "Two input maps forcibly set to zero before every forward",
+  "threads": 4
+}

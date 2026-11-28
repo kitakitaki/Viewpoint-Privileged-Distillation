@@ -1,0 +1,61 @@
+{
+  "source": "data\\vkitti_2.0.3_textgt.tar.gz",
+  "camera": 0,
+  "minimum_visible_pixels": 1000,
+  "bin_edges_degrees": [
+    -180,
+    -135,
+    -90,
+    -45,
+    0,
+    45,
+    90,
+    135,
+    180
+  ],
+  "observation_counts": {
+    "clone": [
+      305,
+      1778,
+      3903,
+      218,
+      97,
+      192,
+      1077,
+      749
+    ],
+    "all_conditions": [
+      2739,
+      17970,
+      37196,
+      2275,
+      885,
+      1794,
+      10187,
+      7167
+    ]
+  },
+  "distinct_scene_track_counts_per_bin": {
+    "clone": [
+      44,
+      47,
+      130,
+      59,
+      9,
+      8,
+      66,
+      59
+    ],
+    "all_conditions": [
+      46,
+      48,
+      139,
+      105,
+      11,
+      11,
+      69,
+      75
+    ]
+  },
+  "note": "Observations in adjacent frames and conditions are correlated; bins are observation angle alpha, not object yaw."
+}

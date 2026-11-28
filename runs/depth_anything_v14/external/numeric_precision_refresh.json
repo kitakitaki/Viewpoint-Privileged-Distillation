@@ -1,0 +1,21 @@
+{
+  "changes_m": {
+    "vits": {
+      "absolute_mae_m": 5.359369392721192e-09,
+      "shape_mae_m": -6.4845839808924666e-09,
+      "mean_distance_error_m": -5.861708740617644e-08
+    },
+    "vitb": {
+      "absolute_mae_m": 4.797963804037408e-09,
+      "shape_mae_m": 1.3839976720220193e-08,
+      "mean_distance_error_m": 4.045539303554335e-08
+    },
+    "current": {
+      "absolute_mae_m": -1.1601087646084807e-08,
+      "shape_mae_m": 3.5723220825900626e-08,
+      "mean_distance_error_m": -2.255402176132293e-08
+    }
+  },
+  "model_inference_unchanged": true,
+  "reason": "same float64 centering as fixed strong-model evaluation"
+}

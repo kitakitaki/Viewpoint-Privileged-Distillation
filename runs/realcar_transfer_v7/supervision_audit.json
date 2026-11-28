@@ -1,0 +1,209 @@
+{
+  "splits": {
+    "train": {
+      "crops": 446,
+      "cars": 19,
+      "identities": [
+        "2024_09_21_09_23_17_anonymous _sedan",
+        "2024_09_21_10_39_58_anonymous _sedan",
+        "2024_09_21_10_42_52_anonymous _sedan",
+        "2024_09_21_10_46_50_anonymous _SUV",
+        "2024_09_21_10_51_21_anonymous _SUV",
+        "2024_09_21_10_56_00_anonymous _SUV",
+        "2024_09_25_09_33_57_anonymous _mpv",
+        "2024_09_25_09_55_07_anonymous _sedan",
+        "2024_09_25_15_13_47_anonymous _sedan",
+        "2024_09_26_09_10_53_anonymous _suv",
+        "2024_09_26_09_14_41_anonymous _sedan",
+        "2024_09_26_09_18_35_anonymous _sedan",
+        "2024_09_26_09_25_50_anonymous _suv",
+        "2024_09_26_09_35_15_anonymous _sedan",
+        "2024_09_26_09_42_48_anonymous _sedan",
+        "2024_09_26_09_52_41_anonymous _suv",
+        "2024_09_27_13_53_28_anonymous _sedan",
+        "2024_09_29_10_35_37_anonymous _suv",
+        "2024_10_04_09_16_53_anonymous _sedan"
+      ]
+    },
+    "val": {
+      "crops": 74,
+      "cars": 5,
+      "identities": [
+        "2024_09_21_09_48_30_anonymous_SUV",
+        "2024_09_21_14_03_06_anonymous _sedan",
+        "2024_09_23_10_45_08_anonymous _sedan",
+        "2024_09_27_11_25_36_anonymous _sedan",
+        "2024_10_04_09_44_13_anonymous _sedan"
+      ]
+    },
+    "test": {
+      "crops": 60,
+      "cars": 2,
+      "identities": [
+        "2024_09_23_10_30_07_anonymous _sedan",
+        "2024_09_29_10_41_38_anonymous _suv"
+      ]
+    }
+  },
+  "vehicles": [
+    {
+      "car": "2024_09_21_09_23_17_anonymous _sedan",
+      "split": "train",
+      "views": 32,
+      "approximate_orbit_span_degrees": 327.6953491954429
+    },
+    {
+      "car": "2024_09_21_09_48_30_anonymous_SUV",
+      "split": "val",
+      "views": 32,
+      "approximate_orbit_span_degrees": 334.4311037240671
+    },
+    {
+      "car": "2024_09_21_10_39_58_anonymous _sedan",
+      "split": "train",
+      "views": 32,
+      "approximate_orbit_span_degrees": 325.994435310628
+    },
+    {
+      "car": "2024_09_21_10_42_52_anonymous _sedan",
+      "split": "train",
+      "views": 32,
+      "approximate_orbit_span_degrees": 324.6782159715912
+    },
+    {
+      "car": "2024_09_21_10_46_50_anonymous _SUV",
+      "split": "train",
+      "views": 32,
+      "approximate_orbit_span_degrees": 332.17375249280207
+    },
+    {
+      "car": "2024_09_21_10_51_21_anonymous _SUV",
+      "split": "train",
+      "views": 30,
+      "approximate_orbit_span_degrees": 330.6031906774722
+    },
+    {
+      "car": "2024_09_21_10_56_00_anonymous _SUV",
+      "split": "train",
+      "views": 31,
+      "approximate_orbit_span_degrees": 329.14127638219657
+    },
+    {
+      "car": "2024_09_21_14_03_06_anonymous _sedan",
+      "split": "val",
+      "views": 6,
+      "approximate_orbit_span_degrees": 224.99069235144674
+    },
+    {
+      "car": "2024_09_23_10_30_07_anonymous _sedan",
+      "split": "test",
+      "views": 44,
+      "approximate_orbit_span_degrees": 330.59319601057825
+    },
+    {
+      "car": "2024_09_23_10_45_08_anonymous _sedan",
+      "split": "val",
+      "views": 14,
+      "approximate_orbit_span_degrees": 258.484997629208
+    },
+    {
+      "car": "2024_09_25_09_33_57_anonymous _mpv",
+      "split": "train",
+      "views": 15,
+      "approximate_orbit_span_degrees": 296.0573370860932
+    },
+    {
+      "car": "2024_09_25_09_55_07_anonymous _sedan",
+      "split": "train",
+      "views": 4,
+      "approximate_orbit_span_degrees": 217.29661711565444
+    },
+    {
+      "car": "2024_09_25_15_13_47_anonymous _sedan",
+      "split": "train",
+      "views": 1,
+      "approximate_orbit_span_degrees": 0.0
+    },
+    {
+      "car": "2024_09_26_09_10_53_anonymous _suv",
+      "split": "train",
+      "views": 32,
+      "approximate_orbit_span_degrees": 328.74541084581193
+    },
+    {
+      "car": "2024_09_26_09_14_41_anonymous _sedan",
+      "split": "train",
+      "views": 10,
+      "approximate_orbit_span_degrees": 226.3300329371654
+    },
+    {
+      "car": "2024_09_26_09_18_35_anonymous _sedan",
+      "split": "train",
+      "views": 32,
+      "approximate_orbit_span_degrees": 330.509976509126
+    },
+    {
+      "car": "2024_09_26_09_25_50_anonymous _suv",
+      "split": "train",
+      "views": 22,
+      "approximate_orbit_span_degrees": 311.24351849740333
+    },
+    {
+      "car": "2024_09_26_09_35_15_anonymous _sedan",
+      "split": "train",
+      "views": 32,
+      "approximate_orbit_span_degrees": 336.31909199426866
+    },
+    {
+      "car": "2024_09_26_09_42_48_anonymous _sedan",
+      "split": "train",
+      "views": 32,
+      "approximate_orbit_span_degrees": 303.39493100161644
+    },
+    {
+      "car": "2024_09_26_09_52_41_anonymous _suv",
+      "split": "train",
+      "views": 31,
+      "approximate_orbit_span_degrees": 325.9826911358271
+    },
+    {
+      "car": "2024_09_27_11_25_36_anonymous _sedan",
+      "split": "val",
+      "views": 6,
+      "approximate_orbit_span_degrees": 229.84254830491147
+    },
+    {
+      "car": "2024_09_27_13_53_28_anonymous _sedan",
+      "split": "train",
+      "views": 16,
+      "approximate_orbit_span_degrees": 316.3983235210665
+    },
+    {
+      "car": "2024_09_29_10_35_37_anonymous _suv",
+      "split": "train",
+      "views": 16,
+      "approximate_orbit_span_degrees": 308.8349046365927
+    },
+    {
+      "car": "2024_09_29_10_41_38_anonymous _suv",
+      "split": "test",
+      "views": 16,
+      "approximate_orbit_span_degrees": 303.93692540370733
+    },
+    {
+      "car": "2024_10_04_09_16_53_anonymous _sedan",
+      "split": "train",
+      "views": 14,
+      "approximate_orbit_span_degrees": 307.91760814494774
+    },
+    {
+      "car": "2024_10_04_09_44_13_anonymous _sedan",
+      "split": "val",
+      "views": 16,
+      "approximate_orbit_span_degrees": 314.2729637935472
+    }
+  ],
+  "median_approximate_orbit_span_degrees": 315.33564365730683,
+  "mean_confident_mask_fraction": 0.5352643600294059,
+  "camera_angle_interpretation": "Capture orbit around each trajectory centroid, not labeled vehicle-front observation angle"
+}

@@ -1,0 +1,10 @@
+{
+  "scene": "Scene20",
+  "camera": 0,
+  "condition": "overcast",
+  "frames": 837,
+  "observations": 3942,
+  "purpose": "Sealed camera-view confirmation after selecting the student recipe",
+  "refiner_scores_computed": false,
+  "prior_device": "cpu"
+}

@@ -1,0 +1,11 @@
+{
+  "model": "student_baseline_l0_seed42_initB_flip",
+  "split": "right",
+  "observations": 3953,
+  "tracks": 121,
+  "checkpoint_epoch": 14,
+  "shape_mae_m": 0.3565373493166715,
+  "flat_shape_mae_m": 0.5683755604090824,
+  "difference1_mae_m": 0.03323251242866486,
+  "difference8_mae_m": 0.15655966571871688
+}

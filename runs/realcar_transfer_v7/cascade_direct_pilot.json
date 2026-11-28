@@ -1,0 +1,26 @@
+[
+  {
+    "source": "real",
+    "tag": "student_warpB_f0_l0_seed42_initB_flip",
+    "mode": "B",
+    "seed": 42,
+    "initialize": "B",
+    "warped": true,
+    "centered": false,
+    "feature_strength": 0,
+    "strength": 0,
+    "best_validation_shape_mae_m": 0.18571489742727734
+  },
+  {
+    "source": "vkitti",
+    "tag": "student_warpB_f0_l0_seed42_initB_flip",
+    "mode": "B",
+    "seed": 42,
+    "initialize": "B",
+    "warped": true,
+    "centered": false,
+    "feature_strength": 0,
+    "strength": 0,
+    "best_validation_shape_mae_m": 0.16041911595580566
+  }
+]

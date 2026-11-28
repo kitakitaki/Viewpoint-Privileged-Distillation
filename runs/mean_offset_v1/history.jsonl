@@ -1,0 +1,15 @@
+{"epoch": 1, "train_mae_m": 1.2806463162854034, "baseline_mean_mae_m": 2.8352146902294764, "corrected_mean_mae_m": 2.4033342191921405}
+{"epoch": 2, "train_mae_m": 1.168995592391716, "baseline_mean_mae_m": 2.8352146902294764, "corrected_mean_mae_m": 2.174711665091802}
+{"epoch": 3, "train_mae_m": 1.0681685141797335, "baseline_mean_mae_m": 2.8352146902294764, "corrected_mean_mae_m": 2.3874475825222294}
+{"epoch": 4, "train_mae_m": 1.04917170978942, "baseline_mean_mae_m": 2.8352146902294764, "corrected_mean_mae_m": 2.3391364785145274}
+{"epoch": 5, "train_mae_m": 1.0300240004962344, "baseline_mean_mae_m": 2.8352146902294764, "corrected_mean_mae_m": 2.3842707575565605}
+{"epoch": 6, "train_mae_m": 1.0243807834274363, "baseline_mean_mae_m": 2.8352146902294764, "corrected_mean_mae_m": 2.4034420972343664}
+{"epoch": 7, "train_mae_m": 1.0083946096447278, "baseline_mean_mae_m": 2.8352146902294764, "corrected_mean_mae_m": 2.321215164556575}
+{"epoch": 8, "train_mae_m": 1.0013666636538956, "baseline_mean_mae_m": 2.8352146902294764, "corrected_mean_mae_m": 2.3454690665605678}
+{"epoch": 9, "train_mae_m": 0.993954025630681, "baseline_mean_mae_m": 2.8352146902294764, "corrected_mean_mae_m": 2.372561881110896}
+{"epoch": 10, "train_mae_m": 0.981404074520435, "baseline_mean_mae_m": 2.8352146902294764, "corrected_mean_mae_m": 2.399826945282107}
+{"epoch": 11, "train_mae_m": 0.9769467846402582, "baseline_mean_mae_m": 2.8352146902294764, "corrected_mean_mae_m": 2.335519902400635}
+{"epoch": 12, "train_mae_m": 0.9722533310359379, "baseline_mean_mae_m": 2.8352146902294764, "corrected_mean_mae_m": 2.3051081442503474}
+{"epoch": 13, "train_mae_m": 0.9600775371182639, "baseline_mean_mae_m": 2.8352146902294764, "corrected_mean_mae_m": 2.2570140559619394}
+{"epoch": 14, "train_mae_m": 0.9587737583326843, "baseline_mean_mae_m": 2.8352146902294764, "corrected_mean_mae_m": 2.3101224840436148}
+{"epoch": 15, "train_mae_m": 0.9580843777589079, "baseline_mean_mae_m": 2.8352146902294764, "corrected_mean_mae_m": 2.317432061264563}

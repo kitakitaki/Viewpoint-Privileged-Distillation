@@ -1,0 +1,43 @@
+{
+  "image": "data/vkitti2_selected/Scene18/clone/frames/rgb/Camera_0/rgb_00097.jpg",
+  "source": "real",
+  "seed": 42,
+  "vehicles": [
+    {
+      "id": 1,
+      "label": 3,
+      "class_name": "car",
+      "detection_score": 0.9921112060546875,
+      "box": [
+        463,
+        170,
+        574,
+        281
+      ],
+      "mean_offset_m": -0.7595313191413879
+    },
+    {
+      "id": 2,
+      "label": 8,
+      "class_name": "truck",
+      "detection_score": 0.8335866928100586,
+      "box": [
+        -29,
+        111,
+        301,
+        441
+      ],
+      "mean_offset_m": -0.4049552083015442
+    }
+  ],
+  "coefficient": 0.25,
+  "angle_input": false,
+  "angle_network": false,
+  "camera_intrinsics_input": false,
+  "ground_truth_read": false,
+  "input_channels": 5,
+  "shape_networks": 2,
+  "device": "cpu",
+  "background_unchanged": true,
+  "selection": "seed-42 validation demo; independent confirmation pending"
+}

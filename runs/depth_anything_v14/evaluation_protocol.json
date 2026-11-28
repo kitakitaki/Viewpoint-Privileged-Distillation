@@ -1,0 +1,38 @@
+{
+  "primary_mode": "preserve_mean; a=0; fixed before strong-model KITTI scoring",
+  "secondary_mode": "shared_distance module selected only on Scene18; also report mean-only control",
+  "primary_metrics": [
+    "absolute_mae_m",
+    "shape_mae_m"
+  ],
+  "comparisons": [
+    "D student vs direct and B student",
+    "real auxiliary vs no auxiliary and extra-road auxiliary",
+    "all variants vs unchanged DA Base"
+  ],
+  "source_sha256": {
+    "scripts/evaluate_strong_prior_v14.py": "6df41f86528da39f14b9539e98faea54ad964efbb830a87d51652c220dfb2aaf",
+    "scripts/evaluate_dense_strong_v14.py": "167f7f99b80bf6e02595cd9326bb8c0569683889b90e94c58ddaebcba4260a7e",
+    "scripts/cache_fixed_kitti_masks_v14.py": "e9a8256f0d4f168a73c85b1ea309850af88a00c11913c412b0318cc073d81b75",
+    "scripts/depth_anything_v14.py": "4aeafcc2891dc6e16471b4a85b58c4c247450992c017913840414427630a9808",
+    "scripts/strong_prior_network_v14.py": "408cc4477634e7f22971d4fd8baf6f4057d7e1af99bb951c8bc5cff15ebc31cd"
+  },
+  "native_mask": "original frozen detector mask, exact bbox/score/pixel-count verification",
+  "reference": "same627cars; native laser pixel recovery independently checked on3frames, maxZdifference<1e-6m",
+  "bootstrap": "5000 image-cluster paired draws; mean across3trainingseeds",
+  "test_scale_or_shift_fit": false,
+  "report_all_arms": true,
+  "flat_car_control": "all predicted car pixels assigned the raw DA predicted-mask mean; no learned shape or GT alignment",
+  "deployment": "five-channel standalone class without training geometry import; CPU parity checked against seven-channel trained branch",
+  "metric_precision": "FP32 model inference; float64 per-car centering and metric calculation, including constant-depth control",
+  "constant_control_precision": "Float64 metric calculation; dense flat-car control also declared before scoring; no training, checkpoints, or fusion changes",
+  "post_scoring_implementation_fixes": [
+    {
+      "file": "scripts/evaluate_strong_prior_v14.py",
+      "previous_sha256": "5ce8305ff33389989068314ea5f83b6a640f4a1de3b3db624ca032290722c8fd",
+      "current_sha256": "6df41f86528da39f14b9539e98faea54ad964efbb830a87d51652c220dfb2aaf",
+      "previous_source": "runs/depth_anything_v14/frozen_sources/evaluate_strong_prior_v14.pre_serialization_fix.py",
+      "reason": "Cast bootstrap improved_seeds np.int64 to Python int for JSON serialization only; predictions, metrics, aggregation, intervals and model selection unchanged"
+    }
+  ]
+}

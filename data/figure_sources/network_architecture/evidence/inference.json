@@ -1,0 +1,97 @@
+{
+  "image": "data/vkitti2_selected/Scene20/clone/frames/rgb/Camera_0/rgb_00000.jpg",
+  "seed": 42,
+  "mean_mode": "preserve_mean",
+  "vehicles": [
+    {
+      "id": 1,
+      "class_name": "car",
+      "score": 0.9985526204109192,
+      "box": [
+        -24,
+        127,
+        224,
+        375
+      ],
+      "mean_offset_m": 0.0
+    },
+    {
+      "id": 2,
+      "class_name": "car",
+      "score": 0.9971082806587219,
+      "box": [
+        290,
+        165,
+        393,
+        269
+      ],
+      "mean_offset_m": 0.0
+    },
+    {
+      "id": 3,
+      "class_name": "car",
+      "score": 0.9958816766738892,
+      "box": [
+        342,
+        158,
+        506,
+        321
+      ],
+      "mean_offset_m": 0.0
+    },
+    {
+      "id": 4,
+      "class_name": "car",
+      "score": 0.9836745262145996,
+      "box": [
+        680,
+        188,
+        824,
+        333
+      ],
+      "mean_offset_m": 0.0
+    },
+    {
+      "id": 5,
+      "class_name": "car",
+      "score": 0.978657066822052,
+      "box": [
+        465,
+        171,
+        552,
+        259
+      ],
+      "mean_offset_m": 0.0
+    },
+    {
+      "id": 6,
+      "class_name": "car",
+      "score": 0.9685118198394775,
+      "box": [
+        672,
+        192,
+        734,
+        254
+      ],
+      "mean_offset_m": 0.0
+    }
+  ],
+  "shape_checkpoints": [
+    {
+      "path": "runs\\depth_anything_v14\\exports\\studentD_seed42\\depth_only.pt",
+      "sha256": "d83df93999927b3dba0615fed7591b82eb08863457af3f6328357aeb40e2581a"
+    },
+    {
+      "path": "runs\\depth_anything_v14\\exports\\aux_real_seed42\\depth_only.pt",
+      "sha256": "1842387bbbc8452ea194c13c21ae873612e607fc14d4639ddc3de1b76945d1e2"
+    }
+  ],
+  "coefficient": 0.25,
+  "input_channels": 5,
+  "ground_truth_read": false,
+  "angle_network": false,
+  "angle_input": false,
+  "camera_intrinsics_input": false,
+  "background_unchanged": true,
+  "native_predicted_mask_centering": true
+}

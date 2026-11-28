@@ -1,0 +1,85 @@
+{
+  "date": "2026-11-25",
+  "objective": "Transfer the repeated true-angle teacher advantage to students without angle inputs",
+  "teacher_architecture": "Original GlobalShapeNet v2",
+  "teacher_epochs": 15,
+  "batch": 16,
+  "learning_rate": 0.0003,
+  "seeds": [
+    42,
+    7,
+    123
+  ],
+  "training_scenes": [
+    "Scene01",
+    "Scene02",
+    "Scene06"
+  ],
+  "validation": "Scene18",
+  "evaluation": "Scene20",
+  "student_inference_inputs": [
+    "RGB",
+    "coarse depth",
+    "vehicle mask"
+  ],
+  "useful_gain": {
+    "student_vs_baseline_relative_mae_reduction": 0.05,
+    "angle_teacher_vs_plain_teacher_distillation_relative_reduction": 0.02,
+    "majority_of_three_seeds_improve": true
+  },
+  "selection": "Validation only; final comparisons use a frozen selected recipe",
+  "iteration_order": [
+    "Replicate B vs true-angle D",
+    "Output/shape-difference distillation",
+    "Spatial relation or warm-start refinement driven by validation diagnostics"
+  ],
+  "comparison_scope": "Improvement or negative decision is for this operational vehicle-shape route",
+  "sealed_confirmation": {
+    "dataset": "Scene20 clone Camera_1",
+    "raw_observations": 3954,
+    "observations_with_valid_depth": 3953,
+    "criterion": "Final frozen student must also improve shape MAE over its matched baseline in this camera view",
+    "used_for_recipe_selection": false
+  },
+  "refinements": [
+    {
+      "name": "Matched teacher-weight initialization",
+      "motivation": "Direct output distillation validation 0.243816 vs 0.247513 baseline; teacher with zero angles already 0.272108",
+      "arms": [
+        "B initialization + GT",
+        "D initialization + GT",
+        "B initialization + B KD",
+        "D initialization + D KD"
+      ],
+      "budget": "15 teacher epochs plus 15 angle-free student epochs",
+      "selection": "Scene18 only"
+    },
+    {
+      "name": "Paired reflection and combined initialization",
+      "motivation": "69 training crops versus 661 validation crops in the dominant -90 to -45 degree interval; reflection-only baseline validation 0.201045",
+      "arms": [
+        "matched reflected baseline",
+        "matched B structured distillation",
+        "D structured distillation"
+      ],
+      "combined_stage": "repeat all three arms from their matched B/D teacher initializations",
+      "selection": "Scene18 only; no student test or right-camera metrics inspected"
+    },
+    {
+      "name": "Online feature and geometric transfer with shared visual initialization",
+      "motivation": "Matched initialization+reflection baseline validation 0.162767 outperformed fixed cached KD 0.174087; teacher training outputs closely fit measured depth",
+      "student_initialization": "B teacher weights in both arms",
+      "teacher_outputs": [
+        "metric shape",
+        "middle feature 128x8x8",
+        "d3 feature 96x16x16"
+      ],
+      "loss_weights": {
+        "shape_and_relation_KD": 0.5,
+        "masked_cosine_feature_KD": 0.1
+      },
+      "train_only_adapters": true,
+      "selection": "Scene18 only"
+    }
+  ]
+}

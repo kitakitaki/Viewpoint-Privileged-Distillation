@@ -1,0 +1,15 @@
+{
+  "mode": "B",
+  "split": "val",
+  "with_mean_offset": false,
+  "frames": 339,
+  "vehicle_observations": 995,
+  "baseline_shape_mae_m": 1.773781567171813,
+  "refined_shape_mae_m": 0.5366998169035327,
+  "baseline_mean_abs_error_m": 2.835214688833935,
+  "refined_mean_abs_error_m": 2.8352146871499273,
+  "baseline_absrel": 0.2119305699698733,
+  "refined_absrel": 0.2120184334580887,
+  "baseline_rmse_m": 8.845265662357953,
+  "refined_rmse_m": 8.825036592074776
+}

@@ -1,0 +1,25 @@
+{
+  "trials": [
+    {
+      "tag": "student_warpB_f0.5_l0.1_seed42_initB_flip",
+      "mode": "B",
+      "seed": 42,
+      "initialize": "B",
+      "warped": true,
+      "feature_strength": 0.5,
+      "strength": 0.1,
+      "best_validation_shape_mae_m": 0.1654044645290878
+    },
+    {
+      "tag": "student_warpD_f0.5_l0.1_seed42_initB_flip",
+      "mode": "D",
+      "seed": 42,
+      "initialize": "B",
+      "warped": true,
+      "feature_strength": 0.5,
+      "strength": 0.1,
+      "best_validation_shape_mae_m": 0.16103517543805304
+    }
+  ],
+  "selection": "Scene18 only; original-image teacher, reflected student, transported spatial affinities"
+}

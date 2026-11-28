@@ -1,0 +1,12 @@
+{"epoch": 1, "train_cosine_loss": 0.7652071526028076, "val_circular_mae_deg": 104.30838752439873}
+{"epoch": 2, "train_cosine_loss": 0.5508011784755958, "val_circular_mae_deg": 101.99731533491432}
+{"epoch": 3, "train_cosine_loss": 0.4391306575458005, "val_circular_mae_deg": 117.65875850055535}
+{"epoch": 4, "train_cosine_loss": 0.36715583165861526, "val_circular_mae_deg": 114.66617871205412}
+{"epoch": 5, "train_cosine_loss": 0.30376155013745687, "val_circular_mae_deg": 117.82643228391906}
+{"epoch": 6, "train_cosine_loss": 0.260562548027286, "val_circular_mae_deg": 115.25802623950057}
+{"epoch": 7, "train_cosine_loss": 0.2326628678249863, "val_circular_mae_deg": 126.04133498560843}
+{"epoch": 8, "train_cosine_loss": 0.1808127982295909, "val_circular_mae_deg": 120.74201411038787}
+{"epoch": 9, "train_cosine_loss": 0.1874215822174864, "val_circular_mae_deg": 120.26836031932926}
+{"epoch": 10, "train_cosine_loss": 0.18084658411735632, "val_circular_mae_deg": 114.32789886800488}
+{"epoch": 11, "train_cosine_loss": 0.17937975559594496, "val_circular_mae_deg": 115.43839531861357}
+{"epoch": 12, "train_cosine_loss": 0.15957382166723036, "val_circular_mae_deg": 125.08273701591408}

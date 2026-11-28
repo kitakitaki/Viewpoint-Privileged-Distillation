@@ -1,0 +1,2052 @@
+{
+  "preregistered_rule": "real mean lower than no-auxiliary and extra-road controls, at least 2/3 improved seeds per control, paired 95% image-cluster interval upper bound below zero for both",
+  "passed": true,
+  "observations": {
+    "selected_frames": 400,
+    "frames_with_evaluated_cars": 264,
+    "cars": 627,
+    "laser_points": 279410,
+    "pairs": 2087139,
+    "frame_counts": [
+      {
+        "frame": "000009",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "000026",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "000062",
+        "labeled_eligible_cars": 2,
+        "evaluated_cars": 2
+      },
+      {
+        "frame": "000076",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "000083",
+        "labeled_eligible_cars": 3,
+        "evaluated_cars": 3
+      },
+      {
+        "frame": "000116",
+        "labeled_eligible_cars": 3,
+        "evaluated_cars": 3
+      },
+      {
+        "frame": "000136",
+        "labeled_eligible_cars": 4,
+        "evaluated_cars": 2
+      },
+      {
+        "frame": "000141",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "000161",
+        "labeled_eligible_cars": 6,
+        "evaluated_cars": 4
+      },
+      {
+        "frame": "000168",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "000177",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "000178",
+        "labeled_eligible_cars": 5,
+        "evaluated_cars": 4
+      },
+      {
+        "frame": "000181",
+        "labeled_eligible_cars": 8,
+        "evaluated_cars": 5
+      },
+      {
+        "frame": "000213",
+        "labeled_eligible_cars": 6,
+        "evaluated_cars": 3
+      },
+      {
+        "frame": "000215",
+        "labeled_eligible_cars": 2,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "000244",
+        "labeled_eligible_cars": 7,
+        "evaluated_cars": 6
+      },
+      {
+        "frame": "000263",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "000317",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "000321",
+        "labeled_eligible_cars": 2,
+        "evaluated_cars": 2
+      },
+      {
+        "frame": "000367",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "000393",
+        "labeled_eligible_cars": 5,
+        "evaluated_cars": 3
+      },
+      {
+        "frame": "000394",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "000413",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "000435",
+        "labeled_eligible_cars": 2,
+        "evaluated_cars": 2
+      },
+      {
+        "frame": "000445",
+        "labeled_eligible_cars": 8,
+        "evaluated_cars": 7
+      },
+      {
+        "frame": "000453",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "000458",
+        "labeled_eligible_cars": 4,
+        "evaluated_cars": 3
+      },
+      {
+        "frame": "000503",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "000547",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "000556",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "000571",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "000610",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "000616",
+        "labeled_eligible_cars": 2,
+        "evaluated_cars": 2
+      },
+      {
+        "frame": "000647",
+        "labeled_eligible_cars": 2,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "000652",
+        "labeled_eligible_cars": 2,
+        "evaluated_cars": 2
+      },
+      {
+        "frame": "000679",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "000691",
+        "labeled_eligible_cars": 4,
+        "evaluated_cars": 4
+      },
+      {
+        "frame": "000715",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "000719",
+        "labeled_eligible_cars": 6,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "000726",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "000792",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "000799",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "000850",
+        "labeled_eligible_cars": 3,
+        "evaluated_cars": 2
+      },
+      {
+        "frame": "000886",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "000893",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "000923",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "000927",
+        "labeled_eligible_cars": 3,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "000936",
+        "labeled_eligible_cars": 7,
+        "evaluated_cars": 4
+      },
+      {
+        "frame": "000940",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "000945",
+        "labeled_eligible_cars": 7,
+        "evaluated_cars": 4
+      },
+      {
+        "frame": "000962",
+        "labeled_eligible_cars": 2,
+        "evaluated_cars": 2
+      },
+      {
+        "frame": "000963",
+        "labeled_eligible_cars": 4,
+        "evaluated_cars": 4
+      },
+      {
+        "frame": "000969",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "000985",
+        "labeled_eligible_cars": 6,
+        "evaluated_cars": 5
+      },
+      {
+        "frame": "001028",
+        "labeled_eligible_cars": 4,
+        "evaluated_cars": 4
+      },
+      {
+        "frame": "001060",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "001063",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "001088",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "001112",
+        "labeled_eligible_cars": 2,
+        "evaluated_cars": 2
+      },
+      {
+        "frame": "001116",
+        "labeled_eligible_cars": 2,
+        "evaluated_cars": 2
+      },
+      {
+        "frame": "001139",
+        "labeled_eligible_cars": 4,
+        "evaluated_cars": 4
+      },
+      {
+        "frame": "001173",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "001191",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "001222",
+        "labeled_eligible_cars": 4,
+        "evaluated_cars": 3
+      },
+      {
+        "frame": "001257",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "001265",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "001280",
+        "labeled_eligible_cars": 5,
+        "evaluated_cars": 4
+      },
+      {
+        "frame": "001341",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "001345",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "001347",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "001365",
+        "labeled_eligible_cars": 4,
+        "evaluated_cars": 3
+      },
+      {
+        "frame": "001371",
+        "labeled_eligible_cars": 3,
+        "evaluated_cars": 2
+      },
+      {
+        "frame": "001407",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "001424",
+        "labeled_eligible_cars": 2,
+        "evaluated_cars": 2
+      },
+      {
+        "frame": "001425",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "001440",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "001441",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "001446",
+        "labeled_eligible_cars": 2,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "001471",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "001478",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "001500",
+        "labeled_eligible_cars": 3,
+        "evaluated_cars": 3
+      },
+      {
+        "frame": "001589",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "001601",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "001603",
+        "labeled_eligible_cars": 5,
+        "evaluated_cars": 5
+      },
+      {
+        "frame": "001644",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "001651",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "001659",
+        "labeled_eligible_cars": 2,
+        "evaluated_cars": 2
+      },
+      {
+        "frame": "001661",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "001679",
+        "labeled_eligible_cars": 3,
+        "evaluated_cars": 2
+      },
+      {
+        "frame": "001686",
+        "labeled_eligible_cars": 2,
+        "evaluated_cars": 2
+      },
+      {
+        "frame": "001713",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "001750",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "001763",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "001792",
+        "labeled_eligible_cars": 2,
+        "evaluated_cars": 2
+      },
+      {
+        "frame": "001803",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "001810",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "001819",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "001821",
+        "labeled_eligible_cars": 2,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "001830",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "001846",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "001890",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "001908",
+        "labeled_eligible_cars": 9,
+        "evaluated_cars": 7
+      },
+      {
+        "frame": "001939",
+        "labeled_eligible_cars": 5,
+        "evaluated_cars": 4
+      },
+      {
+        "frame": "001971",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "001974",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "001978",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "001983",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "002021",
+        "labeled_eligible_cars": 2,
+        "evaluated_cars": 2
+      },
+      {
+        "frame": "002046",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "002070",
+        "labeled_eligible_cars": 2,
+        "evaluated_cars": 2
+      },
+      {
+        "frame": "002072",
+        "labeled_eligible_cars": 3,
+        "evaluated_cars": 2
+      },
+      {
+        "frame": "002077",
+        "labeled_eligible_cars": 5,
+        "evaluated_cars": 3
+      },
+      {
+        "frame": "002103",
+        "labeled_eligible_cars": 2,
+        "evaluated_cars": 2
+      },
+      {
+        "frame": "002106",
+        "labeled_eligible_cars": 11,
+        "evaluated_cars": 5
+      },
+      {
+        "frame": "002111",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "002114",
+        "labeled_eligible_cars": 2,
+        "evaluated_cars": 2
+      },
+      {
+        "frame": "002117",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "002164",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "002200",
+        "labeled_eligible_cars": 3,
+        "evaluated_cars": 3
+      },
+      {
+        "frame": "002203",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "002245",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "002247",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "002285",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "002306",
+        "labeled_eligible_cars": 3,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "002311",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "002332",
+        "labeled_eligible_cars": 5,
+        "evaluated_cars": 4
+      },
+      {
+        "frame": "002340",
+        "labeled_eligible_cars": 6,
+        "evaluated_cars": 5
+      },
+      {
+        "frame": "002341",
+        "labeled_eligible_cars": 5,
+        "evaluated_cars": 4
+      },
+      {
+        "frame": "002377",
+        "labeled_eligible_cars": 2,
+        "evaluated_cars": 2
+      },
+      {
+        "frame": "002395",
+        "labeled_eligible_cars": 3,
+        "evaluated_cars": 3
+      },
+      {
+        "frame": "002486",
+        "labeled_eligible_cars": 4,
+        "evaluated_cars": 3
+      },
+      {
+        "frame": "002499",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "002512",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "002513",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "002573",
+        "labeled_eligible_cars": 4,
+        "evaluated_cars": 3
+      },
+      {
+        "frame": "002582",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "002587",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "002590",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "002592",
+        "labeled_eligible_cars": 5,
+        "evaluated_cars": 4
+      },
+      {
+        "frame": "002598",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "002671",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "002682",
+        "labeled_eligible_cars": 2,
+        "evaluated_cars": 2
+      },
+      {
+        "frame": "002759",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "002819",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "002852",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "002856",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "002873",
+        "labeled_eligible_cars": 6,
+        "evaluated_cars": 4
+      },
+      {
+        "frame": "002877",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "002892",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "002897",
+        "labeled_eligible_cars": 2,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "002903",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "002910",
+        "labeled_eligible_cars": 2,
+        "evaluated_cars": 2
+      },
+      {
+        "frame": "002914",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "002926",
+        "labeled_eligible_cars": 3,
+        "evaluated_cars": 3
+      },
+      {
+        "frame": "002929",
+        "labeled_eligible_cars": 7,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "002932",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "002962",
+        "labeled_eligible_cars": 3,
+        "evaluated_cars": 2
+      },
+      {
+        "frame": "002965",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "002972",
+        "labeled_eligible_cars": 6,
+        "evaluated_cars": 5
+      },
+      {
+        "frame": "002980",
+        "labeled_eligible_cars": 5,
+        "evaluated_cars": 4
+      },
+      {
+        "frame": "003022",
+        "labeled_eligible_cars": 4,
+        "evaluated_cars": 4
+      },
+      {
+        "frame": "003031",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "003052",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "003070",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "003083",
+        "labeled_eligible_cars": 3,
+        "evaluated_cars": 2
+      },
+      {
+        "frame": "003117",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "003129",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "003136",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "003156",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "003158",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "003176",
+        "labeled_eligible_cars": 2,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "003210",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "003233",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "003243",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "003263",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "003283",
+        "labeled_eligible_cars": 3,
+        "evaluated_cars": 2
+      },
+      {
+        "frame": "003288",
+        "labeled_eligible_cars": 9,
+        "evaluated_cars": 3
+      },
+      {
+        "frame": "003290",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "003295",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "003360",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "003375",
+        "labeled_eligible_cars": 6,
+        "evaluated_cars": 5
+      },
+      {
+        "frame": "003385",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "003403",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "003459",
+        "labeled_eligible_cars": 7,
+        "evaluated_cars": 6
+      },
+      {
+        "frame": "003471",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "003485",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "003512",
+        "labeled_eligible_cars": 2,
+        "evaluated_cars": 2
+      },
+      {
+        "frame": "003519",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "003527",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "003539",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "003562",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "003580",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "003613",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "003641",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "003677",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "003706",
+        "labeled_eligible_cars": 3,
+        "evaluated_cars": 3
+      },
+      {
+        "frame": "003712",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "003717",
+        "labeled_eligible_cars": 4,
+        "evaluated_cars": 3
+      },
+      {
+        "frame": "003721",
+        "labeled_eligible_cars": 2,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "003739",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "003751",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "003761",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "003763",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "003789",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "003797",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "003802",
+        "labeled_eligible_cars": 5,
+        "evaluated_cars": 3
+      },
+      {
+        "frame": "003809",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "003859",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "003902",
+        "labeled_eligible_cars": 4,
+        "evaluated_cars": 4
+      },
+      {
+        "frame": "003916",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "003919",
+        "labeled_eligible_cars": 2,
+        "evaluated_cars": 2
+      },
+      {
+        "frame": "003920",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "003921",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "003933",
+        "labeled_eligible_cars": 3,
+        "evaluated_cars": 3
+      },
+      {
+        "frame": "003964",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "003973",
+        "labeled_eligible_cars": 3,
+        "evaluated_cars": 3
+      },
+      {
+        "frame": "004004",
+        "labeled_eligible_cars": 5,
+        "evaluated_cars": 4
+      },
+      {
+        "frame": "004052",
+        "labeled_eligible_cars": 7,
+        "evaluated_cars": 7
+      },
+      {
+        "frame": "004076",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "004101",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "004117",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "004171",
+        "labeled_eligible_cars": 2,
+        "evaluated_cars": 2
+      },
+      {
+        "frame": "004220",
+        "labeled_eligible_cars": 2,
+        "evaluated_cars": 2
+      },
+      {
+        "frame": "004231",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "004278",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "004281",
+        "labeled_eligible_cars": 2,
+        "evaluated_cars": 2
+      },
+      {
+        "frame": "004297",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "004300",
+        "labeled_eligible_cars": 2,
+        "evaluated_cars": 2
+      },
+      {
+        "frame": "004307",
+        "labeled_eligible_cars": 2,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "004314",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "004351",
+        "labeled_eligible_cars": 2,
+        "evaluated_cars": 2
+      },
+      {
+        "frame": "004379",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "004387",
+        "labeled_eligible_cars": 4,
+        "evaluated_cars": 2
+      },
+      {
+        "frame": "004413",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "004416",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "004424",
+        "labeled_eligible_cars": 5,
+        "evaluated_cars": 5
+      },
+      {
+        "frame": "004430",
+        "labeled_eligible_cars": 5,
+        "evaluated_cars": 5
+      },
+      {
+        "frame": "004445",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "004460",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "004470",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "004501",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "004503",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "004521",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "004554",
+        "labeled_eligible_cars": 3,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "004562",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "004567",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "004603",
+        "labeled_eligible_cars": 6,
+        "evaluated_cars": 5
+      },
+      {
+        "frame": "004615",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "004638",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "004678",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "004690",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "004693",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "004699",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "004742",
+        "labeled_eligible_cars": 6,
+        "evaluated_cars": 5
+      },
+      {
+        "frame": "004747",
+        "labeled_eligible_cars": 3,
+        "evaluated_cars": 2
+      },
+      {
+        "frame": "004777",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "004778",
+        "labeled_eligible_cars": 2,
+        "evaluated_cars": 2
+      },
+      {
+        "frame": "004779",
+        "labeled_eligible_cars": 4,
+        "evaluated_cars": 2
+      },
+      {
+        "frame": "004797",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "004860",
+        "labeled_eligible_cars": 3,
+        "evaluated_cars": 3
+      },
+      {
+        "frame": "004864",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "004913",
+        "labeled_eligible_cars": 4,
+        "evaluated_cars": 3
+      },
+      {
+        "frame": "004927",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "004932",
+        "labeled_eligible_cars": 3,
+        "evaluated_cars": 3
+      },
+      {
+        "frame": "004933",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "004945",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "004976",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "004992",
+        "labeled_eligible_cars": 6,
+        "evaluated_cars": 4
+      },
+      {
+        "frame": "004999",
+        "labeled_eligible_cars": 7,
+        "evaluated_cars": 6
+      },
+      {
+        "frame": "005006",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "005010",
+        "labeled_eligible_cars": 5,
+        "evaluated_cars": 4
+      },
+      {
+        "frame": "005024",
+        "labeled_eligible_cars": 5,
+        "evaluated_cars": 5
+      },
+      {
+        "frame": "005057",
+        "labeled_eligible_cars": 4,
+        "evaluated_cars": 3
+      },
+      {
+        "frame": "005064",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "005067",
+        "labeled_eligible_cars": 3,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "005074",
+        "labeled_eligible_cars": 6,
+        "evaluated_cars": 5
+      },
+      {
+        "frame": "005103",
+        "labeled_eligible_cars": 7,
+        "evaluated_cars": 4
+      },
+      {
+        "frame": "005114",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "005178",
+        "labeled_eligible_cars": 6,
+        "evaluated_cars": 4
+      },
+      {
+        "frame": "005227",
+        "labeled_eligible_cars": 2,
+        "evaluated_cars": 2
+      },
+      {
+        "frame": "005240",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "005271",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "005275",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "005333",
+        "labeled_eligible_cars": 2,
+        "evaluated_cars": 2
+      },
+      {
+        "frame": "005347",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "005353",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "005364",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "005365",
+        "labeled_eligible_cars": 3,
+        "evaluated_cars": 2
+      },
+      {
+        "frame": "005386",
+        "labeled_eligible_cars": 10,
+        "evaluated_cars": 4
+      },
+      {
+        "frame": "005397",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "005406",
+        "labeled_eligible_cars": 3,
+        "evaluated_cars": 3
+      },
+      {
+        "frame": "005448",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "005456",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "005458",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "005484",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "005542",
+        "labeled_eligible_cars": 3,
+        "evaluated_cars": 3
+      },
+      {
+        "frame": "005572",
+        "labeled_eligible_cars": 3,
+        "evaluated_cars": 3
+      },
+      {
+        "frame": "005578",
+        "labeled_eligible_cars": 5,
+        "evaluated_cars": 4
+      },
+      {
+        "frame": "005596",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "005607",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "005613",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "005622",
+        "labeled_eligible_cars": 2,
+        "evaluated_cars": 2
+      },
+      {
+        "frame": "005623",
+        "labeled_eligible_cars": 6,
+        "evaluated_cars": 5
+      },
+      {
+        "frame": "005642",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "005648",
+        "labeled_eligible_cars": 8,
+        "evaluated_cars": 5
+      },
+      {
+        "frame": "005672",
+        "labeled_eligible_cars": 2,
+        "evaluated_cars": 2
+      },
+      {
+        "frame": "005701",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "005712",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "005718",
+        "labeled_eligible_cars": 3,
+        "evaluated_cars": 3
+      },
+      {
+        "frame": "005741",
+        "labeled_eligible_cars": 3,
+        "evaluated_cars": 3
+      },
+      {
+        "frame": "005757",
+        "labeled_eligible_cars": 4,
+        "evaluated_cars": 2
+      },
+      {
+        "frame": "005813",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "005822",
+        "labeled_eligible_cars": 3,
+        "evaluated_cars": 3
+      },
+      {
+        "frame": "005823",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "005836",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "005863",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "005898",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "005914",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "005940",
+        "labeled_eligible_cars": 5,
+        "evaluated_cars": 3
+      },
+      {
+        "frame": "005963",
+        "labeled_eligible_cars": 3,
+        "evaluated_cars": 3
+      },
+      {
+        "frame": "005993",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "006026",
+        "labeled_eligible_cars": 5,
+        "evaluated_cars": 4
+      },
+      {
+        "frame": "006031",
+        "labeled_eligible_cars": 3,
+        "evaluated_cars": 2
+      },
+      {
+        "frame": "006035",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "006036",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "006040",
+        "labeled_eligible_cars": 3,
+        "evaluated_cars": 3
+      },
+      {
+        "frame": "006041",
+        "labeled_eligible_cars": 3,
+        "evaluated_cars": 3
+      },
+      {
+        "frame": "006075",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "006083",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "006101",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "006145",
+        "labeled_eligible_cars": 8,
+        "evaluated_cars": 4
+      },
+      {
+        "frame": "006152",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "006166",
+        "labeled_eligible_cars": 4,
+        "evaluated_cars": 3
+      },
+      {
+        "frame": "006180",
+        "labeled_eligible_cars": 10,
+        "evaluated_cars": 7
+      },
+      {
+        "frame": "006192",
+        "labeled_eligible_cars": 6,
+        "evaluated_cars": 4
+      },
+      {
+        "frame": "006203",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "006236",
+        "labeled_eligible_cars": 8,
+        "evaluated_cars": 6
+      },
+      {
+        "frame": "006251",
+        "labeled_eligible_cars": 8,
+        "evaluated_cars": 4
+      },
+      {
+        "frame": "006323",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "006335",
+        "labeled_eligible_cars": 3,
+        "evaluated_cars": 3
+      },
+      {
+        "frame": "006374",
+        "labeled_eligible_cars": 2,
+        "evaluated_cars": 2
+      },
+      {
+        "frame": "006381",
+        "labeled_eligible_cars": 4,
+        "evaluated_cars": 4
+      },
+      {
+        "frame": "006403",
+        "labeled_eligible_cars": 5,
+        "evaluated_cars": 5
+      },
+      {
+        "frame": "006435",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "006437",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "006498",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "006504",
+        "labeled_eligible_cars": 4,
+        "evaluated_cars": 3
+      },
+      {
+        "frame": "006508",
+        "labeled_eligible_cars": 2,
+        "evaluated_cars": 2
+      },
+      {
+        "frame": "006527",
+        "labeled_eligible_cars": 7,
+        "evaluated_cars": 2
+      },
+      {
+        "frame": "006551",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "006569",
+        "labeled_eligible_cars": 2,
+        "evaluated_cars": 2
+      },
+      {
+        "frame": "006576",
+        "labeled_eligible_cars": 4,
+        "evaluated_cars": 3
+      },
+      {
+        "frame": "006580",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "006605",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "006620",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "006630",
+        "labeled_eligible_cars": 3,
+        "evaluated_cars": 3
+      },
+      {
+        "frame": "006644",
+        "labeled_eligible_cars": 2,
+        "evaluated_cars": 2
+      },
+      {
+        "frame": "006645",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "006674",
+        "labeled_eligible_cars": 2,
+        "evaluated_cars": 2
+      },
+      {
+        "frame": "006709",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "006739",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "006766",
+        "labeled_eligible_cars": 4,
+        "evaluated_cars": 3
+      },
+      {
+        "frame": "006776",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "006784",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "006788",
+        "labeled_eligible_cars": 2,
+        "evaluated_cars": 2
+      },
+      {
+        "frame": "006830",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "006831",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "006838",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "006878",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "006883",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "006887",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "006926",
+        "labeled_eligible_cars": 7,
+        "evaluated_cars": 6
+      },
+      {
+        "frame": "006945",
+        "labeled_eligible_cars": 4,
+        "evaluated_cars": 4
+      },
+      {
+        "frame": "006971",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "007009",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "007012",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "007014",
+        "labeled_eligible_cars": 5,
+        "evaluated_cars": 4
+      },
+      {
+        "frame": "007016",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "007032",
+        "labeled_eligible_cars": 2,
+        "evaluated_cars": 2
+      },
+      {
+        "frame": "007053",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "007116",
+        "labeled_eligible_cars": 2,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "007122",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "007142",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "007165",
+        "labeled_eligible_cars": 2,
+        "evaluated_cars": 2
+      },
+      {
+        "frame": "007207",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "007211",
+        "labeled_eligible_cars": 3,
+        "evaluated_cars": 2
+      },
+      {
+        "frame": "007248",
+        "labeled_eligible_cars": 7,
+        "evaluated_cars": 6
+      },
+      {
+        "frame": "007250",
+        "labeled_eligible_cars": 3,
+        "evaluated_cars": 2
+      },
+      {
+        "frame": "007259",
+        "labeled_eligible_cars": 5,
+        "evaluated_cars": 5
+      },
+      {
+        "frame": "007283",
+        "labeled_eligible_cars": 4,
+        "evaluated_cars": 4
+      },
+      {
+        "frame": "007319",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "007326",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "007335",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "007364",
+        "labeled_eligible_cars": 4,
+        "evaluated_cars": 4
+      },
+      {
+        "frame": "007418",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "007419",
+        "labeled_eligible_cars": 2,
+        "evaluated_cars": 2
+      },
+      {
+        "frame": "007422",
+        "labeled_eligible_cars": 7,
+        "evaluated_cars": 6
+      },
+      {
+        "frame": "007455",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      },
+      {
+        "frame": "007461",
+        "labeled_eligible_cars": 1,
+        "evaluated_cars": 1
+      },
+      {
+        "frame": "007477",
+        "labeled_eligible_cars": 0,
+        "evaluated_cars": 0
+      }
+    ],
+    "refiner_scores_computed": false,
+    "reference": "KITTI measured laser points; not dense depth ground truth",
+    "model_inputs": "RGB, frozen prior, predicted mask only"
+  },
+  "comparisons": {
+    "base": {
+      "real_minus_control_shape_mae_m": -0.005613024220274586,
+      "image_cluster_interval_95_m": [
+        -0.006668869838505261,
+        -0.004649213785988569
+      ],
+      "frames": 264,
+      "improved_images": 205,
+      "relative_shape_reduction": 0.017752163152166545,
+      "real_improved_seeds": 3
+    },
+    "none": {
+      "real_minus_control_shape_mae_m": -0.003162185608516786,
+      "image_cluster_interval_95_m": [
+        -0.004083990144259161,
+        -0.0023124652833384244
+      ],
+      "frames": 264,
+      "improved_images": 172,
+      "relative_shape_reduction": 0.010079085770442031,
+      "real_improved_seeds": 3
+    },
+    "vkitti": {
+      "real_minus_control_shape_mae_m": -0.0030324502884232574,
+      "image_cluster_interval_95_m": [
+        -0.0038972773678958928,
+        -0.002230295345859911
+      ],
+      "frames": 264,
+      "improved_images": 186,
+      "relative_shape_reduction": 0.009669568581583632,
+      "real_improved_seeds": 3
+    }
+  },
+  "no_parameter_changes": true
+}

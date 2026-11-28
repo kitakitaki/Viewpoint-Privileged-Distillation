@@ -1,0 +1,13 @@
+{
+  "split": "val",
+  "frames": 100,
+  "ground_truth_vehicles": 357,
+  "predicted_vehicles": 360,
+  "matched_iou50": 342,
+  "recall_iou50": 0.957983193277311,
+  "precision_iou50": 0.95,
+  "mean_best_iou": 0.8611063886569494,
+  "score_threshold": 0.5,
+  "mask_threshold": 0.5,
+  "min_predicted_pixels": 1000
+}
