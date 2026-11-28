@@ -26,7 +26,7 @@ def main():
         sections=r"\\section\{",
         subsections=r"\\subsection\{",
         tables=r"\\begin\{table\}",
-        figures=r"\\begin\{figure\}",
+        figures=r"\\begin\{figure\*?\}",
         references=r"\\bibitem\{",
     )
     counts = {k: [len(re.findall(p, t)) for t in texts] for k, p in patterns.items()}

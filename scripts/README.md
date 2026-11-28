@@ -25,6 +25,7 @@
 | 总表 XLSX 导出 | `export_experiment_master.py` |
 | 论文关键对比提取与 XLSX 导出 | `make_paper_key_comparisons.py` |
 | 整体架构图与U形子网络详图（中英文，仅输出 draw.io） | `draw_paper_architecture.py`（实现：`draw_architecture_drawio.py`） |
+| 将当前 draw.io 文件直接导出为论文用矢量 PDF | `export_architecture_figures.py` |
 
 当前论文的训练、评价配置和模型选择以 `runs/` 中保存的协议为准。
 `archive/` 保存独立的旧流程调度和论文批量改写工具，供查阅历史。其原始代码未重写，里面的旧路径和旧阶段假设不作为当前运行入口。
@@ -38,3 +39,5 @@
 架构图保存在 `results/network_architecture/`，只保留四个 `.drawio` 文件。中文为小五号宋体（SimSun，9 pt），英文和数字为 Times New Roman，标题同字号加粗。draw.io 画布按 96 dpi 设置，样式中的 12 px 对应实际 9 pt；HTML 文字同时显式指定 9 pt。图像已嵌入文件，模块和连线可单独编辑。
 
 绘图输入保存在 `data/figure_sources/network_architecture/evidence/`，沿用既有推理结果，不重新训练。运行 `python scripts/draw_paper_architecture.py` 只生成 draw.io；内部校对可加 `--preview-dir <临时目录>`，预览不属于交付文件。
+
+论文中的架构图由 `python scripts/export_architecture_figures.py` 从现有 draw.io 文件直接导出，保留手动编辑。导出使用本机 Chrome 与缓存的 mxGraph 4.2.2，PDF 写入对应中英文稿的 `figures/`；`manuscript/figures/architecture_exports.json` 记录源文件和导出文件哈希。更新图稿后先导出，再编译论文。

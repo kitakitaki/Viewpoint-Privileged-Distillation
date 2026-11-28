@@ -11,6 +11,7 @@
 | 中文实时预览 PDF | [manuscript/chinese/build/paper_zh.pdf](manuscript/chinese/build/paper_zh.pdf) |
 | 中文已导出阅读版 | [manuscript/论文中文版.pdf](manuscript/论文中文版.pdf) |
 | 英文论文源文件 | [manuscript/paper.tex](manuscript/paper.tex) |
+| 英文已导出阅读版 | [paper_en.pdf](paper_en.pdf) |
 | 打开英文编辑器和实时预览 | 双击根目录 `打开英文写作.cmd` |
 | 中文概述 | [manuscript/中文概述.md](manuscript/中文概述.md) |
 | 完整中文阅读文本 | [manuscript/paper_zh.md](manuscript/paper_zh.md) |

@@ -55,6 +55,9 @@ def markdown_copy():
     references = {"cabon2020vkitti2": 1, "lopez2016distillation": 2, "du2025realcar": 3, "geiger2012kitti": 4, "he2016resnet": 5, "he2017maskrcnn": 6, "yang2024dav2": 7}
     body = re.sub(r"\\cite\{([^}]+)\}", lambda m: f"[{references[m[1]]}]", body)
     refs = {"tab:teachers": "1", "tab:students": "2", "tab:full": "3", "tab:realtransfer": "4", "tab:realeval": "5", "tab:reproject": "6", "tab:kittiv12": "7", "tab:externalv14": "8", "tab:strongv14": "9", "fig:transfer": "1", "sec:problem": "2"}
+    figure_pattern = r"\\begin\{figure\*?\}(?:\[[^]]*\])?.*?\\end\{figure\*?\}"
+    for number, match in enumerate(re.finditer(figure_pattern, source, re.S), 1):
+        refs[re.search(r"\\label\{([^}]+)\}", match[0])[1]] = str(number)
     body = re.sub(r"\\ref\{([^}]+)\}", lambda m: refs[m[1]], body)
     equation_count = 0
     def number_equation(match):
@@ -65,8 +68,17 @@ def markdown_copy():
     # Pandoc does not resolve custom CCC title macros or figure/table references.
     # Resolve these small fixed pieces before converting the translated body.
     body = re.sub(r"\\begin\{table\}\[t\].*?\\end\{table\}", lambda m: table_markdown(m[0]), body, flags=re.S)
-    TABLES["CHINESEFIGUREONE"] = "\n\n![图1：教师的角度条件输入与学生迁移结果，误差棒为三个种子的样本标准差。](figures/v5_teacher_student_zh.png)\n\n"
-    body = re.sub(r"\\begin\{figure\}\[t\].*?\\end\{figure\}", lambda _: "\n\nCHINESEFIGUREONE\n\n", body, flags=re.S)
+    def reading_figure(match):
+        block = match[0]
+        key = re.search(r"\\label\{([^}]+)\}", block)[1]
+        path = re.search(r"\\includegraphics(?:\[[^]]*\])?\{([^}]+)\}", block)[1]
+        caption = re.search(r"\\caption\{(.*?)\}\s*\\label", block, re.S)[1]
+        caption = re.sub(r"\s+", " ", caption).replace(r"\%", "%")
+        marker = "CHINESEFIGURE" + refs[key]
+        prefix = "" if path.endswith(".pdf") else "!"
+        TABLES[marker] = f"\n\n{prefix}[图{refs[key]}：{caption}](chinese/{path})\n\n"
+        return "\n\n" + marker + "\n\n"
+    body = re.sub(figure_pattern, reading_figure, body, flags=re.S)
     with tempfile.TemporaryDirectory(prefix="ccc-reading-") as folder:
         temp = Path(folder) / "body.tex"
         temp.write_text(body, encoding="utf-8")

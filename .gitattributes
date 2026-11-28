@@ -3,10 +3,11 @@
 *.cmd text eol=crlf
 *.bat text eol=crlf
 
-# Preserve experimental source bytes: recorded SHA-256 hashes depend on them.
+# Preserve experimental and manuscript bytes: build/source hashes depend on them.
 data/** -text
 runs/** -text
 results/** -text
+manuscript/** -text
 .template-seed/** -text
 templates/** -text
 *.cls -text

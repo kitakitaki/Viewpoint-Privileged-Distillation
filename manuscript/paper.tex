@@ -102,7 +102,18 @@ and evaluate vehicle distance separately. Angle and depth labels supervise
 training; deployment uses only RGB, prior depth and masks.
 
 \section{Viewpoint-Privileged Depth Refinement}
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/architecture_overview_en.pdf}
+\caption{Training and inference framework. The angle-distilled student $S_D$ and real-adapted student $S_R$ fuse centered shapes with weights 0.75/0.25; residual composition updates vehicle pixels. Observation angles and reprojected 3DRealCar supervision are used during training. The distance head is optional. Image examples use the metric Depth Anything V2 Base prior.}
+\label{fig:architecture}
+\end{figure*}
 \subsection{Framework and Distance Correction}
+Figure~\ref{fig:architecture} summarizes the framework. We denote the deployed
+angle-distilled and real-adapted networks by $S_D$ and $S_R$; their shape outputs
+are $s_0$ and $s_R$ in the fusion formula. Figure~\ref{fig:refiner} details the
+shared encoder--decoder.
+
 A U-shaped encoder--decoder predicts $q_i$ from Section~\ref{sec:problem};
 inference centers it using the instance mask.
 A shared frozen scalar module predicts vehicle-distance offset $a_i$.
@@ -127,6 +138,13 @@ constant maps $\cos\alpha_i$ and $\sin\alpha_i$, encoding the horizontal
 observation angle. Teacher B receives zero maps in these channels. The seven
 input channels feed identical encoder--decoders with channel widths
 24, 48, 96 and 128. Their output convolution is initially zero.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/refiner_detail_en.pdf}
+\caption{U-shaped refiner, with the strong-prior residual output illustrated. Feature labels give channel count and spatial size. Dashed boxes mark affinity transfer; auxiliary heads train $S_R$ only.}
+\label{fig:refiner}
+\end{figure*}
 
 For maps $u$ and $v$, the shape objective is
 \begin{equation}

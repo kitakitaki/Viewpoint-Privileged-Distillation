@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "created_at": "2026-11-28T07:36:12.541897+00:00",
+  "created_at": "2026-11-28T13:17:13.398927+00:00",
   "passed": true,
   "main_tex": "paper_zh.tex",
   "project_root": "D:\\projects3\\科研\\CCC2027_VehicleDepth\\manuscript\\chinese",
-  "source_sha256": "ce7f0a8ab429031119c2d20540e1001ca308bb815c20e5dc9c561a754271f391",
-  "compiled_source_sha256": "ce7f0a8ab429031119c2d20540e1001ca308bb815c20e5dc9c561a754271f391",
-  "post_build_source_sha256": "ce7f0a8ab429031119c2d20540e1001ca308bb815c20e5dc9c561a754271f391",
-  "pdf_sha256": "03e7e8671ed9ade530508106ba5c0bc10d2b7de4481c216f7cea40745797e111",
+  "source_sha256": "1ddd2694dbb2267a6f6999a8ad43fcbcdefdfd23f219ec8d24c8f0caf10dc44b",
+  "compiled_source_sha256": "1ddd2694dbb2267a6f6999a8ad43fcbcdefdfd23f219ec8d24c8f0caf10dc44b",
+  "post_build_source_sha256": "1ddd2694dbb2267a6f6999a8ad43fcbcdefdfd23f219ec8d24c8f0caf10dc44b",
+  "pdf_sha256": "5195645e5fa2933e2e4545c894e59f86540c5ef81b558496045b5be78df419e6",
   "project_manifest_sha256": "a5ba1884369ab30f48fa676afb1cc769804f0ba1e77d9e887c904c8b5eab8e8d",
   "engine": "xelatex",
   "tools": {
@@ -37,7 +37,7 @@
       ],
       "cwd": "D:\\projects3\\科研\\CCC2027_VehicleDepth\\manuscript\\chinese",
       "returncode": 0,
-      "duration_seconds": 5.344
+      "duration_seconds": 5.156
     }
   ],
   "warnings": [],
