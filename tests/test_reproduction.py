@@ -1,0 +1,63 @@
+"""Packaging checks run without datasets, CUDA or third-party Python packages."""
+
+import contextlib
+import csv
+import io
+from pathlib import Path
+import tempfile
+import unittest
+import zipfile
+
+from reproduction.cli import STAGES, tables
+from reproduction.downloads import extract_zip_members
+from reproduction.workspace import REPO, initialize, portable, read
+
+
+class ReproductionTest(unittest.TestCase):
+    def test_portable_paths_preserve_prose(self):
+        value = {"path": r"data\realcar_v9\rows.json", "formula": r"C_M(z)\alpha"}
+        self.assertEqual(portable(value), {
+            "path": "data/realcar_v9/rows.json", "formula": r"C_M(z)\alpha"})
+
+    def test_workspace_has_fixed_selection_without_completion_flags(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = initialize(Path(directory) / "new")
+            captures = read(root / "runs/reproduction/realcar_selection.json")
+            self.assertEqual(len(captures["frames_manifest"]), 761)
+            self.assertEqual(len(read(root / "runs/kitti_confirmation_v13/protocol.json")["frame_ids"]), 400)
+            self.assertEqual(len(read(root / "runs/reproduction/expected_kitti_rows.json")), 627)
+            self.assertEqual(read(root / "runs/canonical_shape_v9/canonical_geometry.json")["real_cache"],
+                             "data/realcar_v9")
+            self.assertFalse(list(root.rglob("complete.json")))
+            self.assertFalse(list(root.rglob("*.pt")))
+            for commands in STAGES.values():
+                for command in commands:
+                    self.assertTrue((root / command[0]).is_file(), command)
+
+    def test_selected_zip_members_only(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            archive = root / "sample.zip"
+            with zipfile.ZipFile(archive, "w", compression=zipfile.ZIP_DEFLATED) as output:
+                output.writestr("training/calib/000321.txt", "calibration")
+                output.writestr("training/calib/unused.txt", "not selected")
+            destination = root / "extracted/frame.txt"
+            extract_zip_members(archive, {"training/calib/000321.txt": destination})
+            self.assertEqual(destination.read_text(), "calibration")
+            self.assertEqual(list(destination.parent.iterdir()), [destination])
+
+    def test_table_replay_uses_recorded_native_scores(self):
+        with tempfile.TemporaryDirectory() as directory:
+            with contextlib.redirect_stdout(io.StringIO()):
+                tables(REPO, directory)
+            with (Path(directory) / "paper_tables.csv").open(newline="", encoding="utf-8") as stream:
+                rows = list(csv.DictReader(stream))
+            self.assertEqual(len(rows), 10)
+            values = {row["prior"]: float(row["KITTI_shape_m"])
+                      for row in rows if row["method"] == "Talpha + 3DRealCar"}
+            self.assertAlmostEqual(values["resnet18"], .32562853657514806)
+            self.assertAlmostEqual(values["da"], .3961637363198825)
+
+
+if __name__ == "__main__":
+    unittest.main()

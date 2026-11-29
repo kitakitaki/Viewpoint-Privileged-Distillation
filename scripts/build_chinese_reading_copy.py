@@ -25,14 +25,14 @@ def translated_figure():
         fig, axes = plt.subplots(2, 1, figsize=(3.25, 4.2))
         values = [[teachers[str(seed)][mode]["test"]["shape_mae_m"] for seed in (42, 7, 123)] for mode in ("B", "D")]
         axes[0].bar([0, 1], [np.mean(v) for v in values], yerr=[np.std(v, ddof=1) for v in values], capsize=3, color=["#5284a6", "#d67b33"])
-        axes[0].set_xticks([0, 1], ["无角度教师", "真值角度教师"])
+        axes[0].set_xticks([0, 1], ["$T_0$\n零角对照", "$T_{\\alpha}$\n角度教师"])
         axes[0].set_title("左相机：教师条件输入对照")
         x = np.arange(3)
         for offset, split, color, label in [(-.18, "test", "#5284a6", "左相机"), (.18, "right", "#d67b33", "右相机")]:
             stats = results["results"][split]["stats"]
             keys = ("baseline", "plain", "angle")
             axes[1].bar(x + offset, [stats[k]["mean"] for k in keys], width=.36, yerr=[stats[k]["std"] for k in keys], capsize=2, color=color, label=label)
-        axes[1].set_xticks(x, ["直接监督", "B教师蒸馏", "D教师蒸馏"])
+        axes[1].set_xticks(x, ["直接监督", "零角对照\n蒸馏", "角度教师\n蒸馏"])
         axes[1].set_title("无角度输入的学生")
         axes[1].legend(frameon=False, fontsize=7, loc="upper right")
         for ax in axes:
@@ -52,13 +52,29 @@ def markdown_copy():
     source = Path("manuscript/chinese/paper_zh.tex").read_text(encoding="utf-8")
     body = source.split(r"\section{引言}", 1)[1]
     body = r"\section{引言}" + body.split(r"\begin{thebibliography}", 1)[0]
-    references = {"cabon2020vkitti2": 1, "lopez2016distillation": 2, "du2025realcar": 3, "geiger2012kitti": 4, "he2016resnet": 5, "he2017maskrcnn": 6, "yang2024dav2": 7}
+    references = {"cabon2020vkitti2": 1, "lopez2016distillation": 2, "du2025realcar": 3, "geiger2012kitti": 4, "he2016resnet": 5, "he2017maskrcnn": 6, "yang2024dav2": 7, "sola2018micro": 8}
     body = re.sub(r"\\cite\{([^}]+)\}", lambda m: f"[{references[m[1]]}]", body)
-    refs = {"tab:teachers": "1", "tab:students": "2", "tab:full": "3", "tab:realtransfer": "4", "tab:realeval": "5", "tab:reproject": "6", "tab:kittiv12": "7", "tab:externalv14": "8", "tab:strongv14": "9", "fig:transfer": "1", "sec:problem": "2"}
+    refs = {"sec:problem": "2"}
+    section = subsection = 0
+    for match in re.finditer(r"\\(section|subsection)\{|\\label\{([^}]+)\}", source):
+        if match[1] == "section":
+            section += 1
+            subsection = 0
+        elif match[1] == "subsection":
+            subsection += 1
+        elif match[2].startswith("sec:"):
+            refs[match[2]] = f"{section}.{subsection}" if subsection else str(section)
+    for number, match in enumerate(re.finditer(r"\\begin\{table\}.*?\\end\{table\}", source, re.S), 1):
+        refs[re.search(r"\\label\{([^}]+)\}", match[0])[1]] = str(number)
+    for number, match in enumerate(re.finditer(r"\\begin\{equation\}.*?\\end\{equation\}", source, re.S), 1):
+        label = re.search(r"\\label\{([^}]+)\}", match[0])
+        if label:
+            refs[label[1]] = str(number)
     figure_pattern = r"\\begin\{figure\*?\}(?:\[[^]]*\])?.*?\\end\{figure\*?\}"
     for number, match in enumerate(re.finditer(figure_pattern, source, re.S), 1):
         refs[re.search(r"\\label\{([^}]+)\}", match[0])[1]] = str(number)
     body = re.sub(r"\\ref\{([^}]+)\}", lambda m: refs[m[1]], body)
+    body = re.sub(r"\\eqref\{([^}]+)\}", lambda m: f"({refs[m[1]]})", body)
     equation_count = 0
     def number_equation(match):
         nonlocal equation_count
@@ -67,12 +83,12 @@ def markdown_copy():
     body = re.sub(r"\\begin\{equation\}(.*?)\\end\{equation\}", number_equation, body, flags=re.S)
     # Pandoc does not resolve custom CCC title macros or figure/table references.
     # Resolve these small fixed pieces before converting the translated body.
-    body = re.sub(r"\\begin\{table\}\[t\].*?\\end\{table\}", lambda m: table_markdown(m[0]), body, flags=re.S)
+    body = re.sub(r"\\begin\{table\}(?:\[[^]]*\])?.*?\\end\{table\}", lambda m: table_markdown(m[0]), body, flags=re.S)
     def reading_figure(match):
         block = match[0]
         key = re.search(r"\\label\{([^}]+)\}", block)[1]
         path = re.search(r"\\includegraphics(?:\[[^]]*\])?\{([^}]+)\}", block)[1]
-        caption = re.search(r"\\caption\{(.*?)\}\s*\\label", block, re.S)[1]
+        caption = latex_caption(block)
         caption = re.sub(r"\s+", " ", caption).replace(r"\%", "%")
         marker = "CHINESEFIGURE" + refs[key]
         prefix = "" if path.endswith(".pdf") else "!"
@@ -108,6 +124,7 @@ def markdown_copy():
     bibliography += "\n[4] A. Geiger, P. Lenz, and R. Urtasun. Are we ready for Autonomous Driving? The KITTI Vision Benchmark Suite. CVPR, 2012.\n"
     bibliography += "\n[5] K. He, X. Zhang, S. Ren, and J. Sun. Deep Residual Learning for Image Recognition. CVPR, 2016.\n\n[6] K. He, G. Gkioxari, P. Dollár, and R. Girshick. Mask R-CNN. ICCV, 2017.\n"
     bibliography += "\n[7] L. Yang, B. Kang, Z. Huang, et al. Depth Anything V2. NeurIPS, 2024.\n"
+    bibliography += "\n[8] J. Solà, J. Deray, and D. Atchuthan. A micro Lie theory for state estimation in robotics. arXiv:1812.01537, 2018.\n"
     target = Path("manuscript/paper_zh.md")
     target.write_text(header + converted + bibliography, encoding="utf-8")
     english = Path("manuscript/paper.tex").read_text(encoding="utf-8")
@@ -115,32 +132,42 @@ def markdown_copy():
 
 
 def table_markdown(tex):
-    captions = {
-        "tab:teachers": "表1：教师形状MAE，单位为米。B不输入角度，D接收真值角度。",
-        "tab:students": "表2：选定学生的三个种子均值±样本标准差，单位为米。",
-        "tab:full": "表3：种子42的原始分辨率形状MAE（米）与整图AbsRel；真值掩码837帧，预测掩码120帧。",
-        "tab:realtransfer": "表4：原始真实监督v8融合，三个种子的平均形状MAE，单位为米。",
-        "tab:realeval": "表5：原始真实监督v8的未见真实车辆形状，三种子均值±样本标准差。NMAE无量纲，排序为深度排序准确率。",
-        "tab:reproject": "表6：第十二轮联合重投影，三种子平均形状MAE（米）。30度相机与阴天为预留条件，其余道路条件为已有诊断。",
-        "tab:kittiv12": "表7：KITTI实测车身形状，三种子均值及样本标准差；原80帧抽样得到119车/53图，新增400帧抽样得到627车/264图。",
-        "tab:externalv14": "表8：真实KITTI原图激光点比较，车辆实例等权，单位米；现有方案为三种子均值。",
-        "tab:strongv14": "表9：冻结Depth Anything Base上的匹配细化，三种子平均；真实KITTI原图激光点。",
-    }
     key = re.search(r"\\label\{([^}]+)\}", tex)[1]
+    number = 1 + sum(k.startswith("CHINESETABLE") for k in TABLES)
+    caption = latex_caption(tex).replace(r"\%", "%")
     content = re.search(r"\\begin\{tabular\}\{[^}]+\}(.*?)\\end\{tabular\}", tex, re.S)[1]
     content = re.sub(r"\\shortstack\{([^}]+)\}", lambda m: m[1].replace(r"\\", " "), content)
     content = content.replace(r"\hline", "").strip()
     rows = [[cell.strip() for cell in row.split("&")] for row in content.split(r"\\") if row.strip()]
+    if any(r"\multicolumn" in cell for cell in rows[0]) and len(rows[1]) > len(rows[0]):
+        groups = [rows[0][0]]
+        for cell in rows[0][1:]:
+            span = re.fullmatch(r"\\multicolumn\{(\d+)\}\{[^}]+\}\{([^}]+)\}", cell)
+            groups.extend([span[2]] * int(span[1]))
+        header = [groups[0]] + [f"{g} {s}" for g, s in zip(groups[1:], rows[1][1:])]
+        rows = [header] + rows[2:]
     for index, row in enumerate(rows):
         span = re.fullmatch(r"\\multicolumn\{(\d+)\}\{[^}]+\}\{([^}]+)\}", row[0])
         if span:
             rows[index] = [f"**{span[2]}**"] + [""] * (int(span[1]) - 1)
-    lines = ["", captions[key], "", "| " + " | ".join(rows[0]) + " |", "|" + "---|" * len(rows[0])]
+    lines = ["", f"表{number}：{caption}", "", "| " + " | ".join(rows[0]) + " |", "|" + "---|" * len(rows[0])]
     lines += ["| " + " | ".join(row) + " |" for row in rows[1:]]
     # Keep the tables intact while Pandoc reads the surrounding LaTeX.
-    placeholder = f"CHINESETABLE{list(captions).index(key)+1}"
+    placeholder = f"CHINESETABLE{number}"
     TABLES[placeholder] = "\n".join(lines) + "\n"
     return "\n\n" + placeholder + "\n\n"
+
+
+def latex_caption(block):
+    start = re.search(r"\\caption\{", block).end()
+    depth, end = 1, start
+    while depth:
+        if block[end] == "{":
+            depth += 1
+        elif block[end] == "}":
+            depth -= 1
+        end += 1
+    return block[start:end-1]
 
 
 TABLES = {}

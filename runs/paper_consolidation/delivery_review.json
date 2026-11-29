@@ -1,0 +1,49 @@
+{
+  "hashes": {
+    "manuscript\\chinese\\paper_zh.tex": "e418124def43138f7284236e93df86e2fa321162c6c7bf3a866b69b7fd83c8b5",
+    "manuscript\\paper.tex": "fe0a2e3df36b55424cfe5574d34745d8ecb77abaed11a34988f343538b607004",
+    "paper_en.pdf": "99d8db42fc4c8f34c321f99371538799220107e4f78c9d85014b9298e697b5b8",
+    "manuscript\\中文概述.pdf": "f9fafe695a9e036f6f95d98b8ebb16c1d756b6ab237897de36c779789917f280",
+    "manuscript\\论文中文版.pdf": "ad16216886c82188c95e1e0f05ead4a46b905a45c7dc5c2206adbb3b50670b32",
+    "runs\\angle_distill_v5\\student_baseline_l0_seed123_initB_flip\\best.pt": "f3554adda91ebc3cd7a1106f5351d7ba899d558a0fbb87e7c79cd8e4407323e4",
+    "runs\\angle_distill_v5\\student_baseline_l0_seed42_initB_flip\\best.pt": "de96905ad824d17192efd42327319d81c2b7b092f1dbbcda49ac970b866e7ef1",
+    "runs\\angle_distill_v5\\student_baseline_l0_seed7_initB_flip\\best.pt": "c864d2762312f82ee19fd896b9fa51bcaaa995a9187bb7a9e6d105186c9c854a",
+    "runs\\angle_distill_v5\\student_warpB_f0.5_l0.1_seed123_initB_flip\\best.pt": "1e8771453d25cfe72e1f5d5e014a0fe780a70fa4ca63b0f613231472e87995e3",
+    "runs\\angle_distill_v5\\student_warpB_f0.5_l0.1_seed42_initB_flip\\best.pt": "217a32f5f187477a35b979722f36cc1f6c9d487de274a04ace95664508b0b88a",
+    "runs\\angle_distill_v5\\student_warpB_f0.5_l0.1_seed7_initB_flip\\best.pt": "32daa2b8471c558557c6a89391a32ec65e04718a7a03b77ac4263a51a5c81235",
+    "runs\\angle_distill_v5\\student_warpD_f0.5_l0.1_seed123_initB_flip\\best.pt": "dcc427711b219e08b7ddbb99fd3e6c1e9e2e8125a60bb487d56fd8c001f6156e",
+    "runs\\angle_distill_v5\\student_warpD_f0.5_l0.1_seed42_initB_flip\\best.pt": "747f3d314b2ec0bfa40e508a0765a603a448fb4e73d4f63d94e1de530b083119",
+    "runs\\angle_distill_v5\\student_warpD_f0.5_l0.1_seed7_initB_flip\\best.pt": "0514cdf304e02b8e13bdc33a2719cf117e326e951101c799b03f4081ff53dd57",
+    "runs\\reprojected_real_v12\\rays_real_l0.1_base0.0003_seed123_kdD_norays_initB_view0.05\\best.pt": "b6d715419539803ab2d20a94509630e218014418a11a2c35236a09cc6f719f6b",
+    "runs\\reprojected_real_v12\\rays_real_l0.1_base0.0003_seed42_kdD_norays_initB_view0.05\\best.pt": "93fc9d1fda7115839a52ac5af979d33c68062c533716cc1f54bfd904c859c28e",
+    "runs\\reprojected_real_v12\\rays_real_l0.1_base0.0003_seed7_kdD_norays_initB_view0.05\\best.pt": "b708d4132f0c32b6e75fab3618bb3430487b6085aa2138c1d2403c8392c18baa"
+  },
+  "pdfs": {
+    "manuscript/chinese/build/paper_zh.pdf": {
+      "pages": 6,
+      "unresolved_references": false
+    },
+    "manuscript/build/paper.pdf": {
+      "pages": 6,
+      "unresolved_references": false
+    }
+  },
+  "tables": 2,
+  "qualitative_figures": 2,
+  "visual_review": "Rendered both PDFs and inspected all pages; final English conclusion/reference column break inspected separately.",
+  "training_rerun": false,
+  "original_result_files_preserved": true,
+  "main_comparison": "three-run means; distance head disabled; native pixel scoring",
+  "discussion_added": true,
+  "sections": 6,
+  "references": 8,
+  "discussion_topics": [
+    "3D viewing direction and relative rotation",
+    "baseline-dependent distillation",
+    "extension to arbitrary object categories"
+  ],
+  "rotation_reference": "https://arxiv.org/abs/1812.01537",
+  "title_updated": true,
+  "title_en": "Instance Depth Refinement via Viewpoint-Privileged Distillation: A Case Study on Vehicles",
+  "bilingual_review": "runs/paper_sync_review/review.json"
+}

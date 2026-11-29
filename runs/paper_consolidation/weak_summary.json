@@ -1,0 +1,63 @@
+{
+  "results": {
+    "dense": {
+      "base": {
+        "absolute_mae_m": 6.50353655906869,
+        "shape_mae_m": 2.97974050516271
+      },
+      "direct": {
+        "absolute_mae_m": 5.930853861328829,
+        "shape_mae_m": 0.4785181237789278
+      },
+      "student0": {
+        "absolute_mae_m": 5.930637677246286,
+        "shape_mae_m": 0.4736798062474276
+      },
+      "student_angle": {
+        "absolute_mae_m": 5.930557248933248,
+        "shape_mae_m": 0.47068894520368093
+      },
+      "real": {
+        "absolute_mae_m": 5.930448527062179,
+        "shape_mae_m": 0.46814499996229664
+      }
+    },
+    "kitti": {
+      "base": {
+        "absolute_mae_m": 2.9423948180318553,
+        "shape_mae_m": 1.3850494388885468
+      },
+      "direct": {
+        "absolute_mae_m": 2.764727744513723,
+        "shape_mae_m": 0.3346318484418374
+      },
+      "student0": {
+        "absolute_mae_m": 2.762763746007836,
+        "shape_mae_m": 0.3356192227689771
+      },
+      "student_angle": {
+        "absolute_mae_m": 2.764514224236157,
+        "shape_mae_m": 0.3312584846717092
+      },
+      "real": {
+        "absolute_mae_m": 2.7642927040999936,
+        "shape_mae_m": 0.32562853657514806
+      }
+    }
+  },
+  "seeds": [
+    42,
+    7,
+    123
+  ],
+  "mean_mode": "preserve_mean",
+  "composition": "bilinear residual paste; recenter in native instance mask; clip 0.1--80m",
+  "dense": "Scene20 clone Camera_0; same 3942 GT-mask observations as v14",
+  "kitti": "same 627 observations and fixed native reference pixels as v14; predicted masks",
+  "selection": "frozen checkpoints and coefficient; evaluation only; no model selection",
+  "sources": {
+    "D:\\projects3\\\u79d1\u7814\\CCC2027_VehicleDepth\\scripts\\consolidate_paper_experiments.py": "f87a48f5f65919d003ba59d5fb00a91684d21cdfb665158587e54bdcfdc8286f",
+    "runs\\angle_distill_v5\\frozen_selection.json": "6efddf9279e42d4a35fc8107d83552408636dd8b45d59c384fca784646bd1ddb",
+    "runs\\kitti_confirmation_v13\\vehicles.json": "186c783ff1bc4f3e9eec67e8675c71b33a677324794607995d2b77db8a3b79b9"
+  }
+}

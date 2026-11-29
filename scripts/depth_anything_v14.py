@@ -23,7 +23,7 @@ def write(path, value):
     path.write_text(json.dumps(value, indent=2), encoding="utf-8")
 
 
-def load_depth(encoder="vitb"):
+def load_depth(encoder="vitb", device="cuda"):
     sys.path.insert(0, str(VENDOR.resolve()))
     from depth_anything_v2.dpt import DepthAnythingV2
 
@@ -37,7 +37,7 @@ def load_depth(encoder="vitb"):
         / f"depth_anything_v2_metric_vkitti_{encoder}.pth"
     )
     model.load_state_dict(torch.load(path, map_location="cpu", weights_only=True))
-    return model.cuda().eval()
+    return model.to(device).eval()
 
 
 @torch.no_grad()

@@ -57,13 +57,13 @@ def main():
         for mode in ("B", "D"):
             values = [teachers[str(seed)][mode][split]["shape_mae_m"] for seed in (42,7,123)]
             add("1 教师角度诊断", "正文" if split == "test" else "补充", "ImageNet初始化ResNet-18", label,
-                "无角度B教师" if mode == "B" else "真值角度D教师", mean(values), stdev(values),
+                "零角对照教师 T_0" if mode == "B" else "角度教师 T_\\alpha", mean(values), stdev(values),
                 angle="无角度输入" if mode == "B" else "评价时输入真值角度（教师诊断）",
-                control="B教师" if mode == "D" else "", reduction=1-mean(values)/b if mode == "D" else None,
+                control="零角对照教师 T_0" if mode == "D" else "", reduction=1-mean(values)/b if mode == "D" else None,
                 purpose="真值角度能否改善同容量教师的车辆形状预测", source=V5+"teacher_results.json",
                 pointer=f"seed=42/7/123 → {mode}/{split}/shape_mae_m；均值和样本标准差")
 
-    labels = {"baseline":"直接监督学生", "plain":"B教师蒸馏学生", "angle":"D角度教师蒸馏学生（最终方法）"}
+    labels = {"baseline":"直接监督学生", "plain":"零角对照蒸馏学生", "angle":"角度教师蒸馏学生（最终方法）"}
     for split, label in (("test","Scene20左相机／真值掩码图块"),("right","Scene20右相机／真值掩码图块"),("view15","Scene20额外15°方向／真值掩码图块")):
         values = extra["results"][split] if split == "view15" else students["results"][split]
         for kind in ("baseline","plain","angle"):
@@ -71,33 +71,33 @@ def main():
             c = values["angle_vs_plain"] if kind == "angle" else None
             add("2 学生蒸馏核心", "正文" if split != "view15" else "补充", "ImageNet初始化ResNet-18", label, labels[kind],
                 r["mean"],r["std"],difference8=r["difference8_mae_m"],
-                control="B教师蒸馏学生" if c else "", reduction=1-r["mean"]/values["stats"]["plain"]["mean"] if c else None,
+                control="零角对照蒸馏学生" if c else "", reduction=1-r["mean"]/values["stats"]["plain"]["mean"] if c else None,
                 interval=c["track_cluster_interval_95_m"] if c else None,
                 improved=sum(r["seeds"][str(s)] < values["stats"]["plain"]["seeds"][str(s)] for s in (42,7,123)) if c else None,
                 purpose="隔离一般蒸馏收益与教师角度信息的额外收益",
                 source="runs/angle_distill_v6/final_analysis.json" if split=="view15" else V5+"final_analysis.json",
-                pointer=f"results/{split}/stats/{kind}",note="所有学生共享B初始化、反射增强和15轮后续训练；D对B的95%区间按轨迹聚类。")
+                pointer=f"results/{split}/stats/{kind}",note="所有学生共享 T_0 视觉初始化、反射增强和15轮后续训练；角度教师蒸馏相对零角对照的95%区间按轨迹聚类。")
 
     for mode, data in (("原图真值掩码／837帧",original),("原图预测掩码／120固定帧",predicted)):
         for kind in ("baseline","plain","angle"):
             r=data[kind]
             add("3 部署口径核验", "正文精简或补充", "ImageNet初始化ResNet-18",mode,labels[kind],
                 r["shape_mae_m"],repeats=1,absolute=r.get("absolute_mae_m"),absrel=r["full_absrel"],difference8=r["difference8_mae_m"],
-                control="B教师蒸馏学生" if kind=="angle" else "",
+                control="零角对照蒸馏学生" if kind=="angle" else "",
                 reduction=1-r["shape_mae_m"]/data["plain"]["shape_mae_m"] if kind=="angle" else None,
                 purpose="推理使用预测掩码后，形状收益与整图AbsRel如何变化",
                 source=V5+("frames_test.json" if data is original else "predicted_test.json"),pointer=kind,
                 note="仅种子42，未当作三种子均值；两种掩码的帧集合不同。")
 
-    for kind, label in (("direct","直接监督学生"),("studentB","B教师蒸馏学生"),("studentD","D角度教师蒸馏学生")):
+    for kind, label in (("direct","直接监督学生"),("studentB","零角对照蒸馏学生"),("studentD","角度教师蒸馏学生")):
         r=strong["results"][f"{kind}_preserve_mean"]
         c=strong["comparisons"]["studentD_vs_studentB_preserve_mean"]["shape_mae_m"] if kind=="studentD" else None
         add("4 强主干角度对照", "正文", "Depth Anything V2 Metric Base", "KITTI627车／原图激光点／均值保持",label,
             r["shape_mae_m"],r["seed_std"]["shape_mae_m"],absolute=r["absolute_mae_m"],normalized=r["normalized_shape_mae"],order=r["depth_order_accuracy"],
-            control="B教师蒸馏学生" if c else "",reduction=c["relative_reduction"] if c else None,
+            control="零角对照蒸馏学生" if c else "",reduction=c["relative_reduction"] if c else None,
             interval=c["image_cluster_interval_95_m"] if c else None,improved=c["improved_seeds"] if c else None,
             purpose="角度蒸馏在强深度先验上是否仍有额外收益",source=V14+"strong_evaluation/final_analysis.json",
-            pointer=f"results/{kind}_preserve_mean",note="D相对直接监督形状误差增加0.57%，相对B增加0.98%。")
+            pointer=f"results/{kind}_preserve_mean",note="角度教师蒸馏相对直接监督形状误差增加0.57%，相对零角对照增加0.98%。")
 
     real_labels={"base":"原D蒸馏学生", "none":"无额外数据融合", "vkitti":"额外道路数据融合", "real":"3DRealCar重投影融合"}
     for kind in real_labels:
@@ -133,7 +133,7 @@ def main():
             note="33.47%的绝对MAE下降为完整系统相对Base的结果。")
 
     for mode,label in (("true","正确真值角度"),("zero","角度通道置零"),("opposite","相反角度"),("shuffled","打乱角度")):
-        add("7 角度输入干预", "补充", "ImageNet初始化ResNet-18", "Scene18验证／固定D教师／种子42",label,
+        add("7 角度输入干预", "补充", "ImageNet初始化ResNet-18", "Scene18验证／固定角度教师 T_\\alpha／种子42",label,
             intervention[mode],repeats=1,angle="教师诊断时改变角度输入",
             purpose="固定网络参数时，教师是否实际使用了角度输入",source=V5+"teacher_angle_intervention.json",pointer=mode)
 
@@ -153,7 +153,7 @@ def export(rows):
              ("source","来源文件",85),("pointer","来源定位",90)]
     book=Workbook();sheet=book.active;sheet.title="论文关键对比";sheet.sheet_view.showGridLines=False
     sheet["A2"]="最终蒸馏方案的论文关键对比";sheet["A2"].font=Font(name="Microsoft YaHei",size=15,bold=True)
-    sheet["A3"]="最终配置：共享B初始化、学生水平翻转；教师原图输出与空间亲和关系映射到学生坐标；几何蒸馏权重0.1、亲和权重0.5；部署为五通道无角度网络。"
+    sheet["A3"]="最终配置：共享 T_0 视觉初始化、学生水平翻转；教师原图输出与空间亲和关系映射到学生坐标；几何蒸馏权重0.1、亲和权重0.5；部署为五通道无角度网络。"
     sheet["A4"]="均值与标准差来自3个随机种子，单种子诊断另标次数。不同评价口径分别比较；相对下降为负表示误差增加；空白表示未记录。"
     sheet.row_dimensions[2].height=27;sheet.row_dimensions[3].height=23;sheet.row_dimensions[4].height=23;sheet.row_dimensions[6].height=31
     for j,(_,title,width) in enumerate(columns,1):

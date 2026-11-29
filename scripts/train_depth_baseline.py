@@ -62,9 +62,9 @@ def block(in_channels: int, out_channels: int) -> nn.Sequential:
 
 
 class DepthNet(nn.Module):
-    def __init__(self) -> None:
+    def __init__(self, pretrained: bool = True) -> None:
         super().__init__()
-        encoder = resnet18(weights=ResNet18_Weights.DEFAULT)
+        encoder = resnet18(weights=ResNet18_Weights.DEFAULT if pretrained else None)
         self.stem = nn.Sequential(encoder.conv1, encoder.bn1, encoder.relu)
         self.pool = encoder.maxpool
         self.layer1 = encoder.layer1

@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "created_at": "2026-11-28T13:17:19.353381+00:00",
+  "created_at": "2026-11-29T07:13:21.136236+00:00",
   "passed": true,
   "main_tex": "paper.tex",
   "project_root": "D:\\projects3\\科研\\CCC2027_VehicleDepth\\manuscript",
-  "source_sha256": "2e047ed374272245d1c0835b46031fa7489407c8b85a463a58b91f5989b77747",
-  "compiled_source_sha256": "2e047ed374272245d1c0835b46031fa7489407c8b85a463a58b91f5989b77747",
-  "post_build_source_sha256": "2e047ed374272245d1c0835b46031fa7489407c8b85a463a58b91f5989b77747",
-  "pdf_sha256": "b91f5798f40a88c7b9ea0ce8dc3e73daa56ddbe1d74ac6503e2f295fe1c6589e",
+  "source_sha256": "44a09a574814aa781c5389c2fef87c14451e7347a04054f6603b7523ac9f438a",
+  "compiled_source_sha256": "44a09a574814aa781c5389c2fef87c14451e7347a04054f6603b7523ac9f438a",
+  "post_build_source_sha256": "44a09a574814aa781c5389c2fef87c14451e7347a04054f6603b7523ac9f438a",
+  "pdf_sha256": "99d8db42fc4c8f34c321f99371538799220107e4f78c9d85014b9298e697b5b8",
   "project_manifest_sha256": "9117d1fc11d40e1d7f7b33d3c26ce2419506af5c780cd17376620bbe2073d40f",
   "engine": "pdflatex",
   "tools": {
@@ -37,7 +37,7 @@
       ],
       "cwd": "D:\\projects3\\科研\\CCC2027_VehicleDepth\\manuscript",
       "returncode": 0,
-      "duration_seconds": 3.953
+      "duration_seconds": 3.312
     }
   ],
   "warnings": [],

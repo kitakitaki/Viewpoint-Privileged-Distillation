@@ -64,6 +64,8 @@ venv/
 *.swo
 *.drawio.dtmp
 *.drawio.bkp
+*.sum.synctex
+*.log
 ~$*.xlsx
 ~$*.docx
 .DS_Store
@@ -80,3 +82,14 @@ desktop.ini
 *.p12
 credentials*.json
 token.json
+
+# Independent reproduction runs and local verification artifacts
+/workspaces/
+/artifacts/
+/runs/paper_sync_review/source_before/
+/runs/paper_sync_review/render/
+/runs/paper_consolidation/source_before/
+/runs/paper_consolidation/review/
+/runs/paper_consolidation/qualitative/
+/runs/paper_consolidation/experiments_*.tex
+/runs/paper_consolidation/revise_manuscripts.py

@@ -1,5 +1,8 @@
 # 代码入口
 
+公共复现入口为根目录reproduce.py，完整流程见[复现说明](../docs/reproduction/REPRODUCE_zh.md)。
+下列版本号对应原始实现和历史实验，不需要逐一运行所有探索方案。公共流程只调度最终方案。
+
 命令从项目根目录运行，研究环境为 `D:\Ananconda\envs\sdc-depth\python.exe`。
 文件名中的版本号对应实验阶段；部分早期模块被最终流程导入，因此仍保留在本目录。
 
@@ -15,15 +18,17 @@
 | 3DRealCar 相机几何、朝向与相对形状 | `audit_canonical_geometry_v9.py`、`derive_realcar_angles_v8.py`、`prepare_ray_shape_v8.py` |
 | RGB-D 联合重投影与辅助训练 | `prepare_reprojected_real_v12.py`、`train_reprojected_real_v12.py` |
 | 三种子真实数据确认及分析 | `confirm_reprojected_real_v12.py`、`analyze_reprojected_real_v12.py` |
-| 弱主干最终整图推理 | `predict_fusion_v12.py` |
+| 弱主干最终整图推理 | 根目录 `reproduce.py infer --prior resnet18`，旧入口 `predict_fusion_v12.py` 仅供历史记录 |
 | KITTI 固定评价样本及确认 | `kitti_confirmation_v13.py` |
 | Depth Anything 官方模型与缓存 | `depth_anything_v14.py`、`prepare_depth_anything_v14.py` |
 | 强主干网络及训练 | `strong_prior_network_v14.py`、`train_strong_prior_v14.py` |
 | 强主干评价、真实数据与角度对照 | `evaluate_strong_prior_v14.py`、`evaluate_dense_strong_v14.py` |
-| 强主干最终整图推理 | `predict_strong_prior_v14.py` |
+| 强主干最终整图推理 | 根目录 `reproduce.py infer --prior da` |
 | 总表数据提取 | `collect_experiment_master.py` |
 | 总表 XLSX 导出 | `export_experiment_master.py` |
 | 论文关键对比提取与 XLSX 导出 | `make_paper_key_comparisons.py` |
+| 精简正文两张表的原图评价与数据汇总 | `consolidate_paper_experiments.py`、`collect_concise_paper_tables.py` |
+| 两种深度基线在同一KITTI帧上的定性示例 | `plot_paper_baselines.py` |
 | 整体架构图与U形子网络详图（中英文，仅输出 draw.io） | `draw_paper_architecture.py`（实现：`draw_architecture_drawio.py`） |
 | 将当前 draw.io 文件直接导出为论文用矢量 PDF | `export_architecture_figures.py` |
 

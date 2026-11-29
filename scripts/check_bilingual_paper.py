@@ -7,11 +7,38 @@ from collections import Counter
 from pathlib import Path
 
 
+def active_text(text):
+    """Ignore LaTeX comments while retaining escaped percent signs."""
+    return re.sub(r"(?<!\\)%[^\n]*", "", text)
+
+
+def table_values(text):
+    tables = {}
+    for block in re.findall(r"\\begin\{table\}.*?\\end\{table\}", text, re.S):
+        label = re.search(r"\\label\{([^}]+)\}", block)[1]
+        body = re.search(r"\\begin\{tabular\}\{[^}]+\}(.*?)\\end\{tabular\}", block, re.S)[1]
+        rows = []
+        for line in body.split(r"\\"):
+            cells = [cell.strip() for cell in line.replace(r"\hline", "").split("&")]
+            if len(cells) == 5 and all(re.fullmatch(r"\d+\.\d+", c) for c in cells[1:]):
+                rows.append(cells[1:])
+        tables[label] = rows
+    return tables
+
+
+def bibliography(text):
+    entries = re.findall(
+        r"\\bibitem\{([^}]+)\}(.*?)(?=\\bibitem|\\end\{thebibliography\})",
+        text, re.S,
+    )
+    return {key: re.sub(r"\s+", "", body) for key, body in entries}
+
+
 def main():
     root = Path("manuscript")
     english, chinese = root / "paper.tex", root / "chinese/paper_zh.tex"
     texts = [
-        p.read_text(encoding="utf-8").split(r"\begin{document}", 1)[1]
+        active_text(p.read_text(encoding="utf-8")).split(r"\begin{document}", 1)[1]
         for p in (english, chinese)
     ]
     equations = [
@@ -36,6 +63,43 @@ def main():
         decimals[0] - decimals[1],
         decimals[1] - decimals[0],
     )
+    # Compare each table in place, so a swapped number cannot pass a global count.
+    tables = [table_values(t) for t in texts]
+    assert tables[0] == tables[1], "Table values or row order differ"
+    records_path = Path("runs/paper_consolidation/paper_tables.json")
+    records = json.loads(records_path.read_text(encoding="utf-8"))
+    for label, base in (("tab:weak-main", "resnet18"), ("tab:strong-main", "da")):
+        expected = []
+        for kind in ("base", "direct", "student0", "student_angle", "real"):
+            row = []
+            for split in ("dense", "kitti"):
+                scores = records["results"][base][split][kind]
+                row += [f'{scores["absolute_mae_m"]:.3f}', f'{scores["shape_mae_m"]:.4f}']
+            expected.append(row)
+        assert tables[0][label] == expected, f"Table differs from experiment record: {label}"
+
+    references = [bibliography(t) for t in texts]
+    assert references[0] == references[1], "Bibliography entries differ"
+    figures = []
+    keyword_counts = []
+    for text in texts:
+        labels = re.findall(r"\\label\{([^}]+)\}", text)
+        assert len(labels) == len(set(labels)), "Duplicate labels"
+        used_labels = re.findall(r"\\(?:ref|eqref)\{([^}]+)\}", text)
+        assert set(used_labels) <= set(labels), "Unresolved labels"
+        used_citations = {key for group in re.findall(r"\\cite\{([^}]+)\}", text)
+                          for key in group.split(",")}
+        assert used_citations == set(references[0]), "Unused or unresolved bibliography entries"
+        items = {}
+        for block in re.findall(r"\\begin\{figure\*?\}.*?\\end\{figure\*?\}", text, re.S):
+            label = re.search(r"\\label\{([^}]+)\}", block)[1]
+            path = re.search(r"\\includegraphics(?:\[[^]]*\])?\{([^}]+)\}", block)[1]
+            items[label] = re.sub(r"_(en|zh)(?=\.)", "", Path(path).name)
+        figures.append(items)
+        keywords = re.search(r"\\keywords\{([^}]+)\}", text)[1]
+        keyword_counts.append(len(re.split(r"[,，]", keywords)))
+    assert figures[0] == figures[1], "Figures refer to different experiments"
+    assert keyword_counts[0] == keyword_counts[1], "Keyword counts differ"
     digest = lambda p: hashlib.sha256(p.read_bytes()).hexdigest()
     assert (
         len(
@@ -60,6 +124,14 @@ def main():
         decimal_multisets_identical=True,
         decimal_occurrences=sum(decimals[0].values()),
         official_class_unchanged=True,
+        comments_ignored=True,
+        table_numeric_cells_identical=sum(len(row) for rows in tables[0].values() for row in rows),
+        tables_match_experiment_records=True,
+        experiment_record_sha256=digest(records_path),
+        bibliography_entries_identical=len(references[0]),
+        figure_correspondence=figures[0],
+        keyword_counts=keyword_counts,
+        labels_and_citations_resolved=True,
     )
     (root / "chinese/translation_check.json").write_text(
         json.dumps(result, indent=2), encoding="utf-8"

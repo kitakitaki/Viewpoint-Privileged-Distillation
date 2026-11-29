@@ -126,6 +126,7 @@ def main():
             output / f"vehicle_{number:02d}.npz",
             rgb=crop(rgb, box),
             mask=x[4],
+            native_mask=mask.astype(np.uint8),
             prior_depth_m=x[3] * 80,
             student_shape_m=s0[0].cpu().numpy(),
             real_branch_shape_m=sr[0].cpu().numpy(),

@@ -12,16 +12,16 @@ from train_strong_prior_v14 import model_path
 KINDS = ("direct", "studentB", "studentD", "aux_none", "aux_vkitti", "aux_real")
 LABELS = (
     "直接监督",
-    "B教师蒸馏",
-    "D教师蒸馏",
+    "零角对照蒸馏",
+    "角度教师蒸馏",
     "无辅助融合",
     "额外道路融合",
     "真实车辆融合",
 )
 ENGLISH = (
-    "Direct",
-    "B distill",
-    "D distill",
+    "角度教师蒸馏",
+    "Zero-angle control distill.",
+    "Angle-teacher distill.",
     "No aux. fusion",
     "Extra road fusion",
     "Real-car fusion",
@@ -192,7 +192,7 @@ def manuscript(data):
             method = (
                 "\\subsection{强米制主干上的残差细化}\n在冻结的Depth Anything V2室外米制Base上重新训练细化模型。官方518输入流程生成原分辨率D0，不进行测试真值尺度拟合。教师和学生采用共同的小型残差结构：\n"
                 + math1
-                + "输出层从零开始，因此初始深度保持主干预测。B教师使用零角度通道，D教师使用真值角度；学生从共同B参数初始化，比较直接监督及B/D蒸馏。三个种子均训练15轮，Scene18按形状误差选择检查点，并包括第0轮。相对形状与角度辅助任务、损失权重和0.25融合比例沿用前述方案。仅在车辆掩码内更新：\n"
+                + "输出层从零开始，因此初始深度保持主干预测。零角对照教师$T_0$使用零角度通道，角度教师$T_{\alpha}$使用真值角度；学生从共同的零角对照教师视觉参数初始化，比较直接监督、零角对照蒸馏和角度教师蒸馏。三个种子均训练15轮，Scene18按形状误差选择检查点，并包括第0轮。相对形状与角度辅助任务、损失权重和0.25融合比例沿用前述方案。仅在车辆掩码内更新：\n"
                 + math2
                 + "其中，$r$为图块残差，$\\mathcal U$表示插值回原图，$M$为冻结预测掩码。主比较设$a=0$，在输出裁剪至0.1--80米前保持车辆平均深度；另训练一个零初始化的共享距离模块，仅按Scene18距离误差选定，并独立报告该版本。所有模型均在真实KITTI评分前固定。\n"
             )
@@ -202,7 +202,7 @@ def manuscript(data):
             method = (
                 "\\subsection{Residual Refinement of a Strong Metric Prior}\nWe retrain refiners on frozen Depth Anything V2 outdoor metric Base priors, using official 518-input inference at native output resolution without test-GT scale fitting. Teachers and students share a small residual architecture:\n"
                 + math1
-                + "The output layer starts at zero, preserving the prior prediction. Teacher B receives zero angle channels; D receives true angles. Students share B initialization, comparing direct supervision and B/D distillation. Three seeds train for 15 epochs; Scene18 shape error selects checkpoints including epoch zero. Relative-shape and view tasks, loss weights and the 0.25 fusion coefficient follow the preceding recipe. Updates within each vehicle mask are:\n"
+                + "The output layer starts at zero, preserving the prior prediction. The zero-angle control teacher $T_0$ receives zero angle channels; the angle-conditioned teacher $T_{\\alpha}$ receives true angles. Students share the visual initialization of $T_0$, comparing direct supervision and zero-angle-control and angle-teacher distillation. Three seeds train for 15 epochs; Scene18 shape error selects checkpoints including epoch zero. Relative-shape and view tasks, loss weights and the 0.25 fusion coefficient follow the preceding recipe. Updates within each vehicle mask are:\n"
                 + math2
                 + "Here $r$ is a crop residual, $\\mathcal U$ interpolates to the native image and $M$ is the frozen predicted mask. The main comparison fixes $a=0$ to preserve vehicle mean depth before output clipping to 0.1--80 m. A separate zero-initialized shared distance module is selected only by Scene18 distance error and reported independently. All models are fixed before real-KITTI scoring.\n"
             )
@@ -238,9 +238,9 @@ def manuscript(data):
         b = data["comparisons"]["studentD_vs_studentB_preserve_mean"]["shape_mae_m"]
         flat = data["comparisons"]["real_vs_flat_car"]["shape_mae_m"]
         if chinese:
-            result += f"角度蒸馏相对直接监督和B教师蒸馏的形状误差分别{wording(d['relative_reduction'], True)}和{wording(b['relative_reduction'], True)}；真实融合相对平面车辆{wording(flat['relative_reduction'], True)}。\n"
+            result += f"角度蒸馏相对直接监督和零角对照蒸馏的形状误差分别{wording(d['relative_reduction'], True)}和{wording(b['relative_reduction'], True)}；真实融合相对平面车辆{wording(flat['relative_reduction'], True)}。\n"
         else:
-            result += f"Angle-distilled shape error {wording(d['relative_reduction'])} against direct supervision and {wording(b['relative_reduction'])} against B distillation; real-car fusion {wording(flat['relative_reduction'])} against flat car.\n"
+            result += f"Angle-distilled shape error {wording(d['relative_reduction'])} against direct supervision and {wording(b['relative_reduction'])} against zero-angle-control distillation; real-car fusion {wording(flat['relative_reduction'])} against flat car.\n"
         shared = data["comparisons"]["aux_real_shared_distance_vs_DA"]["absolute_mae_m"]
         offset = data["comparisons"]["aux_real_vs_mean_only"]["absolute_mae_m"]
         if chinese:
@@ -392,14 +392,14 @@ def main():
         "| 分支 | 种子42/m | 种子7/m | 种子123/m | 三种子均值/m |",
         "|---|---:|---:|---:|---:|",
     ]
-    for kind, label in [("teacherB", "无角度B教师"), ("teacherD", "真值角度D教师"), *zip(KINDS, LABELS)]:
+    for kind, label in [("teacherB", "零角对照教师 T_0"), ("teacherD", "角度教师 T_\\alpha"), *zip(KINDS, LABELS)]:
         values = [r["best_validation_shape_mae_m"] for r in logs if r["kind"] == kind]
         lines.append(f"| {label} | " + " | ".join(f"{v:.6f}" for v in [*values, np.mean(values)]) + " |")
     lines.append("")
     lines += [
         "## 实现与数据核对",
         "",
-        "采用零初始化的加法残差，在训练开始时完整保留DA深度。直接监督、B/D教师蒸馏保持相同视觉初始化和主要训练顺序；三个辅助分支保持同一主要批次、翻转安排和更新数。相对形状头与角度头只参与训练。",
+        "采用零初始化的加法残差，在训练开始时完整保留DA深度。直接监督、零角对照教师与角度教师蒸馏保持相同视觉初始化和主要训练顺序；三个辅助分支保持同一主要批次、翻转安排和更新数。相对形状头与角度头只参与训练。",
         "",
         "平面车辆把先验在完整预测掩码内的平均深度铺满整辆车，无需训练，用于检查改进是否超过简单压平。距离误差在实测点上计算；均值保持约束作用于完整预测掩码，两者的像素集合不同。输出物理范围裁剪造成的掩码均值漂移和裁剪像素数保存在逐车记录中。",
         "",
@@ -480,7 +480,7 @@ Python环境：D:/Ananconda/envs/sdc-depth/python.exe。工作目录为项目根
         "",
         "整图RGB分别进入冻结Depth Anything Base和冻结COCO Mask R-CNN，得到米制先验深度，以及车辆类别、框和实例掩码。每辆车的RGB、深度与掩码组成五通道图块，输入两个已导出的修正分支。D学生与真实辅助分支按0.75／0.25固定融合，得到深度残差；回填原图时在车辆掩码内重新去均值。车辆掩码外保留基础深度。推理不预测角度、不输入真值、相机内参或车辆尺寸。",
         "",
-        "训练时，B教师不看角度，D教师看真值观测角；比较直接监督、B教师蒸馏与D教师蒸馏。辅助训练分别使用无额外数据、额外道路数据及真实车辆数据，并匹配主要批次与更新数。3DRealCar提供18辆训练车466个视图，用实测光轴深度、相机位姿和车长构造无尺度形状及角标签；RGB与几何共同重投影到道路相机视角后重新计算D0。道路米制监督确定最终输出单位。角度头与相对形状头只在训练中使用。",
+        "训练时，零角对照教师 T_0 使用零角度通道，角度教师 T_\\alpha 使用真值观测角；比较直接监督、零角对照蒸馏与角度教师蒸馏。辅助训练分别使用无额外数据、额外道路数据及真实车辆数据，并匹配主要批次与更新数。3DRealCar提供18辆训练车466个视图，用实测光轴深度、相机位姿和车长构造无尺度形状及角标签；RGB与几何共同重投影到道路相机视角后重新计算D0。道路米制监督确定最终输出单位。角度头与相对形状头只在训练中使用。",
         "",
         "所有新分支只按Scene18选择检查点和共享距离模块。官方DA米制主干的训练清单本身包括Scene18/Scene20，所以虚拟Scene20作为域内稠密诊断，真实KITTI作为本轮主要外部比较。本轮复用了已有KITTI样本。",
         "",

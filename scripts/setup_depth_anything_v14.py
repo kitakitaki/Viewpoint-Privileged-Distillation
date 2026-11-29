@@ -12,26 +12,38 @@ import requests
 ROOT = Path("runs/depth_anything_v14")
 VENDOR = Path("third_party/depth_anything_v2")
 WEIGHTS = Path("data/pretrained/depth_anything_v2")
+REVISION = "a561b849ebae10a6f5ef49e26c83cbbcd36c71bf"
+CHECKSUMS = {
+    "vits": "9203e538d35255c90dda4b7fedb47ff33fe725497bcca3b1e53b3a65ee63f0cb",
+    "vitb": "4dad67a7cc10b462bca48e6b8569c762b8eb3c1adada170a3851a6d3ba37bb3e",
+}
+
+
+def sha256(path):
+    digest = hashlib.sha256()
+    with path.open("rb") as source:
+        for block in iter(lambda: source.read(1024 * 1024), b""):
+            digest.update(block)
+    return digest.hexdigest()
 
 
 def download(url, path):
     if path.exists():
         return
     path.parent.mkdir(parents=True, exist_ok=True)
+    temporary = path.with_suffix(path.suffix + ".part")
     with requests.get(url, stream=True, timeout=180) as response:
         response.raise_for_status()
-        with path.open("wb") as f:
+        with temporary.open("wb") as f:
             for chunk in response.iter_content(1024 * 1024):
                 f.write(chunk)
+    temporary.replace(path)
     print("downloaded", path, path.stat().st_size, flush=True)
 
 
 def main():
     ROOT.mkdir(parents=True, exist_ok=True)
-    revision = requests.get(
-        "https://api.github.com/repos/DepthAnything/Depth-Anything-V2/commits/main",
-        timeout=60,
-    ).json()["sha"]
+    revision = REVISION
     VENDOR.mkdir(parents=True, exist_ok=True)
     if not (VENDOR / "metric_depth/depth_anything_v2/dpt.py").exists():
         response = requests.get(
@@ -60,11 +72,14 @@ def main():
         )
     with ThreadPoolExecutor(max_workers=2) as pool:
         list(pool.map(lambda m: download(m["url"], Path(m["path"])), models.values()))
-    for record in models.values():
+    for encoder, record in models.items():
         path = Path(record["path"])
+        digest = sha256(path)
+        if digest != CHECKSUMS[encoder]:
+            raise ValueError(f"Official checkpoint checksum mismatch: {path}")
         record.update(
             bytes=path.stat().st_size,
-            sha256=hashlib.sha256(path.read_bytes()).hexdigest(),
+            sha256=digest,
         )
     split = VENDOR / "metric_depth/dataset/splits/vkitti2/train.txt"
     text = split.read_text()

@@ -1,0 +1,200 @@
+{
+  "results": {
+    "resnet18": {
+      "dense": {
+        "base": {
+          "absolute_mae_m": 6.50353655906869,
+          "shape_mae_m": 2.97974050516271
+        },
+        "direct": {
+          "absolute_mae_m": 5.930853861328829,
+          "shape_mae_m": 0.4785181237789278
+        },
+        "student0": {
+          "absolute_mae_m": 5.930637677246286,
+          "shape_mae_m": 0.4736798062474276
+        },
+        "student_angle": {
+          "absolute_mae_m": 5.930557248933248,
+          "shape_mae_m": 0.47068894520368093
+        },
+        "real": {
+          "absolute_mae_m": 5.930448527062179,
+          "shape_mae_m": 0.46814499996229664
+        }
+      },
+      "kitti": {
+        "base": {
+          "absolute_mae_m": 2.9423948180318553,
+          "shape_mae_m": 1.3850494388885468
+        },
+        "direct": {
+          "absolute_mae_m": 2.764727744513723,
+          "shape_mae_m": 0.3346318484418374
+        },
+        "student0": {
+          "absolute_mae_m": 2.762763746007836,
+          "shape_mae_m": 0.3356192227689771
+        },
+        "student_angle": {
+          "absolute_mae_m": 2.764514224236157,
+          "shape_mae_m": 0.3312584846717092
+        },
+        "real": {
+          "absolute_mae_m": 2.7642927040999936,
+          "shape_mae_m": 0.32562853657514806
+        }
+      }
+    },
+    "da": {
+      "dense": {
+        "base": {
+          "absolute_mae_m": 3.021152541464389,
+          "shape_mae_m": 1.1222110538344587,
+          "mean_distance_error_m": 2.9608605027680266,
+          "absrel": 0.1619218818831221
+        },
+        "direct": {
+          "absolute_mae_m": 2.999539208856157,
+          "shape_mae_m": 0.4024301888967979,
+          "mean_distance_error_m": 2.9610094181010935,
+          "absrel": 0.16258401455718807
+        },
+        "student0": {
+          "absolute_mae_m": 3.000417682635046,
+          "shape_mae_m": 0.4111769106144758,
+          "mean_distance_error_m": 2.961009747176902,
+          "absrel": 0.16268050167438142
+        },
+        "student_angle": {
+          "absolute_mae_m": 3.0002399064007235,
+          "shape_mae_m": 0.40766943199014216,
+          "mean_distance_error_m": 2.9610119626376146,
+          "absrel": 0.16262147967938959
+        },
+        "real": {
+          "absolute_mae_m": 3.000119781662217,
+          "shape_mae_m": 0.4062631030454423,
+          "mean_distance_error_m": 2.961011338181351,
+          "absrel": 0.1626328774554795
+        }
+      },
+      "kitti": {
+        "base": {
+          "cars": 627,
+          "images": 264,
+          "points": 279410,
+          "absolute_mae_m": 2.1440308888725963,
+          "shape_mae_m": 1.2888194065522793,
+          "mean_distance_error_m": 1.9673578797690034,
+          "absrel": 0.12654808774603366,
+          "rmse_m": 3.1474668388894615,
+          "normalized_shape_mae": 0.5924696396596026,
+          "depth_order_accuracy": 0.807859946079298,
+          "averaging": "vehicle-instance equal; same fixed reference pixels; raw metres without GT alignment",
+          "model": "vitb",
+          "output_resolution": "original image; current refiner uses deployment PIL residual paste",
+          "test_GT_alignment": false,
+          "cohort": "runs/kitti_confirmation_v13/vehicles.json",
+          "metric_precision": "float64 per-car centering and metric calculation; original FP32 cached outputs unchanged"
+        },
+        "direct": {
+          "absolute_mae_m": 2.2023155750524266,
+          "shape_mae_m": 0.3988313630859508,
+          "mean_distance_error_m": 2.1449324801625966,
+          "absrel": 0.13120185762310868,
+          "normalized_shape_mae": 0.5276932375505576,
+          "depth_order_accuracy": 0.8015711140146072,
+          "seed_std": {
+            "absolute_mae_m": 0.003149641709096722,
+            "shape_mae_m": 0.005634798665823805
+          }
+        },
+        "student0": {
+          "absolute_mae_m": 2.199949712398395,
+          "shape_mae_m": 0.39724127536868026,
+          "mean_distance_error_m": 2.1428565632513163,
+          "absrel": 0.13102313530887766,
+          "normalized_shape_mae": 0.5248702258493775,
+          "depth_order_accuracy": 0.804959085139993,
+          "seed_std": {
+            "absolute_mae_m": 0.0009040602177593228,
+            "shape_mae_m": 0.001712552927563408
+          }
+        },
+        "student_angle": {
+          "absolute_mae_m": 2.2003400035362337,
+          "shape_mae_m": 0.4011173394468967,
+          "mean_distance_error_m": 2.142460356308115,
+          "absrel": 0.13100976615931323,
+          "normalized_shape_mae": 0.5262698096673153,
+          "depth_order_accuracy": 0.8025066849883981,
+          "seed_std": {
+            "absolute_mae_m": 0.0008740661702480765,
+            "shape_mae_m": 0.008475930295381556
+          }
+        },
+        "real": {
+          "absolute_mae_m": 2.199081341090521,
+          "shape_mae_m": 0.3961637363198825,
+          "mean_distance_error_m": 2.1421547356382935,
+          "absrel": 0.1309352130416028,
+          "normalized_shape_mae": 0.5219930307654829,
+          "depth_order_accuracy": 0.8057956369939903,
+          "seed_std": {
+            "absolute_mae_m": 0.0019658335896623556,
+            "shape_mae_m": 0.006040778897152816
+          }
+        }
+      }
+    }
+  },
+  "changes": {
+    "resnet18": {
+      "dense": {
+        "angle_vs_direct_percent": 1.6361299993025713,
+        "angle_vs_zero_percent": 0.631409868924071,
+        "real_vs_angle_percent": 0.5404726980115182
+      },
+      "kitti": {
+        "angle_vs_direct_percent": 1.0080821015201469,
+        "angle_vs_zero_percent": 1.2993111840526428,
+        "real_vs_angle_percent": 1.6995634397532933
+      }
+    },
+    "da": {
+      "dense": {
+        "angle_vs_direct_percent": -1.3019011092847865,
+        "angle_vs_zero_percent": 0.8530339456785052,
+        "real_vs_angle_percent": 0.3449679653032889
+      },
+      "kitti": {
+        "angle_vs_direct_percent": -0.5731686553580362,
+        "angle_vs_zero_percent": -0.9757455527799941,
+        "real_vs_angle_percent": 1.2349511327146234
+      }
+    }
+  },
+  "checks": {
+    "dense": {
+      "paired_observations": 3942,
+      "all_rows_identical": true
+    },
+    "kitti": {
+      "paired_observations": 627,
+      "all_rows_identical": true
+    }
+  },
+  "sources": {
+    "runs\\paper_consolidation\\weak_summary.json": "2d2e9e56af6a78cdc3aec317280ece11fcab89d07d471f31dd144dcd17f50728",
+    "runs\\depth_anything_v14\\dense_diagnostic\\final_analysis.json": "2d00149cd7138014dfa9031153d5392d913bf7fe762859c80dd55145d76b0cd6",
+    "runs\\depth_anything_v14\\strong_evaluation\\final_analysis.json": "9d635767c60c2ff2042b6188ae27cd305bec78dea3711d1ae0abf4709ce1de55",
+    "runs\\depth_anything_v14\\external\\final_analysis.json": "6b2d751b302179bfbed6f6496e21e3bdd313343ce3422b512094672ee3b93dbe"
+  },
+  "seeds": [
+    42,
+    7,
+    123
+  ],
+  "main_setting": "no shared distance module; native-mask residual composition"
+}

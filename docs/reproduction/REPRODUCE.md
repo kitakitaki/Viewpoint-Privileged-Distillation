@@ -1,0 +1,184 @@
+# Reproduce the paper
+
+Run commands from the repository root. Use Python 3.10 and the pinned environment
+in environment.yml or requirements.txt. Training uses CUDA. The reference
+environment was PyTorch 2.5.1, CUDA 12.1 and an NVIDIA RTX 4060 Laptop GPU.
+
+## 1. Create an independent workspace
+
+    python reproduce.py doctor
+    python reproduce.py init --workspace workspaces/paper
+    python reproduce.py list
+
+The workspace receives source copies and fixed data-selection annotations.
+It does not inherit historical completion markers, weights or old result caches.
+This prevents a clean checkout from skipping training because a saved
+complete.json exists without its excluded best.pt.
+
+The metadata copies convert project-relative Windows paths to portable paths.
+Original result JSON and frozen source snapshots retain their original bytes.
+Use a new workspace after updating the repository: existing workspaces retain
+their creation-time source copies.
+
+## 2. Obtain raw data
+
+### Virtual KITTI 2
+
+Use the [official download page](https://europe.naverlabs.com/proxy-virtual-worlds-vkitti-2/).
+The required version-2.0.3 archives contain RGB, depth, instance segmentation
+and text ground truth. Reuse existing archives or download missing ones:
+
+    python reproduce.py prepare-vkitti --workspace workspaces/paper --archives /path/to/vkitti-archives
+
+The command verifies RGB/depth MD5 values and extracts the exact frames in
+data/manifests/frames.csv. Large downloads resume from .part files.
+Keep the small text-ground-truth archive: geometry preparation reads calibration
+and object poses from it.
+
+Training scenes are Scene01/02/06, validation is Scene18, and dense testing uses
+Scene20 clone Camera_0. Crop counts are 3382/995/3942. The split is fixed.
+
+### 3DRealCar HQ200
+
+Download HQ200.zip through the authors'
+[download page](https://xiaobiaodu.github.io/3drealcar/download.html).
+Extract only the fixed paper selection:
+
+    python reproduce.py prepare-realcar --workspace workspaces/paper --hq200 /path/to/HQ200.zip
+
+This extracts 761 complete captures of 28 cars: RGB, optical-axis scanner depth,
+confidence maps and camera metadata. ROI preprocessing retains 639 crops.
+The released geometry annotations select 18 training cars/466 views,
+3 validation cars/83 views and 2 test cars/60 views.
+Front-axis signs were visually checked; they are derived annotations, not
+author-provided observation-angle ground truth.
+
+Coordinate arrays are rebuilt from those fixed annotations. The old 136 MB ZIP
+member listing, temporary Google Drive URLs and the author's private caches are
+not required.
+
+### KITTI object benchmark
+
+Either supply the four official object benchmark archives:
+
+    python reproduce.py prepare-kitti --workspace workspaces/paper --archives /path/to/kitti-archives
+
+or fetch only the selected ZIP members from the public official S3 mirror:
+
+    python reproduce.py prepare-kitti --workspace workspaces/paper
+
+The filenames are data_object_image_2.zip, data_object_velodyne.zip,
+data_object_calib.zip and data_object_label_2.zip. ZIP members are CRC checked.
+The committed protocol fixes all 400 frame IDs; the original reference-point
+rules retain 627 vehicle observations in 264 images and 279410 laser points.
+These frames do not train the refiners.
+
+Allow roughly 50 GB of workspace storage, plus any full raw archives retained.
+Archive directories can be outside the checkout.
+
+## 3. Run the training recipe
+
+    python reproduce.py run all --workspace workspaces/paper --dry-run
+    python reproduce.py run all --workspace workspaces/paper
+
+Each command uses the workspace as cwd and the current Python interpreter.
+Models and losses are reused from the original implementations:
+
+| Stage | Inputs → outputs |
+|---|---|
+| weak-prior | Road RGB/depth → ResNet-18 depth prior and ROI arrays |
+| weak-teachers | Road ROIs/GT angles → paired T₀/Tα teachers, seeds 42/7/123 |
+| weak-students | Common initialization → direct/T₀/Tα students |
+| real-cache | Selected RGB-D → scan ROIs and fixed body-frame arrays |
+| real-reproject-weak | Scan RGB-D and train road placements → aligned auxiliary ROIs |
+| weak-real | Road and auxiliary ROIs → real-adapted weak-prior branch |
+| kitti | Fixed raw KITTI frames → masks and reference-point ROIs |
+| da-setup | Pinned official source/checkpoints → DA metric Base/Small |
+| da-cache | Same road ROIs → native DA priors and DA-input ROIs |
+| real-reproject-da | Same RGB-D placements → auxiliary ROIs with DA prior |
+| da-train | DA road/auxiliary ROIs → matched strong-prior branches |
+| kitti-priors | Fixed RGB → both native priors and DA baseline scores |
+| da-evaluate | Strong branches → KITTI/dense native-pixel metrics |
+| weak-evaluate | Weak branches → metrics at the same native pixels |
+| tables | Per-vehicle results → two paper tables |
+
+The original full-image depth prior trains for 12 epochs. Teacher, student and
+adaptation branches use the recorded 15-epoch recipes and seeds 42, 7 and 123.
+Teacher B/D in historical filenames mean T₀/Tα. Final students do not receive
+angles at inference. Student and real-adapted outputs fuse at 0.75/0.25.
+
+Continue from a selected unfinished stage:
+
+    python reproduce.py run da-cache real-reproject-da da-train --workspace workspaces/paper
+
+Repeating a weak training stage starts that training again. Strong branches skip
+completion markers produced in this new workspace. Use a new workspace for a
+separate full run rather than overwriting archived results.
+
+The strong implementation also computes matching auxiliary controls and the
+historical shared-distance extension. Main tables use preserve_mean (a=0),
+reporting four student settings plus the prior.
+
+DA source is pinned to a561b849ebae10a6f5ef49e26c83cbbcd36c71bf and official
+checkpoint SHA256 values are checked. The pinned torchvision obtains ResNet-18
+ImageNet and COCO Mask R-CNN weights.
+
+## 4. Read new or archived tables
+
+After evaluating new models:
+
+    python reproduce.py tables --workspace workspaces/paper --output artifacts/new-tables
+
+Detailed results are in the workspace's runs/paper_consolidation directory.
+Both metrics average reference pixels within each vehicle, then weight vehicles
+equally. Absolute MAE compares depths; shape MAE centers prediction and reference
+separately over their evaluation positions. Tables average three training runs,
+not three model predictions.
+
+To inspect the already reported results without datasets or PyTorch:
+
+    python reproduce.py tables --output artifacts/reported-tables
+
+Virtual scores use GT instance masks; KITTI uses fixed predicted masks and laser
+reference points. The official DA metric training list includes Scene18/Scene20:
+virtual results are in-domain diagnostics and KITTI supplies the real-road comparison.
+
+## 5. RGB-only inference
+
+After the corresponding training stages:
+
+    python reproduce.py infer --workspace workspaces/paper --prior resnet18 --image /path/to/image.png --output artifacts/weak-demo
+    python reproduce.py infer --workspace workspaces/paper --prior da --image /path/to/image.png --output artifacts/da-demo
+
+Outputs include comparison.png, native prior/final arrays, the vehicle mask,
+per-vehicle intermediate outputs and checkpoint SHA256 metadata.
+Residuals are recentered in the native instance mask and only vehicle pixels
+change. Inference reads no GT depth, angle or calibration and runs no renderer.
+Use --device cpu for CPU inference; training needs CUDA.
+
+Refiner weights are produced by training and are not distributed as Git objects.
+The old predict_fusion_v12.py is retained for historical runs. The unified command
+uses the current paper's mean-preserving composition for both priors.
+
+## 6. Checks and source layout
+
+Packaging/selection tests require standard Python only:
+
+    python -m unittest discover -s tests -v
+
+With training dependencies installed, synthetic forward/backward checks need
+neither raw datasets nor pretrained weights:
+
+    python reproduction/smoke.py --workspace workspaces/paper
+
+Preparation checks selected identities against fixed manifests. Table collection
+checks paired vehicle order. Newly trained weights can vary with hardware/backend.
+
+The reproduction directory contains orchestration. Models, losses, rendering and
+metrics remain in scripts, connected to the saved source snapshots.
+scripts/archive contains abandoned orchestration/paper-writing tools and is not
+invoked by this pipeline. Original metrics and protocols remain under runs.
+
+Use normal LaTeX tools to build the English paper: run latexmk -pdf inside
+manuscript. Chinese editing is described in
+[LOCAL_WORKSPACE_zh.md](LOCAL_WORKSPACE_zh.md) and is not a training dependency.

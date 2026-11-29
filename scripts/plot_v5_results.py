@@ -25,7 +25,7 @@ def main():
         capsize=4,
         color=["#5284a6", "#d67b33"],
     )
-    axes[0].set_xticks([0, 1], ["No-angle", "True-angle"])
+    axes[0].set_xticks([0, 1], ["$T_0$ control\n(zero-angle)", "$T_{\\alpha}$\n(angle-conditioned)"])
     axes[0].set_title("Teachers: left camera")
     for ax, split, title in zip(
         axes[1:], ("test", "right"), ("Students: left camera", "Students: right camera")
@@ -39,7 +39,7 @@ def main():
             capsize=4,
             color=["#828282", "#5284a6", "#d67b33"],
         )
-        ax.set_xticks(range(3), ["Baseline", "B distill", "D distill"])
+        ax.set_xticks(range(3), ["Direct", "Zero-angle control distill.", "Angle-teacher distill."])
         ax.set_title(title)
     for ax in axes:
         ax.set_ylabel("Vehicle shape MAE (m)")
@@ -59,7 +59,7 @@ def main():
             capsize=3,
             color=["#5284a6", "#d67b33"],
         )
-        axes[0].set_xticks([0, 1], ["No-angle teacher", "True-angle teacher"])
+        axes[0].set_xticks([0, 1], ["$T_0$\n(zero-angle)", "$T_{\\alpha}$\n(angle-conditioned)"])
         axes[0].set_title("Teacher conditioning: left camera")
         x = np.arange(3)
         for offset, split, color, label in [
@@ -77,9 +77,9 @@ def main():
                 color=color,
                 label=label,
             )
-        axes[1].set_xticks(x, ["Direct", "B distill", "D distill"])
+        axes[1].set_xticks(x, ["Direct", "$T_0$ control\ndistill.", "$T_{\\alpha}$ teacher\ndistill."])
         axes[1].set_title("Angle-free students")
-        axes[1].legend(frameon=False, fontsize=7)
+        axes[1].legend(frameon=False, fontsize=7, loc="upper right")
         for ax in axes:
             ax.set_ylabel("Shape MAE (m)")
             ax.set_ylim(0, 0.44)

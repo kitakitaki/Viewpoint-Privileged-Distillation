@@ -1,5 +1,8 @@
 # 实验结果索引
 
+当前正文两张主表位于[paper_consolidation/paper_tables.json](paper_consolidation/paper_tables.json)。
+使用根目录reproduce.py可查看归档表格，或在独立工作目录中重新训练与评价。
+
 各阶段的原始 JSON/JSONL 保持原路径和原字节，便于从总表追溯。
 
 | 目录 | 内容与当前用途 |

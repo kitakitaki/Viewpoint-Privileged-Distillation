@@ -1,0 +1,62 @@
+{
+  "source": "../paper.tex",
+  "translation": "paper_zh.tex",
+  "source_sha256": "fe0a2e3df36b55424cfe5574d34745d8ecb77abaed11a34988f343538b607004",
+  "translation_sha256": "e418124def43138f7284236e93df86e2fa321162c6c7bf3a866b69b7fd83c8b5",
+  "equations_identical": 14,
+  "structure_counts": {
+    "sections": [
+      6,
+      6
+    ],
+    "subsections": [
+      14,
+      14
+    ],
+    "tables": [
+      2,
+      2
+    ],
+    "figures": [
+      4,
+      4
+    ],
+    "references": [
+      8,
+      8
+    ]
+  },
+  "decimal_multisets_identical": true,
+  "decimal_occurrences": 101,
+  "official_class_unchanged": true,
+  "comments_ignored": true,
+  "table_numeric_cells_identical": 40,
+  "tables_match_experiment_records": true,
+  "experiment_record_sha256": "d726ae2797cfbef172defa6bf4634670a366282e836a6ef141fa662485246a93",
+  "bibliography_entries_identical": 8,
+  "figure_correspondence": {
+    "fig:architecture": "architecture_overview.pdf",
+    "fig:refiner": "refiner_detail.pdf",
+    "fig:qualitative-weak": "qualitative_resnet18.pdf",
+    "fig:qualitative-strong": "qualitative_da.pdf"
+  },
+  "keyword_counts": [
+    5,
+    5
+  ],
+  "labels_and_citations_resolved": true,
+  "pdfs": {
+    "manuscript/论文中文版.pdf": {
+      "pages": 6,
+      "sha256": "ad16216886c82188c95e1e0f05ead4a46b905a45c7dc5c2206adbb3b50670b32",
+      "warnings": []
+    },
+    "paper_en.pdf": {
+      "pages": 6,
+      "sha256": "99d8db42fc4c8f34c321f99371538799220107e4f78c9d85014b9298e697b5b8",
+      "warnings": []
+    }
+  },
+  "manual_semantic_review": "Reviewed all six sections against the Chinese writing master; synchronized abstract, keywords, explanations, captions, discussion and conclusion.",
+  "visual_review": "Rendered both PDFs and inspected all pages; final English conclusion/reference column break inspected separately."
+}
