@@ -169,12 +169,13 @@ def train(
     rays=True,
     initialize="student",
     angle_strength=0,
+    teacher_mode="D",
 ):
     tag = f"rays_{source}_l{strength:g}_base{base_rate:g}_seed{seed}" + (
         "_shared" if shared else ""
     )
     if distill:
-        tag += "_kdD"
+        tag += "_kd" + teacher_mode
     if not rays:
         tag += "_norays"
     if initialize != "student":
@@ -225,7 +226,7 @@ def train(
         lambda module, args, result: features.update(decoder=result)
     )
     if distill:
-        teacher, _ = load_teacher("D", seed)
+        teacher, _ = load_teacher(teacher_mode, seed)
         teacher.requires_grad_(False)
         teacher_features, student_features = capture(teacher), capture(model)
         alphas = torch.tensor([float(r["alpha_rad"]) for r in road.rows], device="cuda")
@@ -284,6 +285,7 @@ def train(
                 rays=rays,
                 initialize=initialize,
                 angle_strength=angle_strength,
+                distillation_teacher=teacher_mode if distill else None,
                 angle_head=angle_head.state_dict() if angle_strength else None,
                 normalization="4.5*center(Z)/reconstructed_length",
                 input="RGB,D0/80,instance mask"
@@ -312,6 +314,7 @@ def train(
                 rays=rays,
                 initialize=initialize,
                 angle_strength=angle_strength,
+                distillation_teacher=teacher_mode if distill else None,
                 checkpoint_selection="lowest Scene18 validation shape MAE, including epoch 0",
                 sealed="Scene20 test and 15-deg-right until selection",
                 baseline=baseline,
@@ -338,8 +341,10 @@ def train(
             if distill:
                 tx = x.clone()
                 angle = alphas[indices.cuda()]
-                tx[:, 5] = angle.cos()[:, None, None]
-                tx[:, 6] = angle.sin()[:, None, None]
+                tx[:, 5:] = 0
+                if teacher_mode == "D":
+                    tx[:, 5] = angle.cos()[:, None, None]
+                    tx[:, 6] = angle.sin()[:, None, None]
             flipped = torch.rand(len(inputs), device="cuda") < 0.5
             inputs[flipped] = inputs[flipped].flip(-1)
             inputs[flipped, 5] *= -1

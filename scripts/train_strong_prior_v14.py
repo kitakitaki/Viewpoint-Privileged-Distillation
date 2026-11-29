@@ -219,8 +219,10 @@ def evaluate_teacher(model, data, mode):
     return float(np.mean(errors))
 
 
-def train(kind, seed):
-    folder = model_path(kind, seed)
+def train(kind, seed, *, output_root=None, auxiliary_data=None,
+          teacher_mode=None, angle_supervision=True):
+    folder = (Path(output_root) / f"{kind}_seed{seed}"
+              if output_root is not None else model_path(kind, seed))
     if (folder / "complete.json").exists():
         print("SKIP_COMPLETE", kind, seed, flush=True)
         return
@@ -245,6 +247,8 @@ def train(kind, seed):
         )
         model.load_state_dict(state["model"])
     teacher_kind = "teacherB" if kind == "studentB" else "teacherD"
+    if teacher_mode is not None:
+        teacher_kind = "teacher" + teacher_mode
     distill = not is_teacher and kind != "direct"
     if distill:
         teacher = load(teacher_kind, seed)
@@ -258,7 +262,8 @@ def train(kind, seed):
             lambda module, args, output: features.update(decoder=output)
         )
         extra_head.load_state_dict(model.output.state_dict())
-        extra_data = RealData() if kind == "aux_real" else RoadData(relative=True)
+        extra_data = (auxiliary_data if auxiliary_data is not None else
+                      RealData() if kind == "aux_real" else RoadData(relative=True))
         extra_loader = DataLoader(
             extra_data,
             batch_size=8,
@@ -299,6 +304,8 @@ def train(kind, seed):
                 angle_head=angle_head.state_dict() if aux else None,
                 prior="DA-V2 Metric Outdoor Base",
                 zero_residual_preserves_prior=True,
+                distillation_teacher=teacher_kind if distill else None,
+                auxiliary_angle_supervision=angle_supervision,
             ),
             folder / "best.pt",
         )
@@ -314,6 +321,8 @@ def train(kind, seed):
             checkpoint_selection="Scene18 minimum including epoch0",
             depth_inputs="RGB,D0/80,mask; only teachers may read true angle",
             test_GT_alignment=False,
+            distillation_teacher=teacher_kind if distill else None,
+            auxiliary_angle_supervision=angle_supervision,
         ),
     )
     with (folder / "history.jsonl").open("w", encoding="utf-8") as history:
@@ -388,9 +397,10 @@ def train(kind, seed):
                         direction = torch.stack((angle.cos(), angle.sin()), 1)
                         direction[flipped, 0] *= -1
                         error = 1 - (vector * direction).sum(1)
-                        loss = loss + 0.05 * error[:n].mean()
-                        if kind != "aux_none":
-                            loss = loss + 0.05 * error[n:].mean()
+                        if angle_supervision:
+                            loss = loss + 0.05 * error[:n].mean()
+                            if kind != "aux_none":
+                                loss = loss + 0.05 * error[n:].mean()
                 optimizer.zero_grad(set_to_none=True)
                 loss.backward()
                 optimizer.step()

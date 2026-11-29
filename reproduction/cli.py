@@ -34,6 +34,7 @@ STAGES = {
                     ("scripts/evaluate_dense_strong_v14.py",)],
     "weak-evaluate": [("scripts/consolidate_paper_experiments.py", "all")],
     "tables": [("scripts/collect_concise_paper_tables.py",)],
+    "revision": [("revision/run.py",)],
 }
 
 
@@ -57,7 +58,10 @@ def doctor():
         print("Training stages require CUDA. Table replay and CPU inference remain available.")
 
 
-def tables(source, output):
+def tables(source, output, revision=False):
+    if revision:
+        revised_tables(source, output)
+        return
     data = read(Path(source) / "runs/paper_consolidation/paper_tables.json")
     labels = {"base": "Prior", "direct": "Direct", "student0": "T0 distillation",
               "student_angle": "Talpha distillation", "real": "Talpha + 3DRealCar"}
@@ -76,6 +80,30 @@ def tables(source, output):
         writer = csv.writer(stream)
         writer.writerow(["prior", "method", "Scene20_abs_m", "Scene20_shape_m",
                          "KITTI_abs_m", "KITTI_shape_m"])
+        writer.writerows(rows)
+
+
+def revised_tables(source, output):
+    data = read(Path(source) / "runs/revision_v15/paper_tables.json")
+    labels = {"base": "Prior", "direct": "Direct", "student0": "Angle-free teacher KD",
+              "angle": "Angle teacher KD", "real": "Angle + real"}
+    output = Path(output)
+    output.mkdir(parents=True, exist_ok=True)
+    rows = []
+    for prior in ("weak", "da"):
+        print("\n" + prior + " | audited KITTI | mean +/- sample SD (metres)")
+        for method, label in labels.items():
+            metrics = data["results"][prior]["kitti_pred"][method]
+            cells = []
+            for key in ("absolute_mae_m", "shape_mae_m", "mean_depth_mae_m"):
+                value = metrics[key]
+                cells.append(f"{value['mean']:.4f}" +
+                             (f" +/- {value['sample_sd']:.4f}" if value["sample_sd"] is not None else ""))
+                rows.append([prior, method, key, value["mean"], value["sample_sd"]])
+            print(label + " | " + " | ".join(cells))
+    with (output / "audited_kitti_tables.csv").open("w", newline="", encoding="utf-8") as stream:
+        writer = csv.writer(stream)
+        writer.writerow(["prior", "method", "metric", "mean_m", "sample_sd_m"])
         writer.writerows(rows)
 
 
@@ -98,7 +126,7 @@ def main():
     init = sub.add_parser("init")
     init.add_argument("--workspace", required=True)
     training = sub.add_parser("run")
-    training.add_argument("stages", nargs="+", choices=list(STAGES) + ["all"])
+    training.add_argument("stages", nargs="+", choices=list(STAGES) + ["all", "current"])
     training.add_argument("--workspace", required=True)
     training.add_argument("--dry-run", action="store_true")
     for kind in ("vkitti", "realcar", "kitti"):
@@ -109,9 +137,12 @@ def main():
         else:
             download.add_argument("--archives", type=Path,
                                   required=kind == "vkitti")
+        if kind == "kitti":
+            download.add_argument("--revision", action="store_true", help="Prepare the audited new cohort")
     replay = sub.add_parser("tables")
     replay.add_argument("--workspace", type=Path)
     replay.add_argument("--output", type=Path, default=Path("artifacts/tables"))
+    replay.add_argument("--revision", action="store_true", help="Export the audited, revised paper tables")
     inference = sub.add_parser("infer")
     inference.add_argument("--workspace", required=True, type=Path)
     inference.add_argument("--prior", choices=["resnet18", "da"], required=True)
@@ -129,9 +160,12 @@ def main():
         print(initialize(args.workspace))
     elif args.command == "run":
         stages = list(STAGES) if args.stages == ["all"] else args.stages
+        if stages == ["current"]:
+            legacy_evaluation = {"kitti", "kitti-priors", "da-evaluate", "weak-evaluate", "tables"}
+            stages = [stage for stage in STAGES if stage not in legacy_evaluation]
         run(stages, args.workspace, args.dry_run)
     elif args.command == "tables":
-        tables(args.workspace.resolve() if args.workspace else REPO, args.output)
+        tables(args.workspace.resolve() if args.workspace else REPO, args.output, args.revision)
     elif args.command == "infer":
         command = [sys.executable, str(REPO / "reproduction/predict.py"),
                    "--prior", args.prior, "--image", str(args.image.resolve()),
@@ -149,8 +183,12 @@ def main():
         previous = Path.cwd()
         try:
             os.chdir(workspace)
-            {"prepare-vkitti": downloads.vkitti,
-             "prepare-realcar": downloads.realcar,
-             "prepare-kitti": downloads.kitti}[args.command](archive)
+            if args.command == "prepare-kitti" and args.revision:
+                from revision.prepare import fetch
+                fetch(archive)
+            else:
+                {"prepare-vkitti": downloads.vkitti,
+                 "prepare-realcar": downloads.realcar,
+                 "prepare-kitti": downloads.kitti}[args.command](archive)
         finally:
             os.chdir(previous)

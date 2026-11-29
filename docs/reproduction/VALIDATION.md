@@ -1,31 +1,49 @@
-# Reproduction packaging validation
+# Reproduction and audited-experiment validation
 
 Validated on 2026-11-29 with Python 3.10, PyTorch 2.5.1, torchvision 0.20.1,
 CUDA 12.1 and an NVIDIA RTX 4060 Laptop GPU.
 
-- Both unified RGB inference branches were run on KITTI frame 000321. Their
-  native prior/final arrays match the current paper examples exactly
-  (maximum absolute difference 0.0 m); each detects two accepted vehicles.
+- All twelve new controls completed 15 epochs: two priors, raw scans and removal
+  of angle-label supervision, with seeds 42/7/123. Original main checkpoints were
+  held fixed. Best states were selected on Scene18 before new KITTI scoring.
+- The new 400-image KITTI cohort is disjoint from all 28 released metric-validation
+  drives and both earlier evaluation cohorts. 540 vehicles in 228 images from 27
+  eligible drives supply 253947 laser references. The old audit finds 12 exact
+  validation images and 198 images from validation-list drives.
+- All revised evaluations were executed with physically five-channel deployed
+  refiners. Both datasets use the same frozen predicted-mask source. Scene20's
+  GT/predicted-mask conditions share 3287 observations and identical reference sets.
+- Mean/sample-SD summaries, every seed and paired seed-t/cluster-bootstrap
+  intervals are saved. The bootstrap uses 10000 paired draws and does not treat
+  pixels as independent replicates.
+- Both RGB-only inference branches were executed on the audited example 000107.
+  They use the same target vehicle, contain no GT/angle/calibration input and
+  preserve the background. Figure selection uses detector size/count, not errors.
 - Weak and strong refiner forward/backward passes succeed on synthetic crops.
   Outputs have the expected shape, centered masks and finite nonzero head gradients.
 - Rebuilding canonical geometry from released annotations matches all 616 cached
   crops with a fitted body frame: masks are identical and maximum coordinate
   difference is 0.0. The complete ROI manifest contains 639 crops; unfitted
   objects remain excluded by the published selection.
-- Downloading a selected KITTI calibration member from the official remote ZIP
-  succeeds with byte ranges and CRC verification.
+- All 1600 raw files for the revised cohort were downloaded/extracted with ZIP CRC
+  checks. Retries recovered dropped large member responses.
 - All pinned Python package versions are available on PyPI and support Python 3.10.
 - Lightweight tests verify portable metadata, the 761-capture/400-frame selections,
   absence of inherited completion markers, selected ZIP extraction and the ten
   recorded table rows. GitHub Actions runs these checks without ML dependencies.
-- An export of the staged Git tree passes compilation, all four tests, archived
-  table export, independent workspace initialization and the full pipeline dry
-  run in a fresh standard-library-only Python environment.
-- The bilingual paper checker passes: 14 matching equations, 40 matching numeric
-  table cells, matching citations and four corresponding figures.
+- A separate staged checkout without ML dependencies passes Python compilation,
+  all five lightweight tests, audited table export, workspace initialization and
+  the current recipe dry run. The historical table replay also remains available.
+- The bilingual paper checker passes: 16 matching equations, 110 matching numeric
+  table values (including SDs), matching citations and five corresponding figures.
+  Both manuscripts compile without warnings and are visually reviewed.
+- Explicit axis/floor formulas match the implemented operations with maximum
+  numerical difference 0.0; recorded front-axis checks and all 16 angular bin counts
+  are preserved in geometry_definition_audit.json.
 
-The packaging check does not repeat full multi-seed training. Training and data
-preparation use the original implementations and fixed annotations; newly trained
-results are written to independent workspaces and evaluated by the same metric code.
+The original prior/teacher/student training recipe was not rerun from raw data for
+this revision. The twelve new controls and revised evaluations were run. Training
+and data preparation reuse the original implementations with fixed annotations;
+new results live in runs/revision_v15, leaving the archived result bytes intact.
 The repository contains experiment records and source code; refiner weights are
 created by training, while upstream pretrained weights are downloaded separately.

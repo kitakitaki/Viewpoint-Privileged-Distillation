@@ -1,5 +1,9 @@
 # 复现说明
 
+当前论文使用审计后的新版协议：见[AUDITED_REVISION.md](AUDITED_REVISION.md)。
+环境及Virtual KITTI/3DRealCar准备沿用下文，训练主命令改为run current，表格回放追加--revision。
+下文原627个KITTI观测的协议保留作历史记录，不再是正文主结果。
+
 公共入口为根目录的reproduce.py，命令统一在仓库根目录运行。
 完整阶段与输入输出见[英文说明](REPRODUCE.md)。
 

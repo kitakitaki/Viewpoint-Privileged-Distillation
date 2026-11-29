@@ -1,7 +1,8 @@
 # 实验结果索引
 
-当前正文两张主表位于[paper_consolidation/paper_tables.json](paper_consolidation/paper_tables.json)。
-使用根目录reproduce.py可查看归档表格，或在独立工作目录中重新训练与评价。
+当前正文主结果、掩码与辅助消融位于[revision_v15/paper_tables.json](revision_v15/paper_tables.json)，
+完整审计与统计见[revision_v15/README_中文.md](revision_v15/README_中文.md)。原paper_consolidation保留审计前结果。
+使用根目录reproduce.py tables --revision查看当前表格，或在独立工作目录中运行run current重新训练与评价。
 
 各阶段的原始 JSON/JSONL 保持原路径和原字节，便于从总表追溯。
 

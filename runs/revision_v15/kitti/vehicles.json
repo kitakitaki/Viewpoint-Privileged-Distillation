@@ -1,0 +1,8102 @@
+[
+  {
+    "frame": "000080",
+    "object_id": 0,
+    "box": [
+      447,
+      156,
+      534,
+      243
+    ],
+    "mask_pixels": 2762,
+    "reference_pixels": 205,
+    "detector_score": 0.9847463369369507,
+    "box_iou": 0.8263992992882025,
+    "cache": "data\\revision_v15\\kitti\\references\\000080_00.npz"
+  },
+  {
+    "frame": "000080",
+    "object_id": 3,
+    "box": [
+      582,
+      168,
+      637,
+      223
+    ],
+    "mask_pixels": 1498,
+    "reference_pixels": 83,
+    "detector_score": 0.9200464487075806,
+    "box_iou": 0.8117016031310951,
+    "cache": "data\\revision_v15\\kitti\\references\\000080_03.npz"
+  },
+  {
+    "frame": "000107",
+    "object_id": 1,
+    "box": [
+      709,
+      137,
+      930,
+      357
+    ],
+    "mask_pixels": 13432,
+    "reference_pixels": 589,
+    "detector_score": 0.9969678521156311,
+    "box_iou": 0.7892663980723608,
+    "cache": "data\\revision_v15\\kitti\\references\\000107_01.npz"
+  },
+  {
+    "frame": "000107",
+    "object_id": 2,
+    "box": [
+      679,
+      165,
+      781,
+      268
+    ],
+    "mask_pixels": 3924,
+    "reference_pixels": 327,
+    "detector_score": 0.9830422401428223,
+    "box_iou": 0.6795321527182782,
+    "cache": "data\\revision_v15\\kitti\\references\\000107_02.npz"
+  },
+  {
+    "frame": "000107",
+    "object_id": 3,
+    "box": [
+      462,
+      163,
+      552,
+      253
+    ],
+    "mask_pixels": 3196,
+    "reference_pixels": 228,
+    "detector_score": 0.978179931640625,
+    "box_iou": 0.8788095424372474,
+    "cache": "data\\revision_v15\\kitti\\references\\000107_03.npz"
+  },
+  {
+    "frame": "000129",
+    "object_id": 0,
+    "box": [
+      31,
+      108,
+      288,
+      365
+    ],
+    "mask_pixels": 13554,
+    "reference_pixels": 463,
+    "detector_score": 0.998462438583374,
+    "box_iou": 0.9190046482943549,
+    "cache": "data\\revision_v15\\kitti\\references\\000129_00.npz"
+  },
+  {
+    "frame": "000129",
+    "object_id": 1,
+    "box": [
+      291,
+      153,
+      406,
+      269
+    ],
+    "mask_pixels": 3268,
+    "reference_pixels": 225,
+    "detector_score": 0.9912372827529907,
+    "box_iou": 0.9292796431839979,
+    "cache": "data\\revision_v15\\kitti\\references\\000129_01.npz"
+  },
+  {
+    "frame": "000129",
+    "object_id": 3,
+    "box": [
+      383,
+      161,
+      458,
+      235
+    ],
+    "mask_pixels": 1896,
+    "reference_pixels": 47,
+    "detector_score": 0.983619749546051,
+    "box_iou": 0.8481635558495982,
+    "cache": "data\\revision_v15\\kitti\\references\\000129_03.npz"
+  },
+  {
+    "frame": "000228",
+    "object_id": 0,
+    "box": [
+      255,
+      149,
+      349,
+      243
+    ],
+    "mask_pixels": 1861,
+    "reference_pixels": 70,
+    "detector_score": 0.9826219081878662,
+    "box_iou": 0.5284801929140601,
+    "cache": "data\\revision_v15\\kitti\\references\\000228_00.npz"
+  },
+  {
+    "frame": "000238",
+    "object_id": 2,
+    "box": [
+      564,
+      166,
+      619,
+      221
+    ],
+    "mask_pixels": 1313,
+    "reference_pixels": 54,
+    "detector_score": 0.922021746635437,
+    "box_iou": 0.7856246035548835,
+    "cache": "data\\revision_v15\\kitti\\references\\000238_02.npz"
+  },
+  {
+    "frame": "000242",
+    "object_id": 0,
+    "box": [
+      626,
+      142,
+      738,
+      253
+    ],
+    "mask_pixels": 4187,
+    "reference_pixels": 413,
+    "detector_score": 0.9979090690612793,
+    "box_iou": 0.8674724610705709,
+    "cache": "data\\revision_v15\\kitti\\references\\000242_00.npz"
+  },
+  {
+    "frame": "000242",
+    "object_id": 1,
+    "box": [
+      380,
+      167,
+      468,
+      255
+    ],
+    "mask_pixels": 2822,
+    "reference_pixels": 203,
+    "detector_score": 0.9814953207969666,
+    "box_iou": 0.8881469707646796,
+    "cache": "data\\revision_v15\\kitti\\references\\000242_01.npz"
+  },
+  {
+    "frame": "000380",
+    "object_id": 0,
+    "box": [
+      590,
+      167,
+      686,
+      263
+    ],
+    "mask_pixels": 3393,
+    "reference_pixels": 308,
+    "detector_score": 0.996910035610199,
+    "box_iou": 0.9070409614843067,
+    "cache": "data\\revision_v15\\kitti\\references\\000380_00.npz"
+  },
+  {
+    "frame": "000380",
+    "object_id": 2,
+    "box": [
+      1060,
+      102,
+      1255,
+      297
+    ],
+    "mask_pixels": 5355,
+    "reference_pixels": 108,
+    "detector_score": 0.9918417930603027,
+    "box_iou": 0.8624381680999645,
+    "cache": "data\\revision_v15\\kitti\\references\\000380_02.npz"
+  },
+  {
+    "frame": "000415",
+    "object_id": 0,
+    "box": [
+      -38,
+      95,
+      344,
+      477
+    ],
+    "mask_pixels": 43204,
+    "reference_pixels": 1199,
+    "detector_score": 0.9972602128982544,
+    "box_iou": 0.9445355293860093,
+    "cache": "data\\revision_v15\\kitti\\references\\000415_00.npz"
+  },
+  {
+    "frame": "000415",
+    "object_id": 1,
+    "box": [
+      664,
+      162,
+      760,
+      258
+    ],
+    "mask_pixels": 3906,
+    "reference_pixels": 285,
+    "detector_score": 0.9906148910522461,
+    "box_iou": 0.7699675512144585,
+    "cache": "data\\revision_v15\\kitti\\references\\000415_01.npz"
+  },
+  {
+    "frame": "000415",
+    "object_id": 2,
+    "box": [
+      241,
+      143,
+      365,
+      266
+    ],
+    "mask_pixels": 3294,
+    "reference_pixels": 159,
+    "detector_score": 0.9890760183334351,
+    "box_iou": 0.5768456963695552,
+    "cache": "data\\revision_v15\\kitti\\references\\000415_02.npz"
+  },
+  {
+    "frame": "000415",
+    "object_id": 3,
+    "box": [
+      727,
+      162,
+      886,
+      321
+    ],
+    "mask_pixels": 7592,
+    "reference_pixels": 509,
+    "detector_score": 0.9763407111167908,
+    "box_iou": 0.7230833496629269,
+    "cache": "data\\revision_v15\\kitti\\references\\000415_03.npz"
+  },
+  {
+    "frame": "000415",
+    "object_id": 5,
+    "box": [
+      434,
+      163,
+      512,
+      241
+    ],
+    "mask_pixels": 2280,
+    "reference_pixels": 154,
+    "detector_score": 0.9490118622779846,
+    "box_iou": 0.915940397597079,
+    "cache": "data\\revision_v15\\kitti\\references\\000415_05.npz"
+  },
+  {
+    "frame": "000415",
+    "object_id": 7,
+    "box": [
+      743,
+      66,
+      1178,
+      501
+    ],
+    "mask_pixels": 45019,
+    "reference_pixels": 1820,
+    "detector_score": 0.9937213659286499,
+    "box_iou": 0.8563041560980075,
+    "cache": "data\\revision_v15\\kitti\\references\\000415_07.npz"
+  },
+  {
+    "frame": "000423",
+    "object_id": 0,
+    "box": [
+      579,
+      161,
+      647,
+      229
+    ],
+    "mask_pixels": 1833,
+    "reference_pixels": 131,
+    "detector_score": 0.9916567802429199,
+    "box_iou": 0.8810443367061082,
+    "cache": "data\\revision_v15\\kitti\\references\\000423_00.npz"
+  },
+  {
+    "frame": "000423",
+    "object_id": 2,
+    "box": [
+      257,
+      128,
+      427,
+      299
+    ],
+    "mask_pixels": 6539,
+    "reference_pixels": 456,
+    "detector_score": 0.9962939620018005,
+    "box_iou": 0.8063776198832339,
+    "cache": "data\\revision_v15\\kitti\\references\\000423_02.npz"
+  },
+  {
+    "frame": "000423",
+    "object_id": 3,
+    "box": [
+      446,
+      165,
+      560,
+      279
+    ],
+    "mask_pixels": 4828,
+    "reference_pixels": 409,
+    "detector_score": 0.9959847927093506,
+    "box_iou": 0.9296752317870792,
+    "cache": "data\\revision_v15\\kitti\\references\\000423_03.npz"
+  },
+  {
+    "frame": "000423",
+    "object_id": 5,
+    "box": [
+      357,
+      122,
+      497,
+      261
+    ],
+    "mask_pixels": 2430,
+    "reference_pixels": 130,
+    "detector_score": 0.9377020001411438,
+    "box_iou": 0.566174406949052,
+    "cache": "data\\revision_v15\\kitti\\references\\000423_05.npz"
+  },
+  {
+    "frame": "000428",
+    "object_id": 0,
+    "box": [
+      535,
+      157,
+      590,
+      213
+    ],
+    "mask_pixels": 1636,
+    "reference_pixels": 136,
+    "detector_score": 0.9497504234313965,
+    "box_iou": 0.8675302015259647,
+    "cache": "data\\revision_v15\\kitti\\references\\000428_00.npz"
+  },
+  {
+    "frame": "000444",
+    "object_id": 0,
+    "box": [
+      471,
+      173,
+      541,
+      243
+    ],
+    "mask_pixels": 2267,
+    "reference_pixels": 171,
+    "detector_score": 0.9782684445381165,
+    "box_iou": 0.8940982771343566,
+    "cache": "data\\revision_v15\\kitti\\references\\000444_00.npz"
+  },
+  {
+    "frame": "000447",
+    "object_id": 5,
+    "box": [
+      565,
+      163,
+      634,
+      231
+    ],
+    "mask_pixels": 2163,
+    "reference_pixels": 125,
+    "detector_score": 0.9722209572792053,
+    "box_iou": 0.8360241978536015,
+    "cache": "data\\revision_v15\\kitti\\references\\000447_05.npz"
+  },
+  {
+    "frame": "000505",
+    "object_id": 4,
+    "box": [
+      718,
+      128,
+      846,
+      256
+    ],
+    "mask_pixels": 3256,
+    "reference_pixels": 150,
+    "detector_score": 0.9584846496582031,
+    "box_iou": 0.6523814360853345,
+    "cache": "data\\revision_v15\\kitti\\references\\000505_04.npz"
+  },
+  {
+    "frame": "000553",
+    "object_id": 0,
+    "box": [
+      554,
+      171,
+      632,
+      248
+    ],
+    "mask_pixels": 2361,
+    "reference_pixels": 183,
+    "detector_score": 0.9975739121437073,
+    "box_iou": 0.9323753690446043,
+    "cache": "data\\revision_v15\\kitti\\references\\000553_00.npz"
+  },
+  {
+    "frame": "000553",
+    "object_id": 3,
+    "box": [
+      302,
+      132,
+      518,
+      348
+    ],
+    "mask_pixels": 9106,
+    "reference_pixels": 498,
+    "detector_score": 0.9817473292350769,
+    "box_iou": 0.6760900490677634,
+    "cache": "data\\revision_v15\\kitti\\references\\000553_03.npz"
+  },
+  {
+    "frame": "000553",
+    "object_id": 9,
+    "box": [
+      682,
+      157,
+      832,
+      308
+    ],
+    "mask_pixels": 7047,
+    "reference_pixels": 615,
+    "detector_score": 0.9821296334266663,
+    "box_iou": 0.8707605547655823,
+    "cache": "data\\revision_v15\\kitti\\references\\000553_09.npz"
+  },
+  {
+    "frame": "000584",
+    "object_id": 0,
+    "box": [
+      434,
+      172,
+      511,
+      249
+    ],
+    "mask_pixels": 2797,
+    "reference_pixels": 227,
+    "detector_score": 0.9411264061927795,
+    "box_iou": 0.8973306361241316,
+    "cache": "data\\revision_v15\\kitti\\references\\000584_00.npz"
+  },
+  {
+    "frame": "000621",
+    "object_id": 0,
+    "box": [
+      169,
+      122,
+      465,
+      417
+    ],
+    "mask_pixels": 27618,
+    "reference_pixels": 1515,
+    "detector_score": 0.9947654008865356,
+    "box_iou": 0.8776100821637415,
+    "cache": "data\\revision_v15\\kitti\\references\\000621_00.npz"
+  },
+  {
+    "frame": "000621",
+    "object_id": 1,
+    "box": [
+      442,
+      177,
+      535,
+      270
+    ],
+    "mask_pixels": 3405,
+    "reference_pixels": 284,
+    "detector_score": 0.9673751592636108,
+    "box_iou": 0.9262769823129835,
+    "cache": "data\\revision_v15\\kitti\\references\\000621_01.npz"
+  },
+  {
+    "frame": "000637",
+    "object_id": 0,
+    "box": [
+      111,
+      125,
+      289,
+      303
+    ],
+    "mask_pixels": 6215,
+    "reference_pixels": 336,
+    "detector_score": 0.9993929862976074,
+    "box_iou": 0.8849222078798571,
+    "cache": "data\\revision_v15\\kitti\\references\\000637_00.npz"
+  },
+  {
+    "frame": "000637",
+    "object_id": 2,
+    "box": [
+      774,
+      90,
+      1117,
+      433
+    ],
+    "mask_pixels": 35518,
+    "reference_pixels": 1489,
+    "detector_score": 0.9935775399208069,
+    "box_iou": 0.7965187656498961,
+    "cache": "data\\revision_v15\\kitti\\references\\000637_02.npz"
+  },
+  {
+    "frame": "000637",
+    "object_id": 3,
+    "box": [
+      717,
+      157,
+      851,
+      292
+    ],
+    "mask_pixels": 6596,
+    "reference_pixels": 544,
+    "detector_score": 0.9953271150588989,
+    "box_iou": 0.8230429806655505,
+    "cache": "data\\revision_v15\\kitti\\references\\000637_03.npz"
+  },
+  {
+    "frame": "000637",
+    "object_id": 4,
+    "box": [
+      685,
+      164,
+      771,
+      250
+    ],
+    "mask_pixels": 2112,
+    "reference_pixels": 192,
+    "detector_score": 0.9677846431732178,
+    "box_iou": 0.7227969444095717,
+    "cache": "data\\revision_v15\\kitti\\references\\000637_04.npz"
+  },
+  {
+    "frame": "000639",
+    "object_id": 1,
+    "box": [
+      717,
+      145,
+      922,
+      350
+    ],
+    "mask_pixels": 13153,
+    "reference_pixels": 820,
+    "detector_score": 0.9920833110809326,
+    "box_iou": 0.6565361019467714,
+    "cache": "data\\revision_v15\\kitti\\references\\000639_01.npz"
+  },
+  {
+    "frame": "000639",
+    "object_id": 2,
+    "box": [
+      638,
+      154,
+      751,
+      268
+    ],
+    "mask_pixels": 4208,
+    "reference_pixels": 335,
+    "detector_score": 0.9919352531433105,
+    "box_iou": 0.8992188377998259,
+    "cache": "data\\revision_v15\\kitti\\references\\000639_02.npz"
+  },
+  {
+    "frame": "000639",
+    "object_id": 4,
+    "box": [
+      360,
+      170,
+      448,
+      258
+    ],
+    "mask_pixels": 2911,
+    "reference_pixels": 154,
+    "detector_score": 0.9859544634819031,
+    "box_iou": 0.8562101085543318,
+    "cache": "data\\revision_v15\\kitti\\references\\000639_04.npz"
+  },
+  {
+    "frame": "000641",
+    "object_id": 0,
+    "box": [
+      561,
+      155,
+      639,
+      234
+    ],
+    "mask_pixels": 2436,
+    "reference_pixels": 137,
+    "detector_score": 0.9950461387634277,
+    "box_iou": 0.877586151736098,
+    "cache": "data\\revision_v15\\kitti\\references\\000641_00.npz"
+  },
+  {
+    "frame": "000641",
+    "object_id": 1,
+    "box": [
+      180,
+      181,
+      297,
+      299
+    ],
+    "mask_pixels": 3616,
+    "reference_pixels": 95,
+    "detector_score": 0.9968438148498535,
+    "box_iou": 0.7816761934618988,
+    "cache": "data\\revision_v15\\kitti\\references\\000641_01.npz"
+  },
+  {
+    "frame": "000641",
+    "object_id": 2,
+    "box": [
+      54,
+      189,
+      184,
+      319
+    ],
+    "mask_pixels": 5062,
+    "reference_pixels": 200,
+    "detector_score": 0.9898534417152405,
+    "box_iou": 0.6878849441644854,
+    "cache": "data\\revision_v15\\kitti\\references\\000641_02.npz"
+  },
+  {
+    "frame": "000641",
+    "object_id": 3,
+    "box": [
+      974,
+      60,
+      1256,
+      342
+    ],
+    "mask_pixels": 12726,
+    "reference_pixels": 586,
+    "detector_score": 0.9952847361564636,
+    "box_iou": 0.7991978041978269,
+    "cache": "data\\revision_v15\\kitti\\references\\000641_03.npz"
+  },
+  {
+    "frame": "000641",
+    "object_id": 4,
+    "box": [
+      840,
+      102,
+      1022,
+      284
+    ],
+    "mask_pixels": 6284,
+    "reference_pixels": 326,
+    "detector_score": 0.991370677947998,
+    "box_iou": 0.5718271655416525,
+    "cache": "data\\revision_v15\\kitti\\references\\000641_04.npz"
+  },
+  {
+    "frame": "000660",
+    "object_id": 0,
+    "box": [
+      789,
+      111,
+      958,
+      281
+    ],
+    "mask_pixels": 4842,
+    "reference_pixels": 81,
+    "detector_score": 0.994681179523468,
+    "box_iou": 0.8578015146191306,
+    "cache": "data\\revision_v15\\kitti\\references\\000660_00.npz"
+  },
+  {
+    "frame": "000667",
+    "object_id": 0,
+    "box": [
+      73,
+      79,
+      467,
+      473
+    ],
+    "mask_pixels": 44777,
+    "reference_pixels": 1611,
+    "detector_score": 0.9960242509841919,
+    "box_iou": 0.9125383173871707,
+    "cache": "data\\revision_v15\\kitti\\references\\000667_00.npz"
+  },
+  {
+    "frame": "000667",
+    "object_id": 2,
+    "box": [
+      730,
+      98,
+      1048,
+      415
+    ],
+    "mask_pixels": 27594,
+    "reference_pixels": 1296,
+    "detector_score": 0.9986244440078735,
+    "box_iou": 0.8702465025935096,
+    "cache": "data\\revision_v15\\kitti\\references\\000667_02.npz"
+  },
+  {
+    "frame": "000667",
+    "object_id": 4,
+    "box": [
+      665,
+      163,
+      745,
+      243
+    ],
+    "mask_pixels": 2659,
+    "reference_pixels": 213,
+    "detector_score": 0.9957489967346191,
+    "box_iou": 0.892576203019191,
+    "cache": "data\\revision_v15\\kitti\\references\\000667_04.npz"
+  },
+  {
+    "frame": "000677",
+    "object_id": 0,
+    "box": [
+      715,
+      113,
+      978,
+      376
+    ],
+    "mask_pixels": 22932,
+    "reference_pixels": 821,
+    "detector_score": 0.9976188540458679,
+    "box_iou": 0.798181809328236,
+    "cache": "data\\revision_v15\\kitti\\references\\000677_00.npz"
+  },
+  {
+    "frame": "000677",
+    "object_id": 1,
+    "box": [
+      -19,
+      150,
+      188,
+      356
+    ],
+    "mask_pixels": 11643,
+    "reference_pixels": 430,
+    "detector_score": 0.9985068440437317,
+    "box_iou": 0.8674487664442501,
+    "cache": "data\\revision_v15\\kitti\\references\\000677_01.npz"
+  },
+  {
+    "frame": "000677",
+    "object_id": 3,
+    "box": [
+      691,
+      155,
+      805,
+      269
+    ],
+    "mask_pixels": 3372,
+    "reference_pixels": 284,
+    "detector_score": 0.9951310157775879,
+    "box_iou": 0.7418691444879318,
+    "cache": "data\\revision_v15\\kitti\\references\\000677_03.npz"
+  },
+  {
+    "frame": "000677",
+    "object_id": 4,
+    "box": [
+      339,
+      157,
+      480,
+      298
+    ],
+    "mask_pixels": 6472,
+    "reference_pixels": 498,
+    "detector_score": 0.9966105818748474,
+    "box_iou": 0.8663861829183064,
+    "cache": "data\\revision_v15\\kitti\\references\\000677_04.npz"
+  },
+  {
+    "frame": "000677",
+    "object_id": 5,
+    "box": [
+      430,
+      169,
+      506,
+      246
+    ],
+    "mask_pixels": 2302,
+    "reference_pixels": 192,
+    "detector_score": 0.9479276537895203,
+    "box_iou": 0.672593721375493,
+    "cache": "data\\revision_v15\\kitti\\references\\000677_05.npz"
+  },
+  {
+    "frame": "000677",
+    "object_id": 6,
+    "box": [
+      667,
+      167,
+      732,
+      232
+    ],
+    "mask_pixels": 1476,
+    "reference_pixels": 94,
+    "detector_score": 0.9768127202987671,
+    "box_iou": 0.745880594977856,
+    "cache": "data\\revision_v15\\kitti\\references\\000677_06.npz"
+  },
+  {
+    "frame": "000677",
+    "object_id": 7,
+    "box": [
+      479,
+      172,
+      538,
+      230
+    ],
+    "mask_pixels": 1313,
+    "reference_pixels": 42,
+    "detector_score": 0.9419780969619751,
+    "box_iou": 0.6253296698912186,
+    "cache": "data\\revision_v15\\kitti\\references\\000677_07.npz"
+  },
+  {
+    "frame": "000778",
+    "object_id": 0,
+    "box": [
+      738,
+      112,
+      1007,
+      381
+    ],
+    "mask_pixels": 19312,
+    "reference_pixels": 1231,
+    "detector_score": 0.9966895580291748,
+    "box_iou": 0.8042872740035081,
+    "cache": "data\\revision_v15\\kitti\\references\\000778_00.npz"
+  },
+  {
+    "frame": "000778",
+    "object_id": 1,
+    "box": [
+      217,
+      127,
+      476,
+      387
+    ],
+    "mask_pixels": 20660,
+    "reference_pixels": 1081,
+    "detector_score": 0.9989338517189026,
+    "box_iou": 0.8813283673751007,
+    "cache": "data\\revision_v15\\kitti\\references\\000778_01.npz"
+  },
+  {
+    "frame": "000778",
+    "object_id": 2,
+    "box": [
+      683,
+      136,
+      833,
+      287
+    ],
+    "mask_pixels": 7238,
+    "reference_pixels": 497,
+    "detector_score": 0.939524233341217,
+    "box_iou": 0.8121305393431998,
+    "cache": "data\\revision_v15\\kitti\\references\\000778_02.npz"
+  },
+  {
+    "frame": "000778",
+    "object_id": 3,
+    "box": [
+      396,
+      171,
+      504,
+      279
+    ],
+    "mask_pixels": 3461,
+    "reference_pixels": 289,
+    "detector_score": 0.983512818813324,
+    "box_iou": 0.6618348502133007,
+    "cache": "data\\revision_v15\\kitti\\references\\000778_03.npz"
+  },
+  {
+    "frame": "000782",
+    "object_id": 2,
+    "box": [
+      686,
+      138,
+      859,
+      311
+    ],
+    "mask_pixels": 10859,
+    "reference_pixels": 823,
+    "detector_score": 0.9958624839782715,
+    "box_iou": 0.9035304915195176,
+    "cache": "data\\revision_v15\\kitti\\references\\000782_02.npz"
+  },
+  {
+    "frame": "000782",
+    "object_id": 4,
+    "box": [
+      286,
+      114,
+      471,
+      299
+    ],
+    "mask_pixels": 7359,
+    "reference_pixels": 516,
+    "detector_score": 0.5223513841629028,
+    "box_iou": 0.8822264129784065,
+    "cache": "data\\revision_v15\\kitti\\references\\000782_04.npz"
+  },
+  {
+    "frame": "000829",
+    "object_id": 0,
+    "box": [
+      435,
+      161,
+      537,
+      263
+    ],
+    "mask_pixels": 3935,
+    "reference_pixels": 323,
+    "detector_score": 0.9985515475273132,
+    "box_iou": 0.9150938290940542,
+    "cache": "data\\revision_v15\\kitti\\references\\000829_00.npz"
+  },
+  {
+    "frame": "000829",
+    "object_id": 1,
+    "box": [
+      509,
+      172,
+      562,
+      224
+    ],
+    "mask_pixels": 1094,
+    "reference_pixels": 51,
+    "detector_score": 0.9760993123054504,
+    "box_iou": 0.6934930753713786,
+    "cache": "data\\revision_v15\\kitti\\references\\000829_01.npz"
+  },
+  {
+    "frame": "000871",
+    "object_id": 0,
+    "box": [
+      286,
+      143,
+      478,
+      335
+    ],
+    "mask_pixels": 13135,
+    "reference_pixels": 611,
+    "detector_score": 0.9967904686927795,
+    "box_iou": 0.9208884885750687,
+    "cache": "data\\revision_v15\\kitti\\references\\000871_00.npz"
+  },
+  {
+    "frame": "000871",
+    "object_id": 4,
+    "box": [
+      582,
+      172,
+      637,
+      227
+    ],
+    "mask_pixels": 1451,
+    "reference_pixels": 67,
+    "detector_score": 0.9561042189598083,
+    "box_iou": 0.8436192906864212,
+    "cache": "data\\revision_v15\\kitti\\references\\000871_04.npz"
+  },
+  {
+    "frame": "000902",
+    "object_id": 2,
+    "box": [
+      207,
+      107,
+      427,
+      326
+    ],
+    "mask_pixels": 5337,
+    "reference_pixels": 313,
+    "detector_score": 0.9860191345214844,
+    "box_iou": 0.8658107836516145,
+    "cache": "data\\revision_v15\\kitti\\references\\000902_02.npz"
+  },
+  {
+    "frame": "000907",
+    "object_id": 1,
+    "box": [
+      3,
+      69,
+      446,
+      512
+    ],
+    "mask_pixels": 41321,
+    "reference_pixels": 942,
+    "detector_score": 0.9941110014915466,
+    "box_iou": 0.8795978657831112,
+    "cache": "data\\revision_v15\\kitti\\references\\000907_01.npz"
+  },
+  {
+    "frame": "000907",
+    "object_id": 2,
+    "box": [
+      451,
+      170,
+      528,
+      247
+    ],
+    "mask_pixels": 2455,
+    "reference_pixels": 171,
+    "detector_score": 0.9923070073127747,
+    "box_iou": 0.8506048940755006,
+    "cache": "data\\revision_v15\\kitti\\references\\000907_02.npz"
+  },
+  {
+    "frame": "000907",
+    "object_id": 3,
+    "box": [
+      617,
+      164,
+      692,
+      239
+    ],
+    "mask_pixels": 2891,
+    "reference_pixels": 240,
+    "detector_score": 0.9041325449943542,
+    "box_iou": 0.8951115143307562,
+    "cache": "data\\revision_v15\\kitti\\references\\000907_03.npz"
+  },
+  {
+    "frame": "000922",
+    "object_id": 2,
+    "box": [
+      715,
+      74,
+      1045,
+      404
+    ],
+    "mask_pixels": 32319,
+    "reference_pixels": 1593,
+    "detector_score": 0.9952736496925354,
+    "box_iou": 0.7815451384841435,
+    "cache": "data\\revision_v15\\kitti\\references\\000922_02.npz"
+  },
+  {
+    "frame": "000922",
+    "object_id": 3,
+    "box": [
+      195,
+      145,
+      439,
+      388
+    ],
+    "mask_pixels": 22512,
+    "reference_pixels": 1147,
+    "detector_score": 0.9588169455528259,
+    "box_iou": 0.6841382789112355,
+    "cache": "data\\revision_v15\\kitti\\references\\000922_03.npz"
+  },
+  {
+    "frame": "000922",
+    "object_id": 4,
+    "box": [
+      386,
+      190,
+      476,
+      280
+    ],
+    "mask_pixels": 3867,
+    "reference_pixels": 321,
+    "detector_score": 0.9945617318153381,
+    "box_iou": 0.5192725757777269,
+    "cache": "data\\revision_v15\\kitti\\references\\000922_04.npz"
+  },
+  {
+    "frame": "000922",
+    "object_id": 5,
+    "box": [
+      470,
+      173,
+      529,
+      232
+    ],
+    "mask_pixels": 1471,
+    "reference_pixels": 47,
+    "detector_score": 0.9515911340713501,
+    "box_iou": 0.900459616769648,
+    "cache": "data\\revision_v15\\kitti\\references\\000922_05.npz"
+  },
+  {
+    "frame": "000924",
+    "object_id": 2,
+    "box": [
+      538,
+      167,
+      617,
+      246
+    ],
+    "mask_pixels": 3247,
+    "reference_pixels": 216,
+    "detector_score": 0.9884961843490601,
+    "box_iou": 0.8589272381616211,
+    "cache": "data\\revision_v15\\kitti\\references\\000924_02.npz"
+  },
+  {
+    "frame": "000958",
+    "object_id": 0,
+    "box": [
+      208,
+      121,
+      425,
+      338
+    ],
+    "mask_pixels": 11567,
+    "reference_pixels": 395,
+    "detector_score": 0.9951765537261963,
+    "box_iou": 0.8091514982696822,
+    "cache": "data\\revision_v15\\kitti\\references\\000958_00.npz"
+  },
+  {
+    "frame": "001012",
+    "object_id": 0,
+    "box": [
+      -31,
+      67,
+      393,
+      491
+    ],
+    "mask_pixels": 54241,
+    "reference_pixels": 1635,
+    "detector_score": 0.9858033657073975,
+    "box_iou": 0.9297124462408732,
+    "cache": "data\\revision_v15\\kitti\\references\\001012_00.npz"
+  },
+  {
+    "frame": "001012",
+    "object_id": 1,
+    "box": [
+      714,
+      42,
+      1190,
+      518
+    ],
+    "mask_pixels": 50159,
+    "reference_pixels": 799,
+    "detector_score": 0.9889856576919556,
+    "box_iou": 0.8682846184165135,
+    "cache": "data\\revision_v15\\kitti\\references\\001012_01.npz"
+  },
+  {
+    "frame": "001012",
+    "object_id": 2,
+    "box": [
+      368,
+      146,
+      508,
+      286
+    ],
+    "mask_pixels": 6589,
+    "reference_pixels": 505,
+    "detector_score": 0.995792031288147,
+    "box_iou": 0.8353469135620742,
+    "cache": "data\\revision_v15\\kitti\\references\\001012_02.npz"
+  },
+  {
+    "frame": "001012",
+    "object_id": 3,
+    "box": [
+      670,
+      163,
+      795,
+      287
+    ],
+    "mask_pixels": 4960,
+    "reference_pixels": 317,
+    "detector_score": 0.9951112866401672,
+    "box_iou": 0.8574919566528678,
+    "cache": "data\\revision_v15\\kitti\\references\\001012_03.npz"
+  },
+  {
+    "frame": "001012",
+    "object_id": 4,
+    "box": [
+      645,
+      170,
+      711,
+      236
+    ],
+    "mask_pixels": 1426,
+    "reference_pixels": 82,
+    "detector_score": 0.9529674053192139,
+    "box_iou": 0.7732284227913335,
+    "cache": "data\\revision_v15\\kitti\\references\\001012_04.npz"
+  },
+  {
+    "frame": "001012",
+    "object_id": 5,
+    "box": [
+      485,
+      172,
+      539,
+      226
+    ],
+    "mask_pixels": 1309,
+    "reference_pixels": 99,
+    "detector_score": 0.993808925151825,
+    "box_iou": 0.6710808512205284,
+    "cache": "data\\revision_v15\\kitti\\references\\001012_05.npz"
+  },
+  {
+    "frame": "001067",
+    "object_id": 0,
+    "box": [
+      846,
+      29,
+      1244,
+      427
+    ],
+    "mask_pixels": 21838,
+    "reference_pixels": 712,
+    "detector_score": 0.9984472393989563,
+    "box_iou": 0.9034438820559003,
+    "cache": "data\\revision_v15\\kitti\\references\\001067_00.npz"
+  },
+  {
+    "frame": "001067",
+    "object_id": 1,
+    "box": [
+      4,
+      87,
+      272,
+      356
+    ],
+    "mask_pixels": 12405,
+    "reference_pixels": 599,
+    "detector_score": 0.9977127313613892,
+    "box_iou": 0.8419648400376002,
+    "cache": "data\\revision_v15\\kitti\\references\\001067_01.npz"
+  },
+  {
+    "frame": "001096",
+    "object_id": 1,
+    "box": [
+      172,
+      103,
+      492,
+      423
+    ],
+    "mask_pixels": 26557,
+    "reference_pixels": 451,
+    "detector_score": 0.9986239671707153,
+    "box_iou": 0.881020025209536,
+    "cache": "data\\revision_v15\\kitti\\references\\001096_01.npz"
+  },
+  {
+    "frame": "001096",
+    "object_id": 2,
+    "box": [
+      665,
+      167,
+      738,
+      240
+    ],
+    "mask_pixels": 1844,
+    "reference_pixels": 150,
+    "detector_score": 0.9928919076919556,
+    "box_iou": 0.8800949794273716,
+    "cache": "data\\revision_v15\\kitti\\references\\001096_02.npz"
+  },
+  {
+    "frame": "001121",
+    "object_id": 2,
+    "box": [
+      342,
+      160,
+      484,
+      302
+    ],
+    "mask_pixels": 6772,
+    "reference_pixels": 311,
+    "detector_score": 0.9973944425582886,
+    "box_iou": 0.856125816837564,
+    "cache": "data\\revision_v15\\kitti\\references\\001121_02.npz"
+  },
+  {
+    "frame": "001134",
+    "object_id": 0,
+    "box": [
+      420,
+      161,
+      550,
+      291
+    ],
+    "mask_pixels": 5816,
+    "reference_pixels": 474,
+    "detector_score": 0.9744865298271179,
+    "box_iou": 0.79737259284689,
+    "cache": "data\\revision_v15\\kitti\\references\\001134_00.npz"
+  },
+  {
+    "frame": "001145",
+    "object_id": 1,
+    "box": [
+      462,
+      167,
+      548,
+      253
+    ],
+    "mask_pixels": 3387,
+    "reference_pixels": 290,
+    "detector_score": 0.9777311682701111,
+    "box_iou": 0.8813344843768108,
+    "cache": "data\\revision_v15\\kitti\\references\\001145_01.npz"
+  },
+  {
+    "frame": "001145",
+    "object_id": 2,
+    "box": [
+      133,
+      138,
+      309,
+      315
+    ],
+    "mask_pixels": 6717,
+    "reference_pixels": 310,
+    "detector_score": 0.9979941844940186,
+    "box_iou": 0.9319840276610923,
+    "cache": "data\\revision_v15\\kitti\\references\\001145_02.npz"
+  },
+  {
+    "frame": "001170",
+    "object_id": 0,
+    "box": [
+      521,
+      149,
+      612,
+      240
+    ],
+    "mask_pixels": 3271,
+    "reference_pixels": 225,
+    "detector_score": 0.9969912767410278,
+    "box_iou": 0.881980675291524,
+    "cache": "data\\revision_v15\\kitti\\references\\001170_00.npz"
+  },
+  {
+    "frame": "001170",
+    "object_id": 1,
+    "box": [
+      51,
+      180,
+      197,
+      325
+    ],
+    "mask_pixels": 5204,
+    "reference_pixels": 127,
+    "detector_score": 0.9985097050666809,
+    "box_iou": 0.7490832712047456,
+    "cache": "data\\revision_v15\\kitti\\references\\001170_01.npz"
+  },
+  {
+    "frame": "001170",
+    "object_id": 3,
+    "box": [
+      861,
+      67,
+      1111,
+      316
+    ],
+    "mask_pixels": 10857,
+    "reference_pixels": 578,
+    "detector_score": 0.9955092668533325,
+    "box_iou": 0.6462885725788025,
+    "cache": "data\\revision_v15\\kitti\\references\\001170_03.npz"
+  },
+  {
+    "frame": "001203",
+    "object_id": 1,
+    "box": [
+      245,
+      125,
+      474,
+      354
+    ],
+    "mask_pixels": 12906,
+    "reference_pixels": 718,
+    "detector_score": 0.9981368780136108,
+    "box_iou": 0.9097914911127484,
+    "cache": "data\\revision_v15\\kitti\\references\\001203_01.npz"
+  },
+  {
+    "frame": "001226",
+    "object_id": 1,
+    "box": [
+      14,
+      94,
+      326,
+      406
+    ],
+    "mask_pixels": 19500,
+    "reference_pixels": 1001,
+    "detector_score": 0.999215841293335,
+    "box_iou": 0.9611176618060562,
+    "cache": "data\\revision_v15\\kitti\\references\\001226_01.npz"
+  },
+  {
+    "frame": "001226",
+    "object_id": 2,
+    "box": [
+      488,
+      166,
+      559,
+      237
+    ],
+    "mask_pixels": 2213,
+    "reference_pixels": 134,
+    "detector_score": 0.9895949959754944,
+    "box_iou": 0.9086592986161417,
+    "cache": "data\\revision_v15\\kitti\\references\\001226_02.npz"
+  },
+  {
+    "frame": "001333",
+    "object_id": 1,
+    "box": [
+      218,
+      130,
+      498,
+      410
+    ],
+    "mask_pixels": 26860,
+    "reference_pixels": 1330,
+    "detector_score": 0.9986827969551086,
+    "box_iou": 0.9189935970433827,
+    "cache": "data\\revision_v15\\kitti\\references\\001333_01.npz"
+  },
+  {
+    "frame": "001333",
+    "object_id": 2,
+    "box": [
+      707,
+      105,
+      1009,
+      407
+    ],
+    "mask_pixels": 28407,
+    "reference_pixels": 1364,
+    "detector_score": 0.9991006851196289,
+    "box_iou": 0.8622329028778075,
+    "cache": "data\\revision_v15\\kitti\\references\\001333_02.npz"
+  },
+  {
+    "frame": "001333",
+    "object_id": 3,
+    "box": [
+      687,
+      175,
+      789,
+      277
+    ],
+    "mask_pixels": 3327,
+    "reference_pixels": 279,
+    "detector_score": 0.9941831231117249,
+    "box_iou": 0.5266877856318514,
+    "cache": "data\\revision_v15\\kitti\\references\\001333_03.npz"
+  },
+  {
+    "frame": "001370",
+    "object_id": 0,
+    "box": [
+      573,
+      165,
+      667,
+      258
+    ],
+    "mask_pixels": 3408,
+    "reference_pixels": 334,
+    "detector_score": 0.9978680610656738,
+    "box_iou": 0.9524252050576717,
+    "cache": "data\\revision_v15\\kitti\\references\\001370_00.npz"
+  },
+  {
+    "frame": "001370",
+    "object_id": 5,
+    "box": [
+      310,
+      120,
+      491,
+      301
+    ],
+    "mask_pixels": 8148,
+    "reference_pixels": 578,
+    "detector_score": 0.9957419037818909,
+    "box_iou": 0.8083144085189389,
+    "cache": "data\\revision_v15\\kitti\\references\\001370_05.npz"
+  },
+  {
+    "frame": "001370",
+    "object_id": 10,
+    "box": [
+      687,
+      176,
+      743,
+      233
+    ],
+    "mask_pixels": 1479,
+    "reference_pixels": 100,
+    "detector_score": 0.977390468120575,
+    "box_iou": 0.597108646462357,
+    "cache": "data\\revision_v15\\kitti\\references\\001370_10.npz"
+  },
+  {
+    "frame": "001372",
+    "object_id": 0,
+    "box": [
+      92,
+      103,
+      398,
+      408
+    ],
+    "mask_pixels": 20183,
+    "reference_pixels": 472,
+    "detector_score": 0.9978886246681213,
+    "box_iou": 0.8338747378329148,
+    "cache": "data\\revision_v15\\kitti\\references\\001372_00.npz"
+  },
+  {
+    "frame": "001459",
+    "object_id": 0,
+    "box": [
+      -13,
+      134,
+      127,
+      274
+    ],
+    "mask_pixels": 3711,
+    "reference_pixels": 53,
+    "detector_score": 0.9552499651908875,
+    "box_iou": 0.7509710656461586,
+    "cache": "data\\revision_v15\\kitti\\references\\001459_00.npz"
+  },
+  {
+    "frame": "001459",
+    "object_id": 1,
+    "box": [
+      337,
+      143,
+      500,
+      306
+    ],
+    "mask_pixels": 7592,
+    "reference_pixels": 559,
+    "detector_score": 0.9929225444793701,
+    "box_iou": 0.91582018359079,
+    "cache": "data\\revision_v15\\kitti\\references\\001459_01.npz"
+  },
+  {
+    "frame": "001474",
+    "object_id": 0,
+    "box": [
+      677,
+      164,
+      791,
+      278
+    ],
+    "mask_pixels": 4786,
+    "reference_pixels": 429,
+    "detector_score": 0.9965399503707886,
+    "box_iou": 0.8108216577704505,
+    "cache": "data\\revision_v15\\kitti\\references\\001474_00.npz"
+  },
+  {
+    "frame": "001474",
+    "object_id": 1,
+    "box": [
+      533,
+      167,
+      595,
+      228
+    ],
+    "mask_pixels": 1449,
+    "reference_pixels": 96,
+    "detector_score": 0.9724789261817932,
+    "box_iou": 0.8360755760028475,
+    "cache": "data\\revision_v15\\kitti\\references\\001474_01.npz"
+  },
+  {
+    "frame": "001483",
+    "object_id": 0,
+    "box": [
+      499,
+      141,
+      761,
+      402
+    ],
+    "mask_pixels": 35267,
+    "reference_pixels": 2042,
+    "detector_score": 0.994676947593689,
+    "box_iou": 0.8659116718926513,
+    "cache": "data\\revision_v15\\kitti\\references\\001483_00.npz"
+  },
+  {
+    "frame": "001494",
+    "object_id": 2,
+    "box": [
+      123,
+      128,
+      315,
+      320
+    ],
+    "mask_pixels": 7941,
+    "reference_pixels": 442,
+    "detector_score": 0.9979884624481201,
+    "box_iou": 0.9212360897179177,
+    "cache": "data\\revision_v15\\kitti\\references\\001494_02.npz"
+  },
+  {
+    "frame": "001494",
+    "object_id": 3,
+    "box": [
+      -20,
+      117,
+      178,
+      315
+    ],
+    "mask_pixels": 11613,
+    "reference_pixels": 586,
+    "detector_score": 0.5577672719955444,
+    "box_iou": 0.8324213473897937,
+    "cache": "data\\revision_v15\\kitti\\references\\001494_03.npz"
+  },
+  {
+    "frame": "001494",
+    "object_id": 4,
+    "box": [
+      377,
+      159,
+      450,
+      231
+    ],
+    "mask_pixels": 1964,
+    "reference_pixels": 148,
+    "detector_score": 0.991814136505127,
+    "box_iou": 0.8235788590994981,
+    "cache": "data\\revision_v15\\kitti\\references\\001494_04.npz"
+  },
+  {
+    "frame": "001494",
+    "object_id": 5,
+    "box": [
+      690,
+      134,
+      823,
+      267
+    ],
+    "mask_pixels": 4668,
+    "reference_pixels": 224,
+    "detector_score": 0.9983229041099548,
+    "box_iou": 0.8516947885984265,
+    "cache": "data\\revision_v15\\kitti\\references\\001494_05.npz"
+  },
+  {
+    "frame": "001494",
+    "object_id": 8,
+    "box": [
+      787,
+      139,
+      901,
+      253
+    ],
+    "mask_pixels": 4599,
+    "reference_pixels": 235,
+    "detector_score": 0.9931089878082275,
+    "box_iou": 0.7209837253923814,
+    "cache": "data\\revision_v15\\kitti\\references\\001494_08.npz"
+  },
+  {
+    "frame": "001552",
+    "object_id": 0,
+    "box": [
+      268,
+      147,
+      510,
+      389
+    ],
+    "mask_pixels": 19998,
+    "reference_pixels": 918,
+    "detector_score": 0.9966863989830017,
+    "box_iou": 0.8539045500292514,
+    "cache": "data\\revision_v15\\kitti\\references\\001552_00.npz"
+  },
+  {
+    "frame": "001552",
+    "object_id": 1,
+    "box": [
+      686,
+      122,
+      935,
+      372
+    ],
+    "mask_pixels": 24722,
+    "reference_pixels": 1396,
+    "detector_score": 0.9192554950714111,
+    "box_iou": 0.8839161637485818,
+    "cache": "data\\revision_v15\\kitti\\references\\001552_01.npz"
+  },
+  {
+    "frame": "001552",
+    "object_id": 4,
+    "box": [
+      479,
+      179,
+      554,
+      254
+    ],
+    "mask_pixels": 1598,
+    "reference_pixels": 129,
+    "detector_score": 0.9968419075012207,
+    "box_iou": 0.799360494925461,
+    "cache": "data\\revision_v15\\kitti\\references\\001552_04.npz"
+  },
+  {
+    "frame": "001552",
+    "object_id": 5,
+    "box": [
+      653,
+      185,
+      725,
+      256
+    ],
+    "mask_pixels": 1916,
+    "reference_pixels": 119,
+    "detector_score": 0.9803966283798218,
+    "box_iou": 0.5772911043609746,
+    "cache": "data\\revision_v15\\kitti\\references\\001552_05.npz"
+  },
+  {
+    "frame": "001557",
+    "object_id": 3,
+    "box": [
+      728,
+      130,
+      1037,
+      439
+    ],
+    "mask_pixels": 24287,
+    "reference_pixels": 1128,
+    "detector_score": 0.9901555776596069,
+    "box_iou": 0.8036499165541479,
+    "cache": "data\\revision_v15\\kitti\\references\\001557_03.npz"
+  },
+  {
+    "frame": "001557",
+    "object_id": 5,
+    "box": [
+      503,
+      171,
+      575,
+      243
+    ],
+    "mask_pixels": 2064,
+    "reference_pixels": 112,
+    "detector_score": 0.9820745587348938,
+    "box_iou": 0.8249294254799319,
+    "cache": "data\\revision_v15\\kitti\\references\\001557_05.npz"
+  },
+  {
+    "frame": "001595",
+    "object_id": 5,
+    "box": [
+      418,
+      125,
+      624,
+      331
+    ],
+    "mask_pixels": 9738,
+    "reference_pixels": 690,
+    "detector_score": 0.978857159614563,
+    "box_iou": 0.8934164507346078,
+    "cache": "data\\revision_v15\\kitti\\references\\001595_05.npz"
+  },
+  {
+    "frame": "001608",
+    "object_id": 0,
+    "box": [
+      592,
+      159,
+      680,
+      248
+    ],
+    "mask_pixels": 2951,
+    "reference_pixels": 228,
+    "detector_score": 0.9926306009292603,
+    "box_iou": 0.9422407536188424,
+    "cache": "data\\revision_v15\\kitti\\references\\001608_00.npz"
+  },
+  {
+    "frame": "001614",
+    "object_id": 1,
+    "box": [
+      564,
+      130,
+      775,
+      342
+    ],
+    "mask_pixels": 11084,
+    "reference_pixels": 918,
+    "detector_score": 0.9987179040908813,
+    "box_iou": 0.8639256993614932,
+    "cache": "data\\revision_v15\\kitti\\references\\001614_01.npz"
+  },
+  {
+    "frame": "001614",
+    "object_id": 3,
+    "box": [
+      860,
+      150,
+      966,
+      257
+    ],
+    "mask_pixels": 3961,
+    "reference_pixels": 256,
+    "detector_score": 0.9935573935508728,
+    "box_iou": 0.8446094738470754,
+    "cache": "data\\revision_v15\\kitti\\references\\001614_03.npz"
+  },
+  {
+    "frame": "001614",
+    "object_id": 7,
+    "box": [
+      263,
+      123,
+      474,
+      334
+    ],
+    "mask_pixels": 7891,
+    "reference_pixels": 419,
+    "detector_score": 0.9908787608146667,
+    "box_iou": 0.8402865069017644,
+    "cache": "data\\revision_v15\\kitti\\references\\001614_07.npz"
+  },
+  {
+    "frame": "001614",
+    "object_id": 8,
+    "box": [
+      191,
+      161,
+      322,
+      293
+    ],
+    "mask_pixels": 3835,
+    "reference_pixels": 158,
+    "detector_score": 0.974711537361145,
+    "box_iou": 0.6956039057748986,
+    "cache": "data\\revision_v15\\kitti\\references\\001614_08.npz"
+  },
+  {
+    "frame": "001645",
+    "object_id": 0,
+    "box": [
+      -45,
+      55,
+      411,
+      512
+    ],
+    "mask_pixels": 50075,
+    "reference_pixels": 1091,
+    "detector_score": 0.987597644329071,
+    "box_iou": 0.952248326347421,
+    "cache": "data\\revision_v15\\kitti\\references\\001645_00.npz"
+  },
+  {
+    "frame": "001645",
+    "object_id": 1,
+    "box": [
+      659,
+      158,
+      774,
+      273
+    ],
+    "mask_pixels": 5283,
+    "reference_pixels": 412,
+    "detector_score": 0.9973934888839722,
+    "box_iou": 0.8966180166281822,
+    "cache": "data\\revision_v15\\kitti\\references\\001645_01.npz"
+  },
+  {
+    "frame": "001645",
+    "object_id": 2,
+    "box": [
+      449,
+      160,
+      545,
+      255
+    ],
+    "mask_pixels": 2828,
+    "reference_pixels": 218,
+    "detector_score": 0.761978805065155,
+    "box_iou": 0.8976481946965988,
+    "cache": "data\\revision_v15\\kitti\\references\\001645_02.npz"
+  },
+  {
+    "frame": "001655",
+    "object_id": 3,
+    "box": [
+      712,
+      103,
+      892,
+      283
+    ],
+    "mask_pixels": 5288,
+    "reference_pixels": 266,
+    "detector_score": 0.9911813735961914,
+    "box_iou": 0.8318836444930675,
+    "cache": "data\\revision_v15\\kitti\\references\\001655_03.npz"
+  },
+  {
+    "frame": "001656",
+    "object_id": 1,
+    "box": [
+      701,
+      114,
+      997,
+      410
+    ],
+    "mask_pixels": 23894,
+    "reference_pixels": 1398,
+    "detector_score": 0.995342493057251,
+    "box_iou": 0.7770461660222014,
+    "cache": "data\\revision_v15\\kitti\\references\\001656_01.npz"
+  },
+  {
+    "frame": "001656",
+    "object_id": 2,
+    "box": [
+      500,
+      114,
+      701,
+      315
+    ],
+    "mask_pixels": 8997,
+    "reference_pixels": 763,
+    "detector_score": 0.9737445712089539,
+    "box_iou": 0.915131682230322,
+    "cache": "data\\revision_v15\\kitti\\references\\001656_02.npz"
+  },
+  {
+    "frame": "001665",
+    "object_id": 0,
+    "box": [
+      -44,
+      64,
+      398,
+      507
+    ],
+    "mask_pixels": 48593,
+    "reference_pixels": 767,
+    "detector_score": 0.9913329482078552,
+    "box_iou": 0.9261401510492344,
+    "cache": "data\\revision_v15\\kitti\\references\\001665_00.npz"
+  },
+  {
+    "frame": "001665",
+    "object_id": 2,
+    "box": [
+      599,
+      169,
+      684,
+      253
+    ],
+    "mask_pixels": 2563,
+    "reference_pixels": 149,
+    "detector_score": 0.994761049747467,
+    "box_iou": 0.8043366328465389,
+    "cache": "data\\revision_v15\\kitti\\references\\001665_02.npz"
+  },
+  {
+    "frame": "001668",
+    "object_id": 0,
+    "box": [
+      494,
+      161,
+      568,
+      234
+    ],
+    "mask_pixels": 2210,
+    "reference_pixels": 133,
+    "detector_score": 0.9921221137046814,
+    "box_iou": 0.9212176319997806,
+    "cache": "data\\revision_v15\\kitti\\references\\001668_00.npz"
+  },
+  {
+    "frame": "001710",
+    "object_id": 0,
+    "box": [
+      149,
+      109,
+      474,
+      434
+    ],
+    "mask_pixels": 25943,
+    "reference_pixels": 1392,
+    "detector_score": 0.9982818365097046,
+    "box_iou": 0.8622764706984055,
+    "cache": "data\\revision_v15\\kitti\\references\\001710_00.npz"
+  },
+  {
+    "frame": "001710",
+    "object_id": 1,
+    "box": [
+      367,
+      153,
+      522,
+      308
+    ],
+    "mask_pixels": 7723,
+    "reference_pixels": 429,
+    "detector_score": 0.9889463782310486,
+    "box_iou": 0.7064559454182852,
+    "cache": "data\\revision_v15\\kitti\\references\\001710_01.npz"
+  },
+  {
+    "frame": "001710",
+    "object_id": 3,
+    "box": [
+      711,
+      167,
+      804,
+      259
+    ],
+    "mask_pixels": 2983,
+    "reference_pixels": 228,
+    "detector_score": 0.9941609501838684,
+    "box_iou": 0.8509835641248826,
+    "cache": "data\\revision_v15\\kitti\\references\\001710_03.npz"
+  },
+  {
+    "frame": "001710",
+    "object_id": 4,
+    "box": [
+      491,
+      172,
+      573,
+      254
+    ],
+    "mask_pixels": 2792,
+    "reference_pixels": 218,
+    "detector_score": 0.9920273423194885,
+    "box_iou": 0.763719684966697,
+    "cache": "data\\revision_v15\\kitti\\references\\001710_04.npz"
+  },
+  {
+    "frame": "001710",
+    "object_id": 5,
+    "box": [
+      694,
+      162,
+      773,
+      241
+    ],
+    "mask_pixels": 1383,
+    "reference_pixels": 58,
+    "detector_score": 0.958748459815979,
+    "box_iou": 0.8664443072147214,
+    "cache": "data\\revision_v15\\kitti\\references\\001710_05.npz"
+  },
+  {
+    "frame": "001720",
+    "object_id": 2,
+    "box": [
+      102,
+      139,
+      291,
+      328
+    ],
+    "mask_pixels": 8477,
+    "reference_pixels": 442,
+    "detector_score": 0.9966530203819275,
+    "box_iou": 0.8058313765916053,
+    "cache": "data\\revision_v15\\kitti\\references\\001720_02.npz"
+  },
+  {
+    "frame": "001744",
+    "object_id": 0,
+    "box": [
+      455,
+      167,
+      543,
+      255
+    ],
+    "mask_pixels": 2830,
+    "reference_pixels": 115,
+    "detector_score": 0.9911091327667236,
+    "box_iou": 0.8970291419030593,
+    "cache": "data\\revision_v15\\kitti\\references\\001744_00.npz"
+  },
+  {
+    "frame": "001744",
+    "object_id": 3,
+    "box": [
+      583,
+      171,
+      637,
+      225
+    ],
+    "mask_pixels": 1448,
+    "reference_pixels": 68,
+    "detector_score": 0.9690190553665161,
+    "box_iou": 0.8506426094417842,
+    "cache": "data\\revision_v15\\kitti\\references\\001744_03.npz"
+  },
+  {
+    "frame": "001753",
+    "object_id": 0,
+    "box": [
+      500,
+      141,
+      760,
+      401
+    ],
+    "mask_pixels": 35121,
+    "reference_pixels": 2057,
+    "detector_score": 0.9948650002479553,
+    "box_iou": 0.8597592774964993,
+    "cache": "data\\revision_v15\\kitti\\references\\001753_00.npz"
+  },
+  {
+    "frame": "001753",
+    "object_id": 4,
+    "box": [
+      948,
+      121,
+      1100,
+      273
+    ],
+    "mask_pixels": 3453,
+    "reference_pixels": 59,
+    "detector_score": 0.9681017994880676,
+    "box_iou": 0.7499166497456574,
+    "cache": "data\\revision_v15\\kitti\\references\\001753_04.npz"
+  },
+  {
+    "frame": "001753",
+    "object_id": 5,
+    "box": [
+      203,
+      118,
+      387,
+      302
+    ],
+    "mask_pixels": 6428,
+    "reference_pixels": 399,
+    "detector_score": 0.9851329326629639,
+    "box_iou": 0.911903997127729,
+    "cache": "data\\revision_v15\\kitti\\references\\001753_05.npz"
+  },
+  {
+    "frame": "001769",
+    "object_id": 2,
+    "box": [
+      51,
+      124,
+      284,
+      357
+    ],
+    "mask_pixels": 9837,
+    "reference_pixels": 472,
+    "detector_score": 0.9929976463317871,
+    "box_iou": 0.8877919171810821,
+    "cache": "data\\revision_v15\\kitti\\references\\001769_02.npz"
+  },
+  {
+    "frame": "001769",
+    "object_id": 3,
+    "box": [
+      229,
+      150,
+      358,
+      280
+    ],
+    "mask_pixels": 4900,
+    "reference_pixels": 321,
+    "detector_score": 0.9923475980758667,
+    "box_iou": 0.6834220615367869,
+    "cache": "data\\revision_v15\\kitti\\references\\001769_03.npz"
+  },
+  {
+    "frame": "001769",
+    "object_id": 4,
+    "box": [
+      357,
+      158,
+      446,
+      247
+    ],
+    "mask_pixels": 2010,
+    "reference_pixels": 70,
+    "detector_score": 0.9945321083068848,
+    "box_iou": 0.9451782906562134,
+    "cache": "data\\revision_v15\\kitti\\references\\001769_04.npz"
+  },
+  {
+    "frame": "001867",
+    "object_id": 2,
+    "box": [
+      684,
+      153,
+      831,
+      299
+    ],
+    "mask_pixels": 7475,
+    "reference_pixels": 612,
+    "detector_score": 0.9647058248519897,
+    "box_iou": 0.8527183192643066,
+    "cache": "data\\revision_v15\\kitti\\references\\001867_02.npz"
+  },
+  {
+    "frame": "001867",
+    "object_id": 3,
+    "box": [
+      372,
+      151,
+      514,
+      293
+    ],
+    "mask_pixels": 6466,
+    "reference_pixels": 480,
+    "detector_score": 0.9947336912155151,
+    "box_iou": 0.8775299345419053,
+    "cache": "data\\revision_v15\\kitti\\references\\001867_03.npz"
+  },
+  {
+    "frame": "001867",
+    "object_id": 4,
+    "box": [
+      671,
+      171,
+      741,
+      241
+    ],
+    "mask_pixels": 1312,
+    "reference_pixels": 107,
+    "detector_score": 0.9790881276130676,
+    "box_iou": 0.701534559545347,
+    "cache": "data\\revision_v15\\kitti\\references\\001867_04.npz"
+  },
+  {
+    "frame": "001868",
+    "object_id": 1,
+    "box": [
+      130,
+      139,
+      419,
+      428
+    ],
+    "mask_pixels": 20705,
+    "reference_pixels": 484,
+    "detector_score": 0.9964444041252136,
+    "box_iou": 0.7990819402925299,
+    "cache": "data\\revision_v15\\kitti\\references\\001868_01.npz"
+  },
+  {
+    "frame": "001868",
+    "object_id": 2,
+    "box": [
+      690,
+      159,
+      832,
+      301
+    ],
+    "mask_pixels": 7681,
+    "reference_pixels": 642,
+    "detector_score": 0.9973861575126648,
+    "box_iou": 0.8284859711568358,
+    "cache": "data\\revision_v15\\kitti\\references\\001868_02.npz"
+  },
+  {
+    "frame": "001868",
+    "object_id": 3,
+    "box": [
+      366,
+      164,
+      486,
+      284
+    ],
+    "mask_pixels": 5429,
+    "reference_pixels": 354,
+    "detector_score": 0.9887301325798035,
+    "box_iou": 0.8188511523655189,
+    "cache": "data\\revision_v15\\kitti\\references\\001868_03.npz"
+  },
+  {
+    "frame": "001868",
+    "object_id": 9,
+    "box": [
+      651,
+      171,
+      708,
+      228
+    ],
+    "mask_pixels": 1564,
+    "reference_pixels": 97,
+    "detector_score": 0.930942177772522,
+    "box_iou": 0.8332262394393725,
+    "cache": "data\\revision_v15\\kitti\\references\\001868_09.npz"
+  },
+  {
+    "frame": "001947",
+    "object_id": 0,
+    "box": [
+      59,
+      115,
+      263,
+      320
+    ],
+    "mask_pixels": 7722,
+    "reference_pixels": 382,
+    "detector_score": 0.9987576007843018,
+    "box_iou": 0.9114329247432211,
+    "cache": "data\\revision_v15\\kitti\\references\\001947_00.npz"
+  },
+  {
+    "frame": "001947",
+    "object_id": 2,
+    "box": [
+      783,
+      43,
+      1241,
+      500
+    ],
+    "mask_pixels": 52771,
+    "reference_pixels": 1842,
+    "detector_score": 0.9977049231529236,
+    "box_iou": 0.8682051482637527,
+    "cache": "data\\revision_v15\\kitti\\references\\001947_02.npz"
+  },
+  {
+    "frame": "001947",
+    "object_id": 3,
+    "box": [
+      723,
+      152,
+      880,
+      309
+    ],
+    "mask_pixels": 8769,
+    "reference_pixels": 687,
+    "detector_score": 0.9968240261077881,
+    "box_iou": 0.8634937175802609,
+    "cache": "data\\revision_v15\\kitti\\references\\001947_03.npz"
+  },
+  {
+    "frame": "001947",
+    "object_id": 4,
+    "box": [
+      691,
+      164,
+      783,
+      256
+    ],
+    "mask_pixels": 2500,
+    "reference_pixels": 224,
+    "detector_score": 0.9846649765968323,
+    "box_iou": 0.7250160891081284,
+    "cache": "data\\revision_v15\\kitti\\references\\001947_04.npz"
+  },
+  {
+    "frame": "001960",
+    "object_id": 0,
+    "box": [
+      349,
+      145,
+      494,
+      291
+    ],
+    "mask_pixels": 7072,
+    "reference_pixels": 541,
+    "detector_score": 0.9865058064460754,
+    "box_iou": 0.8972850189200223,
+    "cache": "data\\revision_v15\\kitti\\references\\001960_00.npz"
+  },
+  {
+    "frame": "001960",
+    "object_id": 1,
+    "box": [
+      638,
+      163,
+      705,
+      231
+    ],
+    "mask_pixels": 1985,
+    "reference_pixels": 151,
+    "detector_score": 0.9898395538330078,
+    "box_iou": 0.9352221512818055,
+    "cache": "data\\revision_v15\\kitti\\references\\001960_01.npz"
+  },
+  {
+    "frame": "001962",
+    "object_id": 0,
+    "box": [
+      -12,
+      134,
+      110,
+      257
+    ],
+    "mask_pixels": 3189,
+    "reference_pixels": 79,
+    "detector_score": 0.9915705919265747,
+    "box_iou": 0.9057323851923162,
+    "cache": "data\\revision_v15\\kitti\\references\\001962_00.npz"
+  },
+  {
+    "frame": "001962",
+    "object_id": 3,
+    "box": [
+      567,
+      161,
+      643,
+      237
+    ],
+    "mask_pixels": 2683,
+    "reference_pixels": 136,
+    "detector_score": 0.9421652555465698,
+    "box_iou": 0.833757831101287,
+    "cache": "data\\revision_v15\\kitti\\references\\001962_03.npz"
+  },
+  {
+    "frame": "002051",
+    "object_id": 0,
+    "box": [
+      669,
+      160,
+      772,
+      263
+    ],
+    "mask_pixels": 4030,
+    "reference_pixels": 367,
+    "detector_score": 0.989739716053009,
+    "box_iou": 0.8309693372187806,
+    "cache": "data\\revision_v15\\kitti\\references\\002051_00.npz"
+  },
+  {
+    "frame": "002057",
+    "object_id": 0,
+    "box": [
+      695,
+      93,
+      916,
+      314
+    ],
+    "mask_pixels": 13882,
+    "reference_pixels": 1255,
+    "detector_score": 0.997051477432251,
+    "box_iou": 0.8537960476160883,
+    "cache": "data\\revision_v15\\kitti\\references\\002057_00.npz"
+  },
+  {
+    "frame": "002057",
+    "object_id": 1,
+    "box": [
+      289,
+      148,
+      457,
+      317
+    ],
+    "mask_pixels": 8622,
+    "reference_pixels": 647,
+    "detector_score": 0.9936732053756714,
+    "box_iou": 0.889792074980867,
+    "cache": "data\\revision_v15\\kitti\\references\\002057_01.npz"
+  },
+  {
+    "frame": "002057",
+    "object_id": 2,
+    "box": [
+      424,
+      173,
+      498,
+      246
+    ],
+    "mask_pixels": 2064,
+    "reference_pixels": 146,
+    "detector_score": 0.9906444549560547,
+    "box_iou": 0.8337430045562142,
+    "cache": "data\\revision_v15\\kitti\\references\\002057_02.npz"
+  },
+  {
+    "frame": "002060",
+    "object_id": 0,
+    "box": [
+      560,
+      166,
+      635,
+      241
+    ],
+    "mask_pixels": 2157,
+    "reference_pixels": 155,
+    "detector_score": 0.9948058724403381,
+    "box_iou": 0.9167270408909286,
+    "cache": "data\\revision_v15\\kitti\\references\\002060_00.npz"
+  },
+  {
+    "frame": "002060",
+    "object_id": 1,
+    "box": [
+      47,
+      90,
+      373,
+      416
+    ],
+    "mask_pixels": 25601,
+    "reference_pixels": 1387,
+    "detector_score": 0.9986830353736877,
+    "box_iou": 0.8478541390572568,
+    "cache": "data\\revision_v15\\kitti\\references\\002060_01.npz"
+  },
+  {
+    "frame": "002060",
+    "object_id": 2,
+    "box": [
+      371,
+      122,
+      525,
+      276
+    ],
+    "mask_pixels": 4436,
+    "reference_pixels": 258,
+    "detector_score": 0.8695786595344543,
+    "box_iou": 0.9825359382236208,
+    "cache": "data\\revision_v15\\kitti\\references\\002060_02.npz"
+  },
+  {
+    "frame": "002060",
+    "object_id": 4,
+    "box": [
+      721,
+      140,
+      915,
+      334
+    ],
+    "mask_pixels": 10884,
+    "reference_pixels": 802,
+    "detector_score": 0.9972859621047974,
+    "box_iou": 0.8570530287352409,
+    "cache": "data\\revision_v15\\kitti\\references\\002060_04.npz"
+  },
+  {
+    "frame": "002107",
+    "object_id": 0,
+    "box": [
+      758,
+      5,
+      1295,
+      542
+    ],
+    "mask_pixels": 67630,
+    "reference_pixels": 2030,
+    "detector_score": 0.9986169338226318,
+    "box_iou": 0.9761318727390296,
+    "cache": "data\\revision_v15\\kitti\\references\\002107_00.npz"
+  },
+  {
+    "frame": "002107",
+    "object_id": 2,
+    "box": [
+      246,
+      141,
+      432,
+      327
+    ],
+    "mask_pixels": 13216,
+    "reference_pixels": 965,
+    "detector_score": 0.9942368268966675,
+    "box_iou": 0.7374364135655002,
+    "cache": "data\\revision_v15\\kitti\\references\\002107_02.npz"
+  },
+  {
+    "frame": "002107",
+    "object_id": 3,
+    "box": [
+      693,
+      144,
+      838,
+      290
+    ],
+    "mask_pixels": 7139,
+    "reference_pixels": 588,
+    "detector_score": 0.9773916006088257,
+    "box_iou": 0.8286732878370028,
+    "cache": "data\\revision_v15\\kitti\\references\\002107_03.npz"
+  },
+  {
+    "frame": "002107",
+    "object_id": 4,
+    "box": [
+      397,
+      165,
+      492,
+      259
+    ],
+    "mask_pixels": 4023,
+    "reference_pixels": 210,
+    "detector_score": 0.9871540665626526,
+    "box_iou": 0.6267148458485056,
+    "cache": "data\\revision_v15\\kitti\\references\\002107_04.npz"
+  },
+  {
+    "frame": "002107",
+    "object_id": 5,
+    "box": [
+      673,
+      151,
+      773,
+      251
+    ],
+    "mask_pixels": 1399,
+    "reference_pixels": 74,
+    "detector_score": 0.930000901222229,
+    "box_iou": 0.8639278241823766,
+    "cache": "data\\revision_v15\\kitti\\references\\002107_05.npz"
+  },
+  {
+    "frame": "002120",
+    "object_id": 0,
+    "box": [
+      730,
+      92,
+      989,
+      352
+    ],
+    "mask_pixels": 14063,
+    "reference_pixels": 1107,
+    "detector_score": 0.9866212606430054,
+    "box_iou": 0.930437744855403,
+    "cache": "data\\revision_v15\\kitti\\references\\002120_00.npz"
+  },
+  {
+    "frame": "002130",
+    "object_id": 0,
+    "box": [
+      721,
+      67,
+      1164,
+      510
+    ],
+    "mask_pixels": 42393,
+    "reference_pixels": 1536,
+    "detector_score": 0.9906888008117676,
+    "box_iou": 0.8505880676826307,
+    "cache": "data\\revision_v15\\kitti\\references\\002130_00.npz"
+  },
+  {
+    "frame": "002130",
+    "object_id": 1,
+    "box": [
+      324,
+      141,
+      497,
+      314
+    ],
+    "mask_pixels": 8351,
+    "reference_pixels": 582,
+    "detector_score": 0.9241850972175598,
+    "box_iou": 0.9076036499599625,
+    "cache": "data\\revision_v15\\kitti\\references\\002130_01.npz"
+  },
+  {
+    "frame": "002130",
+    "object_id": 2,
+    "box": [
+      453,
+      164,
+      530,
+      240
+    ],
+    "mask_pixels": 2371,
+    "reference_pixels": 158,
+    "detector_score": 0.9926590323448181,
+    "box_iou": 0.8726405599719234,
+    "cache": "data\\revision_v15\\kitti\\references\\002130_02.npz"
+  },
+  {
+    "frame": "002130",
+    "object_id": 3,
+    "box": [
+      654,
+      165,
+      743,
+      253
+    ],
+    "mask_pixels": 2992,
+    "reference_pixels": 140,
+    "detector_score": 0.9893155097961426,
+    "box_iou": 0.8994495699070766,
+    "cache": "data\\revision_v15\\kitti\\references\\002130_03.npz"
+  },
+  {
+    "frame": "002158",
+    "object_id": 1,
+    "box": [
+      262,
+      129,
+      479,
+      345
+    ],
+    "mask_pixels": 15564,
+    "reference_pixels": 1006,
+    "detector_score": 0.9901126027107239,
+    "box_iou": 0.9782076510058392,
+    "cache": "data\\revision_v15\\kitti\\references\\002158_01.npz"
+  },
+  {
+    "frame": "002158",
+    "object_id": 2,
+    "box": [
+      677,
+      136,
+      888,
+      347
+    ],
+    "mask_pixels": 13244,
+    "reference_pixels": 583,
+    "detector_score": 0.9970808625221252,
+    "box_iou": 0.8646039882780179,
+    "cache": "data\\revision_v15\\kitti\\references\\002158_02.npz"
+  },
+  {
+    "frame": "002158",
+    "object_id": 3,
+    "box": [
+      439,
+      158,
+      531,
+      250
+    ],
+    "mask_pixels": 3189,
+    "reference_pixels": 230,
+    "detector_score": 0.9916994571685791,
+    "box_iou": 0.8543608761274826,
+    "cache": "data\\revision_v15\\kitti\\references\\002158_03.npz"
+  },
+  {
+    "frame": "002158",
+    "object_id": 4,
+    "box": [
+      661,
+      182,
+      724,
+      244
+    ],
+    "mask_pixels": 1478,
+    "reference_pixels": 119,
+    "detector_score": 0.986212968826294,
+    "box_iou": 0.5703516218690727,
+    "cache": "data\\revision_v15\\kitti\\references\\002158_04.npz"
+  },
+  {
+    "frame": "002175",
+    "object_id": 1,
+    "box": [
+      1039,
+      145,
+      1162,
+      268
+    ],
+    "mask_pixels": 3001,
+    "reference_pixels": 113,
+    "detector_score": 0.9924960136413574,
+    "box_iou": 0.6479758799586224,
+    "cache": "data\\revision_v15\\kitti\\references\\002175_01.npz"
+  },
+  {
+    "frame": "002175",
+    "object_id": 2,
+    "box": [
+      953,
+      143,
+      1077,
+      267
+    ],
+    "mask_pixels": 2606,
+    "reference_pixels": 61,
+    "detector_score": 0.9654560089111328,
+    "box_iou": 0.5910275715419498,
+    "cache": "data\\revision_v15\\kitti\\references\\002175_02.npz"
+  },
+  {
+    "frame": "002199",
+    "object_id": 0,
+    "box": [
+      527,
+      159,
+      690,
+      322
+    ],
+    "mask_pixels": 8328,
+    "reference_pixels": 671,
+    "detector_score": 0.9943453669548035,
+    "box_iou": 0.7454441119579237,
+    "cache": "data\\revision_v15\\kitti\\references\\002199_00.npz"
+  },
+  {
+    "frame": "002199",
+    "object_id": 1,
+    "box": [
+      -21,
+      -41,
+      636,
+      615
+    ],
+    "mask_pixels": 63486,
+    "reference_pixels": 1336,
+    "detector_score": 0.994758665561676,
+    "box_iou": 0.9516528256738325,
+    "cache": "data\\revision_v15\\kitti\\references\\002199_01.npz"
+  },
+  {
+    "frame": "002199",
+    "object_id": 2,
+    "box": [
+      647,
+      184,
+      727,
+      264
+    ],
+    "mask_pixels": 2640,
+    "reference_pixels": 233,
+    "detector_score": 0.992530882358551,
+    "box_iou": 0.5652425118101139,
+    "cache": "data\\revision_v15\\kitti\\references\\002199_02.npz"
+  },
+  {
+    "frame": "002199",
+    "object_id": 3,
+    "box": [
+      704,
+      185,
+      759,
+      241
+    ],
+    "mask_pixels": 1245,
+    "reference_pixels": 82,
+    "detector_score": 0.9860795140266418,
+    "box_iou": 0.6870972172670325,
+    "cache": "data\\revision_v15\\kitti\\references\\002199_03.npz"
+  },
+  {
+    "frame": "002207",
+    "object_id": 2,
+    "box": [
+      967,
+      115,
+      1135,
+      282
+    ],
+    "mask_pixels": 5597,
+    "reference_pixels": 194,
+    "detector_score": 0.996478259563446,
+    "box_iou": 0.939060039205054,
+    "cache": "data\\revision_v15\\kitti\\references\\002207_02.npz"
+  },
+  {
+    "frame": "002241",
+    "object_id": 1,
+    "box": [
+      19,
+      132,
+      157,
+      271
+    ],
+    "mask_pixels": 4320,
+    "reference_pixels": 168,
+    "detector_score": 0.9678093791007996,
+    "box_iou": 0.9056928094930488,
+    "cache": "data\\revision_v15\\kitti\\references\\002241_01.npz"
+  },
+  {
+    "frame": "002268",
+    "object_id": 0,
+    "box": [
+      103,
+      123,
+      314,
+      333
+    ],
+    "mask_pixels": 8368,
+    "reference_pixels": 475,
+    "detector_score": 0.9952816367149353,
+    "box_iou": 0.9069226672997813,
+    "cache": "data\\revision_v15\\kitti\\references\\002268_00.npz"
+  },
+  {
+    "frame": "002268",
+    "object_id": 2,
+    "box": [
+      280,
+      146,
+      402,
+      267
+    ],
+    "mask_pixels": 4116,
+    "reference_pixels": 154,
+    "detector_score": 0.9866216778755188,
+    "box_iou": 0.9154860371390439,
+    "cache": "data\\revision_v15\\kitti\\references\\002268_02.npz"
+  },
+  {
+    "frame": "002268",
+    "object_id": 3,
+    "box": [
+      376,
+      177,
+      434,
+      235
+    ],
+    "mask_pixels": 1365,
+    "reference_pixels": 55,
+    "detector_score": 0.9930734038352966,
+    "box_iou": 0.6570034422640283,
+    "cache": "data\\revision_v15\\kitti\\references\\002268_03.npz"
+  },
+  {
+    "frame": "002345",
+    "object_id": 2,
+    "box": [
+      306,
+      142,
+      486,
+      322
+    ],
+    "mask_pixels": 9671,
+    "reference_pixels": 747,
+    "detector_score": 0.9834580421447754,
+    "box_iou": 0.9386343418246764,
+    "cache": "data\\revision_v15\\kitti\\references\\002345_02.npz"
+  },
+  {
+    "frame": "002345",
+    "object_id": 3,
+    "box": [
+      685,
+      151,
+      840,
+      306
+    ],
+    "mask_pixels": 8795,
+    "reference_pixels": 797,
+    "detector_score": 0.986362099647522,
+    "box_iou": 0.8666390568952191,
+    "cache": "data\\revision_v15\\kitti\\references\\002345_03.npz"
+  },
+  {
+    "frame": "002345",
+    "object_id": 4,
+    "box": [
+      642,
+      166,
+      718,
+      242
+    ],
+    "mask_pixels": 2233,
+    "reference_pixels": 150,
+    "detector_score": 0.9922154545783997,
+    "box_iou": 0.9090389902317146,
+    "cache": "data\\revision_v15\\kitti\\references\\002345_04.npz"
+  },
+  {
+    "frame": "002345",
+    "object_id": 6,
+    "box": [
+      416,
+      152,
+      505,
+      242
+    ],
+    "mask_pixels": 1770,
+    "reference_pixels": 119,
+    "detector_score": 0.6659866571426392,
+    "box_iou": 0.7076749776101315,
+    "cache": "data\\revision_v15\\kitti\\references\\002345_06.npz"
+  },
+  {
+    "frame": "002383",
+    "object_id": 2,
+    "box": [
+      725,
+      106,
+      1055,
+      436
+    ],
+    "mask_pixels": 31156,
+    "reference_pixels": 1090,
+    "detector_score": 0.996326744556427,
+    "box_iou": 0.8697699563672127,
+    "cache": "data\\revision_v15\\kitti\\references\\002383_02.npz"
+  },
+  {
+    "frame": "002383",
+    "object_id": 3,
+    "box": [
+      681,
+      157,
+      813,
+      289
+    ],
+    "mask_pixels": 6197,
+    "reference_pixels": 494,
+    "detector_score": 0.9961537718772888,
+    "box_iou": 0.6956395160789707,
+    "cache": "data\\revision_v15\\kitti\\references\\002383_03.npz"
+  },
+  {
+    "frame": "002383",
+    "object_id": 4,
+    "box": [
+      604,
+      120,
+      751,
+      266
+    ],
+    "mask_pixels": 3551,
+    "reference_pixels": 267,
+    "detector_score": 0.7528451085090637,
+    "box_iou": 0.8621260340858986,
+    "cache": "data\\revision_v15\\kitti\\references\\002383_04.npz"
+  },
+  {
+    "frame": "002392",
+    "object_id": 1,
+    "box": [
+      349,
+      169,
+      424,
+      244
+    ],
+    "mask_pixels": 2160,
+    "reference_pixels": 140,
+    "detector_score": 0.9946788549423218,
+    "box_iou": 0.8533475822400399,
+    "cache": "data\\revision_v15\\kitti\\references\\002392_01.npz"
+  },
+  {
+    "frame": "002392",
+    "object_id": 2,
+    "box": [
+      547,
+      173,
+      610,
+      236
+    ],
+    "mask_pixels": 1233,
+    "reference_pixels": 73,
+    "detector_score": 0.9585509300231934,
+    "box_iou": 0.7656431245006924,
+    "cache": "data\\revision_v15\\kitti\\references\\002392_02.npz"
+  },
+  {
+    "frame": "002392",
+    "object_id": 7,
+    "box": [
+      570,
+      160,
+      681,
+      272
+    ],
+    "mask_pixels": 4865,
+    "reference_pixels": 412,
+    "detector_score": 0.995104193687439,
+    "box_iou": 0.8064535401773119,
+    "cache": "data\\revision_v15\\kitti\\references\\002392_07.npz"
+  },
+  {
+    "frame": "002406",
+    "object_id": 1,
+    "box": [
+      975,
+      154,
+      1147,
+      327
+    ],
+    "mask_pixels": 8164,
+    "reference_pixels": 382,
+    "detector_score": 0.9878398776054382,
+    "box_iou": 0.7946697458897395,
+    "cache": "data\\revision_v15\\kitti\\references\\002406_01.npz"
+  },
+  {
+    "frame": "002406",
+    "object_id": 2,
+    "box": [
+      979,
+      169,
+      1086,
+      276
+    ],
+    "mask_pixels": 1352,
+    "reference_pixels": 64,
+    "detector_score": 0.9747340679168701,
+    "box_iou": 0.6795003529598814,
+    "cache": "data\\revision_v15\\kitti\\references\\002406_02.npz"
+  },
+  {
+    "frame": "002406",
+    "object_id": 4,
+    "box": [
+      949,
+      175,
+      1008,
+      235
+    ],
+    "mask_pixels": 1561,
+    "reference_pixels": 61,
+    "detector_score": 0.9929064512252808,
+    "box_iou": 0.8236748999382321,
+    "cache": "data\\revision_v15\\kitti\\references\\002406_04.npz"
+  },
+  {
+    "frame": "002415",
+    "object_id": 0,
+    "box": [
+      771,
+      -4,
+      1294,
+      520
+    ],
+    "mask_pixels": 73220,
+    "reference_pixels": 2297,
+    "detector_score": 0.9929948449134827,
+    "box_iou": 0.9031838819581943,
+    "cache": "data\\revision_v15\\kitti\\references\\002415_00.npz"
+  },
+  {
+    "frame": "002415",
+    "object_id": 1,
+    "box": [
+      293,
+      134,
+      494,
+      334
+    ],
+    "mask_pixels": 12916,
+    "reference_pixels": 945,
+    "detector_score": 0.9980757236480713,
+    "box_iou": 0.9513725693404208,
+    "cache": "data\\revision_v15\\kitti\\references\\002415_01.npz"
+  },
+  {
+    "frame": "002415",
+    "object_id": 2,
+    "box": [
+      513,
+      152,
+      607,
+      245
+    ],
+    "mask_pixels": 3677,
+    "reference_pixels": 202,
+    "detector_score": 0.9793964624404907,
+    "box_iou": 0.8371870391261105,
+    "cache": "data\\revision_v15\\kitti\\references\\002415_02.npz"
+  },
+  {
+    "frame": "002415",
+    "object_id": 3,
+    "box": [
+      715,
+      148,
+      824,
+      256
+    ],
+    "mask_pixels": 4074,
+    "reference_pixels": 214,
+    "detector_score": 0.9950039982795715,
+    "box_iou": 0.8791303194154036,
+    "cache": "data\\revision_v15\\kitti\\references\\002415_03.npz"
+  },
+  {
+    "frame": "002415",
+    "object_id": 4,
+    "box": [
+      435,
+      160,
+      513,
+      239
+    ],
+    "mask_pixels": 1731,
+    "reference_pixels": 105,
+    "detector_score": 0.920887291431427,
+    "box_iou": 0.8479761572611034,
+    "cache": "data\\revision_v15\\kitti\\references\\002415_04.npz"
+  },
+  {
+    "frame": "002415",
+    "object_id": 5,
+    "box": [
+      793,
+      149,
+      882,
+      238
+    ],
+    "mask_pixels": 1790,
+    "reference_pixels": 66,
+    "detector_score": 0.9400678277015686,
+    "box_iou": 0.5911571992069103,
+    "cache": "data\\revision_v15\\kitti\\references\\002415_05.npz"
+  },
+  {
+    "frame": "002439",
+    "object_id": 0,
+    "box": [
+      735,
+      89,
+      1065,
+      419
+    ],
+    "mask_pixels": 29612,
+    "reference_pixels": 1334,
+    "detector_score": 0.6247701048851013,
+    "box_iou": 0.8583944712963362,
+    "cache": "data\\revision_v15\\kitti\\references\\002439_00.npz"
+  },
+  {
+    "frame": "002439",
+    "object_id": 1,
+    "box": [
+      424,
+      172,
+      556,
+      304
+    ],
+    "mask_pixels": 6744,
+    "reference_pixels": 465,
+    "detector_score": 0.9976617097854614,
+    "box_iou": 0.8710502273777762,
+    "cache": "data\\revision_v15\\kitti\\references\\002439_01.npz"
+  },
+  {
+    "frame": "002439",
+    "object_id": 3,
+    "box": [
+      650,
+      171,
+      708,
+      230
+    ],
+    "mask_pixels": 1710,
+    "reference_pixels": 117,
+    "detector_score": 0.9279008507728577,
+    "box_iou": 0.8063481489242738,
+    "cache": "data\\revision_v15\\kitti\\references\\002439_03.npz"
+  },
+  {
+    "frame": "002470",
+    "object_id": 3,
+    "box": [
+      563,
+      165,
+      619,
+      220
+    ],
+    "mask_pixels": 1575,
+    "reference_pixels": 80,
+    "detector_score": 0.9368446469306946,
+    "box_iou": 0.8086934900192414,
+    "cache": "data\\revision_v15\\kitti\\references\\002470_03.npz"
+  },
+  {
+    "frame": "002577",
+    "object_id": 1,
+    "box": [
+      204,
+      132,
+      374,
+      301
+    ],
+    "mask_pixels": 6488,
+    "reference_pixels": 390,
+    "detector_score": 0.9953210949897766,
+    "box_iou": 0.8455421103792449,
+    "cache": "data\\revision_v15\\kitti\\references\\002577_01.npz"
+  },
+  {
+    "frame": "002585",
+    "object_id": 1,
+    "box": [
+      93,
+      96,
+      439,
+      441
+    ],
+    "mask_pixels": 29708,
+    "reference_pixels": 1387,
+    "detector_score": 0.9983672499656677,
+    "box_iou": 0.9520781186161216,
+    "cache": "data\\revision_v15\\kitti\\references\\002585_01.npz"
+  },
+  {
+    "frame": "002591",
+    "object_id": 0,
+    "box": [
+      386,
+      165,
+      517,
+      296
+    ],
+    "mask_pixels": 7275,
+    "reference_pixels": 582,
+    "detector_score": 0.9988623857498169,
+    "box_iou": 0.8311063064474211,
+    "cache": "data\\revision_v15\\kitti\\references\\002591_00.npz"
+  },
+  {
+    "frame": "002594",
+    "object_id": 2,
+    "box": [
+      717,
+      132,
+      998,
+      413
+    ],
+    "mask_pixels": 19944,
+    "reference_pixels": 534,
+    "detector_score": 0.9945871829986572,
+    "box_iou": 0.668935716194586,
+    "cache": "data\\revision_v15\\kitti\\references\\002594_02.npz"
+  },
+  {
+    "frame": "002594",
+    "object_id": 4,
+    "box": [
+      421,
+      172,
+      536,
+      287
+    ],
+    "mask_pixels": 3734,
+    "reference_pixels": 323,
+    "detector_score": 0.9943353533744812,
+    "box_iou": 0.7778908099090993,
+    "cache": "data\\revision_v15\\kitti\\references\\002594_04.npz"
+  },
+  {
+    "frame": "002594",
+    "object_id": 5,
+    "box": [
+      661,
+      169,
+      799,
+      307
+    ],
+    "mask_pixels": 5949,
+    "reference_pixels": 387,
+    "detector_score": 0.9841012358665466,
+    "box_iou": 0.6647125487100891,
+    "cache": "data\\revision_v15\\kitti\\references\\002594_05.npz"
+  },
+  {
+    "frame": "002614",
+    "object_id": 0,
+    "box": [
+      632,
+      147,
+      727,
+      242
+    ],
+    "mask_pixels": 3410,
+    "reference_pixels": 201,
+    "detector_score": 0.9926048517227173,
+    "box_iou": 0.9138432310813019,
+    "cache": "data\\revision_v15\\kitti\\references\\002614_00.npz"
+  },
+  {
+    "frame": "002614",
+    "object_id": 1,
+    "box": [
+      304,
+      156,
+      402,
+      253
+    ],
+    "mask_pixels": 2608,
+    "reference_pixels": 184,
+    "detector_score": 0.9877554774284363,
+    "box_iou": 0.8766095828178665,
+    "cache": "data\\revision_v15\\kitti\\references\\002614_01.npz"
+  },
+  {
+    "frame": "002662",
+    "object_id": 0,
+    "box": [
+      573,
+      171,
+      647,
+      244
+    ],
+    "mask_pixels": 2140,
+    "reference_pixels": 165,
+    "detector_score": 0.996766209602356,
+    "box_iou": 0.83772210872712,
+    "cache": "data\\revision_v15\\kitti\\references\\002662_00.npz"
+  },
+  {
+    "frame": "002662",
+    "object_id": 1,
+    "box": [
+      64,
+      107,
+      371,
+      414
+    ],
+    "mask_pixels": 25793,
+    "reference_pixels": 1346,
+    "detector_score": 0.9968606233596802,
+    "box_iou": 0.9291450457310665,
+    "cache": "data\\revision_v15\\kitti\\references\\002662_01.npz"
+  },
+  {
+    "frame": "002662",
+    "object_id": 2,
+    "box": [
+      269,
+      129,
+      458,
+      318
+    ],
+    "mask_pixels": 11150,
+    "reference_pixels": 951,
+    "detector_score": 0.8408913016319275,
+    "box_iou": 0.6560282991518774,
+    "cache": "data\\revision_v15\\kitti\\references\\002662_02.npz"
+  },
+  {
+    "frame": "002687",
+    "object_id": 0,
+    "box": [
+      -5,
+      104,
+      268,
+      377
+    ],
+    "mask_pixels": 12548,
+    "reference_pixels": 627,
+    "detector_score": 0.9968372583389282,
+    "box_iou": 0.9083680147497026,
+    "cache": "data\\revision_v15\\kitti\\references\\002687_00.npz"
+  },
+  {
+    "frame": "002687",
+    "object_id": 2,
+    "box": [
+      239,
+      145,
+      371,
+      278
+    ],
+    "mask_pixels": 5141,
+    "reference_pixels": 213,
+    "detector_score": 0.983716607093811,
+    "box_iou": 0.803340274587708,
+    "cache": "data\\revision_v15\\kitti\\references\\002687_02.npz"
+  },
+  {
+    "frame": "002687",
+    "object_id": 3,
+    "box": [
+      345,
+      173,
+      416,
+      244
+    ],
+    "mask_pixels": 1809,
+    "reference_pixels": 97,
+    "detector_score": 0.9965842962265015,
+    "box_iou": 0.681194720615998,
+    "cache": "data\\revision_v15\\kitti\\references\\002687_03.npz"
+  },
+  {
+    "frame": "002687",
+    "object_id": 4,
+    "box": [
+      388,
+      168,
+      453,
+      233
+    ],
+    "mask_pixels": 1501,
+    "reference_pixels": 51,
+    "detector_score": 0.9819447994232178,
+    "box_iou": 0.6875783049428001,
+    "cache": "data\\revision_v15\\kitti\\references\\002687_04.npz"
+  },
+  {
+    "frame": "002741",
+    "object_id": 0,
+    "box": [
+      73,
+      71,
+      504,
+      503
+    ],
+    "mask_pixels": 46795,
+    "reference_pixels": 1350,
+    "detector_score": 0.9924032688140869,
+    "box_iou": 0.886154865817639,
+    "cache": "data\\revision_v15\\kitti\\references\\002741_00.npz"
+  },
+  {
+    "frame": "002741",
+    "object_id": 1,
+    "box": [
+      444,
+      169,
+      556,
+      281
+    ],
+    "mask_pixels": 4768,
+    "reference_pixels": 370,
+    "detector_score": 0.9945498108863831,
+    "box_iou": 0.8990311070757655,
+    "cache": "data\\revision_v15\\kitti\\references\\002741_01.npz"
+  },
+  {
+    "frame": "002746",
+    "object_id": 0,
+    "box": [
+      698,
+      138,
+      904,
+      344
+    ],
+    "mask_pixels": 13936,
+    "reference_pixels": 995,
+    "detector_score": 0.9936581254005432,
+    "box_iou": 0.8603828121554541,
+    "cache": "data\\revision_v15\\kitti\\references\\002746_00.npz"
+  },
+  {
+    "frame": "002746",
+    "object_id": 1,
+    "box": [
+      368,
+      174,
+      484,
+      291
+    ],
+    "mask_pixels": 4313,
+    "reference_pixels": 231,
+    "detector_score": 0.9948849081993103,
+    "box_iou": 0.7837054064842698,
+    "cache": "data\\revision_v15\\kitti\\references\\002746_01.npz"
+  },
+  {
+    "frame": "002746",
+    "object_id": 2,
+    "box": [
+      656,
+      170,
+      737,
+      250
+    ],
+    "mask_pixels": 2633,
+    "reference_pixels": 213,
+    "detector_score": 0.9864307641983032,
+    "box_iou": 0.8872932946375195,
+    "cache": "data\\revision_v15\\kitti\\references\\002746_02.npz"
+  },
+  {
+    "frame": "002746",
+    "object_id": 3,
+    "box": [
+      443,
+      176,
+      511,
+      243
+    ],
+    "mask_pixels": 1922,
+    "reference_pixels": 120,
+    "detector_score": 0.9743764996528625,
+    "box_iou": 0.7661380579911993,
+    "cache": "data\\revision_v15\\kitti\\references\\002746_03.npz"
+  },
+  {
+    "frame": "002773",
+    "object_id": 0,
+    "box": [
+      331,
+      159,
+      527,
+      355
+    ],
+    "mask_pixels": 11570,
+    "reference_pixels": 530,
+    "detector_score": 0.9907979965209961,
+    "box_iou": 0.8703112224381157,
+    "cache": "data\\revision_v15\\kitti\\references\\002773_00.npz"
+  },
+  {
+    "frame": "002773",
+    "object_id": 1,
+    "box": [
+      673,
+      168,
+      789,
+      284
+    ],
+    "mask_pixels": 4915,
+    "reference_pixels": 231,
+    "detector_score": 0.9969438910484314,
+    "box_iou": 0.8721038440482397,
+    "cache": "data\\revision_v15\\kitti\\references\\002773_01.npz"
+  },
+  {
+    "frame": "002773",
+    "object_id": 2,
+    "box": [
+      422,
+      170,
+      539,
+      287
+    ],
+    "mask_pixels": 1900,
+    "reference_pixels": 124,
+    "detector_score": 0.9263634085655212,
+    "box_iou": 0.7497968796423546,
+    "cache": "data\\revision_v15\\kitti\\references\\002773_02.npz"
+  },
+  {
+    "frame": "002787",
+    "object_id": 0,
+    "box": [
+      713,
+      81,
+      965,
+      332
+    ],
+    "mask_pixels": 18030,
+    "reference_pixels": 1555,
+    "detector_score": 0.9975994229316711,
+    "box_iou": 0.8422364058262409,
+    "cache": "data\\revision_v15\\kitti\\references\\002787_00.npz"
+  },
+  {
+    "frame": "002787",
+    "object_id": 1,
+    "box": [
+      263,
+      145,
+      452,
+      335
+    ],
+    "mask_pixels": 10729,
+    "reference_pixels": 776,
+    "detector_score": 0.9972411394119263,
+    "box_iou": 0.8956631189738063,
+    "cache": "data\\revision_v15\\kitti\\references\\002787_01.npz"
+  },
+  {
+    "frame": "002787",
+    "object_id": 2,
+    "box": [
+      419,
+      171,
+      501,
+      252
+    ],
+    "mask_pixels": 2385,
+    "reference_pixels": 197,
+    "detector_score": 0.9962286949157715,
+    "box_iou": 0.830417158756013,
+    "cache": "data\\revision_v15\\kitti\\references\\002787_02.npz"
+  },
+  {
+    "frame": "002795",
+    "object_id": 0,
+    "box": [
+      433,
+      155,
+      553,
+      275
+    ],
+    "mask_pixels": 5091,
+    "reference_pixels": 275,
+    "detector_score": 0.9919643402099609,
+    "box_iou": 0.9462258646441631,
+    "cache": "data\\revision_v15\\kitti\\references\\002795_00.npz"
+  },
+  {
+    "frame": "002795",
+    "object_id": 1,
+    "box": [
+      511,
+      166,
+      572,
+      228
+    ],
+    "mask_pixels": 1097,
+    "reference_pixels": 88,
+    "detector_score": 0.9766751527786255,
+    "box_iou": 0.9409233699638018,
+    "cache": "data\\revision_v15\\kitti\\references\\002795_01.npz"
+  },
+  {
+    "frame": "002801",
+    "object_id": 0,
+    "box": [
+      153,
+      113,
+      352,
+      312
+    ],
+    "mask_pixels": 7787,
+    "reference_pixels": 504,
+    "detector_score": 0.991909921169281,
+    "box_iou": 0.8685454525688032,
+    "cache": "data\\revision_v15\\kitti\\references\\002801_00.npz"
+  },
+  {
+    "frame": "002801",
+    "object_id": 1,
+    "box": [
+      672,
+      150,
+      743,
+      221
+    ],
+    "mask_pixels": 1828,
+    "reference_pixels": 129,
+    "detector_score": 0.9929566383361816,
+    "box_iou": 0.8042250661514941,
+    "cache": "data\\revision_v15\\kitti\\references\\002801_01.npz"
+  },
+  {
+    "frame": "002816",
+    "object_id": 3,
+    "box": [
+      1123,
+      166,
+      1233,
+      276
+    ],
+    "mask_pixels": 1921,
+    "reference_pixels": 77,
+    "detector_score": 0.9858993887901306,
+    "box_iou": 0.5971295174442095,
+    "cache": "data\\revision_v15\\kitti\\references\\002816_03.npz"
+  },
+  {
+    "frame": "002816",
+    "object_id": 6,
+    "box": [
+      565,
+      169,
+      628,
+      232
+    ],
+    "mask_pixels": 2059,
+    "reference_pixels": 105,
+    "detector_score": 0.9165825843811035,
+    "box_iou": 0.8577143529742121,
+    "cache": "data\\revision_v15\\kitti\\references\\002816_06.npz"
+  },
+  {
+    "frame": "002887",
+    "object_id": 0,
+    "box": [
+      829,
+      132,
+      984,
+      288
+    ],
+    "mask_pixels": 5982,
+    "reference_pixels": 376,
+    "detector_score": 0.997885525226593,
+    "box_iou": 0.8756052952105167,
+    "cache": "data\\revision_v15\\kitti\\references\\002887_00.npz"
+  },
+  {
+    "frame": "002887",
+    "object_id": 1,
+    "box": [
+      949,
+      160,
+      1036,
+      247
+    ],
+    "mask_pixels": 2723,
+    "reference_pixels": 154,
+    "detector_score": 0.9932063817977905,
+    "box_iou": 0.6277150835684223,
+    "cache": "data\\revision_v15\\kitti\\references\\002887_01.npz"
+  },
+  {
+    "frame": "002907",
+    "object_id": 0,
+    "box": [
+      -12,
+      133,
+      118,
+      263
+    ],
+    "mask_pixels": 3363,
+    "reference_pixels": 108,
+    "detector_score": 0.9950929880142212,
+    "box_iou": 0.952361863998135,
+    "cache": "data\\revision_v15\\kitti\\references\\002907_00.npz"
+  },
+  {
+    "frame": "002907",
+    "object_id": 3,
+    "box": [
+      564,
+      163,
+      620,
+      220
+    ],
+    "mask_pixels": 1722,
+    "reference_pixels": 91,
+    "detector_score": 0.9715284705162048,
+    "box_iou": 0.873911182773415,
+    "cache": "data\\revision_v15\\kitti\\references\\002907_03.npz"
+  },
+  {
+    "frame": "002957",
+    "object_id": 0,
+    "box": [
+      393,
+      155,
+      541,
+      302
+    ],
+    "mask_pixels": 7845,
+    "reference_pixels": 726,
+    "detector_score": 0.9956384301185608,
+    "box_iou": 0.91381428006979,
+    "cache": "data\\revision_v15\\kitti\\references\\002957_00.npz"
+  },
+  {
+    "frame": "002957",
+    "object_id": 1,
+    "box": [
+      677,
+      136,
+      911,
+      370
+    ],
+    "mask_pixels": 15980,
+    "reference_pixels": 596,
+    "detector_score": 0.9980635046958923,
+    "box_iou": 0.8376103514677399,
+    "cache": "data\\revision_v15\\kitti\\references\\002957_01.npz"
+  },
+  {
+    "frame": "002957",
+    "object_id": 2,
+    "box": [
+      684,
+      171,
+      774,
+      261
+    ],
+    "mask_pixels": 1683,
+    "reference_pixels": 94,
+    "detector_score": 0.9713879227638245,
+    "box_iou": 0.551347424967156,
+    "cache": "data\\revision_v15\\kitti\\references\\002957_02.npz"
+  },
+  {
+    "frame": "002957",
+    "object_id": 4,
+    "box": [
+      641,
+      169,
+      702,
+      230
+    ],
+    "mask_pixels": 1551,
+    "reference_pixels": 97,
+    "detector_score": 0.9931673407554626,
+    "box_iou": 0.8435821242221164,
+    "cache": "data\\revision_v15\\kitti\\references\\002957_04.npz"
+  },
+  {
+    "frame": "003021",
+    "object_id": 1,
+    "box": [
+      324,
+      154,
+      486,
+      317
+    ],
+    "mask_pixels": 8906,
+    "reference_pixels": 737,
+    "detector_score": 0.8879828453063965,
+    "box_iou": 0.8134264486883159,
+    "cache": "data\\revision_v15\\kitti\\references\\003021_01.npz"
+  },
+  {
+    "frame": "003021",
+    "object_id": 2,
+    "box": [
+      711,
+      150,
+      873,
+      313
+    ],
+    "mask_pixels": 9130,
+    "reference_pixels": 716,
+    "detector_score": 0.9893885254859924,
+    "box_iou": 0.891896203516525,
+    "cache": "data\\revision_v15\\kitti\\references\\003021_02.npz"
+  },
+  {
+    "frame": "003021",
+    "object_id": 4,
+    "box": [
+      680,
+      159,
+      777,
+      256
+    ],
+    "mask_pixels": 3261,
+    "reference_pixels": 178,
+    "detector_score": 0.9448095560073853,
+    "box_iou": 0.6537587732734843,
+    "cache": "data\\revision_v15\\kitti\\references\\003021_04.npz"
+  },
+  {
+    "frame": "003026",
+    "object_id": 0,
+    "box": [
+      279,
+      136,
+      524,
+      381
+    ],
+    "mask_pixels": 19673,
+    "reference_pixels": 1213,
+    "detector_score": 0.9981473684310913,
+    "box_iou": 0.8193761922595185,
+    "cache": "data\\revision_v15\\kitti\\references\\003026_00.npz"
+  },
+  {
+    "frame": "003026",
+    "object_id": 1,
+    "box": [
+      454,
+      156,
+      571,
+      274
+    ],
+    "mask_pixels": 6139,
+    "reference_pixels": 552,
+    "detector_score": 0.756304919719696,
+    "box_iou": 0.682262735093114,
+    "cache": "data\\revision_v15\\kitti\\references\\003026_01.npz"
+  },
+  {
+    "frame": "003026",
+    "object_id": 2,
+    "box": [
+      532,
+      167,
+      614,
+      249
+    ],
+    "mask_pixels": 2342,
+    "reference_pixels": 131,
+    "detector_score": 0.8972522616386414,
+    "box_iou": 0.5880501502953254,
+    "cache": "data\\revision_v15\\kitti\\references\\003026_02.npz"
+  },
+  {
+    "frame": "003041",
+    "object_id": 5,
+    "box": [
+      279,
+      138,
+      429,
+      288
+    ],
+    "mask_pixels": 3036,
+    "reference_pixels": 196,
+    "detector_score": 0.9405169486999512,
+    "box_iou": 0.7822827244390905,
+    "cache": "data\\revision_v15\\kitti\\references\\003041_05.npz"
+  },
+  {
+    "frame": "003041",
+    "object_id": 6,
+    "box": [
+      366,
+      150,
+      470,
+      254
+    ],
+    "mask_pixels": 1634,
+    "reference_pixels": 100,
+    "detector_score": 0.9070287346839905,
+    "box_iou": 0.6100019066793007,
+    "cache": "data\\revision_v15\\kitti\\references\\003041_06.npz"
+  },
+  {
+    "frame": "003041",
+    "object_id": 10,
+    "box": [
+      662,
+      161,
+      797,
+      296
+    ],
+    "mask_pixels": 7552,
+    "reference_pixels": 517,
+    "detector_score": 0.994296133518219,
+    "box_iou": 0.8701941413109305,
+    "cache": "data\\revision_v15\\kitti\\references\\003041_10.npz"
+  },
+  {
+    "frame": "003041",
+    "object_id": 12,
+    "box": [
+      632,
+      178,
+      694,
+      240
+    ],
+    "mask_pixels": 1154,
+    "reference_pixels": 73,
+    "detector_score": 0.9761719703674316,
+    "box_iou": 0.6849208922323421,
+    "cache": "data\\revision_v15\\kitti\\references\\003041_12.npz"
+  },
+  {
+    "frame": "003109",
+    "object_id": 0,
+    "box": [
+      472,
+      156,
+      582,
+      265
+    ],
+    "mask_pixels": 3718,
+    "reference_pixels": 321,
+    "detector_score": 0.9943850040435791,
+    "box_iou": 0.923170540148048,
+    "cache": "data\\revision_v15\\kitti\\references\\003109_00.npz"
+  },
+  {
+    "frame": "003182",
+    "object_id": 1,
+    "box": [
+      592,
+      153,
+      706,
+      268
+    ],
+    "mask_pixels": 4612,
+    "reference_pixels": 287,
+    "detector_score": 0.9931328892707825,
+    "box_iou": 0.8071012573604485,
+    "cache": "data\\revision_v15\\kitti\\references\\003182_01.npz"
+  },
+  {
+    "frame": "003204",
+    "object_id": 0,
+    "box": [
+      953,
+      127,
+      1271,
+      445
+    ],
+    "mask_pixels": 36942,
+    "reference_pixels": 943,
+    "detector_score": 0.9897356033325195,
+    "box_iou": 0.9311444456750438,
+    "cache": "data\\revision_v15\\kitti\\references\\003204_00.npz"
+  },
+  {
+    "frame": "003204",
+    "object_id": 1,
+    "box": [
+      914,
+      178,
+      983,
+      247
+    ],
+    "mask_pixels": 1807,
+    "reference_pixels": 84,
+    "detector_score": 0.9963676929473877,
+    "box_iou": 0.8311049049308046,
+    "cache": "data\\revision_v15\\kitti\\references\\003204_01.npz"
+  },
+  {
+    "frame": "003244",
+    "object_id": 3,
+    "box": [
+      575,
+      164,
+      645,
+      234
+    ],
+    "mask_pixels": 2446,
+    "reference_pixels": 133,
+    "detector_score": 0.9677534699440002,
+    "box_iou": 0.8688858821658142,
+    "cache": "data\\revision_v15\\kitti\\references\\003244_03.npz"
+  },
+  {
+    "frame": "003260",
+    "object_id": 0,
+    "box": [
+      747,
+      131,
+      954,
+      338
+    ],
+    "mask_pixels": 13098,
+    "reference_pixels": 704,
+    "detector_score": 0.9988079071044922,
+    "box_iou": 0.8947894144067009,
+    "cache": "data\\revision_v15\\kitti\\references\\003260_00.npz"
+  },
+  {
+    "frame": "003356",
+    "object_id": 0,
+    "box": [
+      586,
+      168,
+      669,
+      250
+    ],
+    "mask_pixels": 2663,
+    "reference_pixels": 227,
+    "detector_score": 0.9966511130332947,
+    "box_iou": 0.9170193716986789,
+    "cache": "data\\revision_v15\\kitti\\references\\003356_00.npz"
+  },
+  {
+    "frame": "003356",
+    "object_id": 1,
+    "box": [
+      192,
+      101,
+      474,
+      383
+    ],
+    "mask_pixels": 19007,
+    "reference_pixels": 1232,
+    "detector_score": 0.99812251329422,
+    "box_iou": 0.8965884961595987,
+    "cache": "data\\revision_v15\\kitti\\references\\003356_01.npz"
+  },
+  {
+    "frame": "003356",
+    "object_id": 3,
+    "box": [
+      432,
+      139,
+      561,
+      268
+    ],
+    "mask_pixels": 3834,
+    "reference_pixels": 288,
+    "detector_score": 0.9942777752876282,
+    "box_iou": 0.8679601281952263,
+    "cache": "data\\revision_v15\\kitti\\references\\003356_03.npz"
+  },
+  {
+    "frame": "003356",
+    "object_id": 8,
+    "box": [
+      747,
+      120,
+      974,
+      347
+    ],
+    "mask_pixels": 15743,
+    "reference_pixels": 1161,
+    "detector_score": 0.9659410715103149,
+    "box_iou": 0.9040350955348914,
+    "cache": "data\\revision_v15\\kitti\\references\\003356_08.npz"
+  },
+  {
+    "frame": "003356",
+    "object_id": 10,
+    "box": [
+      725,
+      167,
+      814,
+      255
+    ],
+    "mask_pixels": 1616,
+    "reference_pixels": 39,
+    "detector_score": 0.8181824088096619,
+    "box_iou": 0.6977124121195182,
+    "cache": "data\\revision_v15\\kitti\\references\\003356_10.npz"
+  },
+  {
+    "frame": "003356",
+    "object_id": 11,
+    "box": [
+      704,
+      179,
+      760,
+      235
+    ],
+    "mask_pixels": 1027,
+    "reference_pixels": 78,
+    "detector_score": 0.970415472984314,
+    "box_iou": 0.6553807745929252,
+    "cache": "data\\revision_v15\\kitti\\references\\003356_11.npz"
+  },
+  {
+    "frame": "003420",
+    "object_id": 0,
+    "box": [
+      627,
+      140,
+      917,
+      431
+    ],
+    "mask_pixels": 26585,
+    "reference_pixels": 1071,
+    "detector_score": 0.9920841455459595,
+    "box_iou": 0.7611281032849082,
+    "cache": "data\\revision_v15\\kitti\\references\\003420_00.npz"
+  },
+  {
+    "frame": "003565",
+    "object_id": 2,
+    "box": [
+      81,
+      77,
+      493,
+      489
+    ],
+    "mask_pixels": 43780,
+    "reference_pixels": 1535,
+    "detector_score": 0.9966921806335449,
+    "box_iou": 0.9677673589092473,
+    "cache": "data\\revision_v15\\kitti\\references\\003565_02.npz"
+  },
+  {
+    "frame": "003565",
+    "object_id": 3,
+    "box": [
+      389,
+      179,
+      525,
+      314
+    ],
+    "mask_pixels": 6915,
+    "reference_pixels": 366,
+    "detector_score": 0.978431761264801,
+    "box_iou": 0.6374499616954101,
+    "cache": "data\\revision_v15\\kitti\\references\\003565_03.npz"
+  },
+  {
+    "frame": "003565",
+    "object_id": 4,
+    "box": [
+      695,
+      148,
+      887,
+      340
+    ],
+    "mask_pixels": 11352,
+    "reference_pixels": 747,
+    "detector_score": 0.9939297437667847,
+    "box_iou": 0.8041890858378268,
+    "cache": "data\\revision_v15\\kitti\\references\\003565_04.npz"
+  },
+  {
+    "frame": "003565",
+    "object_id": 5,
+    "box": [
+      665,
+      174,
+      757,
+      267
+    ],
+    "mask_pixels": 2872,
+    "reference_pixels": 243,
+    "detector_score": 0.9974997639656067,
+    "box_iou": 0.5944103082523677,
+    "cache": "data\\revision_v15\\kitti\\references\\003565_05.npz"
+  },
+  {
+    "frame": "003565",
+    "object_id": 6,
+    "box": [
+      504,
+      172,
+      570,
+      238
+    ],
+    "mask_pixels": 1829,
+    "reference_pixels": 142,
+    "detector_score": 0.9835266470909119,
+    "box_iou": 0.8407179705475385,
+    "cache": "data\\revision_v15\\kitti\\references\\003565_06.npz"
+  },
+  {
+    "frame": "003625",
+    "object_id": 1,
+    "box": [
+      772,
+      57,
+      1191,
+      475
+    ],
+    "mask_pixels": 43706,
+    "reference_pixels": 1784,
+    "detector_score": 0.9933114051818848,
+    "box_iou": 0.781334034233651,
+    "cache": "data\\revision_v15\\kitti\\references\\003625_01.npz"
+  },
+  {
+    "frame": "003625",
+    "object_id": 2,
+    "box": [
+      85,
+      123,
+      251,
+      289
+    ],
+    "mask_pixels": 6972,
+    "reference_pixels": 345,
+    "detector_score": 0.9232698082923889,
+    "box_iou": 0.8193940904796128,
+    "cache": "data\\revision_v15\\kitti\\references\\003625_02.npz"
+  },
+  {
+    "frame": "003625",
+    "object_id": 4,
+    "box": [
+      688,
+      164,
+      774,
+      250
+    ],
+    "mask_pixels": 3416,
+    "reference_pixels": 259,
+    "detector_score": 0.9851264953613281,
+    "box_iou": 0.8574734132372358,
+    "cache": "data\\revision_v15\\kitti\\references\\003625_04.npz"
+  },
+  {
+    "frame": "003639",
+    "object_id": 0,
+    "box": [
+      564,
+      168,
+      682,
+      286
+    ],
+    "mask_pixels": 6816,
+    "reference_pixels": 648,
+    "detector_score": 0.9606397747993469,
+    "box_iou": 0.9502270901914014,
+    "cache": "data\\revision_v15\\kitti\\references\\003639_00.npz"
+  },
+  {
+    "frame": "003639",
+    "object_id": 4,
+    "box": [
+      1049,
+      114,
+      1256,
+      322
+    ],
+    "mask_pixels": 6624,
+    "reference_pixels": 88,
+    "detector_score": 0.9938173890113831,
+    "box_iou": 0.8380539323391722,
+    "cache": "data\\revision_v15\\kitti\\references\\003639_04.npz"
+  },
+  {
+    "frame": "003730",
+    "object_id": 0,
+    "box": [
+      574,
+      169,
+      649,
+      243
+    ],
+    "mask_pixels": 2011,
+    "reference_pixels": 162,
+    "detector_score": 0.9961052536964417,
+    "box_iou": 0.8784039746071086,
+    "cache": "data\\revision_v15\\kitti\\references\\003730_00.npz"
+  },
+  {
+    "frame": "003730",
+    "object_id": 1,
+    "box": [
+      0,
+      55,
+      391,
+      446
+    ],
+    "mask_pixels": 39841,
+    "reference_pixels": 1644,
+    "detector_score": 0.9923732876777649,
+    "box_iou": 0.849796190070984,
+    "cache": "data\\revision_v15\\kitti\\references\\003730_01.npz"
+  },
+  {
+    "frame": "003730",
+    "object_id": 4,
+    "box": [
+      433,
+      155,
+      523,
+      246
+    ],
+    "mask_pixels": 2422,
+    "reference_pixels": 220,
+    "detector_score": 0.9111324548721313,
+    "box_iou": 0.5712476260758537,
+    "cache": "data\\revision_v15\\kitti\\references\\003730_04.npz"
+  },
+  {
+    "frame": "003732",
+    "object_id": 1,
+    "box": [
+      401,
+      157,
+      537,
+      292
+    ],
+    "mask_pixels": 6104,
+    "reference_pixels": 566,
+    "detector_score": 0.9956757426261902,
+    "box_iou": 0.9438550730938462,
+    "cache": "data\\revision_v15\\kitti\\references\\003732_01.npz"
+  },
+  {
+    "frame": "003732",
+    "object_id": 2,
+    "box": [
+      576,
+      166,
+      650,
+      240
+    ],
+    "mask_pixels": 2516,
+    "reference_pixels": 162,
+    "detector_score": 0.9825771450996399,
+    "box_iou": 0.9378836114388689,
+    "cache": "data\\revision_v15\\kitti\\references\\003732_02.npz"
+  },
+  {
+    "frame": "003732",
+    "object_id": 3,
+    "box": [
+      526,
+      167,
+      585,
+      225
+    ],
+    "mask_pixels": 1685,
+    "reference_pixels": 115,
+    "detector_score": 0.9910571575164795,
+    "box_iou": 0.8947545244562722,
+    "cache": "data\\revision_v15\\kitti\\references\\003732_03.npz"
+  },
+  {
+    "frame": "003768",
+    "object_id": 0,
+    "box": [
+      444,
+      175,
+      512,
+      242
+    ],
+    "mask_pixels": 1831,
+    "reference_pixels": 124,
+    "detector_score": 0.9976587295532227,
+    "box_iou": 0.8397570781811088,
+    "cache": "data\\revision_v15\\kitti\\references\\003768_00.npz"
+  },
+  {
+    "frame": "003796",
+    "object_id": 0,
+    "box": [
+      -24,
+      114,
+      239,
+      377
+    ],
+    "mask_pixels": 12277,
+    "reference_pixels": 619,
+    "detector_score": 0.9833595752716064,
+    "box_iou": 0.8954113575287534,
+    "cache": "data\\revision_v15\\kitti\\references\\003796_00.npz"
+  },
+  {
+    "frame": "003796",
+    "object_id": 2,
+    "box": [
+      209,
+      141,
+      358,
+      289
+    ],
+    "mask_pixels": 6175,
+    "reference_pixels": 223,
+    "detector_score": 0.984835684299469,
+    "box_iou": 0.8930820857266246,
+    "cache": "data\\revision_v15\\kitti\\references\\003796_02.npz"
+  },
+  {
+    "frame": "003796",
+    "object_id": 3,
+    "box": [
+      328,
+      171,
+      407,
+      250
+    ],
+    "mask_pixels": 2094,
+    "reference_pixels": 139,
+    "detector_score": 0.9974364638328552,
+    "box_iou": 0.7003626527019293,
+    "cache": "data\\revision_v15\\kitti\\references\\003796_03.npz"
+  },
+  {
+    "frame": "003796",
+    "object_id": 4,
+    "box": [
+      378,
+      170,
+      445,
+      236
+    ],
+    "mask_pixels": 1698,
+    "reference_pixels": 63,
+    "detector_score": 0.987795352935791,
+    "box_iou": 0.6525133833229233,
+    "cache": "data\\revision_v15\\kitti\\references\\003796_04.npz"
+  },
+  {
+    "frame": "003835",
+    "object_id": 0,
+    "box": [
+      70,
+      77,
+      360,
+      367
+    ],
+    "mask_pixels": 12933,
+    "reference_pixels": 387,
+    "detector_score": 0.9990525841712952,
+    "box_iou": 0.8558110596212617,
+    "cache": "data\\revision_v15\\kitti\\references\\003835_00.npz"
+  },
+  {
+    "frame": "003886",
+    "object_id": 0,
+    "box": [
+      1095,
+      140,
+      1254,
+      299
+    ],
+    "mask_pixels": 9022,
+    "reference_pixels": 198,
+    "detector_score": 0.998670220375061,
+    "box_iou": 0.8761922670983894,
+    "cache": "data\\revision_v15\\kitti\\references\\003886_00.npz"
+  },
+  {
+    "frame": "003886",
+    "object_id": 2,
+    "box": [
+      654,
+      119,
+      841,
+      306
+    ],
+    "mask_pixels": 7565,
+    "reference_pixels": 477,
+    "detector_score": 0.9982315897941589,
+    "box_iou": 0.8634886617253267,
+    "cache": "data\\revision_v15\\kitti\\references\\003886_02.npz"
+  },
+  {
+    "frame": "003886",
+    "object_id": 3,
+    "box": [
+      902,
+      141,
+      1025,
+      265
+    ],
+    "mask_pixels": 3425,
+    "reference_pixels": 61,
+    "detector_score": 0.9901022911071777,
+    "box_iou": 0.8836419160708424,
+    "cache": "data\\revision_v15\\kitti\\references\\003886_03.npz"
+  },
+  {
+    "frame": "003993",
+    "object_id": 0,
+    "box": [
+      579,
+      159,
+      658,
+      237
+    ],
+    "mask_pixels": 2297,
+    "reference_pixels": 200,
+    "detector_score": 0.9962335228919983,
+    "box_iou": 0.93129741059728,
+    "cache": "data\\revision_v15\\kitti\\references\\003993_00.npz"
+  },
+  {
+    "frame": "003993",
+    "object_id": 1,
+    "box": [
+      102,
+      74,
+      448,
+      420
+    ],
+    "mask_pixels": 27290,
+    "reference_pixels": 1560,
+    "detector_score": 0.9982799291610718,
+    "box_iou": 0.8657914607849733,
+    "cache": "data\\revision_v15\\kitti\\references\\003993_01.npz"
+  },
+  {
+    "frame": "003993",
+    "object_id": 2,
+    "box": [
+      356,
+      132,
+      491,
+      268
+    ],
+    "mask_pixels": 4027,
+    "reference_pixels": 321,
+    "detector_score": 0.9765306115150452,
+    "box_iou": 0.6553195009629204,
+    "cache": "data\\revision_v15\\kitti\\references\\003993_02.npz"
+  },
+  {
+    "frame": "003993",
+    "object_id": 7,
+    "box": [
+      774,
+      107,
+      1052,
+      385
+    ],
+    "mask_pixels": 17678,
+    "reference_pixels": 1007,
+    "detector_score": 0.9912688732147217,
+    "box_iou": 0.9064562696440274,
+    "cache": "data\\revision_v15\\kitti\\references\\003993_07.npz"
+  },
+  {
+    "frame": "003993",
+    "object_id": 8,
+    "box": [
+      727,
+      132,
+      880,
+      285
+    ],
+    "mask_pixels": 7063,
+    "reference_pixels": 489,
+    "detector_score": 0.9743239879608154,
+    "box_iou": 0.8642671222643696,
+    "cache": "data\\revision_v15\\kitti\\references\\003993_08.npz"
+  },
+  {
+    "frame": "004006",
+    "object_id": 0,
+    "box": [
+      560,
+      175,
+      637,
+      252
+    ],
+    "mask_pixels": 2405,
+    "reference_pixels": 191,
+    "detector_score": 0.9978894591331482,
+    "box_iou": 0.8949046575868498,
+    "cache": "data\\revision_v15\\kitti\\references\\004006_00.npz"
+  },
+  {
+    "frame": "004006",
+    "object_id": 1,
+    "box": [
+      39,
+      126,
+      292,
+      379
+    ],
+    "mask_pixels": 16872,
+    "reference_pixels": 881,
+    "detector_score": 0.9989466071128845,
+    "box_iou": 0.8115653891152615,
+    "cache": "data\\revision_v15\\kitti\\references\\004006_01.npz"
+  },
+  {
+    "frame": "004006",
+    "object_id": 2,
+    "box": [
+      220,
+      138,
+      506,
+      424
+    ],
+    "mask_pixels": 24046,
+    "reference_pixels": 727,
+    "detector_score": 0.9980173110961914,
+    "box_iou": 0.7968534401637385,
+    "cache": "data\\revision_v15\\kitti\\references\\004006_02.npz"
+  },
+  {
+    "frame": "004006",
+    "object_id": 3,
+    "box": [
+      357,
+      153,
+      527,
+      323
+    ],
+    "mask_pixels": 5901,
+    "reference_pixels": 341,
+    "detector_score": 0.9795605540275574,
+    "box_iou": 0.747188762158877,
+    "cache": "data\\revision_v15\\kitti\\references\\004006_03.npz"
+  },
+  {
+    "frame": "004006",
+    "object_id": 8,
+    "box": [
+      701,
+      140,
+      970,
+      409
+    ],
+    "mask_pixels": 17928,
+    "reference_pixels": 649,
+    "detector_score": 0.991224467754364,
+    "box_iou": 0.7346148797857367,
+    "cache": "data\\revision_v15\\kitti\\references\\004006_08.npz"
+  },
+  {
+    "frame": "004006",
+    "object_id": 9,
+    "box": [
+      686,
+      172,
+      800,
+      287
+    ],
+    "mask_pixels": 4562,
+    "reference_pixels": 418,
+    "detector_score": 0.9598615169525146,
+    "box_iou": 0.7830939462346028,
+    "cache": "data\\revision_v15\\kitti\\references\\004006_09.npz"
+  },
+  {
+    "frame": "004006",
+    "object_id": 14,
+    "box": [
+      41,
+      155,
+      163,
+      277
+    ],
+    "mask_pixels": 1228,
+    "reference_pixels": 36,
+    "detector_score": 0.9557432532310486,
+    "box_iou": 0.7262436632654169,
+    "cache": "data\\revision_v15\\kitti\\references\\004006_14.npz"
+  },
+  {
+    "frame": "004211",
+    "object_id": 0,
+    "box": [
+      217,
+      132,
+      469,
+      383
+    ],
+    "mask_pixels": 21754,
+    "reference_pixels": 1181,
+    "detector_score": 0.9962355494499207,
+    "box_iou": 0.8425703767350833,
+    "cache": "data\\revision_v15\\kitti\\references\\004211_00.npz"
+  },
+  {
+    "frame": "004211",
+    "object_id": 1,
+    "box": [
+      425,
+      174,
+      496,
+      245
+    ],
+    "mask_pixels": 2185,
+    "reference_pixels": 79,
+    "detector_score": 0.9550865292549133,
+    "box_iou": 0.844952312353142,
+    "cache": "data\\revision_v15\\kitti\\references\\004211_01.npz"
+  },
+  {
+    "frame": "004226",
+    "object_id": 2,
+    "box": [
+      682,
+      154,
+      818,
+      290
+    ],
+    "mask_pixels": 7356,
+    "reference_pixels": 606,
+    "detector_score": 0.9959498643875122,
+    "box_iou": 0.868158563866568,
+    "cache": "data\\revision_v15\\kitti\\references\\004226_02.npz"
+  },
+  {
+    "frame": "004226",
+    "object_id": 4,
+    "box": [
+      339,
+      139,
+      481,
+      281
+    ],
+    "mask_pixels": 5426,
+    "reference_pixels": 388,
+    "detector_score": 0.8406190276145935,
+    "box_iou": 0.7366795423193955,
+    "cache": "data\\revision_v15\\kitti\\references\\004226_04.npz"
+  },
+  {
+    "frame": "004238",
+    "object_id": 0,
+    "box": [
+      235,
+      126,
+      513,
+      404
+    ],
+    "mask_pixels": 26402,
+    "reference_pixels": 1426,
+    "detector_score": 0.998340368270874,
+    "box_iou": 0.8620911310212642,
+    "cache": "data\\revision_v15\\kitti\\references\\004238_00.npz"
+  },
+  {
+    "frame": "004238",
+    "object_id": 2,
+    "box": [
+      721,
+      103,
+      1090,
+      472
+    ],
+    "mask_pixels": 39460,
+    "reference_pixels": 1388,
+    "detector_score": 0.9938902854919434,
+    "box_iou": 0.8712987025397154,
+    "cache": "data\\revision_v15\\kitti\\references\\004238_02.npz"
+  },
+  {
+    "frame": "004238",
+    "object_id": 3,
+    "box": [
+      665,
+      159,
+      822,
+      315
+    ],
+    "mask_pixels": 7880,
+    "reference_pixels": 597,
+    "detector_score": 0.994873583316803,
+    "box_iou": 0.7352489325318847,
+    "cache": "data\\revision_v15\\kitti\\references\\004238_03.npz"
+  },
+  {
+    "frame": "004238",
+    "object_id": 4,
+    "box": [
+      419,
+      172,
+      528,
+      282
+    ],
+    "mask_pixels": 2506,
+    "reference_pixels": 212,
+    "detector_score": 0.9657309055328369,
+    "box_iou": 0.6793825073207902,
+    "cache": "data\\revision_v15\\kitti\\references\\004238_04.npz"
+  },
+  {
+    "frame": "004238",
+    "object_id": 6,
+    "box": [
+      654,
+      169,
+      742,
+      257
+    ],
+    "mask_pixels": 1619,
+    "reference_pixels": 125,
+    "detector_score": 0.9907712936401367,
+    "box_iou": 0.7278522585609294,
+    "cache": "data\\revision_v15\\kitti\\references\\004238_06.npz"
+  },
+  {
+    "frame": "004238",
+    "object_id": 7,
+    "box": [
+      631,
+      178,
+      686,
+      233
+    ],
+    "mask_pixels": 1044,
+    "reference_pixels": 81,
+    "detector_score": 0.9880262017250061,
+    "box_iou": 0.5669985685029711,
+    "cache": "data\\revision_v15\\kitti\\references\\004238_07.npz"
+  },
+  {
+    "frame": "004269",
+    "object_id": 0,
+    "box": [
+      578,
+      169,
+      648,
+      239
+    ],
+    "mask_pixels": 1838,
+    "reference_pixels": 151,
+    "detector_score": 0.9962983727455139,
+    "box_iou": 0.8890643945185507,
+    "cache": "data\\revision_v15\\kitti\\references\\004269_00.npz"
+  },
+  {
+    "frame": "004269",
+    "object_id": 1,
+    "box": [
+      45,
+      109,
+      345,
+      408
+    ],
+    "mask_pixels": 25759,
+    "reference_pixels": 1017,
+    "detector_score": 0.9967740178108215,
+    "box_iou": 0.8665772865659851,
+    "cache": "data\\revision_v15\\kitti\\references\\004269_01.npz"
+  },
+  {
+    "frame": "004269",
+    "object_id": 9,
+    "box": [
+      51,
+      133,
+      228,
+      311
+    ],
+    "mask_pixels": 2092,
+    "reference_pixels": 75,
+    "detector_score": 0.8726613521575928,
+    "box_iou": 0.6537503651555169,
+    "cache": "data\\revision_v15\\kitti\\references\\004269_09.npz"
+  },
+  {
+    "frame": "004283",
+    "object_id": 1,
+    "box": [
+      1041,
+      143,
+      1166,
+      268
+    ],
+    "mask_pixels": 2956,
+    "reference_pixels": 122,
+    "detector_score": 0.9915082454681396,
+    "box_iou": 0.6375348611560243,
+    "cache": "data\\revision_v15\\kitti\\references\\004283_01.npz"
+  },
+  {
+    "frame": "004283",
+    "object_id": 2,
+    "box": [
+      950,
+      141,
+      1078,
+      269
+    ],
+    "mask_pixels": 2665,
+    "reference_pixels": 66,
+    "detector_score": 0.9732152223587036,
+    "box_iou": 0.6118766772647604,
+    "cache": "data\\revision_v15\\kitti\\references\\004283_02.npz"
+  },
+  {
+    "frame": "004287",
+    "object_id": 4,
+    "box": [
+      580,
+      172,
+      638,
+      231
+    ],
+    "mask_pixels": 1683,
+    "reference_pixels": 90,
+    "detector_score": 0.9663939476013184,
+    "box_iou": 0.8399791788073511,
+    "cache": "data\\revision_v15\\kitti\\references\\004287_04.npz"
+  },
+  {
+    "frame": "004322",
+    "object_id": 0,
+    "box": [
+      564,
+      161,
+      640,
+      237
+    ],
+    "mask_pixels": 2218,
+    "reference_pixels": 187,
+    "detector_score": 0.9945342540740967,
+    "box_iou": 0.9072445770853147,
+    "cache": "data\\revision_v15\\kitti\\references\\004322_00.npz"
+  },
+  {
+    "frame": "004322",
+    "object_id": 1,
+    "box": [
+      144,
+      88,
+      445,
+      388
+    ],
+    "mask_pixels": 17708,
+    "reference_pixels": 1009,
+    "detector_score": 0.9979907274246216,
+    "box_iou": 0.8566428469974954,
+    "cache": "data\\revision_v15\\kitti\\references\\004322_01.npz"
+  },
+  {
+    "frame": "004322",
+    "object_id": 2,
+    "box": [
+      306,
+      140,
+      458,
+      292
+    ],
+    "mask_pixels": 3936,
+    "reference_pixels": 275,
+    "detector_score": 0.9742957949638367,
+    "box_iou": 0.5812309537075839,
+    "cache": "data\\revision_v15\\kitti\\references\\004322_02.npz"
+  },
+  {
+    "frame": "004322",
+    "object_id": 3,
+    "box": [
+      406,
+      152,
+      499,
+      245
+    ],
+    "mask_pixels": 2289,
+    "reference_pixels": 190,
+    "detector_score": 0.9379045367240906,
+    "box_iou": 0.5663251165072434,
+    "cache": "data\\revision_v15\\kitti\\references\\004322_03.npz"
+  },
+  {
+    "frame": "004322",
+    "object_id": 4,
+    "box": [
+      461,
+      154,
+      533,
+      227
+    ],
+    "mask_pixels": 1400,
+    "reference_pixels": 109,
+    "detector_score": 0.9731589555740356,
+    "box_iou": 0.5541888945549419,
+    "cache": "data\\revision_v15\\kitti\\references\\004322_04.npz"
+  },
+  {
+    "frame": "004399",
+    "object_id": 0,
+    "box": [
+      448,
+      179,
+      522,
+      252
+    ],
+    "mask_pixels": 2314,
+    "reference_pixels": 175,
+    "detector_score": 0.9968664050102234,
+    "box_iou": 0.7804943724848907,
+    "cache": "data\\revision_v15\\kitti\\references\\004399_00.npz"
+  },
+  {
+    "frame": "004461",
+    "object_id": 0,
+    "box": [
+      580,
+      158,
+      648,
+      227
+    ],
+    "mask_pixels": 1824,
+    "reference_pixels": 126,
+    "detector_score": 0.9949652552604675,
+    "box_iou": 0.849565117885359,
+    "cache": "data\\revision_v15\\kitti\\references\\004461_00.npz"
+  },
+  {
+    "frame": "004483",
+    "object_id": 0,
+    "box": [
+      32,
+      75,
+      407,
+      450
+    ],
+    "mask_pixels": 24103,
+    "reference_pixels": 512,
+    "detector_score": 0.994850218296051,
+    "box_iou": 0.8043567432372145,
+    "cache": "data\\revision_v15\\kitti\\references\\004483_00.npz"
+  },
+  {
+    "frame": "004499",
+    "object_id": 3,
+    "box": [
+      449,
+      119,
+      608,
+      279
+    ],
+    "mask_pixels": 4026,
+    "reference_pixels": 335,
+    "detector_score": 0.9856876730918884,
+    "box_iou": 0.8969834979276403,
+    "cache": "data\\revision_v15\\kitti\\references\\004499_03.npz"
+  },
+  {
+    "frame": "004549",
+    "object_id": 2,
+    "box": [
+      37,
+      185,
+      260,
+      408
+    ],
+    "mask_pixels": 18498,
+    "reference_pixels": 230,
+    "detector_score": 0.991230845451355,
+    "box_iou": 0.5605573925399125,
+    "cache": "data\\revision_v15\\kitti\\references\\004549_02.npz"
+  },
+  {
+    "frame": "004549",
+    "object_id": 5,
+    "box": [
+      591,
+      167,
+      674,
+      251
+    ],
+    "mask_pixels": 2611,
+    "reference_pixels": 239,
+    "detector_score": 0.9622279405593872,
+    "box_iou": 0.9438002753332309,
+    "cache": "data\\revision_v15\\kitti\\references\\004549_05.npz"
+  },
+  {
+    "frame": "004558",
+    "object_id": 2,
+    "box": [
+      717,
+      154,
+      872,
+      310
+    ],
+    "mask_pixels": 8205,
+    "reference_pixels": 619,
+    "detector_score": 0.9983083009719849,
+    "box_iou": 0.8938998398179392,
+    "cache": "data\\revision_v15\\kitti\\references\\004558_02.npz"
+  },
+  {
+    "frame": "004558",
+    "object_id": 3,
+    "box": [
+      654,
+      170,
+      749,
+      265
+    ],
+    "mask_pixels": 3361,
+    "reference_pixels": 289,
+    "detector_score": 0.9815660715103149,
+    "box_iou": 0.6275777251964241,
+    "cache": "data\\revision_v15\\kitti\\references\\004558_03.npz"
+  },
+  {
+    "frame": "004558",
+    "object_id": 4,
+    "box": [
+      319,
+      156,
+      428,
+      265
+    ],
+    "mask_pixels": 4449,
+    "reference_pixels": 161,
+    "detector_score": 0.9882612824440002,
+    "box_iou": 0.9277073994282541,
+    "cache": "data\\revision_v15\\kitti\\references\\004558_04.npz"
+  },
+  {
+    "frame": "004558",
+    "object_id": 5,
+    "box": [
+      586,
+      166,
+      662,
+      242
+    ],
+    "mask_pixels": 1921,
+    "reference_pixels": 152,
+    "detector_score": 0.9844658374786377,
+    "box_iou": 0.8358178172145918,
+    "cache": "data\\revision_v15\\kitti\\references\\004558_05.npz"
+  },
+  {
+    "frame": "004590",
+    "object_id": 0,
+    "box": [
+      562,
+      167,
+      646,
+      251
+    ],
+    "mask_pixels": 3407,
+    "reference_pixels": 297,
+    "detector_score": 0.9863942265510559,
+    "box_iou": 0.8580437704478675,
+    "cache": "data\\revision_v15\\kitti\\references\\004590_00.npz"
+  },
+  {
+    "frame": "004598",
+    "object_id": 2,
+    "box": [
+      444,
+      167,
+      525,
+      248
+    ],
+    "mask_pixels": 2791,
+    "reference_pixels": 197,
+    "detector_score": 0.9945290684700012,
+    "box_iou": 0.886556644564053,
+    "cache": "data\\revision_v15\\kitti\\references\\004598_02.npz"
+  },
+  {
+    "frame": "004598",
+    "object_id": 3,
+    "box": [
+      621,
+      159,
+      703,
+      241
+    ],
+    "mask_pixels": 3408,
+    "reference_pixels": 281,
+    "detector_score": 0.9527658820152283,
+    "box_iou": 0.9016891308118593,
+    "cache": "data\\revision_v15\\kitti\\references\\004598_03.npz"
+  },
+  {
+    "frame": "004617",
+    "object_id": 0,
+    "box": [
+      390,
+      139,
+      536,
+      285
+    ],
+    "mask_pixels": 4912,
+    "reference_pixels": 307,
+    "detector_score": 0.9952803254127502,
+    "box_iou": 0.8772248282669827,
+    "cache": "data\\revision_v15\\kitti\\references\\004617_00.npz"
+  },
+  {
+    "frame": "004659",
+    "object_id": 0,
+    "box": [
+      495,
+      136,
+      767,
+      409
+    ],
+    "mask_pixels": 35123,
+    "reference_pixels": 2046,
+    "detector_score": 0.9949289560317993,
+    "box_iou": 0.8976040271437365,
+    "cache": "data\\revision_v15\\kitti\\references\\004659_00.npz"
+  },
+  {
+    "frame": "004659",
+    "object_id": 5,
+    "box": [
+      927,
+      94,
+      1154,
+      321
+    ],
+    "mask_pixels": 7528,
+    "reference_pixels": 401,
+    "detector_score": 0.9865099787712097,
+    "box_iou": 0.8858946835510885,
+    "cache": "data\\revision_v15\\kitti\\references\\004659_05.npz"
+  },
+  {
+    "frame": "004659",
+    "object_id": 7,
+    "box": [
+      321,
+      107,
+      523,
+      309
+    ],
+    "mask_pixels": 7333,
+    "reference_pixels": 569,
+    "detector_score": 0.9850607514381409,
+    "box_iou": 0.9190425717902709,
+    "cache": "data\\revision_v15\\kitti\\references\\004659_07.npz"
+  },
+  {
+    "frame": "004661",
+    "object_id": 1,
+    "box": [
+      2,
+      131,
+      103,
+      232
+    ],
+    "mask_pixels": 2958,
+    "reference_pixels": 90,
+    "detector_score": 0.6491023302078247,
+    "box_iou": 0.6620761251415196,
+    "cache": "data\\revision_v15\\kitti\\references\\004661_01.npz"
+  },
+  {
+    "frame": "004661",
+    "object_id": 5,
+    "box": [
+      563,
+      164,
+      631,
+      232
+    ],
+    "mask_pixels": 2228,
+    "reference_pixels": 118,
+    "detector_score": 0.9754332304000854,
+    "box_iou": 0.8407546504110013,
+    "cache": "data\\revision_v15\\kitti\\references\\004661_05.npz"
+  },
+  {
+    "frame": "004677",
+    "object_id": 0,
+    "box": [
+      500,
+      141,
+      761,
+      402
+    ],
+    "mask_pixels": 34973,
+    "reference_pixels": 2054,
+    "detector_score": 0.9946358799934387,
+    "box_iou": 0.8670213754371443,
+    "cache": "data\\revision_v15\\kitti\\references\\004677_00.npz"
+  },
+  {
+    "frame": "004695",
+    "object_id": 0,
+    "box": [
+      463,
+      161,
+      548,
+      246
+    ],
+    "mask_pixels": 2368,
+    "reference_pixels": 187,
+    "detector_score": 0.9773759841918945,
+    "box_iou": 0.9355996034146898,
+    "cache": "data\\revision_v15\\kitti\\references\\004695_00.npz"
+  },
+  {
+    "frame": "004717",
+    "object_id": 1,
+    "box": [
+      642,
+      141,
+      856,
+      355
+    ],
+    "mask_pixels": 16044,
+    "reference_pixels": 654,
+    "detector_score": 0.9922214150428772,
+    "box_iou": 0.843591541493686,
+    "cache": "data\\revision_v15\\kitti\\references\\004717_01.npz"
+  },
+  {
+    "frame": "004798",
+    "object_id": 0,
+    "box": [
+      713,
+      92,
+      1103,
+      482
+    ],
+    "mask_pixels": 38484,
+    "reference_pixels": 1214,
+    "detector_score": 0.9942002296447754,
+    "box_iou": 0.854152387944167,
+    "cache": "data\\revision_v15\\kitti\\references\\004798_00.npz"
+  },
+  {
+    "frame": "004798",
+    "object_id": 1,
+    "box": [
+      493,
+      164,
+      581,
+      252
+    ],
+    "mask_pixels": 3311,
+    "reference_pixels": 255,
+    "detector_score": 0.9374725222587585,
+    "box_iou": 0.8174502987002698,
+    "cache": "data\\revision_v15\\kitti\\references\\004798_01.npz"
+  },
+  {
+    "frame": "004798",
+    "object_id": 2,
+    "box": [
+      715,
+      180,
+      826,
+      291
+    ],
+    "mask_pixels": 4160,
+    "reference_pixels": 336,
+    "detector_score": 0.9966075420379639,
+    "box_iou": 0.6372082964069511,
+    "cache": "data\\revision_v15\\kitti\\references\\004798_02.npz"
+  },
+  {
+    "frame": "004798",
+    "object_id": 3,
+    "box": [
+      688,
+      177,
+      766,
+      255
+    ],
+    "mask_pixels": 2095,
+    "reference_pixels": 133,
+    "detector_score": 0.9790269136428833,
+    "box_iou": 0.7211085558886197,
+    "cache": "data\\revision_v15\\kitti\\references\\004798_03.npz"
+  },
+  {
+    "frame": "004798",
+    "object_id": 4,
+    "box": [
+      660,
+      178,
+      719,
+      237
+    ],
+    "mask_pixels": 1167,
+    "reference_pixels": 90,
+    "detector_score": 0.9694161415100098,
+    "box_iou": 0.6466034944298318,
+    "cache": "data\\revision_v15\\kitti\\references\\004798_04.npz"
+  },
+  {
+    "frame": "004815",
+    "object_id": 0,
+    "box": [
+      543,
+      103,
+      782,
+      342
+    ],
+    "mask_pixels": 12238,
+    "reference_pixels": 1108,
+    "detector_score": 0.9836898446083069,
+    "box_iou": 0.9592829480674389,
+    "cache": "data\\revision_v15\\kitti\\references\\004815_00.npz"
+  },
+  {
+    "frame": "004833",
+    "object_id": 0,
+    "box": [
+      556,
+      169,
+      648,
+      262
+    ],
+    "mask_pixels": 4005,
+    "reference_pixels": 371,
+    "detector_score": 0.9718109369277954,
+    "box_iou": 0.8814712304946088,
+    "cache": "data\\revision_v15\\kitti\\references\\004833_00.npz"
+  },
+  {
+    "frame": "004833",
+    "object_id": 1,
+    "box": [
+      -17,
+      152,
+      161,
+      330
+    ],
+    "mask_pixels": 6192,
+    "reference_pixels": 175,
+    "detector_score": 0.998087465763092,
+    "box_iou": 0.9753836168039965,
+    "cache": "data\\revision_v15\\kitti\\references\\004833_01.npz"
+  },
+  {
+    "frame": "004875",
+    "object_id": 0,
+    "box": [
+      128,
+      58,
+      416,
+      347
+    ],
+    "mask_pixels": 10454,
+    "reference_pixels": 648,
+    "detector_score": 0.998967170715332,
+    "box_iou": 0.915023148922856,
+    "cache": "data\\revision_v15\\kitti\\references\\004875_00.npz"
+  },
+  {
+    "frame": "004875",
+    "object_id": 1,
+    "box": [
+      946,
+      86,
+      1184,
+      323
+    ],
+    "mask_pixels": 12722,
+    "reference_pixels": 319,
+    "detector_score": 0.9975250363349915,
+    "box_iou": 0.8486835253104498,
+    "cache": "data\\revision_v15\\kitti\\references\\004875_01.npz"
+  },
+  {
+    "frame": "004919",
+    "object_id": 0,
+    "box": [
+      198,
+      121,
+      388,
+      311
+    ],
+    "mask_pixels": 6302,
+    "reference_pixels": 405,
+    "detector_score": 0.9967523813247681,
+    "box_iou": 0.9251832427655321,
+    "cache": "data\\revision_v15\\kitti\\references\\004919_00.npz"
+  },
+  {
+    "frame": "004919",
+    "object_id": 1,
+    "box": [
+      444,
+      143,
+      551,
+      250
+    ],
+    "mask_pixels": 2661,
+    "reference_pixels": 206,
+    "detector_score": 0.9944867491722107,
+    "box_iou": 0.9538346956229418,
+    "cache": "data\\revision_v15\\kitti\\references\\004919_01.npz"
+  },
+  {
+    "frame": "004919",
+    "object_id": 3,
+    "box": [
+      342,
+      139,
+      448,
+      245
+    ],
+    "mask_pixels": 2365,
+    "reference_pixels": 155,
+    "detector_score": 0.975835382938385,
+    "box_iou": 0.8666831755469327,
+    "cache": "data\\revision_v15\\kitti\\references\\004919_03.npz"
+  },
+  {
+    "frame": "004965",
+    "object_id": 0,
+    "box": [
+      574,
+      158,
+      670,
+      254
+    ],
+    "mask_pixels": 3667,
+    "reference_pixels": 314,
+    "detector_score": 0.997229278087616,
+    "box_iou": 0.9323706628727949,
+    "cache": "data\\revision_v15\\kitti\\references\\004965_00.npz"
+  },
+  {
+    "frame": "004965",
+    "object_id": 1,
+    "box": [
+      19,
+      94,
+      241,
+      316
+    ],
+    "mask_pixels": 7535,
+    "reference_pixels": 311,
+    "detector_score": 0.9951133131980896,
+    "box_iou": 0.8393234483956712,
+    "cache": "data\\revision_v15\\kitti\\references\\004965_01.npz"
+  },
+  {
+    "frame": "004965",
+    "object_id": 8,
+    "box": [
+      447,
+      155,
+      527,
+      234
+    ],
+    "mask_pixels": 1076,
+    "reference_pixels": 53,
+    "detector_score": 0.9644062519073486,
+    "box_iou": 0.5251566212263722,
+    "cache": "data\\revision_v15\\kitti\\references\\004965_08.npz"
+  },
+  {
+    "frame": "004972",
+    "object_id": 0,
+    "box": [
+      307,
+      152,
+      399,
+      244
+    ],
+    "mask_pixels": 3263,
+    "reference_pixels": 233,
+    "detector_score": 0.9809862971305847,
+    "box_iou": 0.8604097626339107,
+    "cache": "data\\revision_v15\\kitti\\references\\004972_00.npz"
+  },
+  {
+    "frame": "004984",
+    "object_id": 1,
+    "box": [
+      404,
+      159,
+      531,
+      286
+    ],
+    "mask_pixels": 6006,
+    "reference_pixels": 546,
+    "detector_score": 0.9948498606681824,
+    "box_iou": 0.8944121968206608,
+    "cache": "data\\revision_v15\\kitti\\references\\004984_01.npz"
+  },
+  {
+    "frame": "004984",
+    "object_id": 2,
+    "box": [
+      576,
+      165,
+      650,
+      238
+    ],
+    "mask_pixels": 2408,
+    "reference_pixels": 145,
+    "detector_score": 0.9726591110229492,
+    "box_iou": 0.8397475787775142,
+    "cache": "data\\revision_v15\\kitti\\references\\004984_02.npz"
+  },
+  {
+    "frame": "004984",
+    "object_id": 3,
+    "box": [
+      527,
+      164,
+      587,
+      224
+    ],
+    "mask_pixels": 1519,
+    "reference_pixels": 117,
+    "detector_score": 0.9929399490356445,
+    "box_iou": 0.9327334727878462,
+    "cache": "data\\revision_v15\\kitti\\references\\004984_03.npz"
+  },
+  {
+    "frame": "004984",
+    "object_id": 4,
+    "box": [
+      312,
+      154,
+      433,
+      275
+    ],
+    "mask_pixels": 3926,
+    "reference_pixels": 299,
+    "detector_score": 0.9360182881355286,
+    "box_iou": 0.8019254536576245,
+    "cache": "data\\revision_v15\\kitti\\references\\004984_04.npz"
+  },
+  {
+    "frame": "005034",
+    "object_id": 0,
+    "box": [
+      721,
+      139,
+      943,
+      360
+    ],
+    "mask_pixels": 15931,
+    "reference_pixels": 969,
+    "detector_score": 0.9969831109046936,
+    "box_iou": 0.8442082277415247,
+    "cache": "data\\revision_v15\\kitti\\references\\005034_00.npz"
+  },
+  {
+    "frame": "005034",
+    "object_id": 1,
+    "box": [
+      698,
+      170,
+      801,
+      274
+    ],
+    "mask_pixels": 2985,
+    "reference_pixels": 209,
+    "detector_score": 0.9863647222518921,
+    "box_iou": 0.6193859848799363,
+    "cache": "data\\revision_v15\\kitti\\references\\005034_01.npz"
+  },
+  {
+    "frame": "005034",
+    "object_id": 3,
+    "box": [
+      492,
+      171,
+      550,
+      229
+    ],
+    "mask_pixels": 1460,
+    "reference_pixels": 59,
+    "detector_score": 0.9763142466545105,
+    "box_iou": 0.7473280779126704,
+    "cache": "data\\revision_v15\\kitti\\references\\005034_03.npz"
+  },
+  {
+    "frame": "005037",
+    "object_id": 0,
+    "box": [
+      562,
+      161,
+      610,
+      210
+    ],
+    "mask_pixels": 1246,
+    "reference_pixels": 114,
+    "detector_score": 0.9200645089149475,
+    "box_iou": 0.8462566347787511,
+    "cache": "data\\revision_v15\\kitti\\references\\005037_00.npz"
+  },
+  {
+    "frame": "005085",
+    "object_id": 3,
+    "box": [
+      1056,
+      102,
+      1246,
+      292
+    ],
+    "mask_pixels": 6726,
+    "reference_pixels": 254,
+    "detector_score": 0.9980214834213257,
+    "box_iou": 0.8368432021903438,
+    "cache": "data\\revision_v15\\kitti\\references\\005085_03.npz"
+  },
+  {
+    "frame": "005102",
+    "object_id": 1,
+    "box": [
+      -27,
+      96,
+      250,
+      373
+    ],
+    "mask_pixels": 14251,
+    "reference_pixels": 622,
+    "detector_score": 0.9969063401222229,
+    "box_iou": 0.956772256532903,
+    "cache": "data\\revision_v15\\kitti\\references\\005102_01.npz"
+  },
+  {
+    "frame": "005102",
+    "object_id": 4,
+    "box": [
+      511,
+      126,
+      642,
+      258
+    ],
+    "mask_pixels": 2878,
+    "reference_pixels": 227,
+    "detector_score": 0.9818465113639832,
+    "box_iou": 0.8655008654134085,
+    "cache": "data\\revision_v15\\kitti\\references\\005102_04.npz"
+  },
+  {
+    "frame": "005150",
+    "object_id": 1,
+    "box": [
+      1110,
+      178,
+      1237,
+      305
+    ],
+    "mask_pixels": 8685,
+    "reference_pixels": 253,
+    "detector_score": 0.9967772364616394,
+    "box_iou": 0.9258001723837365,
+    "cache": "data\\revision_v15\\kitti\\references\\005150_01.npz"
+  },
+  {
+    "frame": "005185",
+    "object_id": 0,
+    "box": [
+      737,
+      135,
+      1021,
+      418
+    ],
+    "mask_pixels": 29575,
+    "reference_pixels": 837,
+    "detector_score": 0.9952037334442139,
+    "box_iou": 0.82680927007012,
+    "cache": "data\\revision_v15\\kitti\\references\\005185_00.npz"
+  },
+  {
+    "frame": "005185",
+    "object_id": 3,
+    "box": [
+      336,
+      165,
+      460,
+      289
+    ],
+    "mask_pixels": 2236,
+    "reference_pixels": 97,
+    "detector_score": 0.9895411133766174,
+    "box_iou": 0.5183184087326754,
+    "cache": "data\\revision_v15\\kitti\\references\\005185_03.npz"
+  },
+  {
+    "frame": "005210",
+    "object_id": 1,
+    "box": [
+      4,
+      127,
+      137,
+      260
+    ],
+    "mask_pixels": 3534,
+    "reference_pixels": 82,
+    "detector_score": 0.9939581155776978,
+    "box_iou": 0.8383068737612318,
+    "cache": "data\\revision_v15\\kitti\\references\\005210_01.npz"
+  },
+  {
+    "frame": "005210",
+    "object_id": 5,
+    "box": [
+      567,
+      160,
+      638,
+      231
+    ],
+    "mask_pixels": 2522,
+    "reference_pixels": 136,
+    "detector_score": 0.9797991514205933,
+    "box_iou": 0.8477422636314897,
+    "cache": "data\\revision_v15\\kitti\\references\\005210_05.npz"
+  },
+  {
+    "frame": "005257",
+    "object_id": 0,
+    "box": [
+      0,
+      76,
+      446,
+      522
+    ],
+    "mask_pixels": 38651,
+    "reference_pixels": 919,
+    "detector_score": 0.9958490133285522,
+    "box_iou": 0.8845420714522043,
+    "cache": "data\\revision_v15\\kitti\\references\\005257_00.npz"
+  },
+  {
+    "frame": "005257",
+    "object_id": 1,
+    "box": [
+      459,
+      175,
+      545,
+      261
+    ],
+    "mask_pixels": 3023,
+    "reference_pixels": 259,
+    "detector_score": 0.942328691482544,
+    "box_iou": 0.8947687910693664,
+    "cache": "data\\revision_v15\\kitti\\references\\005257_01.npz"
+  },
+  {
+    "frame": "005259",
+    "object_id": 0,
+    "box": [
+      232,
+      149,
+      339,
+      256
+    ],
+    "mask_pixels": 4595,
+    "reference_pixels": 287,
+    "detector_score": 0.9810210466384888,
+    "box_iou": 0.907895281855238,
+    "cache": "data\\revision_v15\\kitti\\references\\005259_00.npz"
+  },
+  {
+    "frame": "005310",
+    "object_id": 0,
+    "box": [
+      21,
+      93,
+      429,
+      500
+    ],
+    "mask_pixels": 36342,
+    "reference_pixels": 1278,
+    "detector_score": 0.996044397354126,
+    "box_iou": 0.8694327579357986,
+    "cache": "data\\revision_v15\\kitti\\references\\005310_00.npz"
+  },
+  {
+    "frame": "005310",
+    "object_id": 1,
+    "box": [
+      342,
+      170,
+      492,
+      320
+    ],
+    "mask_pixels": 7962,
+    "reference_pixels": 594,
+    "detector_score": 0.9968501925468445,
+    "box_iou": 0.7805545193447695,
+    "cache": "data\\revision_v15\\kitti\\references\\005310_01.npz"
+  },
+  {
+    "frame": "005310",
+    "object_id": 2,
+    "box": [
+      454,
+      164,
+      560,
+      270
+    ],
+    "mask_pixels": 3552,
+    "reference_pixels": 289,
+    "detector_score": 0.9902920126914978,
+    "box_iou": 0.8324189502967643,
+    "cache": "data\\revision_v15\\kitti\\references\\005310_02.npz"
+  },
+  {
+    "frame": "005382",
+    "object_id": 0,
+    "box": [
+      572,
+      165,
+      646,
+      239
+    ],
+    "mask_pixels": 2018,
+    "reference_pixels": 170,
+    "detector_score": 0.993556559085846,
+    "box_iou": 0.9101406941209371,
+    "cache": "data\\revision_v15\\kitti\\references\\005382_00.npz"
+  },
+  {
+    "frame": "005402",
+    "object_id": 0,
+    "box": [
+      373,
+      159,
+      514,
+      301
+    ],
+    "mask_pixels": 6891,
+    "reference_pixels": 477,
+    "detector_score": 0.998359739780426,
+    "box_iou": 0.8743327831064927,
+    "cache": "data\\revision_v15\\kitti\\references\\005402_00.npz"
+  },
+  {
+    "frame": "005405",
+    "object_id": 1,
+    "box": [
+      257,
+      143,
+      391,
+      277
+    ],
+    "mask_pixels": 4635,
+    "reference_pixels": 100,
+    "detector_score": 0.9476690292358398,
+    "box_iou": 0.8913800311922174,
+    "cache": "data\\revision_v15\\kitti\\references\\005405_01.npz"
+  },
+  {
+    "frame": "005450",
+    "object_id": 0,
+    "box": [
+      492,
+      158,
+      586,
+      253
+    ],
+    "mask_pixels": 2889,
+    "reference_pixels": 254,
+    "detector_score": 0.9905818700790405,
+    "box_iou": 0.915441034449669,
+    "cache": "data\\revision_v15\\kitti\\references\\005450_00.npz"
+  },
+  {
+    "frame": "005454",
+    "object_id": 2,
+    "box": [
+      732,
+      110,
+      967,
+      346
+    ],
+    "mask_pixels": 17283,
+    "reference_pixels": 1257,
+    "detector_score": 0.9621614217758179,
+    "box_iou": 0.909288860586177,
+    "cache": "data\\revision_v15\\kitti\\references\\005454_02.npz"
+  },
+  {
+    "frame": "005500",
+    "object_id": 0,
+    "box": [
+      613,
+      140,
+      772,
+      299
+    ],
+    "mask_pixels": 7154,
+    "reference_pixels": 584,
+    "detector_score": 0.9971541166305542,
+    "box_iou": 0.9074142350971466,
+    "cache": "data\\revision_v15\\kitti\\references\\005500_00.npz"
+  },
+  {
+    "frame": "005500",
+    "object_id": 2,
+    "box": [
+      736,
+      169,
+      811,
+      245
+    ],
+    "mask_pixels": 2353,
+    "reference_pixels": 201,
+    "detector_score": 0.9895671010017395,
+    "box_iou": 0.5949065160117931,
+    "cache": "data\\revision_v15\\kitti\\references\\005500_02.npz"
+  },
+  {
+    "frame": "005556",
+    "object_id": 1,
+    "box": [
+      706,
+      81,
+      1098,
+      473
+    ],
+    "mask_pixels": 35368,
+    "reference_pixels": 1357,
+    "detector_score": 0.9964680671691895,
+    "box_iou": 0.873935497772237,
+    "cache": "data\\revision_v15\\kitti\\references\\005556_01.npz"
+  },
+  {
+    "frame": "005556",
+    "object_id": 2,
+    "box": [
+      279,
+      138,
+      514,
+      374
+    ],
+    "mask_pixels": 18782,
+    "reference_pixels": 814,
+    "detector_score": 0.9981983304023743,
+    "box_iou": 0.8766627877652214,
+    "cache": "data\\revision_v15\\kitti\\references\\005556_02.npz"
+  },
+  {
+    "frame": "005556",
+    "object_id": 4,
+    "box": [
+      469,
+      163,
+      560,
+      254
+    ],
+    "mask_pixels": 3448,
+    "reference_pixels": 260,
+    "detector_score": 0.9729362726211548,
+    "box_iou": 0.8383650958766126,
+    "cache": "data\\revision_v15\\kitti\\references\\005556_04.npz"
+  },
+  {
+    "frame": "005575",
+    "object_id": 2,
+    "box": [
+      -5,
+      113,
+      220,
+      338
+    ],
+    "mask_pixels": 9094,
+    "reference_pixels": 423,
+    "detector_score": 0.9945443868637085,
+    "box_iou": 0.8410788379497506,
+    "cache": "data\\revision_v15\\kitti\\references\\005575_02.npz"
+  },
+  {
+    "frame": "005575",
+    "object_id": 3,
+    "box": [
+      356,
+      124,
+      541,
+      309
+    ],
+    "mask_pixels": 7365,
+    "reference_pixels": 550,
+    "detector_score": 0.9765461087226868,
+    "box_iou": 0.8741981844232035,
+    "cache": "data\\revision_v15\\kitti\\references\\005575_03.npz"
+  },
+  {
+    "frame": "005589",
+    "object_id": 0,
+    "box": [
+      744,
+      20,
+      1296,
+      572
+    ],
+    "mask_pixels": 54033,
+    "reference_pixels": 1823,
+    "detector_score": 0.9928003549575806,
+    "box_iou": 0.8832634942637896,
+    "cache": "data\\revision_v15\\kitti\\references\\005589_00.npz"
+  },
+  {
+    "frame": "005589",
+    "object_id": 1,
+    "box": [
+      694,
+      147,
+      896,
+      349
+    ],
+    "mask_pixels": 11012,
+    "reference_pixels": 680,
+    "detector_score": 0.9934607744216919,
+    "box_iou": 0.8104125796153668,
+    "cache": "data\\revision_v15\\kitti\\references\\005589_01.npz"
+  },
+  {
+    "frame": "005589",
+    "object_id": 2,
+    "box": [
+      380,
+      158,
+      541,
+      319
+    ],
+    "mask_pixels": 8502,
+    "reference_pixels": 562,
+    "detector_score": 0.9979279041290283,
+    "box_iou": 0.8610222999941571,
+    "cache": "data\\revision_v15\\kitti\\references\\005589_02.npz"
+  },
+  {
+    "frame": "005589",
+    "object_id": 4,
+    "box": [
+      491,
+      169,
+      568,
+      246
+    ],
+    "mask_pixels": 2028,
+    "reference_pixels": 153,
+    "detector_score": 0.9835260510444641,
+    "box_iou": 0.8696535113406849,
+    "cache": "data\\revision_v15\\kitti\\references\\005589_04.npz"
+  },
+  {
+    "frame": "005594",
+    "object_id": 0,
+    "box": [
+      552,
+      154,
+      702,
+      304
+    ],
+    "mask_pixels": 4525,
+    "reference_pixels": 349,
+    "detector_score": 0.9956905245780945,
+    "box_iou": 0.7832692501898286,
+    "cache": "data\\revision_v15\\kitti\\references\\005594_00.npz"
+  },
+  {
+    "frame": "005594",
+    "object_id": 1,
+    "box": [
+      761,
+      174,
+      843,
+      256
+    ],
+    "mask_pixels": 2751,
+    "reference_pixels": 181,
+    "detector_score": 0.9946064352989197,
+    "box_iou": 0.7770953116321222,
+    "cache": "data\\revision_v15\\kitti\\references\\005594_01.npz"
+  },
+  {
+    "frame": "005594",
+    "object_id": 2,
+    "box": [
+      607,
+      140,
+      815,
+      348
+    ],
+    "mask_pixels": 14959,
+    "reference_pixels": 1105,
+    "detector_score": 0.9967758059501648,
+    "box_iou": 0.8295560357358207,
+    "cache": "data\\revision_v15\\kitti\\references\\005594_02.npz"
+  },
+  {
+    "frame": "005605",
+    "object_id": 0,
+    "box": [
+      686,
+      162,
+      817,
+      293
+    ],
+    "mask_pixels": 6428,
+    "reference_pixels": 538,
+    "detector_score": 0.9969773292541504,
+    "box_iou": 0.8199946883418215,
+    "cache": "data\\revision_v15\\kitti\\references\\005605_00.npz"
+  },
+  {
+    "frame": "005605",
+    "object_id": 1,
+    "box": [
+      532,
+      168,
+      598,
+      234
+    ],
+    "mask_pixels": 1736,
+    "reference_pixels": 120,
+    "detector_score": 0.9764028787612915,
+    "box_iou": 0.8696264496106633,
+    "cache": "data\\revision_v15\\kitti\\references\\005605_01.npz"
+  },
+  {
+    "frame": "005621",
+    "object_id": 1,
+    "box": [
+      27,
+      137,
+      162,
+      272
+    ],
+    "mask_pixels": 3298,
+    "reference_pixels": 53,
+    "detector_score": 0.9979690909385681,
+    "box_iou": 0.8693540480880569,
+    "cache": "data\\revision_v15\\kitti\\references\\005621_01.npz"
+  },
+  {
+    "frame": "005621",
+    "object_id": 2,
+    "box": [
+      288,
+      137,
+      489,
+      337
+    ],
+    "mask_pixels": 11487,
+    "reference_pixels": 757,
+    "detector_score": 0.9921659231185913,
+    "box_iou": 0.9241620122521976,
+    "cache": "data\\revision_v15\\kitti\\references\\005621_02.npz"
+  },
+  {
+    "frame": "005621",
+    "object_id": 5,
+    "box": [
+      578,
+      171,
+      638,
+      231
+    ],
+    "mask_pixels": 1747,
+    "reference_pixels": 89,
+    "detector_score": 0.9542691707611084,
+    "box_iou": 0.8345466434437593,
+    "cache": "data\\revision_v15\\kitti\\references\\005621_05.npz"
+  },
+  {
+    "frame": "005677",
+    "object_id": 3,
+    "box": [
+      714,
+      161,
+      912,
+      358
+    ],
+    "mask_pixels": 11017,
+    "reference_pixels": 711,
+    "detector_score": 0.9938417673110962,
+    "box_iou": 0.7632204411664212,
+    "cache": "data\\revision_v15\\kitti\\references\\005677_03.npz"
+  },
+  {
+    "frame": "005677",
+    "object_id": 5,
+    "box": [
+      505,
+      169,
+      575,
+      239
+    ],
+    "mask_pixels": 1901,
+    "reference_pixels": 86,
+    "detector_score": 0.9449412226676941,
+    "box_iou": 0.819660096827678,
+    "cache": "data\\revision_v15\\kitti\\references\\005677_05.npz"
+  },
+  {
+    "frame": "005721",
+    "object_id": 3,
+    "box": [
+      -6,
+      89,
+      265,
+      361
+    ],
+    "mask_pixels": 10066,
+    "reference_pixels": 509,
+    "detector_score": 0.9827213883399963,
+    "box_iou": 0.930795418514462,
+    "cache": "data\\revision_v15\\kitti\\references\\005721_03.npz"
+  },
+  {
+    "frame": "005721",
+    "object_id": 4,
+    "box": [
+      192,
+      92,
+      534,
+      434
+    ],
+    "mask_pixels": 26602,
+    "reference_pixels": 847,
+    "detector_score": 0.9974145889282227,
+    "box_iou": 0.8840210411735768,
+    "cache": "data\\revision_v15\\kitti\\references\\005721_04.npz"
+  },
+  {
+    "frame": "005731",
+    "object_id": 0,
+    "box": [
+      1073,
+      158,
+      1253,
+      338
+    ],
+    "mask_pixels": 12071,
+    "reference_pixels": 217,
+    "detector_score": 0.9981222748756409,
+    "box_iou": 0.8719905513060374,
+    "cache": "data\\revision_v15\\kitti\\references\\005731_00.npz"
+  },
+  {
+    "frame": "005773",
+    "object_id": 0,
+    "box": [
+      775,
+      59,
+      1203,
+      486
+    ],
+    "mask_pixels": 42092,
+    "reference_pixels": 757,
+    "detector_score": 0.9984995126724243,
+    "box_iou": 0.8717348491793536,
+    "cache": "data\\revision_v15\\kitti\\references\\005773_00.npz"
+  },
+  {
+    "frame": "005793",
+    "object_id": 0,
+    "box": [
+      20,
+      97,
+      421,
+      497
+    ],
+    "mask_pixels": 32791,
+    "reference_pixels": 1202,
+    "detector_score": 0.99729984998703,
+    "box_iou": 0.9440405276462714,
+    "cache": "data\\revision_v15\\kitti\\references\\005793_00.npz"
+  },
+  {
+    "frame": "005793",
+    "object_id": 1,
+    "box": [
+      331,
+      152,
+      490,
+      312
+    ],
+    "mask_pixels": 9127,
+    "reference_pixels": 543,
+    "detector_score": 0.993061363697052,
+    "box_iou": 0.8276309143340278,
+    "cache": "data\\revision_v15\\kitti\\references\\005793_01.npz"
+  },
+  {
+    "frame": "005838",
+    "object_id": 1,
+    "box": [
+      962,
+      98,
+      1180,
+      316
+    ],
+    "mask_pixels": 2711,
+    "reference_pixels": 83,
+    "detector_score": 0.8166952133178711,
+    "box_iou": 0.6215067889694886,
+    "cache": "data\\revision_v15\\kitti\\references\\005838_01.npz"
+  },
+  {
+    "frame": "005838",
+    "object_id": 2,
+    "box": [
+      952,
+      153,
+      1056,
+      257
+    ],
+    "mask_pixels": 2013,
+    "reference_pixels": 53,
+    "detector_score": 0.9170922636985779,
+    "box_iou": 0.5028472591307331,
+    "cache": "data\\revision_v15\\kitti\\references\\005838_02.npz"
+  },
+  {
+    "frame": "005849",
+    "object_id": 2,
+    "box": [
+      37,
+      132,
+      169,
+      264
+    ],
+    "mask_pixels": 1571,
+    "reference_pixels": 37,
+    "detector_score": 0.9427915811538696,
+    "box_iou": 0.5377120776887305,
+    "cache": "data\\revision_v15\\kitti\\references\\005849_02.npz"
+  },
+  {
+    "frame": "005849",
+    "object_id": 4,
+    "box": [
+      475,
+      169,
+      545,
+      239
+    ],
+    "mask_pixels": 1734,
+    "reference_pixels": 126,
+    "detector_score": 0.9435799717903137,
+    "box_iou": 0.8775917518982848,
+    "cache": "data\\revision_v15\\kitti\\references\\005849_04.npz"
+  },
+  {
+    "frame": "005849",
+    "object_id": 6,
+    "box": [
+      575,
+      172,
+      634,
+      232
+    ],
+    "mask_pixels": 1872,
+    "reference_pixels": 89,
+    "detector_score": 0.9629106521606445,
+    "box_iou": 0.8094444568786344,
+    "cache": "data\\revision_v15\\kitti\\references\\005849_06.npz"
+  },
+  {
+    "frame": "005904",
+    "object_id": 1,
+    "box": [
+      306,
+      165,
+      482,
+      341
+    ],
+    "mask_pixels": 11362,
+    "reference_pixels": 741,
+    "detector_score": 0.9963311553001404,
+    "box_iou": 0.8183314969781237,
+    "cache": "data\\revision_v15\\kitti\\references\\005904_01.npz"
+  },
+  {
+    "frame": "005904",
+    "object_id": 2,
+    "box": [
+      441,
+      162,
+      558,
+      279
+    ],
+    "mask_pixels": 4295,
+    "reference_pixels": 371,
+    "detector_score": 0.9969118237495422,
+    "box_iou": 0.8622384890317873,
+    "cache": "data\\revision_v15\\kitti\\references\\005904_02.npz"
+  },
+  {
+    "frame": "005926",
+    "object_id": 1,
+    "box": [
+      205,
+      149,
+      356,
+      301
+    ],
+    "mask_pixels": 5151,
+    "reference_pixels": 287,
+    "detector_score": 0.9905391931533813,
+    "box_iou": 0.888544384936291,
+    "cache": "data\\revision_v15\\kitti\\references\\005926_01.npz"
+  },
+  {
+    "frame": "005933",
+    "object_id": 1,
+    "box": [
+      492,
+      154,
+      605,
+      267
+    ],
+    "mask_pixels": 3965,
+    "reference_pixels": 260,
+    "detector_score": 0.9900499582290649,
+    "box_iou": 0.9223019563100575,
+    "cache": "data\\revision_v15\\kitti\\references\\005933_01.npz"
+  },
+  {
+    "frame": "005991",
+    "object_id": 0,
+    "box": [
+      269,
+      138,
+      392,
+      261
+    ],
+    "mask_pixels": 2854,
+    "reference_pixels": 203,
+    "detector_score": 0.9890240430831909,
+    "box_iou": 0.9102411541939146,
+    "cache": "data\\revision_v15\\kitti\\references\\005991_00.npz"
+  },
+  {
+    "frame": "006081",
+    "object_id": 0,
+    "box": [
+      -7,
+      156,
+      95,
+      257
+    ],
+    "mask_pixels": 2838,
+    "reference_pixels": 127,
+    "detector_score": 0.9798130989074707,
+    "box_iou": 0.8452633695727805,
+    "cache": "data\\revision_v15\\kitti\\references\\006081_00.npz"
+  },
+  {
+    "frame": "006081",
+    "object_id": 1,
+    "box": [
+      236,
+      125,
+      471,
+      359
+    ],
+    "mask_pixels": 14960,
+    "reference_pixels": 992,
+    "detector_score": 0.9985994696617126,
+    "box_iou": 0.9513411272363138,
+    "cache": "data\\revision_v15\\kitti\\references\\006081_01.npz"
+  },
+  {
+    "frame": "006081",
+    "object_id": 5,
+    "box": [
+      479,
+      161,
+      545,
+      227
+    ],
+    "mask_pixels": 1821,
+    "reference_pixels": 37,
+    "detector_score": 0.9608152508735657,
+    "box_iou": 0.8489233214629435,
+    "cache": "data\\revision_v15\\kitti\\references\\006081_05.npz"
+  },
+  {
+    "frame": "006093",
+    "object_id": 1,
+    "box": [
+      379,
+      150,
+      526,
+      297
+    ],
+    "mask_pixels": 5229,
+    "reference_pixels": 400,
+    "detector_score": 0.9964176416397095,
+    "box_iou": 0.8788699023443403,
+    "cache": "data\\revision_v15\\kitti\\references\\006093_01.npz"
+  },
+  {
+    "frame": "006098",
+    "object_id": 0,
+    "box": [
+      895,
+      102,
+      1115,
+      322
+    ],
+    "mask_pixels": 13727,
+    "reference_pixels": 646,
+    "detector_score": 0.9077446460723877,
+    "box_iou": 0.9186051146713382,
+    "cache": "data\\revision_v15\\kitti\\references\\006098_00.npz"
+  },
+  {
+    "frame": "006098",
+    "object_id": 1,
+    "box": [
+      661,
+      162,
+      751,
+      253
+    ],
+    "mask_pixels": 3431,
+    "reference_pixels": 214,
+    "detector_score": 0.9827950596809387,
+    "box_iou": 0.8491013453980256,
+    "cache": "data\\revision_v15\\kitti\\references\\006098_01.npz"
+  },
+  {
+    "frame": "006098",
+    "object_id": 3,
+    "box": [
+      840,
+      151,
+      897,
+      209
+    ],
+    "mask_pixels": 1490,
+    "reference_pixels": 74,
+    "detector_score": 0.8945198655128479,
+    "box_iou": 0.7086243113926711,
+    "cache": "data\\revision_v15\\kitti\\references\\006098_03.npz"
+  },
+  {
+    "frame": "006182",
+    "object_id": 1,
+    "box": [
+      397,
+      128,
+      534,
+      264
+    ],
+    "mask_pixels": 4021,
+    "reference_pixels": 118,
+    "detector_score": 0.9766298532485962,
+    "box_iou": 0.8270186345619384,
+    "cache": "data\\revision_v15\\kitti\\references\\006182_01.npz"
+  },
+  {
+    "frame": "006234",
+    "object_id": 0,
+    "box": [
+      379,
+      162,
+      521,
+      304
+    ],
+    "mask_pixels": 6528,
+    "reference_pixels": 501,
+    "detector_score": 0.9988441467285156,
+    "box_iou": 0.8781599893622681,
+    "cache": "data\\revision_v15\\kitti\\references\\006234_00.npz"
+  },
+  {
+    "frame": "006305",
+    "object_id": 1,
+    "box": [
+      745,
+      109,
+      1057,
+      422
+    ],
+    "mask_pixels": 28641,
+    "reference_pixels": 1322,
+    "detector_score": 0.9986315369606018,
+    "box_iou": 0.7779058320993861,
+    "cache": "data\\revision_v15\\kitti\\references\\006305_01.npz"
+  },
+  {
+    "frame": "006311",
+    "object_id": 0,
+    "box": [
+      470,
+      168,
+      532,
+      230
+    ],
+    "mask_pixels": 1647,
+    "reference_pixels": 47,
+    "detector_score": 0.9433483481407166,
+    "box_iou": 0.9140776479001789,
+    "cache": "data\\revision_v15\\kitti\\references\\006311_00.npz"
+  },
+  {
+    "frame": "006324",
+    "object_id": 0,
+    "box": [
+      359,
+      150,
+      534,
+      324
+    ],
+    "mask_pixels": 10729,
+    "reference_pixels": 918,
+    "detector_score": 0.9960452914237976,
+    "box_iou": 0.8908720156048184,
+    "cache": "data\\revision_v15\\kitti\\references\\006324_00.npz"
+  },
+  {
+    "frame": "006324",
+    "object_id": 1,
+    "box": [
+      691,
+      119,
+      988,
+      417
+    ],
+    "mask_pixels": 25210,
+    "reference_pixels": 639,
+    "detector_score": 0.9984941482543945,
+    "box_iou": 0.8089088150886851,
+    "cache": "data\\revision_v15\\kitti\\references\\006324_01.npz"
+  },
+  {
+    "frame": "006324",
+    "object_id": 2,
+    "box": [
+      695,
+      166,
+      797,
+      268
+    ],
+    "mask_pixels": 2692,
+    "reference_pixels": 165,
+    "detector_score": 0.9159324169158936,
+    "box_iou": 0.5618766805572782,
+    "cache": "data\\revision_v15\\kitti\\references\\006324_02.npz"
+  },
+  {
+    "frame": "006324",
+    "object_id": 3,
+    "box": [
+      507,
+      174,
+      567,
+      234
+    ],
+    "mask_pixels": 1565,
+    "reference_pixels": 117,
+    "detector_score": 0.982646107673645,
+    "box_iou": 0.896014103427224,
+    "cache": "data\\revision_v15\\kitti\\references\\006324_03.npz"
+  },
+  {
+    "frame": "006324",
+    "object_id": 4,
+    "box": [
+      644,
+      168,
+      709,
+      232
+    ],
+    "mask_pixels": 1879,
+    "reference_pixels": 63,
+    "detector_score": 0.9875455498695374,
+    "box_iou": 0.8012405642018584,
+    "cache": "data\\revision_v15\\kitti\\references\\006324_04.npz"
+  },
+  {
+    "frame": "006327",
+    "object_id": 0,
+    "box": [
+      308,
+      140,
+      510,
+      341
+    ],
+    "mask_pixels": 12332,
+    "reference_pixels": 929,
+    "detector_score": 0.9968085885047913,
+    "box_iou": 0.8058456740202132,
+    "cache": "data\\revision_v15\\kitti\\references\\006327_00.npz"
+  },
+  {
+    "frame": "006455",
+    "object_id": 0,
+    "box": [
+      383,
+      151,
+      492,
+      260
+    ],
+    "mask_pixels": 3482,
+    "reference_pixels": 266,
+    "detector_score": 0.9966930150985718,
+    "box_iou": 0.8919453028095602,
+    "cache": "data\\revision_v15\\kitti\\references\\006455_00.npz"
+  },
+  {
+    "frame": "006466",
+    "object_id": 1,
+    "box": [
+      632,
+      154,
+      700,
+      223
+    ],
+    "mask_pixels": 2051,
+    "reference_pixels": 134,
+    "detector_score": 0.9882083535194397,
+    "box_iou": 0.8463957523811646,
+    "cache": "data\\revision_v15\\kitti\\references\\006466_01.npz"
+  },
+  {
+    "frame": "006524",
+    "object_id": 3,
+    "box": [
+      68,
+      126,
+      215,
+      273
+    ],
+    "mask_pixels": 3741,
+    "reference_pixels": 128,
+    "detector_score": 0.9938200116157532,
+    "box_iou": 0.8451475821940925,
+    "cache": "data\\revision_v15\\kitti\\references\\006524_03.npz"
+  },
+  {
+    "frame": "006531",
+    "object_id": 1,
+    "box": [
+      343,
+      153,
+      535,
+      345
+    ],
+    "mask_pixels": 11905,
+    "reference_pixels": 841,
+    "detector_score": 0.998690664768219,
+    "box_iou": 0.8774547967946997,
+    "cache": "data\\revision_v15\\kitti\\references\\006531_01.npz"
+  },
+  {
+    "frame": "006531",
+    "object_id": 2,
+    "box": [
+      654,
+      171,
+      739,
+      256
+    ],
+    "mask_pixels": 2718,
+    "reference_pixels": 160,
+    "detector_score": 0.9981988072395325,
+    "box_iou": 0.912586732479063,
+    "cache": "data\\revision_v15\\kitti\\references\\006531_02.npz"
+  },
+  {
+    "frame": "006563",
+    "object_id": 1,
+    "box": [
+      959,
+      158,
+      1088,
+      287
+    ],
+    "mask_pixels": 7177,
+    "reference_pixels": 190,
+    "detector_score": 0.9581857919692993,
+    "box_iou": 0.7342676227032299,
+    "cache": "data\\revision_v15\\kitti\\references\\006563_01.npz"
+  },
+  {
+    "frame": "006564",
+    "object_id": 1,
+    "box": [
+      259,
+      127,
+      417,
+      286
+    ],
+    "mask_pixels": 5061,
+    "reference_pixels": 261,
+    "detector_score": 0.9987937211990356,
+    "box_iou": 0.904486584916499,
+    "cache": "data\\revision_v15\\kitti\\references\\006564_01.npz"
+  },
+  {
+    "frame": "006594",
+    "object_id": 0,
+    "box": [
+      379,
+      142,
+      549,
+      312
+    ],
+    "mask_pixels": 9869,
+    "reference_pixels": 773,
+    "detector_score": 0.9877161383628845,
+    "box_iou": 0.903554612025731,
+    "cache": "data\\revision_v15\\kitti\\references\\006594_00.npz"
+  },
+  {
+    "frame": "006594",
+    "object_id": 1,
+    "box": [
+      771,
+      43,
+      1277,
+      549
+    ],
+    "mask_pixels": 48760,
+    "reference_pixels": 1652,
+    "detector_score": 0.9905981421470642,
+    "box_iou": 0.9050152714731281,
+    "cache": "data\\revision_v15\\kitti\\references\\006594_01.npz"
+  },
+  {
+    "frame": "006594",
+    "object_id": 2,
+    "box": [
+      695,
+      151,
+      870,
+      327
+    ],
+    "mask_pixels": 10877,
+    "reference_pixels": 671,
+    "detector_score": 0.9908301830291748,
+    "box_iou": 0.830566134650025,
+    "cache": "data\\revision_v15\\kitti\\references\\006594_02.npz"
+  },
+  {
+    "frame": "006594",
+    "object_id": 3,
+    "box": [
+      662,
+      173,
+      748,
+      259
+    ],
+    "mask_pixels": 2974,
+    "reference_pixels": 255,
+    "detector_score": 0.9886456727981567,
+    "box_iou": 0.6116178415082126,
+    "cache": "data\\revision_v15\\kitti\\references\\006594_03.npz"
+  },
+  {
+    "frame": "006601",
+    "object_id": 0,
+    "box": [
+      538,
+      175,
+      596,
+      233
+    ],
+    "mask_pixels": 1430,
+    "reference_pixels": 95,
+    "detector_score": 0.991798996925354,
+    "box_iou": 0.8509038025047383,
+    "cache": "data\\revision_v15\\kitti\\references\\006601_00.npz"
+  },
+  {
+    "frame": "006643",
+    "object_id": 1,
+    "box": [
+      355,
+      149,
+      444,
+      238
+    ],
+    "mask_pixels": 2241,
+    "reference_pixels": 35,
+    "detector_score": 0.8919963240623474,
+    "box_iou": 0.7544652105869574,
+    "cache": "data\\revision_v15\\kitti\\references\\006643_01.npz"
+  },
+  {
+    "frame": "006672",
+    "object_id": 0,
+    "box": [
+      226,
+      140,
+      355,
+      269
+    ],
+    "mask_pixels": 3491,
+    "reference_pixels": 214,
+    "detector_score": 0.9981502294540405,
+    "box_iou": 0.9262142385968715,
+    "cache": "data\\revision_v15\\kitti\\references\\006672_00.npz"
+  },
+  {
+    "frame": "006672",
+    "object_id": 1,
+    "box": [
+      829,
+      60,
+      1259,
+      491
+    ],
+    "mask_pixels": 53233,
+    "reference_pixels": 1197,
+    "detector_score": 0.9976352453231812,
+    "box_iou": 0.92627454652054,
+    "cache": "data\\revision_v15\\kitti\\references\\006672_01.npz"
+  },
+  {
+    "frame": "006672",
+    "object_id": 2,
+    "box": [
+      739,
+      137,
+      941,
+      338
+    ],
+    "mask_pixels": 12567,
+    "reference_pixels": 907,
+    "detector_score": 0.9944342970848083,
+    "box_iou": 0.8287231816311832,
+    "cache": "data\\revision_v15\\kitti\\references\\006672_02.npz"
+  },
+  {
+    "frame": "006672",
+    "object_id": 3,
+    "box": [
+      706,
+      170,
+      796,
+      260
+    ],
+    "mask_pixels": 3393,
+    "reference_pixels": 280,
+    "detector_score": 0.9893127083778381,
+    "box_iou": 0.660986679887728,
+    "cache": "data\\revision_v15\\kitti\\references\\006672_03.npz"
+  },
+  {
+    "frame": "006672",
+    "object_id": 4,
+    "box": [
+      673,
+      168,
+      746,
+      242
+    ],
+    "mask_pixels": 1694,
+    "reference_pixels": 109,
+    "detector_score": 0.9675237536430359,
+    "box_iou": 0.663517244128233,
+    "cache": "data\\revision_v15\\kitti\\references\\006672_04.npz"
+  },
+  {
+    "frame": "006694",
+    "object_id": 0,
+    "box": [
+      268,
+      127,
+      498,
+      357
+    ],
+    "mask_pixels": 17757,
+    "reference_pixels": 1183,
+    "detector_score": 0.9942535758018494,
+    "box_iou": 0.856697422890044,
+    "cache": "data\\revision_v15\\kitti\\references\\006694_00.npz"
+  },
+  {
+    "frame": "006694",
+    "object_id": 1,
+    "box": [
+      789,
+      79,
+      1170,
+      460
+    ],
+    "mask_pixels": 43777,
+    "reference_pixels": 1132,
+    "detector_score": 0.989912211894989,
+    "box_iou": 0.8653902792788785,
+    "cache": "data\\revision_v15\\kitti\\references\\006694_01.npz"
+  },
+  {
+    "frame": "006694",
+    "object_id": 2,
+    "box": [
+      701,
+      139,
+      888,
+      325
+    ],
+    "mask_pixels": 10665,
+    "reference_pixels": 731,
+    "detector_score": 0.9924363493919373,
+    "box_iou": 0.8476768142720352,
+    "cache": "data\\revision_v15\\kitti\\references\\006694_02.npz"
+  },
+  {
+    "frame": "006694",
+    "object_id": 4,
+    "box": [
+      656,
+      163,
+      725,
+      232
+    ],
+    "mask_pixels": 1947,
+    "reference_pixels": 174,
+    "detector_score": 0.9898450374603271,
+    "box_iou": 0.8482687384522509,
+    "cache": "data\\revision_v15\\kitti\\references\\006694_04.npz"
+  },
+  {
+    "frame": "006729",
+    "object_id": 1,
+    "box": [
+      338,
+      158,
+      437,
+      256
+    ],
+    "mask_pixels": 2690,
+    "reference_pixels": 103,
+    "detector_score": 0.9969543218612671,
+    "box_iou": 0.9303366954661079,
+    "cache": "data\\revision_v15\\kitti\\references\\006729_01.npz"
+  },
+  {
+    "frame": "006732",
+    "object_id": 0,
+    "box": [
+      362,
+      148,
+      567,
+      353
+    ],
+    "mask_pixels": 15231,
+    "reference_pixels": 993,
+    "detector_score": 0.9979396462440491,
+    "box_iou": 0.9455042635544109,
+    "cache": "data\\revision_v15\\kitti\\references\\006732_00.npz"
+  },
+  {
+    "frame": "006735",
+    "object_id": 0,
+    "box": [
+      205,
+      118,
+      519,
+      432
+    ],
+    "mask_pixels": 29230,
+    "reference_pixels": 1171,
+    "detector_score": 0.9951323866844177,
+    "box_iou": 0.8978231584784431,
+    "cache": "data\\revision_v15\\kitti\\references\\006735_00.npz"
+  },
+  {
+    "frame": "006735",
+    "object_id": 1,
+    "box": [
+      470,
+      174,
+      567,
+      270
+    ],
+    "mask_pixels": 3769,
+    "reference_pixels": 292,
+    "detector_score": 0.9944995641708374,
+    "box_iou": 0.9314154215650465,
+    "cache": "data\\revision_v15\\kitti\\references\\006735_01.npz"
+  },
+  {
+    "frame": "006932",
+    "object_id": 0,
+    "box": [
+      576,
+      162,
+      654,
+      240
+    ],
+    "mask_pixels": 2426,
+    "reference_pixels": 191,
+    "detector_score": 0.9966421127319336,
+    "box_iou": 0.9437250095436708,
+    "cache": "data\\revision_v15\\kitti\\references\\006932_00.npz"
+  },
+  {
+    "frame": "006932",
+    "object_id": 2,
+    "box": [
+      228,
+      125,
+      408,
+      305
+    ],
+    "mask_pixels": 7944,
+    "reference_pixels": 531,
+    "detector_score": 0.9970517158508301,
+    "box_iou": 0.8916506321552995,
+    "cache": "data\\revision_v15\\kitti\\references\\006932_02.npz"
+  },
+  {
+    "frame": "006932",
+    "object_id": 3,
+    "box": [
+      387,
+      153,
+      547,
+      313
+    ],
+    "mask_pixels": 8045,
+    "reference_pixels": 563,
+    "detector_score": 0.9920729994773865,
+    "box_iou": 0.8509100140550038,
+    "cache": "data\\revision_v15\\kitti\\references\\006932_03.npz"
+  },
+  {
+    "frame": "006932",
+    "object_id": 4,
+    "box": [
+      457,
+      157,
+      560,
+      260
+    ],
+    "mask_pixels": 1903,
+    "reference_pixels": 121,
+    "detector_score": 0.9535845518112183,
+    "box_iou": 0.9039197506057781,
+    "cache": "data\\revision_v15\\kitti\\references\\006932_04.npz"
+  },
+  {
+    "frame": "006932",
+    "object_id": 5,
+    "box": [
+      366,
+      128,
+      491,
+      253
+    ],
+    "mask_pixels": 1640,
+    "reference_pixels": 76,
+    "detector_score": 0.8675233125686646,
+    "box_iou": 0.6100314098760056,
+    "cache": "data\\revision_v15\\kitti\\references\\006932_05.npz"
+  },
+  {
+    "frame": "006932",
+    "object_id": 8,
+    "box": [
+      723,
+      104,
+      1012,
+      393
+    ],
+    "mask_pixels": 27404,
+    "reference_pixels": 1002,
+    "detector_score": 0.802655816078186,
+    "box_iou": 0.6920129155385958,
+    "cache": "data\\revision_v15\\kitti\\references\\006932_08.npz"
+  },
+  {
+    "frame": "006932",
+    "object_id": 10,
+    "box": [
+      677,
+      164,
+      765,
+      252
+    ],
+    "mask_pixels": 1860,
+    "reference_pixels": 160,
+    "detector_score": 0.9757204055786133,
+    "box_iou": 0.6658981084702436,
+    "cache": "data\\revision_v15\\kitti\\references\\006932_10.npz"
+  },
+  {
+    "frame": "006934",
+    "object_id": 0,
+    "box": [
+      680,
+      153,
+      804,
+      277
+    ],
+    "mask_pixels": 6005,
+    "reference_pixels": 435,
+    "detector_score": 0.9908937215805054,
+    "box_iou": 0.9084692552618301,
+    "cache": "data\\revision_v15\\kitti\\references\\006934_00.npz"
+  },
+  {
+    "frame": "007048",
+    "object_id": 1,
+    "box": [
+      1135,
+      158,
+      1253,
+      276
+    ],
+    "mask_pixels": 3258,
+    "reference_pixels": 122,
+    "detector_score": 0.9520670175552368,
+    "box_iou": 0.8117478730727601,
+    "cache": "data\\revision_v15\\kitti\\references\\007048_01.npz"
+  },
+  {
+    "frame": "007093",
+    "object_id": 0,
+    "box": [
+      -39,
+      45,
+      461,
+      545
+    ],
+    "mask_pixels": 47314,
+    "reference_pixels": 1655,
+    "detector_score": 0.9820088148117065,
+    "box_iou": 0.9080723906998411,
+    "cache": "data\\revision_v15\\kitti\\references\\007093_00.npz"
+  },
+  {
+    "frame": "007093",
+    "object_id": 1,
+    "box": [
+      375,
+      164,
+      546,
+      335
+    ],
+    "mask_pixels": 10157,
+    "reference_pixels": 719,
+    "detector_score": 0.9924817085266113,
+    "box_iou": 0.7523136433022118,
+    "cache": "data\\revision_v15\\kitti\\references\\007093_01.npz"
+  },
+  {
+    "frame": "007093",
+    "object_id": 2,
+    "box": [
+      514,
+      172,
+      626,
+      284
+    ],
+    "mask_pixels": 4125,
+    "reference_pixels": 325,
+    "detector_score": 0.9964445233345032,
+    "box_iou": 0.780072169416511,
+    "cache": "data\\revision_v15\\kitti\\references\\007093_02.npz"
+  },
+  {
+    "frame": "007099",
+    "object_id": 0,
+    "box": [
+      581,
+      160,
+      658,
+      236
+    ],
+    "mask_pixels": 2347,
+    "reference_pixels": 192,
+    "detector_score": 0.993565022945404,
+    "box_iou": 0.9404404182186947,
+    "cache": "data\\revision_v15\\kitti\\references\\007099_00.npz"
+  },
+  {
+    "frame": "007099",
+    "object_id": 2,
+    "box": [
+      225,
+      144,
+      402,
+      321
+    ],
+    "mask_pixels": 8676,
+    "reference_pixels": 596,
+    "detector_score": 0.996965229511261,
+    "box_iou": 0.6129687118092358,
+    "cache": "data\\revision_v15\\kitti\\references\\007099_02.npz"
+  },
+  {
+    "frame": "007099",
+    "object_id": 3,
+    "box": [
+      331,
+      140,
+      458,
+      267
+    ],
+    "mask_pixels": 3419,
+    "reference_pixels": 247,
+    "detector_score": 0.9902652502059937,
+    "box_iou": 0.8013339514993594,
+    "cache": "data\\revision_v15\\kitti\\references\\007099_03.npz"
+  },
+  {
+    "frame": "007099",
+    "object_id": 4,
+    "box": [
+      453,
+      160,
+      562,
+      269
+    ],
+    "mask_pixels": 3828,
+    "reference_pixels": 275,
+    "detector_score": 0.991122841835022,
+    "box_iou": 0.8928603785049131,
+    "cache": "data\\revision_v15\\kitti\\references\\007099_04.npz"
+  },
+  {
+    "frame": "007099",
+    "object_id": 8,
+    "box": [
+      699,
+      136,
+      850,
+      286
+    ],
+    "mask_pixels": 8587,
+    "reference_pixels": 593,
+    "detector_score": 0.9455444812774658,
+    "box_iou": 0.6807779581085277,
+    "cache": "data\\revision_v15\\kitti\\references\\007099_08.npz"
+  },
+  {
+    "frame": "007099",
+    "object_id": 10,
+    "box": [
+      670,
+      162,
+      735,
+      227
+    ],
+    "mask_pixels": 1094,
+    "reference_pixels": 74,
+    "detector_score": 0.956299901008606,
+    "box_iou": 0.6942091202424523,
+    "cache": "data\\revision_v15\\kitti\\references\\007099_10.npz"
+  },
+  {
+    "frame": "007124",
+    "object_id": 0,
+    "box": [
+      499,
+      141,
+      761,
+      402
+    ],
+    "mask_pixels": 35133,
+    "reference_pixels": 2061,
+    "detector_score": 0.9947856068611145,
+    "box_iou": 0.86839703005512,
+    "cache": "data\\revision_v15\\kitti\\references\\007124_00.npz"
+  },
+  {
+    "frame": "007140",
+    "object_id": 0,
+    "box": [
+      385,
+      139,
+      557,
+      310
+    ],
+    "mask_pixels": 9637,
+    "reference_pixels": 723,
+    "detector_score": 0.9937620759010315,
+    "box_iou": 0.9245109524039091,
+    "cache": "data\\revision_v15\\kitti\\references\\007140_00.npz"
+  },
+  {
+    "frame": "007140",
+    "object_id": 2,
+    "box": [
+      518,
+      163,
+      585,
+      230
+    ],
+    "mask_pixels": 1906,
+    "reference_pixels": 143,
+    "detector_score": 0.9693412184715271,
+    "box_iou": 0.8534180205454678,
+    "cache": "data\\revision_v15\\kitti\\references\\007140_02.npz"
+  },
+  {
+    "frame": "007147",
+    "object_id": 0,
+    "box": [
+      497,
+      103,
+      707,
+      313
+    ],
+    "mask_pixels": 6914,
+    "reference_pixels": 587,
+    "detector_score": 0.9606356620788574,
+    "box_iou": 0.6433789620018726,
+    "cache": "data\\revision_v15\\kitti\\references\\007147_00.npz"
+  },
+  {
+    "frame": "007147",
+    "object_id": 1,
+    "box": [
+      164,
+      32,
+      504,
+      372
+    ],
+    "mask_pixels": 19542,
+    "reference_pixels": 1181,
+    "detector_score": 0.9983885288238525,
+    "box_iou": 0.9373866819647877,
+    "cache": "data\\revision_v15\\kitti\\references\\007147_01.npz"
+  },
+  {
+    "frame": "007153",
+    "object_id": 1,
+    "box": [
+      108,
+      74,
+      500,
+      466
+    ],
+    "mask_pixels": 43202,
+    "reference_pixels": 1080,
+    "detector_score": 0.9660756587982178,
+    "box_iou": 0.8733292941378831,
+    "cache": "data\\revision_v15\\kitti\\references\\007153_01.npz"
+  },
+  {
+    "frame": "007153",
+    "object_id": 3,
+    "box": [
+      499,
+      166,
+      598,
+      266
+    ],
+    "mask_pixels": 2886,
+    "reference_pixels": 225,
+    "detector_score": 0.899810254573822,
+    "box_iou": 0.856742445732216,
+    "cache": "data\\revision_v15\\kitti\\references\\007153_03.npz"
+  },
+  {
+    "frame": "007153",
+    "object_id": 4,
+    "box": [
+      577,
+      179,
+      632,
+      233
+    ],
+    "mask_pixels": 1417,
+    "reference_pixels": 99,
+    "detector_score": 0.9801763296127319,
+    "box_iou": 0.6641867916797115,
+    "cache": "data\\revision_v15\\kitti\\references\\007153_04.npz"
+  },
+  {
+    "frame": "007157",
+    "object_id": 2,
+    "box": [
+      228,
+      157,
+      354,
+      283
+    ],
+    "mask_pixels": 3843,
+    "reference_pixels": 194,
+    "detector_score": 0.8090736269950867,
+    "box_iou": 0.9094381770604532,
+    "cache": "data\\revision_v15\\kitti\\references\\007157_02.npz"
+  },
+  {
+    "frame": "007157",
+    "object_id": 3,
+    "box": [
+      309,
+      171,
+      378,
+      240
+    ],
+    "mask_pixels": 1189,
+    "reference_pixels": 45,
+    "detector_score": 0.975210428237915,
+    "box_iou": 0.697614847966551,
+    "cache": "data\\revision_v15\\kitti\\references\\007157_03.npz"
+  },
+  {
+    "frame": "007193",
+    "object_id": 0,
+    "box": [
+      558,
+      169,
+      645,
+      256
+    ],
+    "mask_pixels": 3487,
+    "reference_pixels": 343,
+    "detector_score": 0.9705567955970764,
+    "box_iou": 0.859350850839987,
+    "cache": "data\\revision_v15\\kitti\\references\\007193_00.npz"
+  },
+  {
+    "frame": "007193",
+    "object_id": 2,
+    "box": [
+      67,
+      164,
+      199,
+      296
+    ],
+    "mask_pixels": 3303,
+    "reference_pixels": 37,
+    "detector_score": 0.9731301665306091,
+    "box_iou": 0.8685555981620652,
+    "cache": "data\\revision_v15\\kitti\\references\\007193_02.npz"
+  },
+  {
+    "frame": "007193",
+    "object_id": 3,
+    "box": [
+      179,
+      170,
+      283,
+      274
+    ],
+    "mask_pixels": 2667,
+    "reference_pixels": 32,
+    "detector_score": 0.9941123127937317,
+    "box_iou": 0.8900083559054506,
+    "cache": "data\\revision_v15\\kitti\\references\\007193_03.npz"
+  },
+  {
+    "frame": "007271",
+    "object_id": 0,
+    "box": [
+      796,
+      43,
+      1159,
+      406
+    ],
+    "mask_pixels": 21524,
+    "reference_pixels": 1265,
+    "detector_score": 0.9970526695251465,
+    "box_iou": 0.8870744818160322,
+    "cache": "data\\revision_v15\\kitti\\references\\007271_00.npz"
+  },
+  {
+    "frame": "007322",
+    "object_id": 0,
+    "box": [
+      579,
+      79,
+      871,
+      370
+    ],
+    "mask_pixels": 15060,
+    "reference_pixels": 1298,
+    "detector_score": 0.9907878041267395,
+    "box_iou": 0.9227434938546696,
+    "cache": "data\\revision_v15\\kitti\\references\\007322_00.npz"
+  },
+  {
+    "frame": "007349",
+    "object_id": 1,
+    "box": [
+      751,
+      108,
+      1049,
+      405
+    ],
+    "mask_pixels": 24996,
+    "reference_pixels": 1103,
+    "detector_score": 0.9967963099479675,
+    "box_iou": 0.8123044288442423,
+    "cache": "data\\revision_v15\\kitti\\references\\007349_01.npz"
+  },
+  {
+    "frame": "007349",
+    "object_id": 2,
+    "box": [
+      518,
+      150,
+      592,
+      224
+    ],
+    "mask_pixels": 2258,
+    "reference_pixels": 132,
+    "detector_score": 0.9680554270744324,
+    "box_iou": 0.8866630886185543,
+    "cache": "data\\revision_v15\\kitti\\references\\007349_02.npz"
+  },
+  {
+    "frame": "007394",
+    "object_id": 3,
+    "box": [
+      382,
+      164,
+      527,
+      309
+    ],
+    "mask_pixels": 6371,
+    "reference_pixels": 451,
+    "detector_score": 0.9948781728744507,
+    "box_iou": 0.7822426274702718,
+    "cache": "data\\revision_v15\\kitti\\references\\007394_03.npz"
+  },
+  {
+    "frame": "007394",
+    "object_id": 10,
+    "box": [
+      644,
+      164,
+      723,
+      243
+    ],
+    "mask_pixels": 2506,
+    "reference_pixels": 162,
+    "detector_score": 0.9298257231712341,
+    "box_iou": 0.876514645501494,
+    "cache": "data\\revision_v15\\kitti\\references\\007394_10.npz"
+  },
+  {
+    "frame": "007394",
+    "object_id": 13,
+    "box": [
+      146,
+      138,
+      266,
+      258
+    ],
+    "mask_pixels": 2859,
+    "reference_pixels": 134,
+    "detector_score": 0.9863961935043335,
+    "box_iou": 0.8627051138024777,
+    "cache": "data\\revision_v15\\kitti\\references\\007394_13.npz"
+  },
+  {
+    "frame": "007401",
+    "object_id": 1,
+    "box": [
+      445,
+      167,
+      534,
+      256
+    ],
+    "mask_pixels": 3302,
+    "reference_pixels": 250,
+    "detector_score": 0.995517909526825,
+    "box_iou": 0.8977838210723253,
+    "cache": "data\\revision_v15\\kitti\\references\\007401_01.npz"
+  },
+  {
+    "frame": "007401",
+    "object_id": 2,
+    "box": [
+      687,
+      171,
+      769,
+      253
+    ],
+    "mask_pixels": 2357,
+    "reference_pixels": 163,
+    "detector_score": 0.9831585884094238,
+    "box_iou": 0.7015559723686945,
+    "cache": "data\\revision_v15\\kitti\\references\\007401_02.npz"
+  },
+  {
+    "frame": "007401",
+    "object_id": 3,
+    "box": [
+      653,
+      176,
+      715,
+      238
+    ],
+    "mask_pixels": 1570,
+    "reference_pixels": 110,
+    "detector_score": 0.976302981376648,
+    "box_iou": 0.6691428514523187,
+    "cache": "data\\revision_v15\\kitti\\references\\007401_03.npz"
+  },
+  {
+    "frame": "007401",
+    "object_id": 7,
+    "box": [
+      706,
+      141,
+      895,
+      330
+    ],
+    "mask_pixels": 11789,
+    "reference_pixels": 881,
+    "detector_score": 0.9958139061927795,
+    "box_iou": 0.8530315347374576,
+    "cache": "data\\revision_v15\\kitti\\references\\007401_07.npz"
+  },
+  {
+    "frame": "007411",
+    "object_id": 0,
+    "box": [
+      243,
+      135,
+      510,
+      403
+    ],
+    "mask_pixels": 24005,
+    "reference_pixels": 1465,
+    "detector_score": 0.9987003803253174,
+    "box_iou": 0.8451977707975301,
+    "cache": "data\\revision_v15\\kitti\\references\\007411_00.npz"
+  },
+  {
+    "frame": "007411",
+    "object_id": 2,
+    "box": [
+      710,
+      158,
+      877,
+      324
+    ],
+    "mask_pixels": 7705,
+    "reference_pixels": 330,
+    "detector_score": 0.9879363179206848,
+    "box_iou": 0.6094636266483522,
+    "cache": "data\\revision_v15\\kitti\\references\\007411_02.npz"
+  },
+  {
+    "frame": "007411",
+    "object_id": 3,
+    "box": [
+      488,
+      175,
+      562,
+      249
+    ],
+    "mask_pixels": 2082,
+    "reference_pixels": 154,
+    "detector_score": 0.9914212822914124,
+    "box_iou": 0.8282574004874539,
+    "cache": "data\\revision_v15\\kitti\\references\\007411_03.npz"
+  },
+  {
+    "frame": "007411",
+    "object_id": 4,
+    "box": [
+      646,
+      167,
+      726,
+      247
+    ],
+    "mask_pixels": 2352,
+    "reference_pixels": 68,
+    "detector_score": 0.9911642074584961,
+    "box_iou": 0.8066821110087169,
+    "cache": "data\\revision_v15\\kitti\\references\\007411_04.npz"
+  },
+  {
+    "frame": "007442",
+    "object_id": 0,
+    "box": [
+      382,
+      148,
+      525,
+      291
+    ],
+    "mask_pixels": 7461,
+    "reference_pixels": 637,
+    "detector_score": 0.9975937008857727,
+    "box_iou": 0.894394813054996,
+    "cache": "data\\revision_v15\\kitti\\references\\007442_00.npz"
+  },
+  {
+    "frame": "007442",
+    "object_id": 1,
+    "box": [
+      731,
+      136,
+      916,
+      321
+    ],
+    "mask_pixels": 12379,
+    "reference_pixels": 820,
+    "detector_score": 0.9921521544456482,
+    "box_iou": 0.9145300558785694,
+    "cache": "data\\revision_v15\\kitti\\references\\007442_01.npz"
+  },
+  {
+    "frame": "007442",
+    "object_id": 2,
+    "box": [
+      685,
+      164,
+      783,
+      262
+    ],
+    "mask_pixels": 3909,
+    "reference_pixels": 286,
+    "detector_score": 0.992782711982727,
+    "box_iou": 0.680628870892693,
+    "cache": "data\\revision_v15\\kitti\\references\\007442_02.npz"
+  },
+  {
+    "frame": "007474",
+    "object_id": 0,
+    "box": [
+      552,
+      146,
+      720,
+      314
+    ],
+    "mask_pixels": 7987,
+    "reference_pixels": 647,
+    "detector_score": 0.9963976740837097,
+    "box_iou": 0.8470086342926386,
+    "cache": "data\\revision_v15\\kitti\\references\\007474_00.npz"
+  },
+  {
+    "frame": "007474",
+    "object_id": 2,
+    "box": [
+      758,
+      166,
+      852,
+      259
+    ],
+    "mask_pixels": 3403,
+    "reference_pixels": 275,
+    "detector_score": 0.9898887276649475,
+    "box_iou": 0.830604216826859,
+    "cache": "data\\revision_v15\\kitti\\references\\007474_02.npz"
+  },
+  {
+    "frame": "007474",
+    "object_id": 3,
+    "box": [
+      681,
+      177,
+      757,
+      254
+    ],
+    "mask_pixels": 2494,
+    "reference_pixels": 216,
+    "detector_score": 0.9884085059165955,
+    "box_iou": 0.5620660054598021,
+    "cache": "data\\revision_v15\\kitti\\references\\007474_03.npz"
+  }
+]

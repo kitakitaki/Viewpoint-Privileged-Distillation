@@ -1,0 +1,6 @@
+{
+  "runs\\depth_anything_v14\\strong_prior\\studentD_seed42\\best.pt": "0ab1334b83919949358166f9018a79830bbce2fff0b20f918f0a3ff6ac925670",
+  "runs\\depth_anything_v14\\strong_prior\\direct_seed42\\best.pt": "2281e24e4259b2bfb374dc8d7d97ff9391ce6f23432308a5ebe200929f1a203e",
+  "runs\\depth_anything_v14\\strong_prior\\studentB_seed42\\best.pt": "7f35a97b7ace85bb5a71867ef2d99066b97884c3a775a925a322dcc8c97a0ca0",
+  "runs\\depth_anything_v14\\strong_prior\\aux_real_seed42\\best.pt": "e95a036a3c01b17baa6bf467f751c9ab06c7e73c4fcc1fb62ca345059de5b7e2"
+}

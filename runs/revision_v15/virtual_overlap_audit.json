@@ -1,0 +1,20 @@
+{
+  "official_training_rows": 19559,
+  "parsed_unique_frames": 19559,
+  "source_sha256": "337d29f26a73361a0e50fef1e6601bdbc553fcaca947843dc91dbff88a9ea81c",
+  "overlaps": {
+    "train": {
+      "frames": 950,
+      "exact_overlap": 860
+    },
+    "val": {
+      "frames": 339,
+      "exact_overlap": 314
+    },
+    "test": {
+      "frames": 837,
+      "exact_overlap": 772
+    }
+  },
+  "interpretation": "Scene20 is a held-out scene for our ResNet-18 road training, but a seen-scene diagnostic for the released DA metric prior and refiners on that prior"
+}

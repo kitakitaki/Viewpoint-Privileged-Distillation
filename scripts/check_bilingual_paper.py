@@ -20,8 +20,9 @@ def table_values(text):
         rows = []
         for line in body.split(r"\\"):
             cells = [cell.strip() for cell in line.replace(r"\hline", "").split("&")]
-            if len(cells) == 5 and all(re.fullmatch(r"\d+\.\d+", c) for c in cells[1:]):
-                rows.append(cells[1:])
+            values = [number for cell in cells for number in re.findall(r"\d+\.\d+", cell)]
+            if len(values) >= 2:
+                rows.append(values)
         tables[label] = rows
     return tables
 
@@ -37,10 +38,12 @@ def bibliography(text):
 def main():
     root = Path("manuscript")
     english, chinese = root / "paper.tex", root / "chinese/paper_zh.tex"
-    texts = [
-        active_text(p.read_text(encoding="utf-8")).split(r"\begin{document}", 1)[1]
-        for p in (english, chinese)
-    ]
+    texts = []
+    for path in (english, chinese):
+        source = path.read_text(encoding="utf-8")
+        source = re.sub(r"\\input\{(tables/[^}]+)\}",
+                        lambda m: (path.parent / m[1]).read_text(encoding="utf-8"), source)
+        texts.append(active_text(source).split(r"\begin{document}", 1)[1])
     equations = [
         [
             re.sub(r"\s+", "", e)
@@ -66,17 +69,38 @@ def main():
     # Compare each table in place, so a swapped number cannot pass a global count.
     tables = [table_values(t) for t in texts]
     assert tables[0] == tables[1], "Table values or row order differ"
-    records_path = Path("runs/paper_consolidation/paper_tables.json")
+    records_path = Path("runs/revision_v15/paper_tables.json")
     records = json.loads(records_path.read_text(encoding="utf-8"))
-    for label, base in (("tab:weak-main", "resnet18"), ("tab:strong-main", "da")):
+    main_methods = ("base", "direct", "student0", "angle", "real")
+    def formatted(value, digits):
+        numbers = [f'{value["mean"]:.{digits}f}']
+        if value["sample_sd"] is not None:
+            numbers.append(f'{value["sample_sd"]:.{digits}f}')
+        return numbers
+    for label, base in (("tab:weak-main", "weak"), ("tab:strong-main", "da")):
         expected = []
-        for kind in ("base", "direct", "student0", "student_angle", "real"):
+        for kind in main_methods:
             row = []
-            for split in ("dense", "kitti"):
-                scores = records["results"][base][split][kind]
-                row += [f'{scores["absolute_mae_m"]:.3f}', f'{scores["shape_mae_m"]:.4f}']
+            scores = records["results"][base]["kitti_pred"][kind]
+            for metric, digits in (("absolute_mae_m", 3), ("shape_mae_m", 4), ("mean_depth_mae_m", 3)):
+                row += formatted(scores[metric], digits)
             expected.append(row)
         assert tables[0][label] == expected, f"Table differs from experiment record: {label}"
+    expected = []
+    for base in ("weak", "da"):
+        for kind in main_methods[1:]:
+            row = []
+            for source in ("gt", "pred"):
+                row += formatted(records["results"][base]["scene20_"+source][kind]["shape_mae_m"], 4)
+            expected.append(row)
+    assert tables[0]["tab:mask-source"] == expected
+    expected = []
+    for kind in ("angle", "aux_none", "aux_road", "raw", "real_no_angle", "real"):
+        row = []
+        for base in ("weak", "da"):
+            row += formatted(records["results"][base]["kitti_pred"][kind]["shape_mae_m"], 4)
+        expected.append(row)
+    assert tables[0]["tab:aux-controls"] == expected
 
     references = [bibliography(t) for t in texts]
     assert references[0] == references[1], "Bibliography entries differ"
@@ -93,7 +117,7 @@ def main():
         items = {}
         for block in re.findall(r"\\begin\{figure\*?\}.*?\\end\{figure\*?\}", text, re.S):
             label = re.search(r"\\label\{([^}]+)\}", block)[1]
-            path = re.search(r"\\includegraphics(?:\[[^]]*\])?\{([^}]+)\}", block)[1]
+            path = re.search(r"\\(?:includegraphics(?:\[[^]]*\])?|input)\{([^}]+)\}", block)[1]
             items[label] = re.sub(r"_(en|zh)(?=\.)", "", Path(path).name)
         figures.append(items)
         keywords = re.search(r"\\keywords\{([^}]+)\}", text)[1]

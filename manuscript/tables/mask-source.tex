@@ -1,0 +1,21 @@
+\begin{table}[H]
+\centering
+\caption{Paired Scene20 mask-source control (shape MAE/m, mean$\pm$sample SD). R18 is scene-held-out; DA is a seen-scene diagnostic. Both inputs use the same 3287 observations and reference pixels.}
+\label{tab:mask-source}
+\footnotesize
+\setlength{\tabcolsep}{2pt}
+\begin{tabular}{llrr}
+\hline
+Prior & Method & GT mask & Pred. mask \\
+\hline
+R18 & Direct & $0.2910\pm0.0111$ & $0.3072\pm0.0093$ \\
+R18 & $T_{\varnothing}$ KD & $0.2937\pm0.0136$ & $0.3032\pm0.0064$ \\
+R18 & $T_\alpha$ KD & $0.2886\pm0.0182$ & $0.2974\pm0.0108$ \\
+R18 & Angle + real & $0.2834\pm0.0165$ & $0.2936\pm0.0105$ \\
+DA & Direct & $0.3075\pm0.0054$ & $0.3270\pm0.0096$ \\
+DA & $T_{\varnothing}$ KD & $0.3139\pm0.0090$ & $0.3333\pm0.0030$ \\
+DA & $T_\alpha$ KD & $0.3094\pm0.0034$ & $0.3302\pm0.0060$ \\
+DA & Angle + real & $0.3060\pm0.0042$ & $0.3274\pm0.0068$ \\
+\hline
+\end{tabular}
+\end{table}

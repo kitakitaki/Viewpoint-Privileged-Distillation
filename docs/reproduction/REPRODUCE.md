@@ -1,5 +1,11 @@
 # Reproduce the paper
 
+The current manuscript uses the audited revision. Follow
+[AUDITED_REVISION.md](AUDITED_REVISION.md) after the shared environment and raw
+Virtual KITTI/3DRealCar preparation below. Use run current and tables --revision.
+The earlier 627-observation protocol documented here remains available as an
+archive; its KITTI numbers are superseded in the manuscript.
+
 Run commands from the repository root. Use Python 3.10 and the pinned environment
 in environment.yml or requirements.txt. Training uses CUDA. The reference
 environment was PyTorch 2.5.1, CUDA 12.1 and an NVIDIA RTX 4060 Laptop GPU.

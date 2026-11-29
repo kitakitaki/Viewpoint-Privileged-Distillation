@@ -19,22 +19,29 @@ Only standard Python is required for this command:
 
     git clone https://github.com/kitakitaki/Viewpoint-Privileged-Distillation.git
     cd Viewpoint-Privileged-Distillation
-    python reproduce.py tables --output artifacts/reported-tables
+    python reproduce.py tables --revision --output artifacts/reported-tables
 
 It exports the archived paper results to CSV. To train and evaluate new models,
 follow the pipeline below.
 
 | Method | ResNet-18 KITTI shape MAE/m | DA-V2 Base KITTI shape MAE/m |
 |---|---:|---:|
-| Prior only | 1.3850 | 1.2888 |
-| Direct supervision | 0.3346 | 0.3988 |
-| T₀ distillation | 0.3356 | 0.3972 |
-| Tα distillation | 0.3313 | 0.4011 |
-| Tα + 3DRealCar | 0.3256 | 0.3962 |
+| Prior only | 1.4161 | 1.3207 |
+| Direct supervision | 0.3515 ± 0.0083 | 0.4126 ± 0.0092 |
+| Angle-free teacher distillation | 0.3512 ± 0.0058 | 0.4110 ± 0.0052 |
+| Angle teacher distillation | 0.3472 ± 0.0050 | 0.4146 ± 0.0101 |
+| Angle + reprojected 3DRealCar | 0.3426 ± 0.0037 | 0.4103 ± 0.0080 |
 
-These are native-image, vehicle-equal means over the same 627 KITTI observations,
-with three training runs for learned methods. Main results disable the shared
-distance module. See [all table values and provenance](runs/paper_consolidation/paper_tables.json).
+These are native-image, vehicle-equal means ± sample SD over three refiner seeds
+on the same **540 observations / 228 images** from a newly fixed 400-image cohort.
+All released DA metric-validation drives and both previously evaluated cohorts
+are excluded. Both datasets now use the same frozen Mask R-CNN input source;
+Scene20 additionally compares GT/predicted masks on paired observations.
+The ResNet-18 angle-only interval includes zero; the DA no-angle-label real-data
+control reaches 0.4086 ± 0.0061 m. Absolute and mean-depth errors are reported
+separately. See [the audit and full controls](runs/revision_v15/README_中文.md),
+[metrics and intervals](runs/revision_v15/paper_tables.json) and
+[per-seed CSV](runs/revision_v15/per_seed_metrics.csv).
 
 ## Install
 
@@ -62,24 +69,29 @@ Obtain the official datasets and prepare their fixed selections:
 
     python reproduce.py prepare-vkitti --workspace workspaces/paper --archives /path/to/vkitti-archives
     python reproduce.py prepare-realcar --workspace workspaces/paper --hq200 /path/to/HQ200.zip
-    python reproduce.py prepare-kitti --workspace workspaces/paper
 
 Dataset links, archive names, storage and stage inputs/outputs are documented in
 the [reproduction guide](docs/reproduction/REPRODUCE.md).
 The 3DRealCar command uses the HQ200 archive downloaded through the authors' portal.
-KITTI also accepts a local archive directory with --archives.
+The revision stage fetches the audited KITTI cohort automatically. To reuse local
+object archives, prepare it first with:
+
+    python reproduce.py prepare-kitti --workspace workspaces/paper --revision --archives /path/to/kitti-archives
 
 Run the fixed recipe:
 
-    python reproduce.py run all --workspace workspaces/paper --dry-run
-    python reproduce.py run all --workspace workspaces/paper
-    python reproduce.py tables --workspace workspaces/paper --output artifacts/new-tables
+    python reproduce.py run current --workspace workspaces/paper --dry-run
+    python reproduce.py run current --workspace workspaces/paper
+    python reproduce.py tables --revision --workspace workspaces/paper --output artifacts/new-tables
 
 The pipeline prepares both priors, trains paired teachers and matched students,
-reprojects real RGB-D, evaluates at native pixels and generates the two main tables.
+reprojects real RGB-D, runs the new auxiliary controls and mask-source comparisons,
+evaluates the audited cohort and generates all four paper tables.
 Seeds are 42, 7 and 123. The original full-image depth prior trains for 12 epochs;
 teacher/student/adaptation stages use the recorded 15-epoch recipes.
 For individual stages and resume behavior, see the full guide.
+The run-all recipe and table replay without --revision retain the earlier protocol
+for provenance. The current recipe skips its superseded KITTI evaluations.
 
 ## Inference
 
@@ -98,10 +110,12 @@ Refiner weights are produced by the training stages and are not included as Git 
 | Path | Purpose |
 |---|---|
 | reproduce.py / reproduction/ | Public CLI, independent workspaces, raw-data preparation and inference |
+| revision/ | Split audits, matched mask evaluation, auxiliary controls and paired uncertainty |
 | scripts/ | Original models, losses, renderer and native-pixel evaluators |
 | data/manifests/ | Fixed road frames, vehicle crops and splits |
 | runs/ | Recorded metrics, derived geometry annotations, protocols and frozen sources |
-| runs/paper_consolidation/ | Current paper's two native-pixel tables and per-vehicle weak-prior results |
+| runs/paper_consolidation/ | Archived pre-audit tables and original per-vehicle weak-prior results |
+| runs/revision_v15/ | Revised main tables, 540-car cohort, mask controls and per-seed records |
 | third_party/depth_anything_v2/ | Pinned official metric-depth implementation and upstream license |
 | tests/ | Lightweight packaging and selection checks |
 | manuscript/ | English and Chinese sources, figures and reading copies |

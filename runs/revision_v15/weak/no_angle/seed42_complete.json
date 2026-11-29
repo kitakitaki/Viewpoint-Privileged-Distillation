@@ -1,0 +1,7 @@
+{
+  "tag": "rays_real_l0.1_base0.0003_seed42_kdB_norays_initB",
+  "seed": 42,
+  "source": "real",
+  "initial_shape_mae_m": 0.2601673864090263,
+  "best_shape_mae_m": 0.17422242601537824
+}

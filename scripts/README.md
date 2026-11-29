@@ -1,6 +1,7 @@
 # 代码入口
 
 公共复现入口为根目录reproduce.py，完整流程见[复现说明](../docs/reproduction/REPRODUCE_zh.md)。
+当前论文的审计后评价、掩码对照、辅助消融与配对统计在revision目录，运行run current，读取tables --revision。
 下列版本号对应原始实现和历史实验，不需要逐一运行所有探索方案。公共流程只调度最终方案。
 
 命令从项目根目录运行，研究环境为 `D:\Ananconda\envs\sdc-depth\python.exe`。

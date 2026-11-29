@@ -1,0 +1,18 @@
+\begin{table}[H]
+\centering
+\caption{Depth Anything V2 Base on the audited KITTI cohort (metres, mean$\pm$sample SD over three refiner runs).}
+\label{tab:strong-main}
+\footnotesize
+\setlength{\tabcolsep}{2pt}
+\begin{tabular}{lrrr}
+\hline
+Method & Abs. MAE & Shape MAE & Mean MAE \\
+\hline
+Prior & $2.272$ & $1.3207$ & $2.142$ \\
+Direct & $2.399\pm0.005$ & $0.4126\pm0.0092$ & $2.348\pm0.006$ \\
+$T_{\varnothing}$ KD & $2.396\pm0.002$ & $0.4110\pm0.0052$ & $2.347\pm0.002$ \\
+$T_\alpha$ KD & $2.395\pm0.002$ & $0.4146\pm0.0101$ & $2.346\pm0.003$ \\
+Angle + real & $2.394\pm0.003$ & $0.4103\pm0.0080$ & $2.345\pm0.003$ \\
+\hline
+\end{tabular}
+\end{table}

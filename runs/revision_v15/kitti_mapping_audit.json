@@ -1,0 +1,6445 @@
+{
+  "sources": {
+    "third_party\\depth_anything_v2\\metric_depth\\dataset\\splits\\kitti\\val.txt": "ff4404a257bab8dbe5949f680033731b57b5f1ebe19a13b0d6fb294e0835df2f",
+    "runs\\revision_v15\\audit_sources\\train_mapping.txt": "ca9a80524adbfbebc3179987e70a8dab1488a88ba368e77715d561c901196a54",
+    "runs\\revision_v15\\audit_sources\\train_rand.txt": "0976b8b4f876f538010a9690249b60c0766d852e23acd5e07b4c3e0bd70f305f"
+  },
+  "official_validation_images": 652,
+  "official_validation_drives": [
+    "2011_09_26_drive_0002_sync",
+    "2011_09_26_drive_0009_sync",
+    "2011_09_26_drive_0013_sync",
+    "2011_09_26_drive_0020_sync",
+    "2011_09_26_drive_0023_sync",
+    "2011_09_26_drive_0027_sync",
+    "2011_09_26_drive_0029_sync",
+    "2011_09_26_drive_0036_sync",
+    "2011_09_26_drive_0046_sync",
+    "2011_09_26_drive_0048_sync",
+    "2011_09_26_drive_0052_sync",
+    "2011_09_26_drive_0056_sync",
+    "2011_09_26_drive_0059_sync",
+    "2011_09_26_drive_0064_sync",
+    "2011_09_26_drive_0084_sync",
+    "2011_09_26_drive_0086_sync",
+    "2011_09_26_drive_0093_sync",
+    "2011_09_26_drive_0096_sync",
+    "2011_09_26_drive_0101_sync",
+    "2011_09_26_drive_0106_sync",
+    "2011_09_26_drive_0117_sync",
+    "2011_09_28_drive_0002_sync",
+    "2011_09_29_drive_0071_sync",
+    "2011_09_30_drive_0016_sync",
+    "2011_09_30_drive_0018_sync",
+    "2011_09_30_drive_0027_sync",
+    "2011_10_03_drive_0027_sync",
+    "2011_10_03_drive_0047_sync"
+  ],
+  "old_frame_count": 400,
+  "old_exact_overlap": 12,
+  "old_drive_overlap": 198,
+  "old_rows": [
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0056_sync",
+      "raw_frame": 267,
+      "frame": "000009",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0061_sync",
+      "raw_frame": 21,
+      "frame": "000026",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0095_sync",
+      "raw_frame": 190,
+      "frame": "000062",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_29",
+      "drive": "2011_09_29_drive_0071_sync",
+      "raw_frame": 153,
+      "frame": "000076",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_29",
+      "drive": "2011_09_29_drive_0004_sync",
+      "raw_frame": 195,
+      "frame": "000083",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0022_sync",
+      "raw_frame": 195,
+      "frame": "000116",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0061_sync",
+      "raw_frame": 207,
+      "frame": "000136",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0028_sync",
+      "raw_frame": 72,
+      "frame": "000141",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0009_sync",
+      "raw_frame": 91,
+      "frame": "000161",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0032_sync",
+      "raw_frame": 253,
+      "frame": "000168",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0091_sync",
+      "raw_frame": 97,
+      "frame": "000177",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0084_sync",
+      "raw_frame": 256,
+      "frame": "000178",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0023_sync",
+      "raw_frame": 301,
+      "frame": "000181",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0023_sync",
+      "raw_frame": 148,
+      "frame": "000213",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0046_sync",
+      "raw_frame": 62,
+      "frame": "000215",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0061_sync",
+      "raw_frame": 131,
+      "frame": "000244",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0174_sync",
+      "raw_frame": 47,
+      "frame": "000263",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0037_sync",
+      "raw_frame": 68,
+      "frame": "000317",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0064_sync",
+      "raw_frame": 319,
+      "frame": "000321",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0051_sync",
+      "raw_frame": 13,
+      "frame": "000367",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0023_sync",
+      "raw_frame": 277,
+      "frame": "000393",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0101_sync",
+      "raw_frame": 392,
+      "frame": "000394",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0014_sync",
+      "raw_frame": 63,
+      "frame": "000413",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0020_sync",
+      "raw_frame": 66,
+      "frame": "000435",
+      "exact_validation_overlap": true,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0104_sync",
+      "raw_frame": 240,
+      "frame": "000445",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0002_sync",
+      "raw_frame": 328,
+      "frame": "000453",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0117_sync",
+      "raw_frame": 410,
+      "frame": "000458",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0032_sync",
+      "raw_frame": 306,
+      "frame": "000503",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0036_sync",
+      "raw_frame": 455,
+      "frame": "000547",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0096_sync",
+      "raw_frame": 270,
+      "frame": "000556",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_29",
+      "drive": "2011_09_29_drive_0071_sync",
+      "raw_frame": 286,
+      "frame": "000571",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0032_sync",
+      "raw_frame": 110,
+      "frame": "000610",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0061_sync",
+      "raw_frame": 355,
+      "frame": "000616",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_10_03",
+      "drive": "2011_10_03_drive_0047_sync",
+      "raw_frame": 597,
+      "frame": "000647",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0056_sync",
+      "raw_frame": 133,
+      "frame": "000652",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_29",
+      "drive": "2011_09_29_drive_0071_sync",
+      "raw_frame": 61,
+      "frame": "000679",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0023_sync",
+      "raw_frame": 273,
+      "frame": "000691",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0018_sync",
+      "raw_frame": 220,
+      "frame": "000715",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0117_sync",
+      "raw_frame": 130,
+      "frame": "000719",
+      "exact_validation_overlap": true,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0057_sync",
+      "raw_frame": 25,
+      "frame": "000726",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0014_sync",
+      "raw_frame": 122,
+      "frame": "000792",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0015_sync",
+      "raw_frame": 140,
+      "frame": "000799",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_10_03",
+      "drive": "2011_10_03_drive_0047_sync",
+      "raw_frame": 496,
+      "frame": "000850",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0015_sync",
+      "raw_frame": 72,
+      "frame": "000886",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0101_sync",
+      "raw_frame": 608,
+      "frame": "000893",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_29",
+      "drive": "2011_09_29_drive_0071_sync",
+      "raw_frame": 836,
+      "frame": "000923",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0117_sync",
+      "raw_frame": 139,
+      "frame": "000927",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0104_sync",
+      "raw_frame": 108,
+      "frame": "000936",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0101_sync",
+      "raw_frame": 764,
+      "frame": "000940",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0061_sync",
+      "raw_frame": 121,
+      "frame": "000945",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0018_sync",
+      "raw_frame": 76,
+      "frame": "000962",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0009_sync",
+      "raw_frame": 215,
+      "frame": "000963",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0064_sync",
+      "raw_frame": 447,
+      "frame": "000969",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_10_03",
+      "drive": "2011_10_03_drive_0047_sync",
+      "raw_frame": 57,
+      "frame": "000985",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0001_sync",
+      "raw_frame": 78,
+      "frame": "001028",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0051_sync",
+      "raw_frame": 233,
+      "frame": "001060",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0101_sync",
+      "raw_frame": 720,
+      "frame": "001063",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0082_sync",
+      "raw_frame": 61,
+      "frame": "001088",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0096_sync",
+      "raw_frame": 225,
+      "frame": "001112",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0039_sync",
+      "raw_frame": 136,
+      "frame": "001116",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0009_sync",
+      "raw_frame": 25,
+      "frame": "001139",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0101_sync",
+      "raw_frame": 366,
+      "frame": "001173",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0053_sync",
+      "raw_frame": 60,
+      "frame": "001191",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0023_sync",
+      "raw_frame": 270,
+      "frame": "001222",
+      "exact_validation_overlap": true,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0032_sync",
+      "raw_frame": 88,
+      "frame": "001257",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0022_sync",
+      "raw_frame": 783,
+      "frame": "001265",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0084_sync",
+      "raw_frame": 359,
+      "frame": "001280",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0056_sync",
+      "raw_frame": 259,
+      "frame": "001341",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0101_sync",
+      "raw_frame": 759,
+      "frame": "001345",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_10_03",
+      "drive": "2011_10_03_drive_0047_sync",
+      "raw_frame": 720,
+      "frame": "001347",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0022_sync",
+      "raw_frame": 233,
+      "frame": "001365",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0084_sync",
+      "raw_frame": 210,
+      "frame": "001371",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0101_sync",
+      "raw_frame": 929,
+      "frame": "001407",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0101_sync",
+      "raw_frame": 801,
+      "frame": "001424",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0096_sync",
+      "raw_frame": 213,
+      "frame": "001425",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0096_sync",
+      "raw_frame": 189,
+      "frame": "001440",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0113_sync",
+      "raw_frame": 48,
+      "frame": "001441",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_10_03",
+      "drive": "2011_10_03_drive_0047_sync",
+      "raw_frame": 455,
+      "frame": "001446",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0101_sync",
+      "raw_frame": 187,
+      "frame": "001471",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0093_sync",
+      "raw_frame": 80,
+      "frame": "001478",
+      "exact_validation_overlap": true,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_29",
+      "drive": "2011_09_29_drive_0004_sync",
+      "raw_frame": 328,
+      "frame": "001500",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0045_sync",
+      "raw_frame": 4,
+      "frame": "001589",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0087_sync",
+      "raw_frame": 458,
+      "frame": "001601",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_10_03",
+      "drive": "2011_10_03_drive_0047_sync",
+      "raw_frame": 189,
+      "frame": "001603",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0091_sync",
+      "raw_frame": 93,
+      "frame": "001644",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0036_sync",
+      "raw_frame": 18,
+      "frame": "001651",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0057_sync",
+      "raw_frame": 178,
+      "frame": "001659",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0106_sync",
+      "raw_frame": 210,
+      "frame": "001661",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_29",
+      "drive": "2011_09_29_drive_0004_sync",
+      "raw_frame": 291,
+      "frame": "001679",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0015_sync",
+      "raw_frame": 226,
+      "frame": "001686",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_29",
+      "drive": "2011_09_29_drive_0071_sync",
+      "raw_frame": 49,
+      "frame": "001713",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0101_sync",
+      "raw_frame": 803,
+      "frame": "001750",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0059_sync",
+      "raw_frame": 55,
+      "frame": "001763",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0056_sync",
+      "raw_frame": 165,
+      "frame": "001792",
+      "exact_validation_overlap": true,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0056_sync",
+      "raw_frame": 272,
+      "frame": "001803",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0028_sync",
+      "raw_frame": 306,
+      "frame": "001810",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0185_sync",
+      "raw_frame": 41,
+      "frame": "001819",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0117_sync",
+      "raw_frame": 545,
+      "frame": "001821",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0117_sync",
+      "raw_frame": 258,
+      "frame": "001830",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0209_sync",
+      "raw_frame": 79,
+      "frame": "001846",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0032_sync",
+      "raw_frame": 166,
+      "frame": "001890",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0104_sync",
+      "raw_frame": 246,
+      "frame": "001908",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0035_sync",
+      "raw_frame": 108,
+      "frame": "001939",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0043_sync",
+      "raw_frame": 119,
+      "frame": "001971",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0001_sync",
+      "raw_frame": 51,
+      "frame": "001974",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0014_sync",
+      "raw_frame": 157,
+      "frame": "001978",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0086_sync",
+      "raw_frame": 120,
+      "frame": "001983",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0014_sync",
+      "raw_frame": 238,
+      "frame": "002021",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0032_sync",
+      "raw_frame": 265,
+      "frame": "002046",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0056_sync",
+      "raw_frame": 118,
+      "frame": "002070",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_29",
+      "drive": "2011_09_29_drive_0004_sync",
+      "raw_frame": 273,
+      "frame": "002072",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0035_sync",
+      "raw_frame": 26,
+      "frame": "002077",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0039_sync",
+      "raw_frame": 58,
+      "frame": "002103",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0036_sync",
+      "raw_frame": 237,
+      "frame": "002106",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0022_sync",
+      "raw_frame": 99,
+      "frame": "002111",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0056_sync",
+      "raw_frame": 168,
+      "frame": "002114",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0204_sync",
+      "raw_frame": 34,
+      "frame": "002117",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0060_sync",
+      "raw_frame": 18,
+      "frame": "002164",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0093_sync",
+      "raw_frame": 376,
+      "frame": "002200",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0096_sync",
+      "raw_frame": 179,
+      "frame": "002203",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0002_sync",
+      "raw_frame": 17,
+      "frame": "002245",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0121_sync",
+      "raw_frame": 43,
+      "frame": "002247",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0104_sync",
+      "raw_frame": 8,
+      "frame": "002285",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0022_sync",
+      "raw_frame": 119,
+      "frame": "002306",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0056_sync",
+      "raw_frame": 105,
+      "frame": "002311",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0009_sync",
+      "raw_frame": 262,
+      "frame": "002332",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0023_sync",
+      "raw_frame": 26,
+      "frame": "002340",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_10_03",
+      "drive": "2011_10_03_drive_0047_sync",
+      "raw_frame": 205,
+      "frame": "002341",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0015_sync",
+      "raw_frame": 51,
+      "frame": "002377",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0057_sync",
+      "raw_frame": 163,
+      "frame": "002395",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_10_03",
+      "drive": "2011_10_03_drive_0047_sync",
+      "raw_frame": 438,
+      "frame": "002486",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0070_sync",
+      "raw_frame": 205,
+      "frame": "002499",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0019_sync",
+      "raw_frame": 324,
+      "frame": "002512",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0061_sync",
+      "raw_frame": 69,
+      "frame": "002513",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0084_sync",
+      "raw_frame": 325,
+      "frame": "002573",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0061_sync",
+      "raw_frame": 547,
+      "frame": "002582",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0056_sync",
+      "raw_frame": 275,
+      "frame": "002587",
+      "exact_validation_overlap": true,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0039_sync",
+      "raw_frame": 361,
+      "frame": "002590",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_29",
+      "drive": "2011_09_29_drive_0004_sync",
+      "raw_frame": 311,
+      "frame": "002592",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0101_sync",
+      "raw_frame": 914,
+      "frame": "002598",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0098_sync",
+      "raw_frame": 14,
+      "frame": "002671",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0057_sync",
+      "raw_frame": 309,
+      "frame": "002682",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0028_sync",
+      "raw_frame": 271,
+      "frame": "002759",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0051_sync",
+      "raw_frame": 122,
+      "frame": "002819",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0061_sync",
+      "raw_frame": 407,
+      "frame": "002852",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0022_sync",
+      "raw_frame": 113,
+      "frame": "002856",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0104_sync",
+      "raw_frame": 180,
+      "frame": "002873",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0070_sync",
+      "raw_frame": 52,
+      "frame": "002877",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_29",
+      "drive": "2011_09_29_drive_0071_sync",
+      "raw_frame": 327,
+      "frame": "002892",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0096_sync",
+      "raw_frame": 358,
+      "frame": "002897",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0022_sync",
+      "raw_frame": 290,
+      "frame": "002903",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0013_sync",
+      "raw_frame": 38,
+      "frame": "002910",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0101_sync",
+      "raw_frame": 825,
+      "frame": "002914",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0051_sync",
+      "raw_frame": 167,
+      "frame": "002926",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0117_sync",
+      "raw_frame": 116,
+      "frame": "002929",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0028_sync",
+      "raw_frame": 120,
+      "frame": "002932",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0095_sync",
+      "raw_frame": 154,
+      "frame": "002962",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0015_sync",
+      "raw_frame": 281,
+      "frame": "002965",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0036_sync",
+      "raw_frame": 213,
+      "frame": "002972",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0059_sync",
+      "raw_frame": 104,
+      "frame": "002980",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0022_sync",
+      "raw_frame": 491,
+      "frame": "003022",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0032_sync",
+      "raw_frame": 132,
+      "frame": "003031",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_29",
+      "drive": "2011_09_29_drive_0026_sync",
+      "raw_frame": 61,
+      "frame": "003052",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0018_sync",
+      "raw_frame": 30,
+      "frame": "003070",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0117_sync",
+      "raw_frame": 481,
+      "frame": "003083",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0061_sync",
+      "raw_frame": 493,
+      "frame": "003117",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0014_sync",
+      "raw_frame": 215,
+      "frame": "003129",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0101_sync",
+      "raw_frame": 306,
+      "frame": "003136",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0002_sync",
+      "raw_frame": 19,
+      "frame": "003156",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0019_sync",
+      "raw_frame": 95,
+      "frame": "003158",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0001_sync",
+      "raw_frame": 10,
+      "frame": "003176",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0101_sync",
+      "raw_frame": 107,
+      "frame": "003210",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_29",
+      "drive": "2011_09_29_drive_0071_sync",
+      "raw_frame": 840,
+      "frame": "003233",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0087_sync",
+      "raw_frame": 526,
+      "frame": "003243",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0117_sync",
+      "raw_frame": 442,
+      "frame": "003263",
+      "exact_validation_overlap": true,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0093_sync",
+      "raw_frame": 368,
+      "frame": "003283",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0023_sync",
+      "raw_frame": 180,
+      "frame": "003288",
+      "exact_validation_overlap": true,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0018_sync",
+      "raw_frame": 180,
+      "frame": "003290",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0132_sync",
+      "raw_frame": 63,
+      "frame": "003295",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0051_sync",
+      "raw_frame": 386,
+      "frame": "003360",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0023_sync",
+      "raw_frame": 372,
+      "frame": "003375",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0032_sync",
+      "raw_frame": 43,
+      "frame": "003385",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0101_sync",
+      "raw_frame": 738,
+      "frame": "003403",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0104_sync",
+      "raw_frame": 64,
+      "frame": "003459",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_10_03",
+      "drive": "2011_10_03_drive_0047_sync",
+      "raw_frame": 241,
+      "frame": "003471",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0056_sync",
+      "raw_frame": 236,
+      "frame": "003485",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0096_sync",
+      "raw_frame": 228,
+      "frame": "003512",
+      "exact_validation_overlap": true,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0101_sync",
+      "raw_frame": 321,
+      "frame": "003519",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0002_sync",
+      "raw_frame": 245,
+      "frame": "003527",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0101_sync",
+      "raw_frame": 310,
+      "frame": "003539",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0032_sync",
+      "raw_frame": 112,
+      "frame": "003562",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0014_sync",
+      "raw_frame": 306,
+      "frame": "003580",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0087_sync",
+      "raw_frame": 472,
+      "frame": "003613",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0011_sync",
+      "raw_frame": 105,
+      "frame": "003641",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0095_sync",
+      "raw_frame": 125,
+      "frame": "003677",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0084_sync",
+      "raw_frame": 78,
+      "frame": "003706",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0022_sync",
+      "raw_frame": 789,
+      "frame": "003712",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0001_sync",
+      "raw_frame": 80,
+      "frame": "003717",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0061_sync",
+      "raw_frame": 327,
+      "frame": "003721",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_29",
+      "drive": "2011_09_29_drive_0071_sync",
+      "raw_frame": 53,
+      "frame": "003739",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0101_sync",
+      "raw_frame": 174,
+      "frame": "003751",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0096_sync",
+      "raw_frame": 277,
+      "frame": "003761",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_29",
+      "drive": "2011_09_29_drive_0071_sync",
+      "raw_frame": 400,
+      "frame": "003763",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0019_sync",
+      "raw_frame": 26,
+      "frame": "003789",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0117_sync",
+      "raw_frame": 13,
+      "frame": "003797",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0023_sync",
+      "raw_frame": 152,
+      "frame": "003802",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0101_sync",
+      "raw_frame": 560,
+      "frame": "003809",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_29",
+      "drive": "2011_09_29_drive_0026_sync",
+      "raw_frame": 14,
+      "frame": "003859",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0009_sync",
+      "raw_frame": 23,
+      "frame": "003902",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0101_sync",
+      "raw_frame": 243,
+      "frame": "003916",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0056_sync",
+      "raw_frame": 128,
+      "frame": "003919",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_29",
+      "drive": "2011_09_29_drive_0026_sync",
+      "raw_frame": 117,
+      "frame": "003920",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0106_sync",
+      "raw_frame": 226,
+      "frame": "003921",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0051_sync",
+      "raw_frame": 156,
+      "frame": "003933",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0032_sync",
+      "raw_frame": 220,
+      "frame": "003964",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0059_sync",
+      "raw_frame": 243,
+      "frame": "003973",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0022_sync",
+      "raw_frame": 137,
+      "frame": "004004",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0035_sync",
+      "raw_frame": 54,
+      "frame": "004052",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0036_sync",
+      "raw_frame": 703,
+      "frame": "004076",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0032_sync",
+      "raw_frame": 206,
+      "frame": "004101",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0101_sync",
+      "raw_frame": 54,
+      "frame": "004117",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0093_sync",
+      "raw_frame": 112,
+      "frame": "004171",
+      "exact_validation_overlap": true,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0032_sync",
+      "raw_frame": 232,
+      "frame": "004220",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0046_sync",
+      "raw_frame": 68,
+      "frame": "004231",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0032_sync",
+      "raw_frame": 134,
+      "frame": "004278",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0022_sync",
+      "raw_frame": 169,
+      "frame": "004281",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0015_sync",
+      "raw_frame": 174,
+      "frame": "004297",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0009_sync",
+      "raw_frame": 230,
+      "frame": "004300",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0022_sync",
+      "raw_frame": 437,
+      "frame": "004307",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0101_sync",
+      "raw_frame": 327,
+      "frame": "004314",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0015_sync",
+      "raw_frame": 180,
+      "frame": "004351",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0091_sync",
+      "raw_frame": 45,
+      "frame": "004379",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0104_sync",
+      "raw_frame": 138,
+      "frame": "004387",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0018_sync",
+      "raw_frame": 217,
+      "frame": "004413",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0028_sync",
+      "raw_frame": 222,
+      "frame": "004416",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0093_sync",
+      "raw_frame": 266,
+      "frame": "004424",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0093_sync",
+      "raw_frame": 270,
+      "frame": "004430",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0036_sync",
+      "raw_frame": 453,
+      "frame": "004445",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0014_sync",
+      "raw_frame": 91,
+      "frame": "004460",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0168_sync",
+      "raw_frame": 19,
+      "frame": "004470",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0101_sync",
+      "raw_frame": 162,
+      "frame": "004501",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0001_sync",
+      "raw_frame": 36,
+      "frame": "004503",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0113_sync",
+      "raw_frame": 36,
+      "frame": "004521",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0117_sync",
+      "raw_frame": 92,
+      "frame": "004554",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_29",
+      "drive": "2011_09_29_drive_0071_sync",
+      "raw_frame": 132,
+      "frame": "004562",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0002_sync",
+      "raw_frame": 25,
+      "frame": "004567",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0009_sync",
+      "raw_frame": 114,
+      "frame": "004603",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0032_sync",
+      "raw_frame": 119,
+      "frame": "004615",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0002_sync",
+      "raw_frame": 70,
+      "frame": "004638",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0087_sync",
+      "raw_frame": 349,
+      "frame": "004678",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0056_sync",
+      "raw_frame": 71,
+      "frame": "004690",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0101_sync",
+      "raw_frame": 756,
+      "frame": "004693",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0101_sync",
+      "raw_frame": 712,
+      "frame": "004699",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_10_03",
+      "drive": "2011_10_03_drive_0047_sync",
+      "raw_frame": 508,
+      "frame": "004742",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0021_sync",
+      "raw_frame": 120,
+      "frame": "004747",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_29",
+      "drive": "2011_09_29_drive_0026_sync",
+      "raw_frame": 26,
+      "frame": "004777",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0036_sync",
+      "raw_frame": 24,
+      "frame": "004778",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0057_sync",
+      "raw_frame": 167,
+      "frame": "004779",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0209_sync",
+      "raw_frame": 50,
+      "frame": "004797",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0009_sync",
+      "raw_frame": 49,
+      "frame": "004860",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0014_sync",
+      "raw_frame": 82,
+      "frame": "004864",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0117_sync",
+      "raw_frame": 454,
+      "frame": "004913",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0014_sync",
+      "raw_frame": 294,
+      "frame": "004927",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0039_sync",
+      "raw_frame": 192,
+      "frame": "004932",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_29",
+      "drive": "2011_09_29_drive_0004_sync",
+      "raw_frame": 37,
+      "frame": "004933",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0011_sync",
+      "raw_frame": 98,
+      "frame": "004945",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0089_sync",
+      "raw_frame": 24,
+      "frame": "004976",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0059_sync",
+      "raw_frame": 153,
+      "frame": "004992",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0009_sync",
+      "raw_frame": 306,
+      "frame": "004999",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0061_sync",
+      "raw_frame": 63,
+      "frame": "005006",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0093_sync",
+      "raw_frame": 360,
+      "frame": "005010",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0023_sync",
+      "raw_frame": 438,
+      "frame": "005024",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0023_sync",
+      "raw_frame": 132,
+      "frame": "005057",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0002_sync",
+      "raw_frame": 151,
+      "frame": "005064",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_10_03",
+      "drive": "2011_10_03_drive_0047_sync",
+      "raw_frame": 321,
+      "frame": "005067",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0009_sync",
+      "raw_frame": 301,
+      "frame": "005074",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0023_sync",
+      "raw_frame": 18,
+      "frame": "005103",
+      "exact_validation_overlap": true,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0106_sync",
+      "raw_frame": 176,
+      "frame": "005114",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0035_sync",
+      "raw_frame": 71,
+      "frame": "005178",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0064_sync",
+      "raw_frame": 518,
+      "frame": "005227",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0002_sync",
+      "raw_frame": 240,
+      "frame": "005240",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0101_sync",
+      "raw_frame": 562,
+      "frame": "005271",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0032_sync",
+      "raw_frame": 224,
+      "frame": "005275",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0093_sync",
+      "raw_frame": 402,
+      "frame": "005333",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0064_sync",
+      "raw_frame": 560,
+      "frame": "005347",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0056_sync",
+      "raw_frame": 204,
+      "frame": "005353",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0056_sync",
+      "raw_frame": 266,
+      "frame": "005364",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0022_sync",
+      "raw_frame": 40,
+      "frame": "005365",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0023_sync",
+      "raw_frame": 231,
+      "frame": "005386",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0096_sync",
+      "raw_frame": 155,
+      "frame": "005397",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0061_sync",
+      "raw_frame": 149,
+      "frame": "005406",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0014_sync",
+      "raw_frame": 199,
+      "frame": "005448",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0027_sync",
+      "raw_frame": 5,
+      "frame": "005456",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0064_sync",
+      "raw_frame": 444,
+      "frame": "005458",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0101_sync",
+      "raw_frame": 280,
+      "frame": "005484",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_10_03",
+      "drive": "2011_10_03_drive_0047_sync",
+      "raw_frame": 487,
+      "frame": "005542",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0009_sync",
+      "raw_frame": 1,
+      "frame": "005572",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0035_sync",
+      "raw_frame": 6,
+      "frame": "005578",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_29",
+      "drive": "2011_09_29_drive_0026_sync",
+      "raw_frame": 43,
+      "frame": "005596",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0036_sync",
+      "raw_frame": 625,
+      "frame": "005607",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0022_sync",
+      "raw_frame": 87,
+      "frame": "005613",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0096_sync",
+      "raw_frame": 362,
+      "frame": "005622",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0009_sync",
+      "raw_frame": 125,
+      "frame": "005623",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0014_sync",
+      "raw_frame": 176,
+      "frame": "005642",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0036_sync",
+      "raw_frame": 243,
+      "frame": "005648",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0064_sync",
+      "raw_frame": 134,
+      "frame": "005672",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0019_sync",
+      "raw_frame": 82,
+      "frame": "005701",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0014_sync",
+      "raw_frame": 181,
+      "frame": "005712",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0059_sync",
+      "raw_frame": 19,
+      "frame": "005718",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0039_sync",
+      "raw_frame": 18,
+      "frame": "005741",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0023_sync",
+      "raw_frame": 406,
+      "frame": "005757",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0091_sync",
+      "raw_frame": 281,
+      "frame": "005813",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0039_sync",
+      "raw_frame": 170,
+      "frame": "005822",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0019_sync",
+      "raw_frame": 88,
+      "frame": "005823",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0001_sync",
+      "raw_frame": 57,
+      "frame": "005836",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0096_sync",
+      "raw_frame": 24,
+      "frame": "005863",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0060_sync",
+      "raw_frame": 4,
+      "frame": "005898",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0101_sync",
+      "raw_frame": 537,
+      "frame": "005914",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0096_sync",
+      "raw_frame": 322,
+      "frame": "005940",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0014_sync",
+      "raw_frame": 28,
+      "frame": "005963",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0061_sync",
+      "raw_frame": 423,
+      "frame": "005993",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0095_sync",
+      "raw_frame": 55,
+      "frame": "006026",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0039_sync",
+      "raw_frame": 140,
+      "frame": "006031",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0184_sync",
+      "raw_frame": 7,
+      "frame": "006035",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0101_sync",
+      "raw_frame": 5,
+      "frame": "006036",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0059_sync",
+      "raw_frame": 326,
+      "frame": "006040",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_10_03",
+      "drive": "2011_10_03_drive_0047_sync",
+      "raw_frame": 289,
+      "frame": "006041",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0045_sync",
+      "raw_frame": 18,
+      "frame": "006075",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_29",
+      "drive": "2011_09_29_drive_0071_sync",
+      "raw_frame": 11,
+      "frame": "006083",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0087_sync",
+      "raw_frame": 362,
+      "frame": "006101",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0059_sync",
+      "raw_frame": 116,
+      "frame": "006145",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0100_sync",
+      "raw_frame": 9,
+      "frame": "006152",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0117_sync",
+      "raw_frame": 203,
+      "frame": "006166",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0036_sync",
+      "raw_frame": 223,
+      "frame": "006180",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0061_sync",
+      "raw_frame": 117,
+      "frame": "006192",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0056_sync",
+      "raw_frame": 2,
+      "frame": "006203",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0104_sync",
+      "raw_frame": 62,
+      "frame": "006236",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0036_sync",
+      "raw_frame": 231,
+      "frame": "006251",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0011_sync",
+      "raw_frame": 48,
+      "frame": "006323",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0056_sync",
+      "raw_frame": 155,
+      "frame": "006335",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0013_sync",
+      "raw_frame": 44,
+      "frame": "006374",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0039_sync",
+      "raw_frame": 258,
+      "frame": "006381",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0009_sync",
+      "raw_frame": 270,
+      "frame": "006403",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0039_sync",
+      "raw_frame": 385,
+      "frame": "006435",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0032_sync",
+      "raw_frame": 301,
+      "frame": "006437",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0009_sync",
+      "raw_frame": 347,
+      "frame": "006498",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0117_sync",
+      "raw_frame": 487,
+      "frame": "006504",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0009_sync",
+      "raw_frame": 362,
+      "frame": "006508",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0117_sync",
+      "raw_frame": 118,
+      "frame": "006527",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0032_sync",
+      "raw_frame": 103,
+      "frame": "006551",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0032_sync",
+      "raw_frame": 226,
+      "frame": "006569",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0039_sync",
+      "raw_frame": 248,
+      "frame": "006576",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0018_sync",
+      "raw_frame": 8,
+      "frame": "006580",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0091_sync",
+      "raw_frame": 295,
+      "frame": "006605",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0096_sync",
+      "raw_frame": 190,
+      "frame": "006620",
+      "exact_validation_overlap": true,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0096_sync",
+      "raw_frame": 372,
+      "frame": "006630",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0061_sync",
+      "raw_frame": 363,
+      "frame": "006644",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0106_sync",
+      "raw_frame": 218,
+      "frame": "006645",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0064_sync",
+      "raw_frame": 291,
+      "frame": "006674",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0022_sync",
+      "raw_frame": 298,
+      "frame": "006709",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0061_sync",
+      "raw_frame": 454,
+      "frame": "006739",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0084_sync",
+      "raw_frame": 220,
+      "frame": "006766",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0019_sync",
+      "raw_frame": 94,
+      "frame": "006776",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0061_sync",
+      "raw_frame": 425,
+      "frame": "006784",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0051_sync",
+      "raw_frame": 216,
+      "frame": "006788",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0199_sync",
+      "raw_frame": 8,
+      "frame": "006830",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0036_sync",
+      "raw_frame": 643,
+      "frame": "006831",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0015_sync",
+      "raw_frame": 167,
+      "frame": "006838",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0043_sync",
+      "raw_frame": 78,
+      "frame": "006878",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0015_sync",
+      "raw_frame": 41,
+      "frame": "006883",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0101_sync",
+      "raw_frame": 773,
+      "frame": "006887",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0104_sync",
+      "raw_frame": 52,
+      "frame": "006926",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0093_sync",
+      "raw_frame": 424,
+      "frame": "006945",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0101_sync",
+      "raw_frame": 849,
+      "frame": "006971",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0087_sync",
+      "raw_frame": 419,
+      "frame": "007009",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0032_sync",
+      "raw_frame": 205,
+      "frame": "007012",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0009_sync",
+      "raw_frame": 35,
+      "frame": "007014",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0014_sync",
+      "raw_frame": 204,
+      "frame": "007016",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0022_sync",
+      "raw_frame": 189,
+      "frame": "007032",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0095_sync",
+      "raw_frame": 226,
+      "frame": "007053",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0018_sync",
+      "raw_frame": 64,
+      "frame": "007116",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0101_sync",
+      "raw_frame": 909,
+      "frame": "007122",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0059_sync",
+      "raw_frame": 92,
+      "frame": "007142",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0064_sync",
+      "raw_frame": 321,
+      "frame": "007165",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0101_sync",
+      "raw_frame": 557,
+      "frame": "007207",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0018_sync",
+      "raw_frame": 62,
+      "frame": "007211",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0104_sync",
+      "raw_frame": 182,
+      "frame": "007248",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0117_sync",
+      "raw_frame": 160,
+      "frame": "007250",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0061_sync",
+      "raw_frame": 217,
+      "frame": "007259",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0022_sync",
+      "raw_frame": 61,
+      "frame": "007283",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_29",
+      "drive": "2011_09_29_drive_0071_sync",
+      "raw_frame": 516,
+      "frame": "007319",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0002_sync",
+      "raw_frame": 363,
+      "frame": "007326",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0036_sync",
+      "raw_frame": 381,
+      "frame": "007335",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_10_03",
+      "drive": "2011_10_03_drive_0047_sync",
+      "raw_frame": 379,
+      "frame": "007364",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0087_sync",
+      "raw_frame": 490,
+      "frame": "007418",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0014_sync",
+      "raw_frame": 65,
+      "frame": "007419",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0009_sync",
+      "raw_frame": 66,
+      "frame": "007422",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": true
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0028_sync",
+      "raw_frame": 113,
+      "frame": "007455",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0028_sync",
+      "raw_frame": 379,
+      "frame": "007461",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0153_sync",
+      "raw_frame": 74,
+      "frame": "007477",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    }
+  ],
+  "new_rows": [
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0141_sync",
+      "raw_frame": 33,
+      "frame": "000070",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0015_sync",
+      "raw_frame": 207,
+      "frame": "000080",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0091_sync",
+      "raw_frame": 122,
+      "frame": "000100",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0022_sync",
+      "raw_frame": 133,
+      "frame": "000107",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0001_sync",
+      "raw_frame": 14,
+      "frame": "000129",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0094_sync",
+      "raw_frame": 26,
+      "frame": "000209",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0051_sync",
+      "raw_frame": 137,
+      "frame": "000228",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0061_sync",
+      "raw_frame": 73,
+      "frame": "000233",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0015_sync",
+      "raw_frame": 19,
+      "frame": "000238",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0039_sync",
+      "raw_frame": 238,
+      "frame": "000242",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0018_sync",
+      "raw_frame": 156,
+      "frame": "000257",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0174_sync",
+      "raw_frame": 18,
+      "frame": "000290",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0087_sync",
+      "raw_frame": 353,
+      "frame": "000299",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0018_sync",
+      "raw_frame": 160,
+      "frame": "000300",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0104_sync",
+      "raw_frame": 18,
+      "frame": "000380",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0192_sync",
+      "raw_frame": 7,
+      "frame": "000407",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0095_sync",
+      "raw_frame": 4,
+      "frame": "000415",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0104_sync",
+      "raw_frame": 282,
+      "frame": "000423",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0045_sync",
+      "raw_frame": 24,
+      "frame": "000428",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0087_sync",
+      "raw_frame": 436,
+      "frame": "000444",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0015_sync",
+      "raw_frame": 58,
+      "frame": "000447",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0014_sync",
+      "raw_frame": 135,
+      "frame": "000452",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0047_sync",
+      "raw_frame": 16,
+      "frame": "000505",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0051_sync",
+      "raw_frame": 39,
+      "frame": "000514",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0185_sync",
+      "raw_frame": 21,
+      "frame": "000532",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0104_sync",
+      "raw_frame": 250,
+      "frame": "000553",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0028_sync",
+      "raw_frame": 275,
+      "frame": "000565",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0087_sync",
+      "raw_frame": 351,
+      "frame": "000570",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0087_sync",
+      "raw_frame": 440,
+      "frame": "000584",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0091_sync",
+      "raw_frame": 71,
+      "frame": "000596",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0061_sync",
+      "raw_frame": 359,
+      "frame": "000621",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0039_sync",
+      "raw_frame": 13,
+      "frame": "000625",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0141_sync",
+      "raw_frame": 45,
+      "frame": "000633",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0001_sync",
+      "raw_frame": 103,
+      "frame": "000637",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0095_sync",
+      "raw_frame": 57,
+      "frame": "000639",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0061_sync",
+      "raw_frame": 215,
+      "frame": "000641",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0039_sync",
+      "raw_frame": 383,
+      "frame": "000660",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0022_sync",
+      "raw_frame": 79,
+      "frame": "000667",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0095_sync",
+      "raw_frame": 14,
+      "frame": "000677",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0087_sync",
+      "raw_frame": 59,
+      "frame": "000701",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0132_sync",
+      "raw_frame": 71,
+      "frame": "000746",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0039_sync",
+      "raw_frame": 367,
+      "frame": "000766",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0095_sync",
+      "raw_frame": 260,
+      "frame": "000778",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0022_sync",
+      "raw_frame": 165,
+      "frame": "000782",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0028_sync",
+      "raw_frame": 228,
+      "frame": "000829",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0018_sync",
+      "raw_frame": 144,
+      "frame": "000832",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0019_sync",
+      "raw_frame": 9,
+      "frame": "000834",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0091_sync",
+      "raw_frame": 243,
+      "frame": "000861",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0015_sync",
+      "raw_frame": 219,
+      "frame": "000871",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0051_sync",
+      "raw_frame": 14,
+      "frame": "000896",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0087_sync",
+      "raw_frame": 394,
+      "frame": "000900",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0011_sync",
+      "raw_frame": 146,
+      "frame": "000902",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0039_sync",
+      "raw_frame": 28,
+      "frame": "000907",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0095_sync",
+      "raw_frame": 266,
+      "frame": "000922",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0015_sync",
+      "raw_frame": 148,
+      "frame": "000924",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0091_sync",
+      "raw_frame": 239,
+      "frame": "000937",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0095_sync",
+      "raw_frame": 133,
+      "frame": "000958",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0022_sync",
+      "raw_frame": 499,
+      "frame": "001012",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0104_sync",
+      "raw_frame": 15,
+      "frame": "001036",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0060_sync",
+      "raw_frame": 33,
+      "frame": "001061",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0017_sync",
+      "raw_frame": 39,
+      "frame": "001067",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0022_sync",
+      "raw_frame": 433,
+      "frame": "001096",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0061_sync",
+      "raw_frame": 482,
+      "frame": "001121",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0095_sync",
+      "raw_frame": 220,
+      "frame": "001134",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0014_sync",
+      "raw_frame": 188,
+      "frame": "001145",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0061_sync",
+      "raw_frame": 219,
+      "frame": "001170",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0095_sync",
+      "raw_frame": 206,
+      "frame": "001203",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0186_sync",
+      "raw_frame": 8,
+      "frame": "001208",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0032_sync",
+      "raw_frame": 387,
+      "frame": "001226",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0184_sync",
+      "raw_frame": 76,
+      "frame": "001233",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0153_sync",
+      "raw_frame": 89,
+      "frame": "001272",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0032_sync",
+      "raw_frame": 171,
+      "frame": "001292",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0019_sync",
+      "raw_frame": 78,
+      "frame": "001312",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0096_sync",
+      "raw_frame": 7,
+      "frame": "001323",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0039_sync",
+      "raw_frame": 168,
+      "frame": "001333",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0141_sync",
+      "raw_frame": 39,
+      "frame": "001348",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0104_sync",
+      "raw_frame": 50,
+      "frame": "001370",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0095_sync",
+      "raw_frame": 136,
+      "frame": "001372",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0011_sync",
+      "raw_frame": 159,
+      "frame": "001378",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0201_sync",
+      "raw_frame": 42,
+      "frame": "001406",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0051_sync",
+      "raw_frame": 384,
+      "frame": "001430",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0015_sync",
+      "raw_frame": 287,
+      "frame": "001459",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0061_sync",
+      "raw_frame": 97,
+      "frame": "001474",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0168_sync",
+      "raw_frame": 26,
+      "frame": "001477",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0057_sync",
+      "raw_frame": 33,
+      "frame": "001483",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0035_sync",
+      "raw_frame": 79,
+      "frame": "001494",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0094_sync",
+      "raw_frame": 64,
+      "frame": "001519",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0039_sync",
+      "raw_frame": 46,
+      "frame": "001552",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0039_sync",
+      "raw_frame": 174,
+      "frame": "001557",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0051_sync",
+      "raw_frame": 235,
+      "frame": "001595",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0104_sync",
+      "raw_frame": 14,
+      "frame": "001608",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0035_sync",
+      "raw_frame": 109,
+      "frame": "001614",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0022_sync",
+      "raw_frame": 391,
+      "frame": "001645",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0047_sync",
+      "raw_frame": 22,
+      "frame": "001655",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0022_sync",
+      "raw_frame": 537,
+      "frame": "001656",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0087_sync",
+      "raw_frame": 476,
+      "frame": "001657",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0039_sync",
+      "raw_frame": 284,
+      "frame": "001665",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_29",
+      "drive": "2011_09_29_drive_0004_sync",
+      "raw_frame": 85,
+      "frame": "001668",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0095_sync",
+      "raw_frame": 249,
+      "frame": "001710",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0001_sync",
+      "raw_frame": 47,
+      "frame": "001720",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0015_sync",
+      "raw_frame": 225,
+      "frame": "001744",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0057_sync",
+      "raw_frame": 102,
+      "frame": "001753",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0001_sync",
+      "raw_frame": 31,
+      "frame": "001769",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0146_sync",
+      "raw_frame": 65,
+      "frame": "001782",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0019_sync",
+      "raw_frame": 19,
+      "frame": "001809",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0051_sync",
+      "raw_frame": 184,
+      "frame": "001850",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0022_sync",
+      "raw_frame": 513,
+      "frame": "001867",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0095_sync",
+      "raw_frame": 96,
+      "frame": "001868",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0028_sync",
+      "raw_frame": 112,
+      "frame": "001871",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0019_sync",
+      "raw_frame": 7,
+      "frame": "001899",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0091_sync",
+      "raw_frame": 327,
+      "frame": "001910",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0001_sync",
+      "raw_frame": 51,
+      "frame": "001912",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0132_sync",
+      "raw_frame": 41,
+      "frame": "001923",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0032_sync",
+      "raw_frame": 117,
+      "frame": "001943",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0001_sync",
+      "raw_frame": 104,
+      "frame": "001947",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0022_sync",
+      "raw_frame": 381,
+      "frame": "001960",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0015_sync",
+      "raw_frame": 96,
+      "frame": "001962",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0222_sync",
+      "raw_frame": 33,
+      "frame": "001984",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0061_sync",
+      "raw_frame": 95,
+      "frame": "002051",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0019_sync",
+      "raw_frame": 8,
+      "frame": "002055",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0039_sync",
+      "raw_frame": 252,
+      "frame": "002057",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0104_sync",
+      "raw_frame": 200,
+      "frame": "002060",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0028_sync",
+      "raw_frame": 106,
+      "frame": "002066",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0095_sync",
+      "raw_frame": 24,
+      "frame": "002107",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0017_sync",
+      "raw_frame": 17,
+      "frame": "002120",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0022_sync",
+      "raw_frame": 481,
+      "frame": "002130",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0043_sync",
+      "raw_frame": 37,
+      "frame": "002156",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0022_sync",
+      "raw_frame": 493,
+      "frame": "002158",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0082_sync",
+      "raw_frame": 43,
+      "frame": "002159",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0021_sync",
+      "raw_frame": 40,
+      "frame": "002175",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0091_sync",
+      "raw_frame": 301,
+      "frame": "002180",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0019_sync",
+      "raw_frame": 479,
+      "frame": "002199",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0014_sync",
+      "raw_frame": 14,
+      "frame": "002207",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0028_sync",
+      "raw_frame": 102,
+      "frame": "002238",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0015_sync",
+      "raw_frame": 244,
+      "frame": "002241",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0001_sync",
+      "raw_frame": 20,
+      "frame": "002268",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0209_sync",
+      "raw_frame": 21,
+      "frame": "002334",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0032_sync",
+      "raw_frame": 164,
+      "frame": "002336",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0022_sync",
+      "raw_frame": 153,
+      "frame": "002345",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0091_sync",
+      "raw_frame": 309,
+      "frame": "002379",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0022_sync",
+      "raw_frame": 529,
+      "frame": "002383",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0022_sync",
+      "raw_frame": 50,
+      "frame": "002392",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0001_sync",
+      "raw_frame": 64,
+      "frame": "002406",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0022_sync",
+      "raw_frame": 215,
+      "frame": "002415",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0014_sync",
+      "raw_frame": 77,
+      "frame": "002425",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0039_sync",
+      "raw_frame": 16,
+      "frame": "002439",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0087_sync",
+      "raw_frame": 365,
+      "frame": "002447",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0032_sync",
+      "raw_frame": 86,
+      "frame": "002458",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0015_sync",
+      "raw_frame": 34,
+      "frame": "002470",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0091_sync",
+      "raw_frame": 315,
+      "frame": "002496",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0087_sync",
+      "raw_frame": 347,
+      "frame": "002498",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0160_sync",
+      "raw_frame": 14,
+      "frame": "002507",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0032_sync",
+      "raw_frame": 114,
+      "frame": "002577",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0070_sync",
+      "raw_frame": 227,
+      "frame": "002585",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0061_sync",
+      "raw_frame": 531,
+      "frame": "002591",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0039_sync",
+      "raw_frame": 54,
+      "frame": "002594",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0043_sync",
+      "raw_frame": 133,
+      "frame": "002605",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0051_sync",
+      "raw_frame": 296,
+      "frame": "002614",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0104_sync",
+      "raw_frame": 166,
+      "frame": "002662",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0001_sync",
+      "raw_frame": 22,
+      "frame": "002687",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0166_sync",
+      "raw_frame": 7,
+      "frame": "002718",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0061_sync",
+      "raw_frame": 237,
+      "frame": "002741",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0039_sync",
+      "raw_frame": 125,
+      "frame": "002742",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0095_sync",
+      "raw_frame": 87,
+      "frame": "002746",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0039_sync",
+      "raw_frame": 84,
+      "frame": "002773",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0038_sync",
+      "raw_frame": 55,
+      "frame": "002780",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0039_sync",
+      "raw_frame": 254,
+      "frame": "002787",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_29",
+      "drive": "2011_09_29_drive_0004_sync",
+      "raw_frame": 99,
+      "frame": "002795",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0039_sync",
+      "raw_frame": 222,
+      "frame": "002801",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0015_sync",
+      "raw_frame": 182,
+      "frame": "002816",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0091_sync",
+      "raw_frame": 317,
+      "frame": "002870",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0019_sync",
+      "raw_frame": 385,
+      "frame": "002887",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0015_sync",
+      "raw_frame": 36,
+      "frame": "002907",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0014_sync",
+      "raw_frame": 144,
+      "frame": "002919",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0141_sync",
+      "raw_frame": 23,
+      "frame": "002956",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0039_sync",
+      "raw_frame": 144,
+      "frame": "002957",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0039_sync",
+      "raw_frame": 282,
+      "frame": "002979",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0174_sync",
+      "raw_frame": 39,
+      "frame": "002994",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0035_sync",
+      "raw_frame": 22,
+      "frame": "003021",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0061_sync",
+      "raw_frame": 157,
+      "frame": "003026",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0104_sync",
+      "raw_frame": 304,
+      "frame": "003041",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0011_sync",
+      "raw_frame": 164,
+      "frame": "003057",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0022_sync",
+      "raw_frame": 633,
+      "frame": "003109",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0080_sync",
+      "raw_frame": 14,
+      "frame": "003122",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0091_sync",
+      "raw_frame": 213,
+      "frame": "003149",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0039_sync",
+      "raw_frame": 292,
+      "frame": "003182",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0022_sync",
+      "raw_frame": 278,
+      "frame": "003204",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0100_sync",
+      "raw_frame": 60,
+      "frame": "003221",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0015_sync",
+      "raw_frame": 84,
+      "frame": "003244",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0051_sync",
+      "raw_frame": 124,
+      "frame": "003246",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0011_sync",
+      "raw_frame": 92,
+      "frame": "003260",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0113_sync",
+      "raw_frame": 18,
+      "frame": "003269",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0145_sync",
+      "raw_frame": 11,
+      "frame": "003277",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0141_sync",
+      "raw_frame": 28,
+      "frame": "003339",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0104_sync",
+      "raw_frame": 76,
+      "frame": "003356",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0032_sync",
+      "raw_frame": 120,
+      "frame": "003419",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0087_sync",
+      "raw_frame": 11,
+      "frame": "003420",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0087_sync",
+      "raw_frame": 416,
+      "frame": "003445",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0037_sync",
+      "raw_frame": 58,
+      "frame": "003526",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0032_sync",
+      "raw_frame": 116,
+      "frame": "003535",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0018_sync",
+      "raw_frame": 137,
+      "frame": "003538",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0061_sync",
+      "raw_frame": 135,
+      "frame": "003565",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0001_sync",
+      "raw_frame": 84,
+      "frame": "003625",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0057_sync",
+      "raw_frame": 313,
+      "frame": "003639",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0028_sync",
+      "raw_frame": 307,
+      "frame": "003714",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0104_sync",
+      "raw_frame": 154,
+      "frame": "003730",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_29",
+      "drive": "2011_09_29_drive_0004_sync",
+      "raw_frame": 166,
+      "frame": "003732",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0014_sync",
+      "raw_frame": 108,
+      "frame": "003750",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0061_sync",
+      "raw_frame": 511,
+      "frame": "003768",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0104_sync",
+      "raw_frame": 9,
+      "frame": "003770",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0001_sync",
+      "raw_frame": 23,
+      "frame": "003796",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0185_sync",
+      "raw_frame": 68,
+      "frame": "003819",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0032_sync",
+      "raw_frame": 299,
+      "frame": "003834",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0017_sync",
+      "raw_frame": 25,
+      "frame": "003835",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0136_sync",
+      "raw_frame": 26,
+      "frame": "003858",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0014_sync",
+      "raw_frame": 21,
+      "frame": "003886",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0143_sync",
+      "raw_frame": 12,
+      "frame": "003922",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0201_sync",
+      "raw_frame": 35,
+      "frame": "003967",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0204_sync",
+      "raw_frame": 24,
+      "frame": "003974",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0028_sync",
+      "raw_frame": 293,
+      "frame": "003987",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0104_sync",
+      "raw_frame": 94,
+      "frame": "003993",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0104_sync",
+      "raw_frame": 248,
+      "frame": "004006",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0103_sync",
+      "raw_frame": 19,
+      "frame": "004012",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0091_sync",
+      "raw_frame": 337,
+      "frame": "004039",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0045_sync",
+      "raw_frame": 6,
+      "frame": "004085",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0018_sync",
+      "raw_frame": 194,
+      "frame": "004134",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0061_sync",
+      "raw_frame": 495,
+      "frame": "004159",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0061_sync",
+      "raw_frame": 472,
+      "frame": "004211",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0022_sync",
+      "raw_frame": 163,
+      "frame": "004226",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0061_sync",
+      "raw_frame": 125,
+      "frame": "004238",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0060_sync",
+      "raw_frame": 37,
+      "frame": "004240",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0104_sync",
+      "raw_frame": 130,
+      "frame": "004269",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0021_sync",
+      "raw_frame": 149,
+      "frame": "004283",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0015_sync",
+      "raw_frame": 201,
+      "frame": "004287",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0104_sync",
+      "raw_frame": 176,
+      "frame": "004322",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0061_sync",
+      "raw_frame": 515,
+      "frame": "004399",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0061_sync",
+      "raw_frame": 65,
+      "frame": "004455",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0061_sync",
+      "raw_frame": 83,
+      "frame": "004461",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0095_sync",
+      "raw_frame": 137,
+      "frame": "004483",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0011_sync",
+      "raw_frame": 136,
+      "frame": "004499",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0091_sync",
+      "raw_frame": 59,
+      "frame": "004512",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0154_sync",
+      "raw_frame": 15,
+      "frame": "004514",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0028_sync",
+      "raw_frame": 259,
+      "frame": "004522",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0019_sync",
+      "raw_frame": 22,
+      "frame": "004523",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0095_sync",
+      "raw_frame": 73,
+      "frame": "004549",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0005_sync",
+      "raw_frame": 125,
+      "frame": "004558",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0134_sync",
+      "raw_frame": 24,
+      "frame": "004564",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0057_sync",
+      "raw_frame": 343,
+      "frame": "004590",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0032_sync",
+      "raw_frame": 63,
+      "frame": "004591",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0039_sync",
+      "raw_frame": 30,
+      "frame": "004598",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0051_sync",
+      "raw_frame": 180,
+      "frame": "004617",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0018_sync",
+      "raw_frame": 124,
+      "frame": "004635",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0057_sync",
+      "raw_frame": 152,
+      "frame": "004659",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0015_sync",
+      "raw_frame": 54,
+      "frame": "004661",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0057_sync",
+      "raw_frame": 38,
+      "frame": "004677",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0014_sync",
+      "raw_frame": 85,
+      "frame": "004687",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0070_sync",
+      "raw_frame": 222,
+      "frame": "004695",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0119_sync",
+      "raw_frame": 44,
+      "frame": "004696",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0039_sync",
+      "raw_frame": 306,
+      "frame": "004717",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0153_sync",
+      "raw_frame": 39,
+      "frame": "004724",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0061_sync",
+      "raw_frame": 37,
+      "frame": "004765",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0061_sync",
+      "raw_frame": 109,
+      "frame": "004798",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0017_sync",
+      "raw_frame": 14,
+      "frame": "004815",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0057_sync",
+      "raw_frame": 333,
+      "frame": "004833",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0143_sync",
+      "raw_frame": 6,
+      "frame": "004844",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0087_sync",
+      "raw_frame": 386,
+      "frame": "004853",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0014_sync",
+      "raw_frame": 6,
+      "frame": "004875",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0087_sync",
+      "raw_frame": 421,
+      "frame": "004890",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0205_sync",
+      "raw_frame": 27,
+      "frame": "004915",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0051_sync",
+      "raw_frame": 158,
+      "frame": "004919",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0039_sync",
+      "raw_frame": 90,
+      "frame": "004924",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0011_sync",
+      "raw_frame": 35,
+      "frame": "004952",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0091_sync",
+      "raw_frame": 321,
+      "frame": "004955",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0104_sync",
+      "raw_frame": 46,
+      "frame": "004965",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0001_sync",
+      "raw_frame": 43,
+      "frame": "004972",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_29",
+      "drive": "2011_09_29_drive_0004_sync",
+      "raw_frame": 161,
+      "frame": "004984",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0192_sync",
+      "raw_frame": 57,
+      "frame": "004986",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0022_sync",
+      "raw_frame": 451,
+      "frame": "005034",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0045_sync",
+      "raw_frame": 20,
+      "frame": "005037",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0209_sync",
+      "raw_frame": 35,
+      "frame": "005050",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0019_sync",
+      "raw_frame": 371,
+      "frame": "005085",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0011_sync",
+      "raw_frame": 114,
+      "frame": "005102",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0070_sync",
+      "raw_frame": 220,
+      "frame": "005121",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0001_sync",
+      "raw_frame": 61,
+      "frame": "005150",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0039_sync",
+      "raw_frame": 310,
+      "frame": "005185",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0060_sync",
+      "raw_frame": 41,
+      "frame": "005208",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0015_sync",
+      "raw_frame": 62,
+      "frame": "005210",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0061_sync",
+      "raw_frame": 343,
+      "frame": "005257",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0001_sync",
+      "raw_frame": 45,
+      "frame": "005259",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0014_sync",
+      "raw_frame": 94,
+      "frame": "005262",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0061_sync",
+      "raw_frame": 375,
+      "frame": "005310",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0104_sync",
+      "raw_frame": 144,
+      "frame": "005382",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0028_sync",
+      "raw_frame": 118,
+      "frame": "005402",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0014_sync",
+      "raw_frame": 127,
+      "frame": "005405",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0053_sync",
+      "raw_frame": 12,
+      "frame": "005429",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0022_sync",
+      "raw_frame": 631,
+      "frame": "005450",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0018_sync",
+      "raw_frame": 97,
+      "frame": "005454",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_29",
+      "drive": "2011_09_29_drive_0026_sync",
+      "raw_frame": 141,
+      "frame": "005459",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0019_sync",
+      "raw_frame": 398,
+      "frame": "005500",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0028_sync",
+      "raw_frame": 288,
+      "frame": "005549",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0039_sync",
+      "raw_frame": 106,
+      "frame": "005556",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0051_sync",
+      "raw_frame": 308,
+      "frame": "005575",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0039_sync",
+      "raw_frame": 102,
+      "frame": "005589",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0019_sync",
+      "raw_frame": 446,
+      "frame": "005594",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0061_sync",
+      "raw_frame": 99,
+      "frame": "005605",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0015_sync",
+      "raw_frame": 198,
+      "frame": "005621",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0162_sync",
+      "raw_frame": 8,
+      "frame": "005637",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0018_sync",
+      "raw_frame": 126,
+      "frame": "005667",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0043_sync",
+      "raw_frame": 99,
+      "frame": "005670",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0039_sync",
+      "raw_frame": 172,
+      "frame": "005677",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0061_sync",
+      "raw_frame": 291,
+      "frame": "005710",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0011_sync",
+      "raw_frame": 40,
+      "frame": "005715",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0051_sync",
+      "raw_frame": 324,
+      "frame": "005721",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0022_sync",
+      "raw_frame": 266,
+      "frame": "005731",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0177_sync",
+      "raw_frame": 30,
+      "frame": "005735",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0018_sync",
+      "raw_frame": 146,
+      "frame": "005738",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0100_sync",
+      "raw_frame": 48,
+      "frame": "005744",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0051_sync",
+      "raw_frame": 8,
+      "frame": "005750",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0028_sync",
+      "raw_frame": 61,
+      "frame": "005753",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0011_sync",
+      "raw_frame": 100,
+      "frame": "005773",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0039_sync",
+      "raw_frame": 274,
+      "frame": "005793",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0018_sync",
+      "raw_frame": 28,
+      "frame": "005816",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0021_sync",
+      "raw_frame": 186,
+      "frame": "005838",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0015_sync",
+      "raw_frame": 192,
+      "frame": "005849",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0061_sync",
+      "raw_frame": 377,
+      "frame": "005904",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0014_sync",
+      "raw_frame": 158,
+      "frame": "005926",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0022_sync",
+      "raw_frame": 647,
+      "frame": "005933",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0011_sync",
+      "raw_frame": 61,
+      "frame": "005991",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0132_sync",
+      "raw_frame": 34,
+      "frame": "006029",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0015_sync",
+      "raw_frame": 273,
+      "frame": "006081",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0095_sync",
+      "raw_frame": 148,
+      "frame": "006093",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0039_sync",
+      "raw_frame": 7,
+      "frame": "006098",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0032_sync",
+      "raw_frame": 162,
+      "frame": "006133",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_29",
+      "drive": "2011_09_29_drive_0026_sync",
+      "raw_frame": 73,
+      "frame": "006182",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0028_sync",
+      "raw_frame": 257,
+      "frame": "006212",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0019_sync",
+      "raw_frame": 316,
+      "frame": "006214",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0019_sync",
+      "raw_frame": 96,
+      "frame": "006234",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0198_sync",
+      "raw_frame": 47,
+      "frame": "006294",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0022_sync",
+      "raw_frame": 95,
+      "frame": "006305",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0103_sync",
+      "raw_frame": 12,
+      "frame": "006308",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0019_sync",
+      "raw_frame": 24,
+      "frame": "006311",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0022_sync",
+      "raw_frame": 751,
+      "frame": "006321",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0039_sync",
+      "raw_frame": 146,
+      "frame": "006324",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0028_sync",
+      "raw_frame": 73,
+      "frame": "006327",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0043_sync",
+      "raw_frame": 85,
+      "frame": "006341",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0014_sync",
+      "raw_frame": 233,
+      "frame": "006385",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0146_sync",
+      "raw_frame": 16,
+      "frame": "006411",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_29",
+      "drive": "2011_09_29_drive_0004_sync",
+      "raw_frame": 35,
+      "frame": "006455",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0087_sync",
+      "raw_frame": 506,
+      "frame": "006466",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0162_sync",
+      "raw_frame": 14,
+      "frame": "006471",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0192_sync",
+      "raw_frame": 71,
+      "frame": "006472",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0057_sync",
+      "raw_frame": 6,
+      "frame": "006480",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0126_sync",
+      "raw_frame": 17,
+      "frame": "006502",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0032_sync",
+      "raw_frame": 305,
+      "frame": "006524",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0039_sync",
+      "raw_frame": 116,
+      "frame": "006531",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0022_sync",
+      "raw_frame": 348,
+      "frame": "006563",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0011_sync",
+      "raw_frame": 108,
+      "frame": "006564",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0061_sync",
+      "raw_frame": 119,
+      "frame": "006594",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0061_sync",
+      "raw_frame": 77,
+      "frame": "006601",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0014_sync",
+      "raw_frame": 124,
+      "frame": "006643",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0001_sync",
+      "raw_frame": 100,
+      "frame": "006672",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0171_sync",
+      "raw_frame": 19,
+      "frame": "006685",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0022_sync",
+      "raw_frame": 75,
+      "frame": "006694",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_29",
+      "drive": "2011_09_29_drive_0004_sync",
+      "raw_frame": 28,
+      "frame": "006697",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0018_sync",
+      "raw_frame": 215,
+      "frame": "006716",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0032_sync",
+      "raw_frame": 92,
+      "frame": "006729",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0022_sync",
+      "raw_frame": 2,
+      "frame": "006732",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0061_sync",
+      "raw_frame": 235,
+      "frame": "006735",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0090_sync",
+      "raw_frame": 8,
+      "frame": "006861",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0022_sync",
+      "raw_frame": 755,
+      "frame": "006901",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_29",
+      "drive": "2011_09_29_drive_0004_sync",
+      "raw_frame": 56,
+      "frame": "006921",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0104_sync",
+      "raw_frame": 242,
+      "frame": "006932",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0087_sync",
+      "raw_frame": 524,
+      "frame": "006934",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0192_sync",
+      "raw_frame": 35,
+      "frame": "006955",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0087_sync",
+      "raw_frame": 500,
+      "frame": "006986",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0135_sync",
+      "raw_frame": 32,
+      "frame": "007036",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0022_sync",
+      "raw_frame": 341,
+      "frame": "007048",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0028_sync",
+      "raw_frame": 105,
+      "frame": "007086",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0061_sync",
+      "raw_frame": 193,
+      "frame": "007093",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0104_sync",
+      "raw_frame": 236,
+      "frame": "007099",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0018_sync",
+      "raw_frame": 170,
+      "frame": "007105",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0057_sync",
+      "raw_frame": 15,
+      "frame": "007124",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0061_sync",
+      "raw_frame": 229,
+      "frame": "007140",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0018_sync",
+      "raw_frame": 218,
+      "frame": "007141",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0034_sync",
+      "raw_frame": 24,
+      "frame": "007147",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0061_sync",
+      "raw_frame": 173,
+      "frame": "007153",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0014_sync",
+      "raw_frame": 208,
+      "frame": "007157",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0022_sync",
+      "raw_frame": 614,
+      "frame": "007187",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0057_sync",
+      "raw_frame": 335,
+      "frame": "007193",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0017_sync",
+      "raw_frame": 2,
+      "frame": "007271",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0146_sync",
+      "raw_frame": 10,
+      "frame": "007288",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0017_sync",
+      "raw_frame": 50,
+      "frame": "007322",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0095_sync",
+      "raw_frame": 178,
+      "frame": "007349",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_28",
+      "drive": "2011_09_28_drive_0184_sync",
+      "raw_frame": 21,
+      "frame": "007387",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0104_sync",
+      "raw_frame": 294,
+      "frame": "007394",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0022_sync",
+      "raw_frame": 59,
+      "frame": "007401",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0039_sync",
+      "raw_frame": 150,
+      "frame": "007411",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0022_sync",
+      "raw_frame": 69,
+      "frame": "007442",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_29",
+      "drive": "2011_09_29_drive_0026_sync",
+      "raw_frame": 133,
+      "frame": "007466",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    },
+    {
+      "date": "2011_09_26",
+      "drive": "2011_09_26_drive_0019_sync",
+      "raw_frame": 426,
+      "frame": "007474",
+      "exact_validation_overlap": false,
+      "validation_drive_overlap": false
+    }
+  ]
+}

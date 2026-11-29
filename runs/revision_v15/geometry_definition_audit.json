@@ -1,0 +1,56 @@
+{
+  "canonical_axes": [
+    "left",
+    "up",
+    "front"
+  ],
+  "A": [
+    [
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      -1,
+      0
+    ],
+    [
+      1,
+      0,
+      0
+    ]
+  ],
+  "max_axis_and_translation_error": 0.0,
+  "max_floor_height_error": 0.0,
+  "front_sign_verified": true,
+  "front_sign_evidence": {
+    "previous": "runs/realcar_shape_v8/geometric_angles.json",
+    "new": "runs/canonical_shape_v9/new_axis_signs.png",
+    "new_observation": "plus-axis image 00630 shows front; minus-axis image 00477 shows rear"
+  },
+  "training_cars": 18,
+  "training_views": 466,
+  "angular_bins": 16,
+  "angular_counts": [
+    31,
+    30,
+    25,
+    28,
+    28,
+    24,
+    27,
+    28,
+    26,
+    24,
+    31,
+    42,
+    42,
+    23,
+    32,
+    25
+  ],
+  "reference_length_m": 4.5,
+  "length_definition": "pooled confidence-2 car-body scan points, common frame; horizontal long-axis 99th minus1st percentiles after ground filtering",
+  "depth_and_length_share_coordinate_units": true
+}

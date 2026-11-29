@@ -1,0 +1,6 @@
+{
+  "runs\\revision_v15\\weak\\no_angle\\rays_real_l0.1_base0.0003_seed42_kdB_norays_initB\\best.pt": "7deb55a0ca8be0c3d23f08b1868ca3187ee9b2f1ef827ea0d95a8023b057ded7",
+  "runs\\angle_distill_v5\\student_warpD_f0.5_l0.1_seed42_initB_flip\\best.pt": "747f3d314b2ec0bfa40e508a0765a603a448fb4e73d4f63d94e1de530b083119",
+  "runs\\revision_v15\\weak\\raw\\rays_real_l0.1_base0.0003_seed42_kdD_norays_initB_view0.05\\best.pt": "63d1888c01dd29e6f6078e5282094b756494e8e78478c4581dae362f632a74b4",
+  "runs\\angle_distill_v5\\student_warpB_f0.5_l0.1_seed42_initB_flip\\best.pt": "217a32f5f187477a35b979722f36cc1f6c9d487de274a04ace95664508b0b88a"
+}

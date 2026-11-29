@@ -1,0 +1,2010 @@
+{
+  "selected_frames": 400,
+  "images_with_matches": 228,
+  "observations": 540,
+  "reference_points": 253947,
+  "frame_details": [
+    {
+      "frame": "000070",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "000080",
+      "eligible_labels": 2,
+      "matched": 2
+    },
+    {
+      "frame": "000100",
+      "eligible_labels": 1,
+      "matched": 0
+    },
+    {
+      "frame": "000107",
+      "eligible_labels": 4,
+      "matched": 3
+    },
+    {
+      "frame": "000129",
+      "eligible_labels": 3,
+      "matched": 3
+    },
+    {
+      "frame": "000209",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "000228",
+      "eligible_labels": 1,
+      "matched": 1
+    },
+    {
+      "frame": "000233",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "000238",
+      "eligible_labels": 1,
+      "matched": 1
+    },
+    {
+      "frame": "000242",
+      "eligible_labels": 2,
+      "matched": 2
+    },
+    {
+      "frame": "000257",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "000290",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "000299",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "000300",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "000380",
+      "eligible_labels": 3,
+      "matched": 2
+    },
+    {
+      "frame": "000407",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "000415",
+      "eligible_labels": 8,
+      "matched": 6
+    },
+    {
+      "frame": "000423",
+      "eligible_labels": 6,
+      "matched": 4
+    },
+    {
+      "frame": "000428",
+      "eligible_labels": 1,
+      "matched": 1
+    },
+    {
+      "frame": "000444",
+      "eligible_labels": 1,
+      "matched": 1
+    },
+    {
+      "frame": "000447",
+      "eligible_labels": 1,
+      "matched": 1
+    },
+    {
+      "frame": "000452",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "000505",
+      "eligible_labels": 1,
+      "matched": 1
+    },
+    {
+      "frame": "000514",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "000532",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "000553",
+      "eligible_labels": 5,
+      "matched": 3
+    },
+    {
+      "frame": "000565",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "000570",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "000584",
+      "eligible_labels": 1,
+      "matched": 1
+    },
+    {
+      "frame": "000596",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "000621",
+      "eligible_labels": 2,
+      "matched": 2
+    },
+    {
+      "frame": "000625",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "000633",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "000637",
+      "eligible_labels": 5,
+      "matched": 4
+    },
+    {
+      "frame": "000639",
+      "eligible_labels": 4,
+      "matched": 3
+    },
+    {
+      "frame": "000641",
+      "eligible_labels": 5,
+      "matched": 5
+    },
+    {
+      "frame": "000660",
+      "eligible_labels": 1,
+      "matched": 1
+    },
+    {
+      "frame": "000667",
+      "eligible_labels": 3,
+      "matched": 3
+    },
+    {
+      "frame": "000677",
+      "eligible_labels": 7,
+      "matched": 7
+    },
+    {
+      "frame": "000701",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "000746",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "000766",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "000778",
+      "eligible_labels": 5,
+      "matched": 4
+    },
+    {
+      "frame": "000782",
+      "eligible_labels": 2,
+      "matched": 2
+    },
+    {
+      "frame": "000829",
+      "eligible_labels": 2,
+      "matched": 2
+    },
+    {
+      "frame": "000832",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "000834",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "000861",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "000871",
+      "eligible_labels": 2,
+      "matched": 2
+    },
+    {
+      "frame": "000896",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "000900",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "000902",
+      "eligible_labels": 1,
+      "matched": 1
+    },
+    {
+      "frame": "000907",
+      "eligible_labels": 3,
+      "matched": 3
+    },
+    {
+      "frame": "000922",
+      "eligible_labels": 4,
+      "matched": 4
+    },
+    {
+      "frame": "000924",
+      "eligible_labels": 1,
+      "matched": 1
+    },
+    {
+      "frame": "000937",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "000958",
+      "eligible_labels": 1,
+      "matched": 1
+    },
+    {
+      "frame": "001012",
+      "eligible_labels": 6,
+      "matched": 6
+    },
+    {
+      "frame": "001036",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "001061",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "001067",
+      "eligible_labels": 2,
+      "matched": 2
+    },
+    {
+      "frame": "001096",
+      "eligible_labels": 2,
+      "matched": 2
+    },
+    {
+      "frame": "001121",
+      "eligible_labels": 1,
+      "matched": 1
+    },
+    {
+      "frame": "001134",
+      "eligible_labels": 1,
+      "matched": 1
+    },
+    {
+      "frame": "001145",
+      "eligible_labels": 2,
+      "matched": 2
+    },
+    {
+      "frame": "001170",
+      "eligible_labels": 3,
+      "matched": 3
+    },
+    {
+      "frame": "001203",
+      "eligible_labels": 1,
+      "matched": 1
+    },
+    {
+      "frame": "001208",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "001226",
+      "eligible_labels": 2,
+      "matched": 2
+    },
+    {
+      "frame": "001233",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "001272",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "001292",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "001312",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "001323",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "001333",
+      "eligible_labels": 3,
+      "matched": 3
+    },
+    {
+      "frame": "001348",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "001370",
+      "eligible_labels": 6,
+      "matched": 3
+    },
+    {
+      "frame": "001372",
+      "eligible_labels": 1,
+      "matched": 1
+    },
+    {
+      "frame": "001378",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "001406",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "001430",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "001459",
+      "eligible_labels": 2,
+      "matched": 2
+    },
+    {
+      "frame": "001474",
+      "eligible_labels": 4,
+      "matched": 2
+    },
+    {
+      "frame": "001477",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "001483",
+      "eligible_labels": 1,
+      "matched": 1
+    },
+    {
+      "frame": "001494",
+      "eligible_labels": 6,
+      "matched": 5
+    },
+    {
+      "frame": "001519",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "001552",
+      "eligible_labels": 5,
+      "matched": 4
+    },
+    {
+      "frame": "001557",
+      "eligible_labels": 2,
+      "matched": 2
+    },
+    {
+      "frame": "001595",
+      "eligible_labels": 1,
+      "matched": 1
+    },
+    {
+      "frame": "001608",
+      "eligible_labels": 1,
+      "matched": 1
+    },
+    {
+      "frame": "001614",
+      "eligible_labels": 5,
+      "matched": 4
+    },
+    {
+      "frame": "001645",
+      "eligible_labels": 4,
+      "matched": 3
+    },
+    {
+      "frame": "001655",
+      "eligible_labels": 1,
+      "matched": 1
+    },
+    {
+      "frame": "001656",
+      "eligible_labels": 2,
+      "matched": 2
+    },
+    {
+      "frame": "001657",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "001665",
+      "eligible_labels": 2,
+      "matched": 2
+    },
+    {
+      "frame": "001668",
+      "eligible_labels": 1,
+      "matched": 1
+    },
+    {
+      "frame": "001710",
+      "eligible_labels": 6,
+      "matched": 5
+    },
+    {
+      "frame": "001720",
+      "eligible_labels": 1,
+      "matched": 1
+    },
+    {
+      "frame": "001744",
+      "eligible_labels": 2,
+      "matched": 2
+    },
+    {
+      "frame": "001753",
+      "eligible_labels": 3,
+      "matched": 3
+    },
+    {
+      "frame": "001769",
+      "eligible_labels": 3,
+      "matched": 3
+    },
+    {
+      "frame": "001782",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "001809",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "001850",
+      "eligible_labels": 2,
+      "matched": 0
+    },
+    {
+      "frame": "001867",
+      "eligible_labels": 4,
+      "matched": 3
+    },
+    {
+      "frame": "001868",
+      "eligible_labels": 4,
+      "matched": 4
+    },
+    {
+      "frame": "001871",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "001899",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "001910",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "001912",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "001923",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "001943",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "001947",
+      "eligible_labels": 5,
+      "matched": 4
+    },
+    {
+      "frame": "001960",
+      "eligible_labels": 2,
+      "matched": 2
+    },
+    {
+      "frame": "001962",
+      "eligible_labels": 2,
+      "matched": 2
+    },
+    {
+      "frame": "001984",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "002051",
+      "eligible_labels": 3,
+      "matched": 1
+    },
+    {
+      "frame": "002055",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "002057",
+      "eligible_labels": 4,
+      "matched": 3
+    },
+    {
+      "frame": "002060",
+      "eligible_labels": 4,
+      "matched": 4
+    },
+    {
+      "frame": "002066",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "002107",
+      "eligible_labels": 5,
+      "matched": 5
+    },
+    {
+      "frame": "002120",
+      "eligible_labels": 1,
+      "matched": 1
+    },
+    {
+      "frame": "002130",
+      "eligible_labels": 4,
+      "matched": 4
+    },
+    {
+      "frame": "002156",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "002158",
+      "eligible_labels": 4,
+      "matched": 4
+    },
+    {
+      "frame": "002159",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "002175",
+      "eligible_labels": 3,
+      "matched": 2
+    },
+    {
+      "frame": "002180",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "002199",
+      "eligible_labels": 4,
+      "matched": 4
+    },
+    {
+      "frame": "002207",
+      "eligible_labels": 1,
+      "matched": 1
+    },
+    {
+      "frame": "002238",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "002241",
+      "eligible_labels": 1,
+      "matched": 1
+    },
+    {
+      "frame": "002268",
+      "eligible_labels": 4,
+      "matched": 3
+    },
+    {
+      "frame": "002334",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "002336",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "002345",
+      "eligible_labels": 4,
+      "matched": 4
+    },
+    {
+      "frame": "002379",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "002383",
+      "eligible_labels": 3,
+      "matched": 3
+    },
+    {
+      "frame": "002392",
+      "eligible_labels": 5,
+      "matched": 3
+    },
+    {
+      "frame": "002406",
+      "eligible_labels": 3,
+      "matched": 3
+    },
+    {
+      "frame": "002415",
+      "eligible_labels": 6,
+      "matched": 6
+    },
+    {
+      "frame": "002425",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "002439",
+      "eligible_labels": 3,
+      "matched": 3
+    },
+    {
+      "frame": "002447",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "002458",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "002470",
+      "eligible_labels": 1,
+      "matched": 1
+    },
+    {
+      "frame": "002496",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "002498",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "002507",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "002577",
+      "eligible_labels": 1,
+      "matched": 1
+    },
+    {
+      "frame": "002585",
+      "eligible_labels": 1,
+      "matched": 1
+    },
+    {
+      "frame": "002591",
+      "eligible_labels": 2,
+      "matched": 1
+    },
+    {
+      "frame": "002594",
+      "eligible_labels": 3,
+      "matched": 3
+    },
+    {
+      "frame": "002605",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "002614",
+      "eligible_labels": 2,
+      "matched": 2
+    },
+    {
+      "frame": "002662",
+      "eligible_labels": 7,
+      "matched": 3
+    },
+    {
+      "frame": "002687",
+      "eligible_labels": 4,
+      "matched": 4
+    },
+    {
+      "frame": "002718",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "002741",
+      "eligible_labels": 2,
+      "matched": 2
+    },
+    {
+      "frame": "002742",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "002746",
+      "eligible_labels": 4,
+      "matched": 4
+    },
+    {
+      "frame": "002773",
+      "eligible_labels": 4,
+      "matched": 3
+    },
+    {
+      "frame": "002780",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "002787",
+      "eligible_labels": 4,
+      "matched": 3
+    },
+    {
+      "frame": "002795",
+      "eligible_labels": 2,
+      "matched": 2
+    },
+    {
+      "frame": "002801",
+      "eligible_labels": 2,
+      "matched": 2
+    },
+    {
+      "frame": "002816",
+      "eligible_labels": 2,
+      "matched": 2
+    },
+    {
+      "frame": "002870",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "002887",
+      "eligible_labels": 2,
+      "matched": 2
+    },
+    {
+      "frame": "002907",
+      "eligible_labels": 2,
+      "matched": 2
+    },
+    {
+      "frame": "002919",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "002956",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "002957",
+      "eligible_labels": 4,
+      "matched": 4
+    },
+    {
+      "frame": "002979",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "002994",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "003021",
+      "eligible_labels": 4,
+      "matched": 3
+    },
+    {
+      "frame": "003026",
+      "eligible_labels": 3,
+      "matched": 3
+    },
+    {
+      "frame": "003041",
+      "eligible_labels": 6,
+      "matched": 4
+    },
+    {
+      "frame": "003057",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "003109",
+      "eligible_labels": 1,
+      "matched": 1
+    },
+    {
+      "frame": "003122",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "003149",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "003182",
+      "eligible_labels": 1,
+      "matched": 1
+    },
+    {
+      "frame": "003204",
+      "eligible_labels": 2,
+      "matched": 2
+    },
+    {
+      "frame": "003221",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "003244",
+      "eligible_labels": 1,
+      "matched": 1
+    },
+    {
+      "frame": "003246",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "003260",
+      "eligible_labels": 1,
+      "matched": 1
+    },
+    {
+      "frame": "003269",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "003277",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "003339",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "003356",
+      "eligible_labels": 9,
+      "matched": 6
+    },
+    {
+      "frame": "003419",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "003420",
+      "eligible_labels": 1,
+      "matched": 1
+    },
+    {
+      "frame": "003445",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "003526",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "003535",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "003538",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "003565",
+      "eligible_labels": 6,
+      "matched": 5
+    },
+    {
+      "frame": "003625",
+      "eligible_labels": 4,
+      "matched": 3
+    },
+    {
+      "frame": "003639",
+      "eligible_labels": 3,
+      "matched": 2
+    },
+    {
+      "frame": "003714",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "003730",
+      "eligible_labels": 5,
+      "matched": 3
+    },
+    {
+      "frame": "003732",
+      "eligible_labels": 3,
+      "matched": 3
+    },
+    {
+      "frame": "003750",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "003768",
+      "eligible_labels": 1,
+      "matched": 1
+    },
+    {
+      "frame": "003770",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "003796",
+      "eligible_labels": 4,
+      "matched": 4
+    },
+    {
+      "frame": "003819",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "003834",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "003835",
+      "eligible_labels": 1,
+      "matched": 1
+    },
+    {
+      "frame": "003858",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "003886",
+      "eligible_labels": 3,
+      "matched": 3
+    },
+    {
+      "frame": "003922",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "003967",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "003974",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "003987",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "003993",
+      "eligible_labels": 9,
+      "matched": 5
+    },
+    {
+      "frame": "004006",
+      "eligible_labels": 9,
+      "matched": 7
+    },
+    {
+      "frame": "004012",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "004039",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "004085",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "004134",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "004159",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "004211",
+      "eligible_labels": 2,
+      "matched": 2
+    },
+    {
+      "frame": "004226",
+      "eligible_labels": 2,
+      "matched": 2
+    },
+    {
+      "frame": "004238",
+      "eligible_labels": 7,
+      "matched": 6
+    },
+    {
+      "frame": "004240",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "004269",
+      "eligible_labels": 4,
+      "matched": 3
+    },
+    {
+      "frame": "004283",
+      "eligible_labels": 3,
+      "matched": 2
+    },
+    {
+      "frame": "004287",
+      "eligible_labels": 1,
+      "matched": 1
+    },
+    {
+      "frame": "004322",
+      "eligible_labels": 7,
+      "matched": 5
+    },
+    {
+      "frame": "004399",
+      "eligible_labels": 1,
+      "matched": 1
+    },
+    {
+      "frame": "004455",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "004461",
+      "eligible_labels": 1,
+      "matched": 1
+    },
+    {
+      "frame": "004483",
+      "eligible_labels": 1,
+      "matched": 1
+    },
+    {
+      "frame": "004499",
+      "eligible_labels": 1,
+      "matched": 1
+    },
+    {
+      "frame": "004512",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "004514",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "004522",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "004523",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "004549",
+      "eligible_labels": 4,
+      "matched": 2
+    },
+    {
+      "frame": "004558",
+      "eligible_labels": 4,
+      "matched": 4
+    },
+    {
+      "frame": "004564",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "004590",
+      "eligible_labels": 1,
+      "matched": 1
+    },
+    {
+      "frame": "004591",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "004598",
+      "eligible_labels": 2,
+      "matched": 2
+    },
+    {
+      "frame": "004617",
+      "eligible_labels": 1,
+      "matched": 1
+    },
+    {
+      "frame": "004635",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "004659",
+      "eligible_labels": 4,
+      "matched": 3
+    },
+    {
+      "frame": "004661",
+      "eligible_labels": 2,
+      "matched": 2
+    },
+    {
+      "frame": "004677",
+      "eligible_labels": 1,
+      "matched": 1
+    },
+    {
+      "frame": "004687",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "004695",
+      "eligible_labels": 1,
+      "matched": 1
+    },
+    {
+      "frame": "004696",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "004717",
+      "eligible_labels": 2,
+      "matched": 1
+    },
+    {
+      "frame": "004724",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "004765",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "004798",
+      "eligible_labels": 5,
+      "matched": 5
+    },
+    {
+      "frame": "004815",
+      "eligible_labels": 1,
+      "matched": 1
+    },
+    {
+      "frame": "004833",
+      "eligible_labels": 3,
+      "matched": 2
+    },
+    {
+      "frame": "004844",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "004853",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "004875",
+      "eligible_labels": 2,
+      "matched": 2
+    },
+    {
+      "frame": "004890",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "004915",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "004919",
+      "eligible_labels": 3,
+      "matched": 3
+    },
+    {
+      "frame": "004924",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "004952",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "004955",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "004965",
+      "eligible_labels": 5,
+      "matched": 3
+    },
+    {
+      "frame": "004972",
+      "eligible_labels": 1,
+      "matched": 1
+    },
+    {
+      "frame": "004984",
+      "eligible_labels": 4,
+      "matched": 4
+    },
+    {
+      "frame": "004986",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "005034",
+      "eligible_labels": 3,
+      "matched": 3
+    },
+    {
+      "frame": "005037",
+      "eligible_labels": 1,
+      "matched": 1
+    },
+    {
+      "frame": "005050",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "005085",
+      "eligible_labels": 1,
+      "matched": 1
+    },
+    {
+      "frame": "005102",
+      "eligible_labels": 2,
+      "matched": 2
+    },
+    {
+      "frame": "005121",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "005150",
+      "eligible_labels": 1,
+      "matched": 1
+    },
+    {
+      "frame": "005185",
+      "eligible_labels": 3,
+      "matched": 2
+    },
+    {
+      "frame": "005208",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "005210",
+      "eligible_labels": 2,
+      "matched": 2
+    },
+    {
+      "frame": "005257",
+      "eligible_labels": 2,
+      "matched": 2
+    },
+    {
+      "frame": "005259",
+      "eligible_labels": 2,
+      "matched": 1
+    },
+    {
+      "frame": "005262",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "005310",
+      "eligible_labels": 3,
+      "matched": 3
+    },
+    {
+      "frame": "005382",
+      "eligible_labels": 4,
+      "matched": 1
+    },
+    {
+      "frame": "005402",
+      "eligible_labels": 1,
+      "matched": 1
+    },
+    {
+      "frame": "005405",
+      "eligible_labels": 1,
+      "matched": 1
+    },
+    {
+      "frame": "005429",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "005450",
+      "eligible_labels": 1,
+      "matched": 1
+    },
+    {
+      "frame": "005454",
+      "eligible_labels": 1,
+      "matched": 1
+    },
+    {
+      "frame": "005459",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "005500",
+      "eligible_labels": 2,
+      "matched": 2
+    },
+    {
+      "frame": "005549",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "005556",
+      "eligible_labels": 3,
+      "matched": 3
+    },
+    {
+      "frame": "005575",
+      "eligible_labels": 2,
+      "matched": 2
+    },
+    {
+      "frame": "005589",
+      "eligible_labels": 4,
+      "matched": 4
+    },
+    {
+      "frame": "005594",
+      "eligible_labels": 4,
+      "matched": 3
+    },
+    {
+      "frame": "005605",
+      "eligible_labels": 4,
+      "matched": 2
+    },
+    {
+      "frame": "005621",
+      "eligible_labels": 3,
+      "matched": 3
+    },
+    {
+      "frame": "005637",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "005667",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "005670",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "005677",
+      "eligible_labels": 2,
+      "matched": 2
+    },
+    {
+      "frame": "005710",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "005715",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "005721",
+      "eligible_labels": 2,
+      "matched": 2
+    },
+    {
+      "frame": "005731",
+      "eligible_labels": 1,
+      "matched": 1
+    },
+    {
+      "frame": "005735",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "005738",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "005744",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "005750",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "005753",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "005773",
+      "eligible_labels": 1,
+      "matched": 1
+    },
+    {
+      "frame": "005793",
+      "eligible_labels": 2,
+      "matched": 2
+    },
+    {
+      "frame": "005816",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "005838",
+      "eligible_labels": 3,
+      "matched": 2
+    },
+    {
+      "frame": "005849",
+      "eligible_labels": 3,
+      "matched": 3
+    },
+    {
+      "frame": "005904",
+      "eligible_labels": 2,
+      "matched": 2
+    },
+    {
+      "frame": "005926",
+      "eligible_labels": 1,
+      "matched": 1
+    },
+    {
+      "frame": "005933",
+      "eligible_labels": 1,
+      "matched": 1
+    },
+    {
+      "frame": "005991",
+      "eligible_labels": 1,
+      "matched": 1
+    },
+    {
+      "frame": "006029",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "006081",
+      "eligible_labels": 3,
+      "matched": 3
+    },
+    {
+      "frame": "006093",
+      "eligible_labels": 2,
+      "matched": 1
+    },
+    {
+      "frame": "006098",
+      "eligible_labels": 3,
+      "matched": 3
+    },
+    {
+      "frame": "006133",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "006182",
+      "eligible_labels": 1,
+      "matched": 1
+    },
+    {
+      "frame": "006212",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "006214",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "006234",
+      "eligible_labels": 1,
+      "matched": 1
+    },
+    {
+      "frame": "006294",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "006305",
+      "eligible_labels": 1,
+      "matched": 1
+    },
+    {
+      "frame": "006308",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "006311",
+      "eligible_labels": 1,
+      "matched": 1
+    },
+    {
+      "frame": "006321",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "006324",
+      "eligible_labels": 5,
+      "matched": 5
+    },
+    {
+      "frame": "006327",
+      "eligible_labels": 1,
+      "matched": 1
+    },
+    {
+      "frame": "006341",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "006385",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "006411",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "006455",
+      "eligible_labels": 1,
+      "matched": 1
+    },
+    {
+      "frame": "006466",
+      "eligible_labels": 1,
+      "matched": 1
+    },
+    {
+      "frame": "006471",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "006472",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "006480",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "006502",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "006524",
+      "eligible_labels": 1,
+      "matched": 1
+    },
+    {
+      "frame": "006531",
+      "eligible_labels": 2,
+      "matched": 2
+    },
+    {
+      "frame": "006563",
+      "eligible_labels": 1,
+      "matched": 1
+    },
+    {
+      "frame": "006564",
+      "eligible_labels": 1,
+      "matched": 1
+    },
+    {
+      "frame": "006594",
+      "eligible_labels": 8,
+      "matched": 4
+    },
+    {
+      "frame": "006601",
+      "eligible_labels": 1,
+      "matched": 1
+    },
+    {
+      "frame": "006643",
+      "eligible_labels": 1,
+      "matched": 1
+    },
+    {
+      "frame": "006672",
+      "eligible_labels": 5,
+      "matched": 5
+    },
+    {
+      "frame": "006685",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "006694",
+      "eligible_labels": 4,
+      "matched": 4
+    },
+    {
+      "frame": "006697",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "006716",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "006729",
+      "eligible_labels": 1,
+      "matched": 1
+    },
+    {
+      "frame": "006732",
+      "eligible_labels": 1,
+      "matched": 1
+    },
+    {
+      "frame": "006735",
+      "eligible_labels": 2,
+      "matched": 2
+    },
+    {
+      "frame": "006861",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "006901",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "006921",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "006932",
+      "eligible_labels": 8,
+      "matched": 7
+    },
+    {
+      "frame": "006934",
+      "eligible_labels": 1,
+      "matched": 1
+    },
+    {
+      "frame": "006955",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "006986",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "007036",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "007048",
+      "eligible_labels": 1,
+      "matched": 1
+    },
+    {
+      "frame": "007086",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "007093",
+      "eligible_labels": 3,
+      "matched": 3
+    },
+    {
+      "frame": "007099",
+      "eligible_labels": 7,
+      "matched": 6
+    },
+    {
+      "frame": "007105",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "007124",
+      "eligible_labels": 1,
+      "matched": 1
+    },
+    {
+      "frame": "007140",
+      "eligible_labels": 3,
+      "matched": 2
+    },
+    {
+      "frame": "007141",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "007147",
+      "eligible_labels": 2,
+      "matched": 2
+    },
+    {
+      "frame": "007153",
+      "eligible_labels": 3,
+      "matched": 3
+    },
+    {
+      "frame": "007157",
+      "eligible_labels": 2,
+      "matched": 2
+    },
+    {
+      "frame": "007187",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "007193",
+      "eligible_labels": 3,
+      "matched": 3
+    },
+    {
+      "frame": "007271",
+      "eligible_labels": 1,
+      "matched": 1
+    },
+    {
+      "frame": "007288",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "007322",
+      "eligible_labels": 1,
+      "matched": 1
+    },
+    {
+      "frame": "007349",
+      "eligible_labels": 2,
+      "matched": 2
+    },
+    {
+      "frame": "007387",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "007394",
+      "eligible_labels": 4,
+      "matched": 3
+    },
+    {
+      "frame": "007401",
+      "eligible_labels": 4,
+      "matched": 4
+    },
+    {
+      "frame": "007411",
+      "eligible_labels": 4,
+      "matched": 4
+    },
+    {
+      "frame": "007442",
+      "eligible_labels": 3,
+      "matched": 3
+    },
+    {
+      "frame": "007466",
+      "eligible_labels": 0,
+      "matched": 0
+    },
+    {
+      "frame": "007474",
+      "eligible_labels": 4,
+      "matched": 3
+    }
+  ],
+  "detector": "frozen torchvision COCO Mask R-CNN ResNet50-FPN; class3 score0.5 area1000",
+  "reference_policy": "unchanged original 3D box, ground exclusion and nearest-depth z-buffer; at least30 points"
+}

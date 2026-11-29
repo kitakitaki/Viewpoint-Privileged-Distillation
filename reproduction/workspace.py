@@ -17,6 +17,10 @@ METADATA = (
     "runs/canonical_shape_v9/road_geometry_audit.json",
     "runs/height_aligned_v11/raw/geometric_angles.json",
     "runs/height_aligned_v11/level/geometric_angles.json",
+    "runs/revision_v15/kitti/protocol.json",
+    "runs/revision_v15/audit_sources/train_mapping.txt",
+    "runs/revision_v15/audit_sources/train_rand.txt",
+    "runs/revision_v15/audit_sources/readme.txt",
 )
 
 
@@ -46,7 +50,7 @@ def initialize(target):
     if target == REPO:
         raise ValueError("Use a separate workspace, e.g. --workspace workspaces/paper")
     if any(target.is_relative_to(REPO / folder)
-           for folder in ("scripts", "reproduction", "third_party")):
+           for folder in ("scripts", "reproduction", "revision", "third_party")):
         raise ValueError("Place the workspace outside the source directories.")
     if (target / "reproduction-workspace.json").exists():
         return target
@@ -59,6 +63,8 @@ def initialize(target):
                         "report_strong_prior_v14.py", "audit_research_delivery_v12.py"))
     shutil.copytree(REPO / "reproduction", target / "reproduction",
                     ignore=shutil.ignore_patterns("__pycache__"))
+    shutil.copytree(REPO / "revision", target / "revision",
+                    ignore=shutil.ignore_patterns("__pycache__"))
     shutil.copytree(REPO / "third_party", target / "third_party",
                     ignore=shutil.ignore_patterns("__pycache__", "assets"))
     copied = {}
@@ -66,14 +72,20 @@ def initialize(target):
         source, destination = REPO / name, target / name
         destination.parent.mkdir(parents=True, exist_ok=True)
         if source.suffix == ".json":
-            write(destination, portable(read(source)))
-        else:
+            metadata = portable(read(source))
+            if name == "runs/revision_v15/kitti/protocol.json":
+                metadata.pop("frozen_existing_checkpoints", None)
+                metadata["selection_source_sha256"] = hashlib.sha256(source.read_bytes()).hexdigest()
+            write(destination, metadata)
+        elif source.suffix == ".csv":
             with source.open(newline="", encoding="utf-8") as stream:
                 rows = list(csv.DictReader(stream))
             with destination.open("w", newline="", encoding="utf-8") as stream:
                 writer = csv.DictWriter(stream, fieldnames=list(rows[0]))
                 writer.writeheader()
                 writer.writerows(portable(rows))
+        else:
+            shutil.copyfile(source, destination)
         copied[name] = hashlib.sha256(source.read_bytes()).hexdigest()
     # These are data-selection/geometry annotations, not pretrained models.
     selection = portable(read(REPO / "runs/canonical_shape_v9/cached_selection.json"))

@@ -38,6 +38,7 @@ venv/
 /data/3drealcar_sample/**
 /data/vkitti2_selected/**
 /data/pretrained/**
+/data/revision_v15/
 
 # This 136 MB file is a downloadable archive's member listing, not a metric.
 /runs/two_dataset_v3/hq200_members.json

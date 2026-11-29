@@ -7,6 +7,8 @@ from pathlib import Path
 import shutil
 import struct
 import tarfile
+import threading
+import time
 import zlib
 import zipfile
 
@@ -51,9 +53,12 @@ def extract_zip_members(source, mapping, workers=4):
                     shutil.copyfileobj(stream, output)
         return
     import requests
+    from requests.adapters import HTTPAdapter
+    from urllib3.util.retry import Retry
     from scripts.fetch_3drealcar_sample import RemoteZip
     with zipfile.ZipFile(RemoteZip(source)) as archive:
         infos = [archive.getinfo(name) for name in mapping]
+    local = threading.local()
 
     def extract(info):
         destination = Path(mapping[info.filename])
@@ -61,11 +66,25 @@ def extract_zip_members(source, mapping, workers=4):
             return
         start = info.header_offset
         end = start + 30 + len(info.filename.encode("utf-8")) + 65536 + info.compress_size
-        response = requests.get(source, headers={"Range": f"bytes={start}-{end}"}, timeout=120)
-        response.raise_for_status()
-        if response.status_code != 206:
-            raise RuntimeError("Server did not honor byte ranges; supply a local archive instead.")
-        content = response.content
+        if not hasattr(local, "session"):
+            local.session = requests.Session()
+            retries = Retry(total=5, backoff_factor=.5,
+                            status_forcelist=(429, 500, 502, 503, 504))
+            local.session.mount("https://", HTTPAdapter(max_retries=retries))
+        # A dropped large response can fail while reading its body, after the
+        # HTTP adapter's retry scope. Retry that complete member as well.
+        for attempt in range(4):
+            try:
+                with local.session.get(source, headers={"Range": f"bytes={start}-{end}"}, timeout=120) as response:
+                    response.raise_for_status()
+                    if (response.status_code != 206 or not response.headers.get("Content-Range", "").startswith(f"bytes {start}-")):
+                        raise RuntimeError("Server did not honor byte ranges; supply a local archive instead.")
+                    content = response.content
+                break
+            except requests.RequestException:
+                if attempt == 3:
+                    raise
+                time.sleep(.5 * 2**attempt)
         name_size, extra_size = struct.unpack_from("<HH", content, 26)
         offset = 30 + name_size + extra_size
         payload = content[offset:offset + info.compress_size]

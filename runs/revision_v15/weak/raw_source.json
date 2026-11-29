@@ -1,0 +1,17 @@
+{
+  "source_hashes": {
+    "D:\\projects3\\科研\\CCC2027_VehicleDepth\\revision\\train.py": "b0435efe6d5367d0c33a3435b9cf4655a1bdcad8583d29ba2f4da8d68fccbe44",
+    "scripts\\ray_shape_v8.py": "5ec0ccf37815d556af89b11e7081bab1c275009a292846897aa5ceeeba1effbf",
+    "scripts\\train_strong_prior_v14.py": "adce2c1f5ecfcc86c0b4fcf1a600d5b238559442f96b0b8e923b5b5ce8b9cc12"
+  },
+  "variant": "raw",
+  "seeds": [
+    42,
+    7,
+    123
+  ],
+  "epochs": 15,
+  "selection": "Scene18 validation only",
+  "new_kitti_for_selection": false,
+  "no_angle_control": null
+}

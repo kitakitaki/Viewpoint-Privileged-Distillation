@@ -14,6 +14,12 @@ from reproduction.workspace import REPO, initialize, portable, read
 
 
 class ReproductionTest(unittest.TestCase):
+    def test_audited_cohort_excludes_released_validation_drives(self):
+        audit = read(REPO / "runs/revision_v15/kitti_mapping_audit.json")
+        self.assertEqual(len(audit["new_rows"]), 400)
+        self.assertFalse(any(r["validation_drive_overlap"] for r in audit["new_rows"]))
+        self.assertFalse(any(r["exact_validation_overlap"] for r in audit["new_rows"]))
+
     def test_portable_paths_preserve_prose(self):
         value = {"path": r"data\realcar_v9\rows.json", "formula": r"C_M(z)\alpha"}
         self.assertEqual(portable(value), {
@@ -30,6 +36,10 @@ class ReproductionTest(unittest.TestCase):
                              "data/realcar_v9")
             self.assertFalse(list(root.rglob("complete.json")))
             self.assertFalse(list(root.rglob("*.pt")))
+            new_frames = read(root / "runs/revision_v15/kitti/protocol.json")["frame_ids"]
+            old_frames = read(root / "runs/kitti_confirmation_v13/protocol.json")["frame_ids"]
+            self.assertEqual(len(set(new_frames)), 400)
+            self.assertFalse(set(new_frames) & set(old_frames))
             for commands in STAGES.values():
                 for command in commands:
                     self.assertTrue((root / command[0]).is_file(), command)

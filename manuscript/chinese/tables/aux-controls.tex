@@ -1,0 +1,19 @@
+\begin{table}[H]
+\centering
+\caption{KITTI辅助训练消融（形状MAE，米，均值$\pm$样本标准差）。辅助分支统一按0.25与对应学生融合；去角标签组使用无角度学生，其他组使用$S_D$。}
+\label{tab:aux-controls}
+\footnotesize
+\setlength{\tabcolsep}{2pt}
+\begin{tabular}{lrr}
+\hline
+训练设置 & ResNet-18 & DA Base \\
+\hline
+$S_D$ & $0.3472\pm0.0050$ & $0.4146\pm0.0101$ \\
++主批次朝向头 & $0.3464\pm0.0062$ & $0.4132\pm0.0097$ \\
++额外道路形状 & $0.3457\pm0.0057$ & $0.4136\pm0.0106$ \\
++原始扫描 & $0.3471\pm0.0048$ & $0.4130\pm0.0103$ \\
+去角标签+重投影 & $0.3467\pm0.0053$ & $0.4086\pm0.0061$ \\
++联合重投影 & $0.3426\pm0.0037$ & $0.4103\pm0.0080$ \\
+\hline
+\end{tabular}
+\end{table}

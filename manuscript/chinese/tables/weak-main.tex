@@ -1,0 +1,18 @@
+\begin{table}[H]
+\centering
+\caption{ResNet-18在审计后KITTI样本上的误差（米，均值$\pm$样本标准差，三次细化训练）。}
+\label{tab:weak-main}
+\footnotesize
+\setlength{\tabcolsep}{2pt}
+\begin{tabular}{lrrr}
+\hline
+方法 & 绝对MAE & 形状MAE & 均值MAE \\
+\hline
+先验原始输出 & $3.307$ & $1.4161$ & $3.048$ \\
+直接监督 & $3.186\pm0.001$ & $0.3515\pm0.0083$ & $3.146\pm0.002$ \\
+$T_{\varnothing}$蒸馏 & $3.185\pm0.001$ & $0.3512\pm0.0058$ & $3.145\pm0.001$ \\
+$T_\alpha$蒸馏 & $3.187\pm0.002$ & $0.3472\pm0.0050$ & $3.148\pm0.002$ \\
+角度+真实辅助 & $3.187\pm0.002$ & $0.3426\pm0.0037$ & $3.149\pm0.002$ \\
+\hline
+\end{tabular}
+\end{table}

@@ -1,0 +1,18 @@
+\begin{table}[H]
+\centering
+\caption{Depth Anything V2 Base在审计后KITTI样本上的误差（米，均值$\pm$样本标准差，三次细化训练）。}
+\label{tab:strong-main}
+\footnotesize
+\setlength{\tabcolsep}{2pt}
+\begin{tabular}{lrrr}
+\hline
+方法 & 绝对MAE & 形状MAE & 均值MAE \\
+\hline
+先验原始输出 & $2.272$ & $1.3207$ & $2.142$ \\
+直接监督 & $2.399\pm0.005$ & $0.4126\pm0.0092$ & $2.348\pm0.006$ \\
+$T_{\varnothing}$蒸馏 & $2.396\pm0.002$ & $0.4110\pm0.0052$ & $2.347\pm0.002$ \\
+$T_\alpha$蒸馏 & $2.395\pm0.002$ & $0.4146\pm0.0101$ & $2.346\pm0.003$ \\
+角度+真实辅助 & $2.394\pm0.003$ & $0.4103\pm0.0080$ & $2.345\pm0.003$ \\
+\hline
+\end{tabular}
+\end{table}

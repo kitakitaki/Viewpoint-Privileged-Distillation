@@ -23,7 +23,8 @@
 原始网络示意图保存在 [results/network_architecture](../../results/network_architecture)，
 论文引用其导出的 PDF。训练不依赖 LaTeX、SumatraPDF、draw.io 或作者的 AI 工具。
 
-当前主表来自 [paper_tables.json](../../runs/paper_consolidation/paper_tables.json)。
+当前主表来自 [paper_tables.json](../../runs/revision_v15/paper_tables.json)，表格TeX由
+revision/tables.py导出至两份论文各自的tables目录。
 运行下列命令核对两种语言中的公式、表格数值、引用与图文件：
 
     python scripts/check_bilingual_paper.py
