@@ -83,6 +83,32 @@ desktop.ini
 credentials*.json
 token.json
 
+# Author-only writing setup; keep these files locally, outside the public code.
+/*.cmd
+.vscode/
+/AGENTS.md
+*.build.json
+/manuscript/**/latex-project.json
+/manuscript/latex-project.json
+/scripts/build_bilingual_paper.py
+/scripts/build_chinese_reading_copy.py
+/scripts/report_strong_prior_v14.py
+/scripts/audit_research_delivery_v12.py
+/scripts/archive/*.ps1
+/scripts/archive/*paper*.py
+/scripts/archive/*documents.py
+/scripts/archive/condense_refinement_text_v12.py
+/scripts/archive/refresh_real_method_v12.py
+/scripts/archive/update_v12_results_section.py
+/scripts/archive/report_aux_angle_v4.py
+/scripts/archive/report_two_dataset_v3.py
+/scripts/archive/audit_delivery_v14.py
+/scripts/archive/audit_kitti_delivery_v13.py
+/docs/cleanup/
+/runs/paper_review_v11/
+/runs/paper_sync_review/
+/runs/paper_consolidation/delivery_review.json
+
 # Independent reproduction runs and local verification artifacts
 /workspaces/
 /artifacts/

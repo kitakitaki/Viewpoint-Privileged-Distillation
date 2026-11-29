@@ -176,8 +176,9 @@ checks paired vehicle order. Newly trained weights can vary with hardware/backen
 
 The reproduction directory contains orchestration. Models, losses, rendering and
 metrics remain in scripts, connected to the saved source snapshots.
-scripts/archive contains abandoned orchestration/paper-writing tools and is not
-invoked by this pipeline. Original metrics and protocols remain under runs.
+scripts/archive contains earlier research implementations and is not invoked by
+this pipeline. Author-specific editor settings, launchers and paper-rewriting
+tools are excluded from Git. Original metrics and protocols remain under runs.
 
 Use normal LaTeX tools to build the English paper: run latexmk -pdf inside
 manuscript. Chinese editing is described in

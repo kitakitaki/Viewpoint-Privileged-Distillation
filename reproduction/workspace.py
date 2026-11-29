@@ -54,7 +54,9 @@ def initialize(target):
         raise ValueError(f"Workspace must initially be empty: {target}")
     target.mkdir(parents=True, exist_ok=True)
     shutil.copytree(REPO / "scripts", target / "scripts",
-                    ignore=shutil.ignore_patterns("archive", "__pycache__"))
+                    ignore=shutil.ignore_patterns("archive", "__pycache__",
+                        "build_bilingual_paper.py", "build_chinese_reading_copy.py",
+                        "report_strong_prior_v14.py", "audit_research_delivery_v12.py"))
     shutil.copytree(REPO / "reproduction", target / "reproduction",
                     ignore=shutil.ignore_patterns("__pycache__"))
     shutil.copytree(REPO / "third_party", target / "third_party",

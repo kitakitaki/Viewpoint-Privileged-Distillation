@@ -8,9 +8,8 @@
 
 | 用途 | 入口 |
 |---|---|
-| 英文或中文论文编译 | `build_bilingual_paper.py` |
+| 英文或中文论文编译 | 使用标准 LaTeX 工具，见 `../docs/reproduction/LOCAL_WORKSPACE_zh.md` |
 | 核对中英文稿结构 | `check_bilingual_paper.py` |
-| 从中文 TeX 更新中文阅读文本及图 | `build_chinese_reading_copy.py` |
 | ImageNet 路线：整图深度基线 | `train_depth_baseline.py` |
 | ImageNet 路线：B/D 教师、直接监督学生 | `angle_distill_v5.py` |
 | ImageNet 路线：空间亲和关系蒸馏 | `train_feature_distill_v5.py` |
@@ -33,13 +32,11 @@
 | 将当前 draw.io 文件直接导出为论文用矢量 PDF | `export_architecture_figures.py` |
 
 当前论文的训练、评价配置和模型选择以 `runs/` 中保存的协议为准。
-`archive/` 保存独立的旧流程调度和论文批量改写工具，供查阅历史。其原始代码未重写，里面的旧路径和旧阶段假设不作为当前运行入口。
+`archive/` 保存可供查阅的早期研究脚本，不作为当前运行入口。本机写作启动器、编辑器配置、论文批量改写和交付检查工具不纳入公开仓库。
 
 整理时删除了旧实验的批量预测缓存。若某个绘图或旧评价入口需要 `shape_*.npy`，先用对应评价脚本重新生成；原有模型分数和训练日志保留。
 
-中文 TeX 是人工编辑主稿。`build_chinese_reading_copy.py` 只适合主动更新阅读副本时使用，不应在整理文件或保存 TeX 时自动执行。
-
-只更新阅读文本并沿用已有插图时，运行 `python scripts/build_chinese_reading_copy.py --text-only`。阅读副本的标题、作者和摘要从当前中文 TeX 读取，章节和公式自动编号。
+中文 TeX 是人工编辑主稿。中文阅读副本与英文稿应随主稿同步维护。
 
 架构图保存在 `results/network_architecture/`，只保留四个 `.drawio` 文件。中文为小五号宋体（SimSun，9 pt），英文和数字为 Times New Roman，标题同字号加粗。draw.io 画布按 96 dpi 设置，样式中的 12 px 对应实际 9 pt；HTML 文字同时显式指定 9 pt。图像已嵌入文件，模块和连线可单独编辑。
 

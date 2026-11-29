@@ -25,6 +25,8 @@
 
 基于这条探索路线，本文围绕观测角特权训练、无角度学生蒸馏和真实车辆数据适配开展对照实验，并分别采用两种模型作为基线以供比较------ImageNet预训练的ResNet-18与Depth Anything V2[7]。通过匹配模型结构、初始化和训练设置，分别考察角度信息与真实多视角数据对车辆深度细化的作用，以车辆内部形状误差作为检验标准。
 
+代码与复现说明：[GitHub 仓库](https://github.com/kitakitaki/Viewpoint-Privileged-Distillation)。
+
 ## 2 问题描述
 
 ### 2.1 实例深度细化任务

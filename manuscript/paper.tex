@@ -1,5 +1,7 @@
 % !TEX program = pdflatex
 % Research draft with frozen-model confirmation on 400 new KITTI frames.
+% Figures are PDF/PNG; no EPS conversion is needed.
+\newcommand{\DoNotLoadEpstopdf}{}
 \documentclass[english]{cccconf}
 \usepackage[comma,numbers,square,sort&compress]{natbib}
 \usepackage{amsmath,amssymb}
@@ -9,6 +11,8 @@
 \WarningFilter{fixltx2e}{fixltx2e is not required with releases after 2015}
 \usepackage{dblfloatfix}
 \usepackage{balance}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xurl}
 \setcounter{dblbotnumber}{1}
 \renewcommand{\dbltopfraction}{0.80}
 \begin{document}
@@ -72,11 +76,12 @@ combine scale-free shape supervision with metric road-depth supervision.
 Following this exploration, we conduct controlled experiments on
 viewpoint-privileged training, angle-free student distillation and real-vehicle
 data adaptation, using both a depth baseline built with an ImageNet-pretrained
-ResNet-18 and the outdoor metric Base model of Depth Anything V2
+ResNet-18 and the outdoor metric Base model of Depth Anything
 V2~\cite{yang2024dav2}. Matched architectures, initialization and training
 settings separate the effects of angle information and real multiview data
 on vehicle depth refinement. Within-vehicle shape
 error provides a direct test of the original research idea.
+Code and reproduction instructions are available online.\footnote{\urlstyle{same}\url{https://github.com/kitakitaki/Viewpoint-Privileged-Distillation}}
 
 \section{Problem Formulation}
 \label{sec:problem}
@@ -94,9 +99,9 @@ crops and predicts depth within the vehicle region.
 \end{figure*}
 
 \subsection{Observation Angle}
-The camera axes $x$, $y$ and $z$ point right, down and forward. Let $h$ and $t$
-denote vehicle forward direction and center. The horizontal observation angle
-follows the road-data convention:
+Camera axes $x$, $y$ and $z$ point right, down and forward; $h$ and $t$ denote
+vehicle heading and center. The road-data convention defines the horizontal
+observation angle as
 \begin{equation}
 \alpha=\operatorname{wrap}\left[
 \operatorname{atan2}(-h_z,h_x)-\operatorname{atan2}(t_x,t_z)\right].

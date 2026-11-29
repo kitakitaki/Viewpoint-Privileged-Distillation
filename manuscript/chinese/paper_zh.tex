@@ -16,6 +16,8 @@
 \WarningFilter{fixltx2e}{fixltx2e is not required with releases after 2015}
 \usepackage{dblfloatfix}
 \usepackage{balance}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xurl}
 \setcounter{dblbotnumber}{1}
 \renewcommand{\dbltopfraction}{0.80}
 \renewcommand{\abstractname}{摘要}
@@ -49,6 +51,8 @@
 由于Virtual KITTI 2中，观测角范围集中在某一区域，视角覆盖不足。我们引入3DRealCar补充真实多视角形状，但早期直接接入扫描数据的方案主要改善扫描场景，道路迁移仍不理想。这个结果引出了后续的RGB-D联合重投影：同时调整图像与几何，使真实车辆样本更接近道路相机的观测条件，再以无尺度形状监督与道路米制监督联合训练。
 
 基于这条探索路线，本文围绕观测角特权训练、无角度学生蒸馏和真实车辆数据适配开展对照实验，并分别采用两种模型作为基线以供比较——ImageNet预训练的ResNet-18与Depth Anything V2\cite{yang2024dav2}。通过匹配模型结构、初始化和训练设置，分别考察角度信息与真实多视角数据对车辆深度细化的作用，以车辆内部形状误差作为检验标准。
+
+代码与复现说明见项目仓库。\footnote{\urlstyle{same}\url{https://github.com/kitakitaki/Viewpoint-Privileged-Distillation}}
 
 \section{问题描述}
 \label{sec:problem}

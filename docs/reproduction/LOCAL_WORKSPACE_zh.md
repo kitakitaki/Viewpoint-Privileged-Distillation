@@ -28,4 +28,5 @@
 
     python scripts/check_bilingual_paper.py
 
-scripts/archive 保存历史编排和改稿脚本，不要用它们重新生成当前论文。
+scripts/archive 保存早期研究实现，不是当前复现入口。本机写作启动器、编辑器配置和
+改稿工具由 .gitignore 排除；本地仍可使用，公开论文源码用上述标准命令即可编译。
