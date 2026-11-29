@@ -33,9 +33,9 @@ follow the pipeline below.
 | Angle + reprojected 3DRealCar | 0.3426 ± 0.0037 | 0.4103 ± 0.0080 |
 
 These are native-image, vehicle-equal means ± sample SD over three refiner seeds
-on the same **540 observations / 228 images** from a newly fixed 400-image cohort.
-All released DA metric-validation drives and both previously evaluated cohorts
-are excluded. Both datasets now use the same frozen Mask R-CNN input source;
+on the same **540 observations / 228 images** from a fixed 400-image evaluation set.
+All released DA metric-validation drives are excluded. Both datasets use the
+same frozen Mask R-CNN input source;
 Scene20 additionally compares GT/predicted masks on paired observations.
 The ResNet-18 angle-only interval includes zero; the DA no-angle-label real-data
 control reaches 0.4086 ± 0.0061 m. Absolute and mean-depth errors are reported

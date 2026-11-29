@@ -36,8 +36,8 @@ def main():
         for prior, title, label in (("weak", "ResNet-18", "weak-main"), ("da", "Depth Anything V2 Base", "strong-main")):
             rows = [[labels[method], *[cell(results[prior]["kitti_pred"][method], metric, digits) for metric, digits in
                     (("absolute_mae_m", 3), ("shape_mae_m", 4), ("mean_depth_mae_m", 3))]] for method in MAIN]
-            caption = (f"{title}在审计后KITTI样本上的误差（米，均值$\\pm$样本标准差，三次细化训练）。" if zh else
-                       f"{title} on the audited KITTI cohort (metres, mean$\\pm$sample SD over three refiner runs).")
+            caption = (f"{title}在KITTI评价集上的误差（米，均值$\\pm$样本标准差，三次细化训练）。" if zh else
+                       f"{title} on KITTI (metres, mean$\\pm$sample SD over three refiner runs).")
             header = ["方法", "绝对MAE", "形状MAE", "均值MAE"] if zh else ["Method", "Abs. MAE", "Shape MAE", "Mean MAE"]
             text = table(caption, "tab:" + label, header, rows, "lrrr")
             (folder / f"{label}.tex").write_text(text, encoding="utf-8")

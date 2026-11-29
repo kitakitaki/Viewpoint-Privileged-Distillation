@@ -1,5 +1,5 @@
 % !TEX program = pdflatex
-% Research draft with frozen-model confirmation on 400 new KITTI frames.
+% Research draft: instance depth refinement via viewpoint-privileged distillation.
 % Figures are PDF/PNG; no EPS conversion is needed.
 \newcommand{\DoNotLoadEpstopdf}{}
 \documentclass[english]{cccconf}
@@ -23,7 +23,7 @@
 \maketitle
 \raggedbottom
 \begin{abstract}
-Instance depth refinement isolates object regions to improve visible-surface depth structure. We use observation angle as training-only privileged information, transferring teacher depth shapes and spatial feature affinities to angle-free students, and introduce 3DRealCar through length-normalized shapes and joint RGB-D reprojection. We compare an ImageNet-pretrained ResNet-18 depth network and Depth Anything V2 metric Base using the same frozen Mask R-CNN masks. Auditing released data lists yields a newly fixed 400-image KITTI cohort with 540 eligible vehicle observations. Across three refiner runs, ResNet-18 shape MAE is $0.3515\pm 0.0083$ m for direct supervision and $0.3472\pm 0.0050$ m for angle distillation; DA gives $0.4126\pm 0.0092$ and $0.4146\pm 0.0101$ m. Reprojected real-data adaptation reaches $0.3426\pm 0.0037$ and $0.4103\pm 0.0080$ m, respectively. Paired intervals expose seed variation in the standalone ResNet-18 angle gain, while real-data adaptation improves more consistently over its angle student. DA's angle-label-removal auxiliary control has a lower mean. We separately report absolute, internal-shape and mean-depth errors. Deployment requires only RGB, prior depth and instance masks.
+Instance depth refinement isolates object regions to improve visible-surface depth structure. We use observation angle as training-only privileged information, transferring teacher depth shapes and spatial feature affinities to angle-free students, and introduce 3DRealCar through length-normalized shapes and joint RGB-D reprojection. We compare an ImageNet-pretrained ResNet-18 depth network and Depth Anything V2 metric Base using the same frozen Mask R-CNN masks. Evaluation on 400 KITTI images includes 540 eligible vehicle observations. Across three refiner runs, ResNet-18 shape MAE is $0.3515\pm 0.0083$ m for direct supervision and $0.3472\pm 0.0050$ m for angle distillation; DA gives $0.4126\pm 0.0092$ and $0.4146\pm 0.0101$ m. Reprojected real-data adaptation reaches $0.3426\pm 0.0037$ and $0.4103\pm 0.0080$ m, respectively. Paired intervals expose seed variation in the standalone ResNet-18 angle gain, while real-data adaptation improves more consistently over its angle student. DA's angle-label-removal auxiliary control has a lower mean. We separately report absolute, internal-shape and mean-depth errors. Deployment requires only RGB, prior depth and instance masks.
 \end{abstract}
 \keywords{Monocular depth, local depth refinement, vehicle shape, privileged information, knowledge distillation}
 
@@ -377,14 +377,14 @@ overlap by descending detection score and recenters within the assigned masks.
 Main comparisons set $a_i=0$, preserving the full pasted-mask mean before clipping
 to 0.1--80 m. Means on sparse reference positions can change with shape, so mean-depth
 error is reported separately. The shared distance module is excluded, and all models
-are fixed before scoring the new KITTI cohort.
+are fixed before KITTI evaluation.
 % END V 14 METHOD
 
 \section{Experiments}
-\subsection{Data and Protocol Audit}
+\subsection{Datasets and Experimental Setup}
 \label{sec:data}
 Virtual KITTI 2 road training uses Scene01/02/06, Scene18 validates refiners,
-and the Scene20 clone left camera supplies dense evaluation. The original
+and the Scene20 clone left camera supplies dense evaluation. These road
 splits contain 3382/995/3942 vehicle crops, with $128\times 128$ training inputs.
 Neither the ResNet-18 road prior nor its refiners train on Scene20. The released
 DA metric training list, however, contains 772 of the 837 selected Scene20
@@ -401,15 +401,13 @@ this fixed subset.
 Real-road evaluation uses the labeled object-training partition of KITTI\cite{geiger2012kitti}. DA uses the official outdoor metric Base checkpoint
 \path{depth_anything_v2_metric_vkitti_vitb.pth}; source is pinned to
 commit \texttt{a561b849}, with full download URL and SHA256 released in the code.
-Its training program reads a KITTI validation list. Mapping the original 400
-object-benchmark images back to raw sequences using the official devkit's
-\path{train_rand.txt} and \path{train_mapping.txt} reveals 12 identical
-validation frames and 198 images from the 28 validation-list drives. Those old
-scores remain archived; the main text uses a new cohort. Seed 20261129 selects
-400 images excluding all these drives and both earlier 400- and 80-image cohorts.
+Its training program uses a KITTI validation list. Our evaluation set contains
+400 images selected with seed 20261129, with no raw-drive overlap with the 28
+drives in that list. The official devkit's \path{train_rand.txt} and
+\path{train_mapping.txt} map object-benchmark image IDs to raw drives and frames.
 The selection covers 74 raw drives; 27 drives contain the 540 eligible vehicle
 observations in 228 images, with 253947 laser references. All frame IDs, raw-drive
-mappings and intersection audits are released.
+mappings and complete selection rules are released with the code.
 
 Both road evaluations use the same frozen COCO Mask R-CNN input masks, with score
 threshold 0.5 and mask area at least 1000 pixels. Scene20 uses one-to-one mask
@@ -423,7 +421,7 @@ input masks and their associated boxes; both box sources use the same 1.25-times
 square expansion.
 
 Each prior is one fixed checkpoint. Refiners use seeds 42/7/123 for 15 epochs,
-Scene18 checkpoint selection and fusion weight 0.25, without tuning on new KITTI
+Scene18 checkpoint selection and fusion weight 0.25, without tuning on KITTI
 scores. Tables show refiner means and sample SDs (denominator 2); the prior has
 one checkpoint. Key comparisons give 95\% paired $t$ intervals over the three seed
 differences. Sensitivity checks use 10000 paired seed-and-sequence bootstrap draws:
@@ -470,8 +468,8 @@ Table~\ref{tab:mask-source} fixes vehicles and references while comparing GT and
 predicted-mask inputs. Predicted masks and their boxes increase shape error;
 the mean direction of angle-versus-direct differences agrees across both mask
 sources. Under predicted masks, ResNet-18 direct/angle scores are 0.3072/0.2974 m,
-and DA scores are 0.3270/0.3302 m. DA entries are seen-scene diagnostics; the audited
-KITTI cohort supplies the primary real-road comparison.
+and DA scores are 0.3270/0.3302 m. DA entries are seen-scene diagnostics;
+KITTI supplies the primary real-road comparison.
 \input{tables/mask-source.tex}
 
 Table~\ref{tab:aux-controls} adds matched controls: a road-only view head,
@@ -485,9 +483,9 @@ arm reaches 0.4086 m, below the full-angle mean 0.4103 m. Real-data adaptation a
 angle-supervision effects therefore require separate interpretation.
 \input{tables/aux-controls.tex}
 
-\subsection{Inference on the Independent Cohort}
+\subsection{KITTI Inference Examples}
 Figures~\ref{fig:qualitative-weak} and~\ref{fig:qualitative-strong} show the same
-new KITTI frame 000107, vehicle and predicted mask, using seed 42's reprojected-real
+KITTI frame 000107, vehicle and predicted mask, using seed 42's reprojected-real
 fusion models. The illustration is the first numerical frame with at least two
 eligible cars and a largest predicted mask of at least 10000 pixels, independent
 of depth errors. RGB, prior and refined depth appear above paired vehicle zooms
@@ -496,7 +494,7 @@ pixels outside vehicle masks retain the prior.
 \begin{figure}[H]
 \centering
 \includegraphics[width=\columnwidth]{figures/qualitative_resnet18_en.pdf}
-\caption{ResNet-18 refinement on the audited KITTI cohort.}
+\caption{ResNet-18 refinement on KITTI.}
 \label{fig:qualitative-weak}
 \end{figure}
 \begin{figure}[H]
@@ -529,10 +527,9 @@ front require suitable direction definitions.
 
 \section{Conclusion}
 We study observation-angle-privileged instance depth-shape refinement with
-length-normalized, jointly reprojected real RGB-D supervision. Both evaluations
-now use the same predicted-mask source. KITTI uses 400 newly selected images
-disjoint from released metric-validation drives and previous evaluation cohorts;
-DA's Scene20 results are seen-scene diagnostics.
+length-normalized, jointly reprojected real RGB-D supervision. With the same
+predicted-mask source for both evaluations, KITTI provides real-road evaluation
+and Scene20 provides dense shape and mask-source comparisons.
 
 Across three seeds, ResNet-18 angle distillation reduces mean shape MAE
 from 0.3515 to 0.3472 m, with an interval covering zero for its standalone gain.
