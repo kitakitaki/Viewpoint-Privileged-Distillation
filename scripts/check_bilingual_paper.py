@@ -52,6 +52,10 @@ def main():
         for t in texts
     ]
     assert equations[0] == equations[1], "Translated equations differ"
+    displays = [[re.sub(r"\s+", "", value)
+                 for value in re.findall(r"\\\[(.*?)\\\]", text, re.S)]
+                for text in texts]
+    assert displays[0] == displays[1], "Unnumbered display equations differ"
     patterns = dict(
         sections=r"\\section\{",
         subsections=r"\\subsection\{",
@@ -69,7 +73,9 @@ def main():
     # Compare each table in place, so a swapped number cannot pass a global count.
     tables = [table_values(t) for t in texts]
     assert tables[0] == tables[1], "Table values or row order differ"
-    records_path = Path("runs/revision_v15/paper_tables.json")
+    records_path = Path("runs/review_v16/paper_tables.json")
+    if not records_path.exists():
+        records_path = Path("runs/revision_v15/paper_tables.json")
     records = json.loads(records_path.read_text(encoding="utf-8"))
     main_methods = ("base", "direct", "student0", "angle", "real")
     def formatted(value, digits):
@@ -144,6 +150,7 @@ def main():
         source_sha256=digest(english),
         translation_sha256=digest(chinese),
         equations_identical=len(equations[0]),
+        display_equations_identical=len(displays[0]),
         structure_counts=counts,
         decimal_multisets_identical=True,
         decimal_occurrences=sum(decimals[0].values()),

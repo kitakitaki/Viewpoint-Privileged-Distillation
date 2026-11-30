@@ -47,3 +47,15 @@ and data preparation reuse the original implementations with fixed annotations;
 new results live in runs/revision_v15, leaving the archived result bytes intact.
 The repository contains experiment records and source code; refiner weights are
 created by training, while upstream pretrained weights are downloaded separately.
+
+
+Review follow-up (2026-11-30): the DA angle-free auxiliary control now preserves
+its explicit teacher selection. Three new 15-epoch runs use teacherB and no angle
+head losses; protocols and KITTI records are under runs/review_v16. All other main
+checkpoints and evaluation positions remain fixed. Camera-to-scan/source-image
+round trips and original teacher validation logs are recorded in review_evidence.json.
+
+A clean staged checkout passes compilation, five lightweight tests, current-table
+export, workspace initialization and the complete current-recipe dry run. The
+bilingual checker compares 16 numbered and 7 unnumbered display equations plus
+110 table numeric cells against the current review_v16 record.

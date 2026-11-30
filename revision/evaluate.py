@@ -40,7 +40,7 @@ def checkpoints(prior, seed):
              (("direct", "direct"), ("student0", "studentB"), ("angle", "studentD"),
               ("real", "aux_real"), ("aux_none", "aux_none"), ("aux_road", "aux_vkitti"))}
     paths.update(raw=RUN / f"da/aux_raw_seed{seed}/best.pt",
-                 real_no_angle=RUN / f"da/aux_no_angle_seed{seed}/best.pt")
+                 real_no_angle=Path("runs/review_v16") / f"da/aux_no_angle_seed{seed}/best.pt")
     return paths
 
 
@@ -149,9 +149,9 @@ def metrics(prediction, truth):
 
 
 @torch.no_grad()
-def score(prior, split, source, methods):
+def score(prior, split, source, methods, output_root=None):
     rows = read(RUN / split / "vehicles.json")
-    output = RUN / f"evaluation/{prior}/{split}_{source}"
+    output = (Path(output_root) if output_root else RUN) / f"evaluation/{prior}/{split}_{source}"
     output.mkdir(parents=True, exist_ok=True)
     for seed in SEEDS:
         names = [name for name in methods if name != "base" and not (output / f"{name}_seed{seed}.json").exists()]

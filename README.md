@@ -38,10 +38,10 @@ All released DA metric-validation drives are excluded. Both datasets use the
 same frozen Mask R-CNN input source;
 Scene20 additionally compares GT/predicted masks on paired observations.
 The ResNet-18 angle-only interval includes zero; the DA no-angle-label real-data
-control reaches 0.4086 ± 0.0061 m. Absolute and mean-depth errors are reported
-separately. See [the audit and full controls](runs/revision_v15/README_中文.md),
-[metrics and intervals](runs/revision_v15/paper_tables.json) and
-[per-seed CSV](runs/revision_v15/per_seed_metrics.csv).
+control reaches 0.4089 ± 0.0046 m. Absolute and mean-depth errors are reported
+separately. See [review evidence and full controls](docs/review/审查意见处理说明.md),
+[metrics and intervals](runs/review_v16/paper_tables.json) and
+[per-seed CSV](runs/review_v16/per_seed_metrics.csv).
 
 ## Install
 

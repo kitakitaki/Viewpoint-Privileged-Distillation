@@ -97,7 +97,8 @@ def weak(variant, seed):
 def strong(variant, seed):
     import train_strong_prior_v14 as recipe
     data = CachedReal("da", raw=variant == "raw")
-    recipe.train("aux_" + variant, seed, output_root=RUN / "da",
+    output = Path("runs/review_v16/da") if variant == "no_angle" else RUN / "da"
+    recipe.train("aux_" + variant, seed, output_root=output,
                  auxiliary_data=data, teacher_mode="B" if variant == "no_angle" else "D",
                  angle_supervision=variant != "no_angle")
 

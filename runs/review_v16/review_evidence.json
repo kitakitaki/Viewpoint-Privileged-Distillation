@@ -1,0 +1,148 @@
+{
+  "teachers": {
+    "weak": {
+      "B": {
+        "per_seed": [
+          {
+            "seed": 42,
+            "epoch": 11,
+            "shape_mae_m": 0.26016576323826707
+          },
+          {
+            "seed": 7,
+            "epoch": 15,
+            "shape_mae_m": 0.25230083953795124
+          },
+          {
+            "seed": 123,
+            "epoch": 15,
+            "shape_mae_m": 0.23896467307928818
+          }
+        ],
+        "mean": 0.2504770919518355,
+        "sample_sd": 0.010717560236624991
+      },
+      "D": {
+        "per_seed": [
+          {
+            "seed": 42,
+            "epoch": 15,
+            "shape_mae_m": 0.18636904401545548
+          },
+          {
+            "seed": 7,
+            "epoch": 15,
+            "shape_mae_m": 0.1836670675694044
+          },
+          {
+            "seed": 123,
+            "epoch": 15,
+            "shape_mae_m": 0.18615320102503552
+          }
+        ],
+        "mean": 0.1853964375366318,
+        "sample_sd": 0.0015015616576715821
+      }
+    },
+    "da": {
+      "B": {
+        "per_seed": [
+          {
+            "seed": 42,
+            "epoch": 14,
+            "shape_mae_m": 0.2992410292277983
+          },
+          {
+            "seed": 7,
+            "epoch": 10,
+            "shape_mae_m": 0.27274694291491003
+          },
+          {
+            "seed": 123,
+            "epoch": 12,
+            "shape_mae_m": 0.2681593471660686
+          }
+        ],
+        "mean": 0.28004910643625897,
+        "sample_sd": 0.01677822797604093
+      },
+      "D": {
+        "per_seed": [
+          {
+            "seed": 42,
+            "epoch": 15,
+            "shape_mae_m": 0.30006585229731086
+          },
+          {
+            "seed": 7,
+            "epoch": 14,
+            "shape_mae_m": 0.24442278351915542
+          },
+          {
+            "seed": 123,
+            "epoch": 15,
+            "shape_mae_m": 0.3244179760091868
+          }
+        ],
+        "mean": 0.2896355372752177,
+        "sample_sd": 0.04100489371982777
+      }
+    }
+  },
+  "teacher_sources": {
+    "runs\\angle_distill_v5\\teacher_B_seed42\\history.jsonl": "ced84b550de73e6913b875f1fc37a5fb252581abad5abf369e9f2a1b0d6e8352",
+    "runs\\angle_distill_v5\\teacher_B_seed7\\history.jsonl": "21f8884352f1981355c7c930adce9436e180735d42a0b9ffe0a2ab4cd6e34952",
+    "runs\\angle_distill_v5\\teacher_B_seed123\\history.jsonl": "5f48a436d806cff1c9c98c45704a2108219b9e1e81b6be0c5787845519710591",
+    "runs\\angle_distill_v5\\teacher_D_seed42\\history.jsonl": "408e8407a46a54f81aa07ad74a6029a11732984991e366ed5db296403be04a0c",
+    "runs\\angle_distill_v5\\teacher_D_seed7\\history.jsonl": "74e782d4199b10f0632227ec2398e50e6e1a2cc0a98069d4811bdf623b2610e0",
+    "runs\\angle_distill_v5\\teacher_D_seed123\\history.jsonl": "293472753568f5d4cb6dd5e6d3ab6e6ec46695c3c509614e668e4251cf7cd7e2",
+    "runs\\depth_anything_v14\\strong_prior\\teacherB_seed42\\history.jsonl": "d7c81d43ec0d88a83b6a715b759b87fd6cdd273cececc7bf403e4ba69c5cf70f",
+    "runs\\depth_anything_v14\\strong_prior\\teacherB_seed7\\history.jsonl": "0c4df0f9ac9c5093c735026556c5f04586cd48415948bbf1a5edeb9c0724834e",
+    "runs\\depth_anything_v14\\strong_prior\\teacherB_seed123\\history.jsonl": "2d6fd45ed9b9edd8269548ec8a2592805f77fc15591d0a5c639237238f1020ce",
+    "runs\\depth_anything_v14\\strong_prior\\teacherD_seed42\\history.jsonl": "dd4259fc8673c132b1298b8dcc750a922409ee0c8228a9e084a583bb0b85baa5",
+    "runs\\depth_anything_v14\\strong_prior\\teacherD_seed7\\history.jsonl": "fee6e4977229bcf18f984855bcbdca195ab5d100740cc14b4f0f9505161edb1e",
+    "runs\\depth_anything_v14\\strong_prior\\teacherD_seed123\\history.jsonl": "ddad0d62aca4219a24eaa5a442d2effc3a2d5a4f3ff071972106ebadfa20a0bb"
+  },
+  "teacher_metric": "Scene18 checkpoint-selection MAE on 128x128 crops; not native KITTI MAE",
+  "pose_field": "cameraPoseARFrame",
+  "pose_direction": "camera-to-common-scan-world",
+  "pose_source": "released per-frame JSON; no COLMAP pose consumed by this pipeline",
+  "maximum_rotation_orthogonality_error": 5.783829184480282e-07,
+  "maximum_measured_point_roundtrip_m": 4.2269461051347434e-06,
+  "maximum_source_reprojection_pixel_error": 0.00041404668888844753,
+  "pose_files": 639,
+  "measured_views_checked": 616,
+  "excluded_cars": [
+    {
+      "car": "2024_09_21_10_59_31_anonymous _SUV",
+      "usable_captures": 6,
+      "reason": "fewer than eight usable captures"
+    },
+    {
+      "car": "2024_09_21_14_03_06_anonymous _sedan",
+      "usable_captures": 6,
+      "reason": "fewer than eight usable captures"
+    },
+    {
+      "car": "2024_09_25_09_55_07_anonymous _sedan",
+      "usable_captures": 4,
+      "reason": "fewer than eight usable captures"
+    },
+    {
+      "car": "2024_09_25_15_13_47_anonymous _sedan",
+      "usable_captures": 1,
+      "reason": "fewer than eight usable captures"
+    },
+    {
+      "car": "2024_09_27_11_25_36_anonymous _sedan",
+      "usable_captures": 6,
+      "reason": "fewer than eight usable captures"
+    }
+  ],
+  "support_height": "2nd percentile of pooled confidence-2 points inside predicted car masks; support proxy, not measured road ground",
+  "fusion_development_seed": 42,
+  "confirmation_seeds": [
+    7,
+    123
+  ]
+}

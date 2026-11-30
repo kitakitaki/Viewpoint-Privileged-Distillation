@@ -24,7 +24,8 @@ def table(caption, label, header, rows, columns):
 
 
 def main():
-    record = read(RUN / "paper_tables.json")
+    current = Path("runs/review_v16/paper_tables.json")
+    record = read(current if current.exists() else RUN / "paper_tables.json")
     results = record["results"]
     metadata = {}
     for language in ("en", "zh"):
@@ -38,7 +39,7 @@ def main():
                     (("absolute_mae_m", 3), ("shape_mae_m", 4), ("mean_depth_mae_m", 3))]] for method in MAIN]
             caption = (f"{title}在KITTI评价集上的误差（米，均值$\\pm$样本标准差，三次细化训练）。" if zh else
                        f"{title} on KITTI (metres, mean$\\pm$sample SD over three refiner runs).")
-            header = ["方法", "绝对MAE", "形状MAE", "均值MAE"] if zh else ["Method", "Abs. MAE", "Shape MAE", "Mean MAE"]
+            header = ["方法", "绝对MAE", "形状MAE", "均深度MAE"] if zh else ["Method", "Abs. MAE", "Shape MAE", "Mean-depth"]
             text = table(caption, "tab:" + label, header, rows, "lrrr")
             (folder / f"{label}.tex").write_text(text, encoding="utf-8")
             metadata["tab:"+label] = rows
@@ -64,7 +65,7 @@ def main():
                      ["Training setting", "ResNet-18", "DA Base"], rows, "lrr")
         (folder / "aux-controls.tex").write_text(text, encoding="utf-8")
         metadata["tab:aux-controls"] = rows
-    write(RUN / "table_rows.json", metadata)
+    write(current.parent / "table_rows.json" if current.exists() else RUN / "table_rows.json", metadata)
 
 
 if __name__ == "__main__":

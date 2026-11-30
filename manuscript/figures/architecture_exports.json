@@ -4,8 +4,8 @@
     {
       "source": "results\\network_architecture\\architecture_overview_en.drawio",
       "target": "manuscript\\figures\\architecture_overview_en.pdf",
-      "source_sha256": "467be507a37ee2825671acff35b8863e69615ae2b0864107ba40f43a7ffe7280",
-      "pdf_sha256": "286f35bd2dcaf027d56a894eef421eace8a2c16b478e32ed8e5f010886be9919",
+      "source_sha256": "96df031eb77b95b00d4cd7e2d384392ef2c4ea4b08037c6ad577b2570aeb32b0",
+      "pdf_sha256": "7632e0ab7c175aefadb0d1bf524bbc742e3a6344a0c490a1f8078f247a45d221",
       "width_mm": 180.0,
       "height_mm": 120.0,
       "scale": 1.0
@@ -13,8 +13,8 @@
     {
       "source": "results\\network_architecture\\refiner_detail_en.drawio",
       "target": "manuscript\\figures\\refiner_detail_en.pdf",
-      "source_sha256": "f937b53427ba88c753ec4efd63807a6a89353c06d44b383868a38442c1a0923b",
-      "pdf_sha256": "4396ab00de3af0fe82c2c267ed6c051b6a5d837c7559f94a9518a06db8d34b61",
+      "source_sha256": "4a8a5f4a040ca183644dbf3e3fdb985613025e72d3cf69ba904ceb79ea0d7eea",
+      "pdf_sha256": "50ae074e957a853c5551b508a4a1f1e345b62c6478f4a2f0703dfba1b9d91134",
       "width_mm": 180.0,
       "height_mm": 81.0,
       "scale": 1.0
@@ -22,8 +22,8 @@
     {
       "source": "results\\network_architecture\\architecture_overview_zh.drawio",
       "target": "manuscript\\chinese\\figures\\architecture_overview_zh.pdf",
-      "source_sha256": "b3b0d4259aa085f39d3c19a9a4fbb845c5a323ce6c9d7ace24b88d1849d93272",
-      "pdf_sha256": "6bb6d5c3cf06bcee192c3667f769084e42f6f6ff19a1848db3fcbc3f5142319d",
+      "source_sha256": "8ba859d4ad9c9d9982ba9a438e6034b54e5f2f298998deeea14be9e52aa6dafa",
+      "pdf_sha256": "edd47dc8768593dbd5797df6c58b2af7815e72482360c4e46bd38aec93f12091",
       "width_mm": 180.0,
       "height_mm": 120.0,
       "scale": 1.0
@@ -31,8 +31,8 @@
     {
       "source": "results\\network_architecture\\refiner_detail_zh.drawio",
       "target": "manuscript\\chinese\\figures\\refiner_detail_zh.pdf",
-      "source_sha256": "4dd5fff6289ae160330128ab096993b6151df3c80a5d90bdd8e9957099e6d08e",
-      "pdf_sha256": "31be71e1f84acbe982de187f4999d7b754e91a6b8dc67da0df2a7a4e4e38147c",
+      "source_sha256": "e6af15443073e8b24a45b9cbff84bda539ba6f9d083ca4ebbd974833bb4e99cb",
+      "pdf_sha256": "57ea9ddf8672d9acf42d9837c42f870b0645c3bbfd01602fc87b4845399e8e89",
       "width_mm": 180.0,
       "height_mm": 81.0,
       "scale": 1.0

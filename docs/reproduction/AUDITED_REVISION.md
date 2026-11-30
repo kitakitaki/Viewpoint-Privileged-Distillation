@@ -1,5 +1,11 @@
 # Audited manuscript protocol
 
+Current manuscript records are in `runs/review_v16`: the explicit DA angle-free
+teacher control is trained with `teacher_mode="B"`. See
+[review decisions and correction](../review/审查意见处理说明.md). The recipe below
+retains the same datasets, masks, seeds and evaluation positions.
+
+
 The current manuscript uses runs/revision_v15. Original metrics and source
 snapshots remain in their original directories. Read the current recorded tables:
 

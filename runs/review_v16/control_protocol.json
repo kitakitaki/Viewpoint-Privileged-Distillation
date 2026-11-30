@@ -1,0 +1,20 @@
+{
+  "reason": "Preserve teacher_mode argument for non-teacher training",
+  "seeds": [
+    42,
+    7,
+    123
+  ],
+  "epochs": 15,
+  "teacher": "teacherB",
+  "angle_losses": false,
+  "reference": "fixed revision_v15 KITTI masks and sparse pixels",
+  "source_sha256": "2c3e571268cc73cec72483b052d7474c6701de06b41b8090d4050ba6b123333e",
+  "checkpoints": {
+    "runs\\review_v16\\da\\aux_no_angle_seed42\\best.pt": "2bc33220f7db55b6ce65d93a21f506104467a98729d33abfad4f73f67950978f",
+    "runs\\review_v16\\da\\aux_no_angle_seed7\\best.pt": "148545f163fa17a0e5d52ada893e0fa772ae22848c76314ea6a35e28a5647aca",
+    "runs\\review_v16\\da\\aux_no_angle_seed123\\best.pt": "b41e443476f14670abc9cd07f1525e1c79aae4fbe853408bd84213595fb05371"
+  },
+  "training_workspace": "workspaces/review-v16",
+  "selection": "Scene18 minimum, no KITTI tuning"
+}

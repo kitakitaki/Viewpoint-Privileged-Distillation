@@ -237,7 +237,7 @@ def train(kind, seed, *, output_root=None, auxiliary_data=None,
     )
     is_teacher = kind.startswith("teacher")
     aux = kind.startswith("aux")
-    teacher_mode = kind[-1] if is_teacher else None
+    teacher_mode = kind[-1] if is_teacher else teacher_mode
     model = ResidualShapeNet().cuda()
     if not is_teacher:
         state = torch.load(

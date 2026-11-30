@@ -84,7 +84,8 @@ def tables(source, output, revision=False):
 
 
 def revised_tables(source, output):
-    data = read(Path(source) / "runs/revision_v15/paper_tables.json")
+    current = Path(source) / "runs/review_v16/paper_tables.json"
+    data = read(current if current.exists() else Path(source) / "runs/revision_v15/paper_tables.json")
     labels = {"base": "Prior", "direct": "Direct", "student0": "Angle-free teacher KD",
               "angle": "Angle teacher KD", "real": "Angle + real"}
     output = Path(output)
