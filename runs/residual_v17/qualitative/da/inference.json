@@ -1,0 +1,61 @@
+{
+  "image": "data/revision_v15/kitti/training/image_2/000107.png",
+  "prior": "da",
+  "seed": 42,
+  "vehicles": [
+    {
+      "id": 1,
+      "score": 0.9969678521156311,
+      "box": [
+        709,
+        137,
+        930,
+        357
+      ]
+    },
+    {
+      "id": 2,
+      "score": 0.9951016306877136,
+      "box": [
+        769,
+        30,
+        1280,
+        541
+      ]
+    },
+    {
+      "id": 3,
+      "score": 0.9830422401428223,
+      "box": [
+        679,
+        165,
+        781,
+        268
+      ]
+    },
+    {
+      "id": 4,
+      "score": 0.978179931640625,
+      "box": [
+        462,
+        163,
+        552,
+        253
+      ]
+    }
+  ],
+  "mean_mode": "preserve_mean",
+  "shared_distance_module": false,
+  "angle_input": false,
+  "angle_network": false,
+  "ground_truth_read": false,
+  "background_unchanged": true,
+  "coefficient": 0.25,
+  "checkpoints": {
+    "data/pretrained/depth_anything_v2/depth_anything_v2_metric_vkitti_vitb.pth": "4dad67a7cc10b462bca48e6b8569c762b8eb3c1adada170a3851a6d3ba37bb3e",
+    "runs/depth_anything_v14/exports/studentD_seed42/depth_only.pt": "d83df93999927b3dba0615fed7591b82eb08863457af3f6328357aeb40e2581a",
+    "runs/depth_anything_v14/exports/aux_real_seed42/depth_only.pt": "1842387bbbc8452ea194c13c21ae873612e607fc14d4639ddc3de1b76945d1e2"
+  },
+  "parameterization": "centered(prior)+centered(raw residual)",
+  "reused_inference_source_sha256": "31cf40b0e23f37cc97fcbd0bf0f7ccf71c4e3cfa3218ded564097c725c46aef5"
+}

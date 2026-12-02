@@ -42,7 +42,8 @@ class ReproductionTest(unittest.TestCase):
             self.assertFalse(set(new_frames) & set(old_frames))
             for commands in STAGES.values():
                 for command in commands:
-                    self.assertTrue((root / command[0]).is_file(), command)
+                    entry = command[1].replace(".", "/") + ".py" if command[0] == "-m" else command[0]
+                    self.assertTrue((root / entry).is_file(), command)
 
     def test_selected_zip_members_only(self):
         with tempfile.TemporaryDirectory() as directory:

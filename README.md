@@ -12,6 +12,7 @@ We refine visible vehicle depth within instance masks. Observation angles guide
 teachers during training; deployed students use RGB, a depth prior and vehicle
 masks. We study an ImageNet-initialized ResNet-18 depth baseline and the official
 Depth Anything V2 outdoor metric Base prior, with optional 3DRealCar RGB-D transfer.
+Both prior routes use the same additive residual shape parameterization.
 
 ## Quick start: inspect the reported results
 
@@ -27,21 +28,23 @@ follow the pipeline below.
 | Method | ResNet-18 KITTI shape MAE/m | DA-V2 Base KITTI shape MAE/m |
 |---|---:|---:|
 | Prior only | 1.4161 | 1.3207 |
-| Direct supervision | 0.3515 ± 0.0083 | 0.4126 ± 0.0092 |
-| Angle-free teacher distillation | 0.3512 ± 0.0058 | 0.4110 ± 0.0052 |
-| Angle teacher distillation | 0.3472 ± 0.0050 | 0.4146 ± 0.0101 |
-| Angle + reprojected 3DRealCar | 0.3426 ± 0.0037 | 0.4103 ± 0.0080 |
+| Direct supervision | 0.3787 ± 0.0067 | 0.4126 ± 0.0092 |
+| Angle-free teacher distillation | 0.3850 ± 0.0114 | 0.4110 ± 0.0052 |
+| Angle teacher distillation | 0.3776 ± 0.0076 | 0.4146 ± 0.0101 |
+| Angle + reprojected 3DRealCar | 0.3751 ± 0.0075 | 0.4103 ± 0.0080 |
 
 These are native-image, vehicle-equal means ± sample SD over three refiner seeds
 on the same **540 observations / 228 images** from a fixed 400-image evaluation set.
 All released DA metric-validation drives are excluded. Both datasets use the
 same frozen Mask R-CNN input source;
 Scene20 additionally compares GT/predicted masks on paired observations.
-The ResNet-18 angle-only interval includes zero; the DA no-angle-label real-data
+The ResNet-18 angle-only mean gain is 0.29%; its paired seed interval includes zero.
+Reprojected real data improves all three weak-prior seeds. The DA no-angle-label real-data
 control reaches 0.4089 ± 0.0046 m. Absolute and mean-depth errors are reported
-separately. See [review evidence and full controls](docs/review/审查意见处理说明.md),
-[metrics and intervals](runs/review_v16/paper_tables.json) and
-[per-seed CSV](runs/review_v16/per_seed_metrics.csv).
+separately. See [the complete residual study](runs/residual_v17/README_中文.md),
+[metrics and intervals](runs/residual_v17/paper_tables.json),
+[per-seed CSV](runs/residual_v17/per_seed_metrics.csv) and
+[matched training details](docs/reproduction/MATCHED_RESIDUAL.md).
 
 ## Install
 
@@ -116,6 +119,7 @@ Refiner weights are produced by the training stages and are not included as Git 
 | runs/ | Recorded metrics, derived geometry annotations, protocols and frozen sources |
 | runs/paper_consolidation/ | Archived pre-audit tables and original per-vehicle weak-prior results |
 | runs/revision_v15/ | Revised main tables, 540-car cohort, mask controls and per-seed records |
+| runs/residual_v17/ | Current matched-residual models, metrics, teacher evidence and paired comparisons |
 | third_party/depth_anything_v2/ | Pinned official metric-depth implementation and upstream license |
 | tests/ | Lightweight packaging and selection checks |
 | manuscript/ | English and Chinese sources, figures and reading copies |

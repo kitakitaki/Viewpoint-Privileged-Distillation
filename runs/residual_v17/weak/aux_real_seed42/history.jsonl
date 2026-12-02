@@ -1,0 +1,15 @@
+{"kind": "aux_real", "seed": 42, "epoch": 1, "loss": 0.7412285981875546, "validation_shape_mae_m": 0.3066760107200948, "best_validation_shape_mae_m": 0.3066760107200948}
+{"kind": "aux_real", "seed": 42, "epoch": 2, "loss": 0.6173813492059708, "validation_shape_mae_m": 0.3676633638652725, "best_validation_shape_mae_m": 0.3066760107200948}
+{"kind": "aux_real", "seed": 42, "epoch": 3, "loss": 0.5919970834873757, "validation_shape_mae_m": 0.2826705866123564, "best_validation_shape_mae_m": 0.2826705866123564}
+{"kind": "aux_real", "seed": 42, "epoch": 4, "loss": 0.5458420718897063, "validation_shape_mae_m": 0.2826228823269432, "best_validation_shape_mae_m": 0.2826228823269432}
+{"kind": "aux_real", "seed": 42, "epoch": 5, "loss": 0.5257932398960276, "validation_shape_mae_m": 0.26144545897467053, "best_validation_shape_mae_m": 0.26144545897467053}
+{"kind": "aux_real", "seed": 42, "epoch": 6, "loss": 0.4955231356170942, "validation_shape_mae_m": 0.2783545067037769, "best_validation_shape_mae_m": 0.26144545897467053}
+{"kind": "aux_real", "seed": 42, "epoch": 7, "loss": 0.46549100119550274, "validation_shape_mae_m": 0.24595044983092265, "best_validation_shape_mae_m": 0.24595044983092265}
+{"kind": "aux_real", "seed": 42, "epoch": 8, "loss": 0.44551801358191473, "validation_shape_mae_m": 0.29389105663077913, "best_validation_shape_mae_m": 0.24595044983092265}
+{"kind": "aux_real", "seed": 42, "epoch": 9, "loss": 0.43131759116109814, "validation_shape_mae_m": 0.2760356101857957, "best_validation_shape_mae_m": 0.24595044983092265}
+{"kind": "aux_real", "seed": 42, "epoch": 10, "loss": 0.4198688897040655, "validation_shape_mae_m": 0.24561730618003624, "best_validation_shape_mae_m": 0.24561730618003624}
+{"kind": "aux_real", "seed": 42, "epoch": 11, "loss": 0.40472914236334134, "validation_shape_mae_m": 0.23191875718796073, "best_validation_shape_mae_m": 0.23191875718796073}
+{"kind": "aux_real", "seed": 42, "epoch": 12, "loss": 0.39472731933841165, "validation_shape_mae_m": 0.23844043739027712, "best_validation_shape_mae_m": 0.23191875718796073}
+{"kind": "aux_real", "seed": 42, "epoch": 13, "loss": 0.38475979372577845, "validation_shape_mae_m": 0.24939866309339676, "best_validation_shape_mae_m": 0.23191875718796073}
+{"kind": "aux_real", "seed": 42, "epoch": 14, "loss": 0.38112252177494876, "validation_shape_mae_m": 0.2472753655970396, "best_validation_shape_mae_m": 0.23191875718796073}
+{"kind": "aux_real", "seed": 42, "epoch": 15, "loss": 0.37806315790369827, "validation_shape_mae_m": 0.2510477964602523, "best_validation_shape_mae_m": 0.23191875718796073}

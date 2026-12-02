@@ -1,5 +1,30 @@
 # Reproduction and audited-experiment validation
 
+## Matched residual study: 2026-12-02
+
+- Completed thirty new ResNet-18-prior refiner runs: paired teachers, direct and
+  two distilled students, plus five auxiliary settings, each with three seeds
+  and fifteen epochs. Whole-image priors and DA residual checkpoints stayed fixed.
+- Recomputed weak-prior native KITTI and both Scene20 mask conditions. The current
+  record contains 102 per-vehicle metric files; their archived hashes, eight frozen
+  training-source snapshots and four fixed cohort/manifests were verified in a
+  clean export of the staged checkout.
+- All five packaging tests pass in that checkout. Current table replay, independent
+  workspace creation and the complete `run current --dry-run` succeed without data
+  or model files. No pretrained/refiner weight files are included as Git objects.
+- Synthetic forward/backward checks pass. A five-channel deployment model matches
+  angle-free seven-channel training inference after a nonzero residual update.
+- Refreshed RGB-only weak-prior inference on frame 000107 preserves every background
+  pixel exactly. The DA illustration reuses outputs with verified unchanged weights.
+- Bilingual checks match sixteen numbered equations, seven unnumbered displays,
+  110 numeric table cells, five figures and eleven references. Both eight-page PDFs
+  compile without warnings and were rendered for visual inspection.
+- Current results and paired uncertainty: `runs/residual_v17/paper_tables.json`.
+  Per-seed CSV, teacher evidence and the Chinese report are in the same directory.
+  The earlier validation record below is retained as provenance.
+
+## Cohort and mask protocol
+
 Validated on 2026-11-29 with Python 3.10, PyTorch 2.5.1, torchvision 0.20.1,
 CUDA 12.1 and an NVIDIA RTX 4060 Laptop GPU.
 

@@ -1,6 +1,6 @@
 \begin{table}[H]
 \centering
-\caption{KITTI auxiliary ablations (shape MAE/m, mean$\pm$sample SD). Each auxiliary branch has fusion weight 0.25.}
+\caption{KITTI auxiliary ablations (shape MAE/m, mean$\pm$sample SD). Auxiliary weight is 0.25; the no-angle arm fuses with $S_{\varnothing}$, and other arms with $S_D$.}
 \label{tab:aux-controls}
 \footnotesize
 \setlength{\tabcolsep}{2pt}
@@ -8,12 +8,12 @@
 \hline
 Training setting & ResNet-18 & DA Base \\
 \hline
-$S_D$ & $0.3472\pm0.0050$ & $0.4146\pm0.0101$ \\
-+ road view head & $0.3464\pm0.0062$ & $0.4132\pm0.0097$ \\
-+ extra road shapes & $0.3457\pm0.0057$ & $0.4136\pm0.0106$ \\
-+ raw scans & $0.3471\pm0.0048$ & $0.4130\pm0.0103$ \\
-No angle labels + real & $0.3467\pm0.0053$ & $0.4089\pm0.0046$ \\
-+ joint reprojection & $0.3426\pm0.0037$ & $0.4103\pm0.0080$ \\
+$S_D$ & $0.3776\pm0.0076$ & $0.4146\pm0.0101$ \\
++ road view head & $0.3770\pm0.0063$ & $0.4132\pm0.0097$ \\
++ extra road shapes & $0.3770\pm0.0072$ & $0.4136\pm0.0106$ \\
++ raw scans & $0.3768\pm0.0075$ & $0.4130\pm0.0103$ \\
+No angle labels + real & $0.3827\pm0.0117$ & $0.4089\pm0.0046$ \\
++ joint reprojection & $0.3751\pm0.0075$ & $0.4103\pm0.0080$ \\
 \hline
 \end{tabular}
 \end{table}

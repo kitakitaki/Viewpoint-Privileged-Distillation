@@ -13,8 +13,8 @@
     {
       "source": "results\\network_architecture\\refiner_detail_en.drawio",
       "target": "manuscript\\figures\\refiner_detail_en.pdf",
-      "source_sha256": "4a8a5f4a040ca183644dbf3e3fdb985613025e72d3cf69ba904ceb79ea0d7eea",
-      "pdf_sha256": "50ae074e957a853c5551b508a4a1f1e345b62c6478f4a2f0703dfba1b9d91134",
+      "source_sha256": "bebf58718a1ba808df76a4e608c83b0154acb405c6ce34c10e9b2232f04e6160",
+      "pdf_sha256": "37bf63757e458cb6546d85f509c094c508b070b4119981cfa085e9ceb80a9e48",
       "width_mm": 180.0,
       "height_mm": 81.0,
       "scale": 1.0
@@ -31,8 +31,8 @@
     {
       "source": "results\\network_architecture\\refiner_detail_zh.drawio",
       "target": "manuscript\\chinese\\figures\\refiner_detail_zh.pdf",
-      "source_sha256": "e6af15443073e8b24a45b9cbff84bda539ba6f9d083ca4ebbd974833bb4e99cb",
-      "pdf_sha256": "57ea9ddf8672d9acf42d9837c42f870b0645c3bbfd01602fc87b4845399e8e89",
+      "source_sha256": "111a798ef1531ea91f388ea6e5b58dd9519e2a06d99cd36f0554c9c681b52239",
+      "pdf_sha256": "5703d7240e1841e0c92ec36e16aec5439c663f4ef663c90cd490306c6fa3921b",
       "width_mm": 180.0,
       "height_mm": 81.0,
       "scale": 1.0

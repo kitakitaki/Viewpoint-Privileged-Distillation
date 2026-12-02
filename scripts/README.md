@@ -3,6 +3,7 @@
 公共复现入口为根目录reproduce.py，完整流程见[复现说明](../docs/reproduction/REPRODUCE_zh.md)。
 当前论文的评价、掩码对照、辅助消融与配对统计在revision目录，运行run current，读取tables --revision。
 revision/review.py汇总教师验证与几何证据，并接入保留显式教师模式的DA去角辅助对照。
+当前统一残差训练入口为revision/residual.py；revision/residual_evidence.py导出教师验证、逐种子CSV及中文报告。
 下列版本号对应原始实现和历史实验，不需要逐一运行所有探索方案。公共流程只调度最终方案。
 
 命令从项目根目录运行，研究环境为 `D:\Ananconda\envs\sdc-depth\python.exe`。
@@ -10,10 +11,11 @@ revision/review.py汇总教师验证与几何证据，并接入保留显式教�
 
 | 用途 | 入口 |
 |---|---|
+| 两条先验共用的残差教师、学生及辅助训练 | 根目录 `revision/residual.py`，复用 `train_strong_prior_v14.py` |
 | 英文或中文论文编译 | 使用标准 LaTeX 工具，见 `../docs/reproduction/LOCAL_WORKSPACE_zh.md` |
 | 核对中英文稿结构 | `check_bilingual_paper.py` |
 | ImageNet 路线：整图深度基线 | `train_depth_baseline.py` |
-| ImageNet 路线：B/D 教师、直接监督学生 | `angle_distill_v5.py` |
+| 历史 ImageNet 路线：B/D 教师、直接监督学生 | `angle_distill_v5.py` |
 | ImageNet 路线：空间亲和关系蒸馏 | `train_feature_distill_v5.py` |
 | 三种子蒸馏确认及分析 | `confirm_angle_distill_v5.py`、`analyze_angle_distill_v5.py` |
 | 3DRealCar 相机几何、朝向与相对形状 | `audit_canonical_geometry_v9.py`、`derive_realcar_angles_v8.py`、`prepare_ray_shape_v8.py` |

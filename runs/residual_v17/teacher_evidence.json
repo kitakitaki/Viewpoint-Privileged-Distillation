@@ -1,0 +1,119 @@
+{
+  "teachers": {
+    "weak": {
+      "B": {
+        "per_seed": [
+          {
+            "seed": 42,
+            "epoch": 11,
+            "shape_mae_m": 0.3154076835543067,
+            "checkpoint_sha256": "914b0c75e19bd2d21b44960b68a01c966fce027da6f428b25ccb17fd733010f9",
+            "history_sha256": "a970e2fdf17a27f34ec6d1b53a8142c613f190f43c3b7cf6b6cf8129b79bab58"
+          },
+          {
+            "seed": 7,
+            "epoch": 14,
+            "shape_mae_m": 0.30281652594032,
+            "checkpoint_sha256": "faa43fd83c56c0225fa07d280a7eb506efcd9ee787f0370a9759afc718d95fd8",
+            "history_sha256": "3f13366e9aa5c7c97fa0f3a8d560c40476153ce4fd61bd518eacf0b901a4d8c1"
+          },
+          {
+            "seed": 123,
+            "epoch": 11,
+            "shape_mae_m": 0.2888305399211208,
+            "checkpoint_sha256": "4ece929c60536732dc58c325259538f0f3e079223585efc90643a7ab5517ba5f",
+            "history_sha256": "adfe7fcfc4d79e683f3d5d10fbbe43c0516cf3beed1e749896ce24bf4a1807cc"
+          }
+        ],
+        "mean": 0.3023515831385825,
+        "sample_sd": 0.013294670728581974
+      },
+      "D": {
+        "per_seed": [
+          {
+            "seed": 42,
+            "epoch": 13,
+            "shape_mae_m": 0.26411802026644426,
+            "checkpoint_sha256": "c99190673e3a953baa743561a28db0b10d8620b787ad502294df37a5e74abcda",
+            "history_sha256": "1f76628454032191ccc17278f62ef0639841c1647f559081752ecf7c3e63befa"
+          },
+          {
+            "seed": 7,
+            "epoch": 13,
+            "shape_mae_m": 0.3181010118755863,
+            "checkpoint_sha256": "b33f60d12c343c57afa12030f90baee2af6bcccdc7f1a608ed26700d58b20dfe",
+            "history_sha256": "4c553d8cc842d73bcb4dd12c925e7f0b0b9b01915a8960145c883e014c0cb1ef"
+          },
+          {
+            "seed": 123,
+            "epoch": 14,
+            "shape_mae_m": 0.25929989614079346,
+            "checkpoint_sha256": "e8c172e9b35062ef3ea625f70e12fbee701799c35e1db7370a06700403805570",
+            "history_sha256": "36a91fbe488a3f0fc565609c51d8c0b5dc8b5433b9ff8314d42d19e285da0697"
+          }
+        ],
+        "mean": 0.28050630942760807,
+        "sample_sd": 0.0326469725876162
+      }
+    },
+    "da": {
+      "B": {
+        "per_seed": [
+          {
+            "seed": 42,
+            "epoch": 14,
+            "shape_mae_m": 0.2992410292277983,
+            "checkpoint_sha256": "502a16a3071de6a6c6bab9023fd7c8f4d48cf30fba644b1f63027d73eb413d0d",
+            "history_sha256": "d7c81d43ec0d88a83b6a715b759b87fd6cdd273cececc7bf403e4ba69c5cf70f"
+          },
+          {
+            "seed": 7,
+            "epoch": 10,
+            "shape_mae_m": 0.27274694291491003,
+            "checkpoint_sha256": "b692f7484302236ab5ae855bcf5c8d503523a2a28480a5ee9c3cb4d724ee63d4",
+            "history_sha256": "0c4df0f9ac9c5093c735026556c5f04586cd48415948bbf1a5edeb9c0724834e"
+          },
+          {
+            "seed": 123,
+            "epoch": 12,
+            "shape_mae_m": 0.2681593471660686,
+            "checkpoint_sha256": "c8fca10aac234fdfd41854fd6dcc61a94e2d3a59823faac8849d17ee840d5f61",
+            "history_sha256": "2d6fd45ed9b9edd8269548ec8a2592805f77fc15591d0a5c639237238f1020ce"
+          }
+        ],
+        "mean": 0.28004910643625897,
+        "sample_sd": 0.01677822797604093
+      },
+      "D": {
+        "per_seed": [
+          {
+            "seed": 42,
+            "epoch": 15,
+            "shape_mae_m": 0.30006585229731086,
+            "checkpoint_sha256": "978eddee7d070258f26aebeaba38d6edba2ea34ead78e1cd4ee8075bc5c9cdd6",
+            "history_sha256": "dd4259fc8673c132b1298b8dcc750a922409ee0c8228a9e084a583bb0b85baa5"
+          },
+          {
+            "seed": 7,
+            "epoch": 14,
+            "shape_mae_m": 0.24442278351915542,
+            "checkpoint_sha256": "f4234509804d3750af2d708b3dbb51f9f42fb802f31335174cae09eae8b71b6a",
+            "history_sha256": "fee6e4977229bcf18f984855bcbdca195ab5d100740cc14b4f0f9505161edb1e"
+          },
+          {
+            "seed": 123,
+            "epoch": 15,
+            "shape_mae_m": 0.3244179760091868,
+            "checkpoint_sha256": "1838da41f7086c07889fa942d1e4602256d08042144ffe0e0095f639adcfffa8",
+            "history_sha256": "ddad0d62aca4219a24eaa5a442d2effc3a2d5a4f3ff071972106ebadfa20a0bb"
+          }
+        ],
+        "mean": 0.2896355372752177,
+        "sample_sd": 0.04100489371982777
+      }
+    }
+  },
+  "metric": "Scene18 validation crop shape MAE in metres; selected checkpoint including epoch0",
+  "frozen_inputs_and_training_sources_verified": true,
+  "reused_DA_checkpoint_hashes_verified": true
+}

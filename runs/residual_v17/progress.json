@@ -1,0 +1,5 @@
+{
+  "phase": "auxiliary_training",
+  "seed": 123,
+  "kind": "aux_real"
+}

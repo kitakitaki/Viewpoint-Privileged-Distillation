@@ -1,0 +1,18 @@
+{
+  "datasets": [
+    {
+      "split": "train",
+      "observations": 3382,
+      "aligned_indices": true
+    },
+    {
+      "split": "val",
+      "observations": 995,
+      "aligned_indices": true
+    }
+  ],
+  "zero_residual_max_difference_m": 0.0,
+  "nonzero_finite_output_gradient": true,
+  "input_channels": 7,
+  "deployed_channels": 5
+}

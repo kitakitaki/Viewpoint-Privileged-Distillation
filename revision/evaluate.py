@@ -149,7 +149,8 @@ def metrics(prediction, truth):
 
 
 @torch.no_grad()
-def score(prior, split, source, methods, output_root=None):
+def score(prior, split, source, methods, output_root=None,
+          checkpoint_provider=None, model_loader=None):
     rows = read(RUN / split / "vehicles.json")
     output = (Path(output_root) if output_root else RUN) / f"evaluation/{prior}/{split}_{source}"
     output.mkdir(parents=True, exist_ok=True)
@@ -158,13 +159,13 @@ def score(prior, split, source, methods, output_root=None):
         base_needed = "base" in methods and not (output / "base.json").exists()
         if not names and not base_needed:
             continue
-        paths = checkpoints(prior, seed)
+        paths = (checkpoint_provider or checkpoints)(prior, seed)
         required = set(names)
         if any(name in names for name in ("real", "aux_none", "aux_road", "raw")):
             required.add("angle")
         if "real_no_angle" in names:
             required.add("student0")
-        models = {name: load(paths[name], prior) for name in required}
+        models = {name: (model_loader or load)(paths[name], prior) for name in required}
         records = defaultdict(list)
         for start in range(0, len(rows), 16):
             current_rows = rows[start:start+16]

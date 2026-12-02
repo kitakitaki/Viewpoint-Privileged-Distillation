@@ -1,0 +1,17 @@
+{
+  "runs/residual_v17/weak/direct_seed42/best.pt": "28fd2ddba115823ffda827e98d2d4e0f398b50393bb8316eb868a044149fada7",
+  "runs/residual_v17/weak/studentB_seed42/best.pt": "23dfd297261ba7529c46ac985c4135a1a3135363dbd5652a51c2adfd57a7f77a",
+  "runs/residual_v17/weak/studentD_seed42/best.pt": "f5e5726c0fae6fe2cdc5a4bb8f2a9343962c79c691c70f69da556fb6918f36a1",
+  "runs/residual_v17/weak/teacherB_seed42/best.pt": "914b0c75e19bd2d21b44960b68a01c966fce027da6f428b25ccb17fd733010f9",
+  "runs/residual_v17/weak/teacherD_seed42/best.pt": "c99190673e3a953baa743561a28db0b10d8620b787ad502294df37a5e74abcda",
+  "runs/residual_v17/weak/direct_seed7/best.pt": "34fc76a48d4ca2397cfe83fa25192b4bc6f4c71ea3ad57d4ea6216707ab6e6cc",
+  "runs/residual_v17/weak/studentB_seed7/best.pt": "d713e4d7b748f499a29d6330e0ca59506b6cdee0780752e132a5de4fafab3a98",
+  "runs/residual_v17/weak/studentD_seed7/best.pt": "76dc6a83778829a082bded7b8725984acbcd8766665dc8217f7f85cf11f48b29",
+  "runs/residual_v17/weak/teacherB_seed7/best.pt": "faa43fd83c56c0225fa07d280a7eb506efcd9ee787f0370a9759afc718d95fd8",
+  "runs/residual_v17/weak/teacherD_seed7/best.pt": "b33f60d12c343c57afa12030f90baee2af6bcccdc7f1a608ed26700d58b20dfe",
+  "runs/residual_v17/weak/direct_seed123/best.pt": "fb75fdda19ed6c4f8d1222e4515a87036e8ed1bf630cee5e96e7d9de5b948855",
+  "runs/residual_v17/weak/studentB_seed123/best.pt": "3fee6e83a99d09ee237d3ca9b65f3a4eccdb7ddf691ffda930617e062fa7355a",
+  "runs/residual_v17/weak/studentD_seed123/best.pt": "33d7e56ad6bd6e95c14e2724af42292905a7c6dd391c3e91deb762aee06105b5",
+  "runs/residual_v17/weak/teacherB_seed123/best.pt": "4ece929c60536732dc58c325259538f0f3e079223585efc90643a7ab5517ba5f",
+  "runs/residual_v17/weak/teacherD_seed123/best.pt": "e8c172e9b35062ef3ea625f70e12fbee701799c35e1db7370a06700403805570"
+}

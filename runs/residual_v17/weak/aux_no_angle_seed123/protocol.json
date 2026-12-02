@@ -1,0 +1,11 @@
+{
+  "kind": "aux_no_angle",
+  "seed": 123,
+  "epochs": 15,
+  "initial_validation": 0.2888305399211208,
+  "checkpoint_selection": "Scene18 minimum including epoch0",
+  "depth_inputs": "RGB,D0/80,mask; only teachers may read true angle",
+  "test_GT_alignment": false,
+  "distillation_teacher": "teacherB",
+  "auxiliary_angle_supervision": false
+}

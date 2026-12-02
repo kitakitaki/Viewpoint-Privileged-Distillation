@@ -1,0 +1,60 @@
+{
+  "image": "data/revision_v15/kitti/training/image_2/000107.png",
+  "prior": "resnet18",
+  "seed": 42,
+  "vehicles": [
+    {
+      "id": 1,
+      "score": 0.9969678521156311,
+      "box": [
+        709,
+        137,
+        930,
+        357
+      ]
+    },
+    {
+      "id": 2,
+      "score": 0.9951016306877136,
+      "box": [
+        769,
+        30,
+        1280,
+        541
+      ]
+    },
+    {
+      "id": 3,
+      "score": 0.9830422401428223,
+      "box": [
+        679,
+        165,
+        781,
+        268
+      ]
+    },
+    {
+      "id": 4,
+      "score": 0.978179931640625,
+      "box": [
+        462,
+        163,
+        552,
+        253
+      ]
+    }
+  ],
+  "mean_mode": "preserve_mean",
+  "shared_distance_module": false,
+  "angle_input": false,
+  "angle_network": false,
+  "ground_truth_read": false,
+  "parameterization": "centered(prior)+centered(raw residual)",
+  "background_unchanged": true,
+  "coefficient": 0.25,
+  "checkpoints": {
+    "runs/depth_baseline_v1/best.pt": "a14b7db6c1274e19fa51a6267f54ade073c18128de41f8ef09abc4be5b937944",
+    "runs/residual_v17/weak/studentD_seed42/best.pt": "f5e5726c0fae6fe2cdc5a4bb8f2a9343962c79c691c70f69da556fb6918f36a1",
+    "runs/residual_v17/weak/aux_real_seed42/best.pt": "5f5cde79dbcc9af396cfcf18acf56a1a8e6abe4aa58d141c88fb7f9b73a00283"
+  }
+}

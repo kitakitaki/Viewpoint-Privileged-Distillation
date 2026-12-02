@@ -220,7 +220,8 @@ def evaluate_teacher(model, data, mode):
 
 
 def train(kind, seed, *, output_root=None, auxiliary_data=None,
-          teacher_mode=None, angle_supervision=True):
+          teacher_mode=None, angle_supervision=True,
+          prior_name="DA-V2 Metric Outdoor Base"):
     folder = (Path(output_root) / f"{kind}_seed{seed}"
               if output_root is not None else model_path(kind, seed))
     if (folder / "complete.json").exists():
@@ -302,8 +303,9 @@ def train(kind, seed, *, output_root=None, auxiliary_data=None,
                 validation_shape_mae_m=best,
                 extra_head=extra_head.state_dict() if aux else None,
                 angle_head=angle_head.state_dict() if aux else None,
-                prior="DA-V2 Metric Outdoor Base",
+                prior=prior_name,
                 zero_residual_preserves_prior=True,
+                parameterization="centered(prior)+centered(raw residual)",
                 distillation_teacher=teacher_kind if distill else None,
                 auxiliary_angle_supervision=angle_supervision,
             ),

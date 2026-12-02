@@ -1,0 +1,9 @@
+{
+  "seeds": [
+    42,
+    7
+  ],
+  "methods": "Completed checkpoints only; unchanged native evaluation function",
+  "evaluation_cudnn_tf32": false,
+  "training_configuration_changed": false
+}

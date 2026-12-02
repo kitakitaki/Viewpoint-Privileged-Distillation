@@ -1,0 +1,15 @@
+{"kind": "teacherB", "seed": 42, "epoch": 1, "loss": 1.342682401807803, "validation_shape_mae_m": 0.6284812678943328, "best_validation_shape_mae_m": 0.6284812678943328}
+{"kind": "teacherB", "seed": 42, "epoch": 2, "loss": 0.6848579796980012, "validation_shape_mae_m": 0.45908293638696623, "best_validation_shape_mae_m": 0.45908293638696623}
+{"kind": "teacherB", "seed": 42, "epoch": 3, "loss": 0.6000592722645346, "validation_shape_mae_m": 0.3822306037398439, "best_validation_shape_mae_m": 0.3822306037398439}
+{"kind": "teacherB", "seed": 42, "epoch": 4, "loss": 0.5575710901955389, "validation_shape_mae_m": 0.4042333246924769, "best_validation_shape_mae_m": 0.3822306037398439}
+{"kind": "teacherB", "seed": 42, "epoch": 5, "loss": 0.5163241475820541, "validation_shape_mae_m": 0.3857312917110309, "best_validation_shape_mae_m": 0.3822306037398439}
+{"kind": "teacherB", "seed": 42, "epoch": 6, "loss": 0.48197411028844006, "validation_shape_mae_m": 0.36188210698228385, "best_validation_shape_mae_m": 0.36188210698228385}
+{"kind": "teacherB", "seed": 42, "epoch": 7, "loss": 0.4493727689644076, "validation_shape_mae_m": 0.3565569412169145, "best_validation_shape_mae_m": 0.3565569412169145}
+{"kind": "teacherB", "seed": 42, "epoch": 8, "loss": 0.41910911449846233, "validation_shape_mae_m": 0.37010986749550806, "best_validation_shape_mae_m": 0.3565569412169145}
+{"kind": "teacherB", "seed": 42, "epoch": 9, "loss": 0.397031344192208, "validation_shape_mae_m": 0.3272452753991937, "best_validation_shape_mae_m": 0.3272452753991937}
+{"kind": "teacherB", "seed": 42, "epoch": 10, "loss": 0.37499799354458757, "validation_shape_mae_m": 0.3339521885966536, "best_validation_shape_mae_m": 0.3272452753991937}
+{"kind": "teacherB", "seed": 42, "epoch": 11, "loss": 0.35689842454948517, "validation_shape_mae_m": 0.3154076835543067, "best_validation_shape_mae_m": 0.3154076835543067}
+{"kind": "teacherB", "seed": 42, "epoch": 12, "loss": 0.3433145055512212, "validation_shape_mae_m": 0.3180543110598272, "best_validation_shape_mae_m": 0.3154076835543067}
+{"kind": "teacherB", "seed": 42, "epoch": 13, "loss": 0.3316574287864397, "validation_shape_mae_m": 0.3352861111637336, "best_validation_shape_mae_m": 0.3154076835543067}
+{"kind": "teacherB", "seed": 42, "epoch": 14, "loss": 0.3251657026275149, "validation_shape_mae_m": 0.31842822114277125, "best_validation_shape_mae_m": 0.3154076835543067}
+{"kind": "teacherB", "seed": 42, "epoch": 15, "loss": 0.32044094245669974, "validation_shape_mae_m": 0.3225965281077965, "best_validation_shape_mae_m": 0.3154076835543067}

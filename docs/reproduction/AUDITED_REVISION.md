@@ -1,13 +1,11 @@
 # Audited manuscript protocol
 
-Current manuscript records are in `runs/review_v16`: the explicit DA angle-free
-teacher control is trained with `teacher_mode="B"`. See
-[review decisions and correction](../review/审查意见处理说明.md). The recipe below
-retains the same datasets, masks, seeds and evaluation positions.
-
-
-The current manuscript uses runs/revision_v15. Original metrics and source
-snapshots remain in their original directories. Read the current recorded tables:
+Current manuscript records are in `runs/residual_v17`, with the matched residual
+training described in [MATCHED_RESIDUAL.md](MATCHED_RESIDUAL.md). The fixed
+datasets, masks, seeds and evaluation positions below are retained. The DA
+angle-free auxiliary control uses `teacher_mode="B"` and its recorded v16 weights.
+Earlier metrics and source snapshots remain in their original directories.
+Read the current recorded tables:
 
     python reproduce.py tables --revision --output artifacts/audited-tables
 
@@ -25,7 +23,9 @@ geometry and joint reprojections, and invokes revision/run.py. It skips the
 superseded original KITTI evaluations. The revision stage downloads its new
 400-image cohort, prepares predicted masks, trains twelve new auxiliary-control
 models (two priors, raw scans/angle-label removal, three seeds), scores all arms,
-computes uncertainty and exports four manuscript tables and matched illustrations.
+computes uncertainty and exports the evaluation records. The subsequent residual
+stage trains thirty weak-prior models with the common residual recipe, then
+exports final metrics, teacher evidence, per-seed CSV and matched illustrations.
 
 To reuse local KITTI object archives rather than download selected members:
 
@@ -40,10 +40,10 @@ To repeat only the revision after all original training stages:
 
     python reproduce.py run revision --workspace workspaces/paper
 
-The complete raw-data retraining recipe was not rerun while preparing this
-revision. The twelve new control runs and all revised evaluations were executed
-with the existing frozen original checkpoints. Packaging tests also run in a
-clean staged checkout without ML dependencies.
+The cohort/mask revision used the fixed original checkpoints and twelve control
+runs. The matched residual study trains thirty weak-prior models while retaining
+the frozen whole-image priors and the existing DA residual weights. Packaging
+tests also run in a clean staged checkout without dataset or model files.
 
 ## Split audit
 

@@ -1,0 +1,69 @@
+{
+  "figures": [
+    {
+      "prior": "weak",
+      "language": "en",
+      "frame": "000107",
+      "object_id": 1,
+      "depth_color_range_m": [
+        8.497087421417236,
+        14.357869606018031
+      ],
+      "target_mask_pixels": 13432,
+      "source_checkpoint_hashes": {
+        "runs/depth_baseline_v1/best.pt": "a14b7db6c1274e19fa51a6267f54ade073c18128de41f8ef09abc4be5b937944",
+        "runs/residual_v17/weak/studentD_seed42/best.pt": "f5e5726c0fae6fe2cdc5a4bb8f2a9343962c79c691c70f69da556fb6918f36a1",
+        "runs/residual_v17/weak/aux_real_seed42/best.pt": "5f5cde79dbcc9af396cfcf18acf56a1a8e6abe4aa58d141c88fb7f9b73a00283"
+      }
+    },
+    {
+      "prior": "weak",
+      "language": "zh",
+      "frame": "000107",
+      "object_id": 1,
+      "depth_color_range_m": [
+        8.497087421417236,
+        14.357869606018031
+      ],
+      "target_mask_pixels": 13432,
+      "source_checkpoint_hashes": {
+        "runs/depth_baseline_v1/best.pt": "a14b7db6c1274e19fa51a6267f54ade073c18128de41f8ef09abc4be5b937944",
+        "runs/residual_v17/weak/studentD_seed42/best.pt": "f5e5726c0fae6fe2cdc5a4bb8f2a9343962c79c691c70f69da556fb6918f36a1",
+        "runs/residual_v17/weak/aux_real_seed42/best.pt": "5f5cde79dbcc9af396cfcf18acf56a1a8e6abe4aa58d141c88fb7f9b73a00283"
+      }
+    },
+    {
+      "prior": "da",
+      "language": "en",
+      "frame": "000107",
+      "object_id": 1,
+      "depth_color_range_m": [
+        8.773987121582032,
+        13.211114921569823
+      ],
+      "target_mask_pixels": 13432,
+      "source_checkpoint_hashes": {
+        "data/pretrained/depth_anything_v2/depth_anything_v2_metric_vkitti_vitb.pth": "4dad67a7cc10b462bca48e6b8569c762b8eb3c1adada170a3851a6d3ba37bb3e",
+        "runs/depth_anything_v14/exports/studentD_seed42/depth_only.pt": "d83df93999927b3dba0615fed7591b82eb08863457af3f6328357aeb40e2581a",
+        "runs/depth_anything_v14/exports/aux_real_seed42/depth_only.pt": "1842387bbbc8452ea194c13c21ae873612e607fc14d4639ddc3de1b76945d1e2"
+      }
+    },
+    {
+      "prior": "da",
+      "language": "zh",
+      "frame": "000107",
+      "object_id": 1,
+      "depth_color_range_m": [
+        8.773987121582032,
+        13.211114921569823
+      ],
+      "target_mask_pixels": 13432,
+      "source_checkpoint_hashes": {
+        "data/pretrained/depth_anything_v2/depth_anything_v2_metric_vkitti_vitb.pth": "4dad67a7cc10b462bca48e6b8569c762b8eb3c1adada170a3851a6d3ba37bb3e",
+        "runs/depth_anything_v14/exports/studentD_seed42/depth_only.pt": "d83df93999927b3dba0615fed7591b82eb08863457af3f6328357aeb40e2581a",
+        "runs/depth_anything_v14/exports/aux_real_seed42/depth_only.pt": "1842387bbbc8452ea194c13c21ae873612e607fc14d4639ddc3de1b76945d1e2"
+      }
+    }
+  ],
+  "source_sha256": "508e39db36ddc7c8dd2fc75566e19a542af95c0a557ebb13bfccea2cce174d8d"
+}

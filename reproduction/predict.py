@@ -16,18 +16,19 @@ from torchvision.models.detection import maskrcnn_resnet50_fpn, MaskRCNN_ResNet5
 
 from cache_v3_priors import crop, square
 from depth_anything_v14 import load_depth
-from fusion_student_v12 import load_student, candidate_folder
-from fusion_student_v8 import base_folder
 from strong_prior_network_v14 import DeployedResidualShapeNet
 from train_depth_baseline import DepthNet
 from train_two_dataset_v3 import centre
 from reproduction.workspace import write
 
 
-def strong_student(kind, seed, device):
-    exported = Path(f"runs/depth_anything_v14/exports/{kind}_seed{seed}/depth_only.pt")
-    checkpoint = exported if exported.exists() else Path(
-        f"runs/depth_anything_v14/strong_prior/{kind}_seed{seed}/best.pt")
+def residual_student(kind, seed, device, root=None):
+    if root is None:
+        exported = Path(f"runs/depth_anything_v14/exports/{kind}_seed{seed}/depth_only.pt")
+        checkpoint = exported if exported.exists() else Path(
+            f"runs/depth_anything_v14/strong_prior/{kind}_seed{seed}/best.pt")
+    else:
+        checkpoint = root / f"{kind}_seed{seed}/best.pt"
     state = dict(torch.load(checkpoint, map_location="cpu", weights_only=True)["model"])
     state["e0.0.weight"] = state["e0.0.weight"][:, :5].contiguous()
     model = DeployedResidualShapeNet()
@@ -43,6 +44,8 @@ def main():
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--seed", type=int, default=42)
     parser.add_argument("--device", default="cuda", choices=["cuda", "cpu"])
+    parser.add_argument("--refiner-root", type=Path,
+                        help="Directory containing the selected residual student checkpoints")
     args = parser.parse_args()
     torch.set_num_threads(4)
     torch.backends.cudnn.allow_tf32 = False
@@ -56,18 +59,19 @@ def main():
         prior = F.interpolate(depth(F.interpolate(image[None], size=(192, 640),
                     mode="bilinear", align_corners=False)), size=rgb.shape[:2],
                     mode="bilinear", align_corners=False)[0, 0].cpu().numpy()
-        fusion = load_student(args.seed, "real").to(args.device).eval()
-        base, real = fusion.base, fusion.extra
-        checkpoints += [checkpoint, base_folder(args.seed) / "best.pt",
-                        candidate_folder(args.seed, "real") / "best.pt"]
+        refiner_root = args.refiner_root or Path("runs/residual_v17/weak")
+        base_model, base_path = residual_student("studentD", args.seed, args.device, refiner_root)
+        real_model, real_path = residual_student("aux_real", args.seed, args.device, refiner_root)
+        base, real = base_model.shape_forward, real_model.shape_forward
+        checkpoints += [checkpoint, base_path, real_path]
     else:
         depth = load_depth("vitb", device=args.device)
         tensor, shape = depth.image2tensor(np.ascontiguousarray(rgb[:, :, ::-1]), 518)
         predicted = depth(tensor.to(args.device))
         prior = F.interpolate(predicted[:, None], shape, mode="bilinear",
                               align_corners=True)[0, 0].cpu().numpy()
-        base_model, base_path = strong_student("studentD", args.seed, args.device)
-        real_model, real_path = strong_student("aux_real", args.seed, args.device)
+        base_model, base_path = residual_student("studentD", args.seed, args.device, args.refiner_root)
+        real_model, real_path = residual_student("aux_real", args.seed, args.device, args.refiner_root)
         base, real = base_model.shape_forward, real_model.shape_forward
         checkpoints += [Path("data/pretrained/depth_anything_v2/depth_anything_v2_metric_vkitti_vitb.pth"),
                         base_path, real_path]
@@ -119,6 +123,7 @@ def main():
         image=str(args.image), prior=args.prior, seed=args.seed, vehicles=vehicles,
         mean_mode="preserve_mean", shared_distance_module=False,
         angle_input=False, angle_network=False, ground_truth_read=False,
+        parameterization="centered(prior)+centered(raw residual)",
         background_unchanged=True, coefficient=.25,
         checkpoints={str(p): hashlib.sha256(p.read_bytes()).hexdigest() for p in checkpoints},
     ))

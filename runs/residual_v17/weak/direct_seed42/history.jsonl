@@ -1,0 +1,15 @@
+{"kind": "direct", "seed": 42, "epoch": 1, "loss": 0.46483394855035925, "validation_shape_mae_m": 0.3402808490410522, "best_validation_shape_mae_m": 0.3154076835543067}
+{"kind": "direct", "seed": 42, "epoch": 2, "loss": 0.4212974988908138, "validation_shape_mae_m": 0.2993052426744346, "best_validation_shape_mae_m": 0.2993052426744346}
+{"kind": "direct", "seed": 42, "epoch": 3, "loss": 0.3964884842060647, "validation_shape_mae_m": 0.28313889442077234, "best_validation_shape_mae_m": 0.28313889442077234}
+{"kind": "direct", "seed": 42, "epoch": 4, "loss": 0.38122724334024033, "validation_shape_mae_m": 0.2803338187423783, "best_validation_shape_mae_m": 0.2803338187423783}
+{"kind": "direct", "seed": 42, "epoch": 5, "loss": 0.35838876777100115, "validation_shape_mae_m": 0.253887077454646, "best_validation_shape_mae_m": 0.253887077454646}
+{"kind": "direct", "seed": 42, "epoch": 6, "loss": 0.33898958240477545, "validation_shape_mae_m": 0.27318708673493947, "best_validation_shape_mae_m": 0.253887077454646}
+{"kind": "direct", "seed": 42, "epoch": 7, "loss": 0.3223806576768182, "validation_shape_mae_m": 0.26452089162477893, "best_validation_shape_mae_m": 0.253887077454646}
+{"kind": "direct", "seed": 42, "epoch": 8, "loss": 0.30694034013826893, "validation_shape_mae_m": 0.2885946114533511, "best_validation_shape_mae_m": 0.253887077454646}
+{"kind": "direct", "seed": 42, "epoch": 9, "loss": 0.2962564951125181, "validation_shape_mae_m": 0.26726508392910264, "best_validation_shape_mae_m": 0.253887077454646}
+{"kind": "direct", "seed": 42, "epoch": 10, "loss": 0.28501520312900813, "validation_shape_mae_m": 0.23987880790952462, "best_validation_shape_mae_m": 0.23987880790952462}
+{"kind": "direct", "seed": 42, "epoch": 11, "loss": 0.27538154963052497, "validation_shape_mae_m": 0.23360683360141726, "best_validation_shape_mae_m": 0.23360683360141726}
+{"kind": "direct", "seed": 42, "epoch": 12, "loss": 0.2694770687453027, "validation_shape_mae_m": 0.22950814238295483, "best_validation_shape_mae_m": 0.22950814238295483}
+{"kind": "direct", "seed": 42, "epoch": 13, "loss": 0.2630610066061875, "validation_shape_mae_m": 0.23632896305927678, "best_validation_shape_mae_m": 0.22950814238295483}
+{"kind": "direct", "seed": 42, "epoch": 14, "loss": 0.2599130515360607, "validation_shape_mae_m": 0.2423001940226435, "best_validation_shape_mae_m": 0.22950814238295483}
+{"kind": "direct", "seed": 42, "epoch": 15, "loss": 0.25711635261211757, "validation_shape_mae_m": 0.24718240489762033, "best_validation_shape_mae_m": 0.22950814238295483}

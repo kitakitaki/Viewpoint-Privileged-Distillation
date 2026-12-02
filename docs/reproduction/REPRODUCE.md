@@ -1,8 +1,10 @@
 # Reproduce the paper
 
-The current manuscript uses the audited revision. Follow
-[AUDITED_REVISION.md](AUDITED_REVISION.md) after the shared environment and raw
-Virtual KITTI/3DRealCar preparation below. Use run current and tables --revision.
+The current manuscript uses matched residual refiners on both frozen priors.
+Follow [AUDITED_REVISION.md](AUDITED_REVISION.md) for the fixed evaluation protocol
+and [MATCHED_RESIDUAL.md](MATCHED_RESIDUAL.md) for residual training after the shared
+environment and raw Virtual KITTI/3DRealCar preparation below.
+Use run current and tables --revision.
 The earlier 627-observation protocol documented here remains available as an
 archive; its KITTI numbers are superseded in the manuscript.
 

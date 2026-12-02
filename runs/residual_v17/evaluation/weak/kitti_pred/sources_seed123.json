@@ -1,0 +1,9 @@
+{
+  "runs/residual_v17/weak/aux_none_seed123/best.pt": "d5833eaa447909e258c5e72798b5c19bab411ad7d22328c46f10ac6eabea2166",
+  "runs/residual_v17/weak/studentB_seed123/best.pt": "3fee6e83a99d09ee237d3ca9b65f3a4eccdb7ddf691ffda930617e062fa7355a",
+  "runs/residual_v17/weak/studentD_seed123/best.pt": "33d7e56ad6bd6e95c14e2724af42292905a7c6dd391c3e91deb762aee06105b5",
+  "runs/residual_v17/weak/aux_raw_seed123/best.pt": "69cc571a27ab4a6ec6dc8ab64086fe3457d434c22a816869e51d21c3900ba229",
+  "runs/residual_v17/weak/aux_no_angle_seed123/best.pt": "6ab400637edf52b13c7dcb6b83829a611c898685fae9d5e44479becf71e6b403",
+  "runs/residual_v17/weak/aux_real_seed123/best.pt": "ae6888d2c1045cbe4e08757ee009cd2d76341884b53e2f9746fa9f7f3d9cf5ad",
+  "runs/residual_v17/weak/aux_vkitti_seed123/best.pt": "e66e9df294ecb88d0fdc3877935ad54ebadecfc1c693f6b385338e7865e32322"
+}

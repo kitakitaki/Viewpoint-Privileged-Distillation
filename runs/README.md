@@ -1,7 +1,9 @@
 # 实验结果索引
 
-当前正文主结果、掩码与辅助消融位于[review_v16/paper_tables.json](review_v16/paper_tables.json)，
-教师、几何核对和DA去角辅助对照见[审查处理说明](../docs/review/审查意见处理说明.md)。
+当前正文主结果、掩码与辅助消融位于[residual_v17/paper_tables.json](residual_v17/paper_tables.json)，
+教师统计见[residual_v17/teacher_evidence.json](residual_v17/teacher_evidence.json)，
+完整说明见[统一残差实验报告](residual_v17/README_中文.md)。
+几何核对和DA去角辅助对照的来源见[审查处理说明](../docs/review/审查意见处理说明.md)。
 revision_v15保留固定评价集与原始统计记录，paper_consolidation保留早期结果。
 使用根目录reproduce.py tables --revision查看当前表格，或在独立工作目录中运行run current重新训练与评价。
 
@@ -9,6 +11,7 @@ revision_v15保留固定评价集与原始统计记录，paper_consolidation保�
 
 | 目录 | 内容与当前用途 |
 |---|---|
+| `residual_v17` | 两条先验共用残差参数化；弱先验30次训练、当前指标、教师验证、配对区间和示例 |
 | `depth_baseline_v1` | ImageNet 初始化的 ResNet-18 整图深度基线及 `best.pt` |
 | `mean_offset_v1` | 弱主干共享整车距离修正模型 |
 | `angle_distill_v5` | 核心 B/D 教师、直接监督/B 蒸馏/D 蒸馏学生，三种子结果及最终权重 |
@@ -30,7 +33,7 @@ revision_v15保留固定评价集与原始统计记录，paper_consolidation保�
 
 最终推理权重：
 
-- 弱主干：`reprojected_real_v12/frozen_fusion/real_seed{42,7,123}/depth_only.pt`。
+- 弱主干：`residual_v17/weak/studentD_seed{42,7,123}/best.pt` 和 `aux_real_seed{42,7,123}/best.pt`；固定融合比例为 0.75/0.25，加载时保留五个部署输入通道。
 - 强主干：`depth_anything_v14/exports/studentD_seed{42,7,123}/depth_only.pt` 和 `exports/aux_real_seed{42,7,123}/depth_only.pt`；固定融合比例为 0.75/0.25。
 - 强主干共享距离修正：`depth_anything_v14/strong_prior/shared_distance/best.pt`。
 

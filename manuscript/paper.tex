@@ -23,7 +23,7 @@
 \maketitle
 \raggedbottom
 \begin{abstract}
-Instance depth refinement isolates object regions to improve visible-surface depth structure. We use observation angle as training-only privileged information, transferring teacher depth shapes and spatial feature affinities to angle-free students, and introduce 3DRealCar through length-normalized shapes and joint RGB-D reprojection. We compare an ImageNet-pretrained ResNet-18 depth network and Depth Anything V2 metric Base using the same frozen Mask R-CNN masks. A custom evaluation subset of 400 labeled KITTI Object training images provides 540 eligible vehicle observations. Across three refiner runs, ResNet-18 shape MAE is $0.3515\pm 0.0083$ m for direct supervision and $0.3472\pm 0.0050$ m for angle distillation; DA gives $0.4126\pm 0.0092$ and $0.4146\pm 0.0101$ m. Reprojected real-data adaptation reaches $0.3426\pm 0.0037$ and $0.4103\pm 0.0080$ m, respectively. Paired intervals expose seed variation in the standalone ResNet-18 angle gain, while real-data adaptation improves more consistently over its angle student. DA's angle-label-removal auxiliary control has a lower mean. We separately report absolute, internal-shape and mean-depth errors. Deployment requires only RGB, prior depth and instance masks.
+Instance depth refinement isolates object regions to improve visible-surface depth structure. We use observation angle as training-only privileged information, transferring teacher depth shapes and spatial feature affinities to angle-free students, and introduce 3DRealCar through length-normalized shapes and joint RGB-D reprojection. We compare an ImageNet-pretrained ResNet-18 depth network and Depth Anything V2 metric Base using a common residual parameterization and frozen Mask R-CNN masks. A custom evaluation subset of 400 labeled KITTI Object training images provides 540 eligible vehicle observations. Across three refiner runs, ResNet-18 shape MAE is $0.3787\pm 0.0067$ m for direct supervision and $0.3776\pm 0.0076$ m for angle distillation; DA gives $0.4126\pm 0.0092$ and $0.4146\pm 0.0101$ m. Reprojected real-data adaptation reaches $0.3751\pm 0.0075$ and $0.4103\pm 0.0080$ m, respectively. The standalone ResNet-18 angle gain is 0.29\% on average; real-data adaptation further improves all three seeds. DA's angle-label-removal auxiliary control has a lower mean. We separately report absolute, internal-shape and mean-depth errors. Deployment requires only RGB, prior depth and instance masks.
 \end{abstract}
 \keywords{Monocular depth, local depth refinement, vehicle shape, privileged information, knowledge distillation}
 
@@ -94,7 +94,7 @@ Code and reproduction instructions are available online.\footnote{\urlstyle{same
 \begin{figure*}[!b]
 \centering
 \includegraphics[width=\textwidth]{figures/architecture_overview_en.pdf}
-\caption{Training and inference. $T_\alpha$ guides $S_D$, and $T_{\varnothing}$ guides the matched control student. Only $T_\alpha$ receives angles; deployment retains $S_D$ and $S_R$.}
+\caption{Training and inference. $T_\alpha$ guides $S_D$, and $T_{\varnothing}$ guides the matched control student. Only $T_\alpha$ receives angle inputs; deployment retains $S_D$ and $S_R$.}
 \label{fig:architecture}
 \end{figure*}
 
@@ -124,8 +124,12 @@ and positive $\beta$ from $+z$ toward $+x$; $\alpha$ is their wrapped difference
 Its encoding is $(\cos\alpha,\sin\alpha)$, with front/rear views at $+90$/$-90$
 degrees. The convention describes horizontal viewing geometry with these
 reference axes; Fig.~\ref{fig:observation-angle} shows both reference angles.
-For 3DRealCar, the checked forward axis in the common scan frame is transformed
-by camera pose and $\operatorname{diag}(1,-1,-1)$ from ARFrame to this camera frame.
+For 3DRealCar, the forward axis is first identified in the common scan frame.
+ARFrame denotes an ARKit frame carrying the image and camera pose; its camera
+uses right/up/back axes~\cite{applearkit}. The inverse camera pose expresses
+the axis and vehicle center in that camera frame, then
+$J=\operatorname{diag}(1,-1,-1)$ changes the axes to right/down/forward.
+Section~\ref{sec:real-transfer} gives the complete transformations for $h$ and $t$.
 
 \begin{figure}[t]
 \centering
@@ -142,19 +146,16 @@ C_M(z)=\left(z-\frac{\sum_p M(p)z(p)}{\sum_p M(p)}\right)M.
 Here $M(p)$ is the value of mask $M$ at pixel $p$, taking 0 or 1.
 The operator $C_{V_i}$ is defined in the same way for vehicle region $V_i$.
 The target is $s_i^*=C_{V_i}(D^*)$, where $D^*$ is reference depth and $V_i$
-contains valid vehicle pixels. For raw prediction $q_i$, the output is
-$s_i=C_{M_i}(q_i)$, in metres for road data. We minimize reference-shape error
+contains valid vehicle pixels. The network predicts a raw depth correction
+$r_i$ to crop prior $d_{0,i}$, in metres for road data. We minimize reference-shape error
 and evaluate vehicle distance separately. Angle and depth labels supervise
 training; deployment uses only RGB, prior depth and masks.
-This is the direct-shape parameterization used with ResNet-18. For DA, the raw
-output $r_i$ is a correction to crop prior $d_{0,i}$ instead:
+Both depth priors use the same residual parameterization:
 \[
-s_i=\begin{cases}C_{M_i}(q_i),&\text{ResNet-18},\\
-C_{M_i}(d_{0,i})+C_{M_i}(r_i),&\text{DA}.
-\end{cases}
+s_i=C_{M_i}(d_{0,i})+C_{M_i}(r_i).
 \]
-Both routes train against the same centered road target $s_i^*$; $q_i$ and $r_i$
-are distinct raw network outputs, while $s_i$ always denotes the resulting shape.
+Both routes train against the same centered road target $s_i^*$.
+Zero raw output preserves the prior shape; $s_i$ denotes the resulting shape.
 
 \section{Viewpoint-Privileged Depth Refinement}
 \subsection{Overall Framework}
@@ -178,9 +179,9 @@ students use only RGB, prior depth and vehicle masks. Figure~\ref{fig:architectu
 shows the training and inference paths, and Figure~\ref{fig:refiner} details
 the shared refiner architecture.
 
-A U-shaped encoder--decoder outputs $q_i$ or $r_i$ under the two parameterizations
-from Section~\ref{sec:problem};
-inference centers it using the instance mask.
+A U-shaped encoder--decoder outputs raw correction $r_i$ under the common
+residual parameterization from Section~\ref{sec:problem}; inference centers
+the correction using the instance mask.
 An optional frozen scalar module predicts vehicle-distance offset $a_i$.
 The composition residual is interpolated to the native image, recentered in
 the instance mask and added to the prior. Denoting the resulting centered
@@ -209,11 +210,13 @@ control teacher $T_{\varnothing}$ receives zero-valued maps in these channels. T
 channels feed identical encoder--decoders with channel widths 24, 48, 96 and 128.
 For each seed, the two teachers start from identical random weights with a zero
 output convolution. Students start from that seed's trained $T_{\varnothing}$.
+Both prior routes use AdamW at learning rate 0.0003 with a 15-epoch cosine
+schedule for teachers and main students.
 
 \begin{figure*}[t]
 \centering
 \includegraphics[width=\textwidth]{figures/refiner_detail_en.pdf}
-\caption{Shared U-shaped architecture: raw shape $q_i$ for ResNet-18 or raw residual $r_i$ for DA. Auxiliary heads are training-only.}
+\caption{Student U-shaped refiner shared by both prior routes, predicting raw residual $r_i$. Teachers add two angle channels; auxiliary heads are training-only.}
 \label{fig:refiner}
 \end{figure*}
 
@@ -283,6 +286,7 @@ Both distilled students use this loss. The direct baseline uses the same visual 
 angle-input channels gives identical five-channel deployment architectures.
 
 \subsection{Real-Shape Transfer Protocol}
+\label{sec:real-transfer}
 We use vehicle-length-normalized relative depth shapes for 3DRealCar.
 Depth PNG values are divided by 1000 to obtain metres and aligned to RGB with
 nearest-neighbor sampling; valid confidence-2 scan pixels inside frozen
@@ -308,7 +312,7 @@ to predict a unit vector, supervised by $(\cos\alpha,\sin\alpha)$ with cosine
 loss. The standard real-data branch shares the $T_{\varnothing}$ visual initialization and retains angle-teacher geometry and
 affinity supervision on road crops.
 The pose is the released JSON field \texttt{cameraPoseARFrame}, mapping AR camera
-coordinates (right/up/back) to the common scan frame; this pipeline does not use
+coordinates (right/up/back)~\cite{applearkit} to the common scan frame; this pipeline does not use
 COLMAP poses. For $T_{wc}=[R_{wc},t_{wc}]$, $J=\operatorname{diag}(1,-1,-1)$,
 body basis $B_c$ and origin $o_c$, the transform chain is
 \[
@@ -415,12 +419,12 @@ s_{\mathrm{fused}}=0.75s_0+0.25s_R.
 \end{equation}
 Both outputs are centered in the instance mask. The same coefficient applies
 to shape fusion or residual fusion because centering is linear and the crop
-prior is shared. Specifically, the ResNet-18 composition residual is
+prior is shared. For both routes the composition residual is
 $\delta_i=s_{\rm fused}-C_{M_i}(d_{0,i})$, with native-image output
 \[
 \hat D_i=D_0+C_{M_i}(\mathcal U_i\delta_i)+a_iM_i.
 \]
-For DA, $\delta_i=C_{M_i}(0.75r_{D,i}+0.25r_{R,i})$ gives the same fusion identity.
+Thus $\delta_i=C_{M_i}(0.75r_{D,i}+0.25r_{R,i})$ for both depth priors.
 The same coefficient applies
 to all auxiliary controls and is fixed before confirmation seeds 7 and 123.
 Deployment physically removes both training heads and unused input channels.
@@ -429,8 +433,8 @@ camera pose, angle labels and the renderer are used during training only.
 
 % BEGIN V 14 METHOD
 \subsection{Residual Refinement with a Strong Metric-Depth Prior}
-DA uses the residual parameterization defined in Section~\ref{sec:problem},
-instead of predicting raw shape $q_i$. A teacher minimizes
+Both routes use the residual parameterization defined in Section~\ref{sec:problem}.
+A teacher minimizes
 $\mathcal L_G(C_M(d_0)+C_M(r_T),s^*)$; a directly supervised student uses the
 same target. Distilled and adapted students substitute their resulting shapes
 into Eqs.~\eqref{eq:road-loss} and~\eqref{eq:shape-fusion}. Thus $r_k$ corrects
@@ -535,19 +539,19 @@ average-distance bias, respectively. Sparse $V_i$ differs from the full predicte
 mask $M_i$. Scoring is at native resolution, clipping outputs to 0.1--80 m;
 all main experiments set $a_i=0$.
 
-In Table~\ref{tab:weak-main}, angle distillation reduces shape MAE from 0.3515
-to 0.3472 m relative to direct supervision, a 1.21\% mean reduction. Its paired
-three-seed 95\% interval is $[-0.0185,0.0101]$ m, with two improved seeds.
-Reprojected real data reaches 0.3426 m: a$-0.0046$ m difference from the angle
-student, interval $[-0.0078,-0.0014]$ m, and all three seeds improve. Refinement
+In Table~\ref{tab:weak-main}, angle distillation reduces shape MAE from 0.3787
+to 0.3776 m relative to direct supervision, a 0.29\% mean reduction. Its paired
+three-seed 95\% interval is $[-0.0175,0.0153]$ m, with two improved seeds.
+Reprojected real data reaches 0.3751 m: a$-0.0026$ m difference from the angle
+student, interval $[-0.0036,-0.0015]$ m, and all three seeds improve. Refinement
 mainly lowers shape error; mean-depth error at the laser positions does not fall
 alongside it.
-Relative to the angle-free distilled student, the angle student's seed-wise
-KITTI differences are $-0.0033,-0.0050,-0.0036$ m (42/7/123), with mean
-$-0.0040$ m and paired interval $[-0.0062,-0.0018]$ m. The drive-and-seed
-bootstrap interval is $[-0.0096,0.0014]$ m. On the 995 Scene18 validation crops,
-$T_{\varnothing}$ and $T_\alpha$ have MAEs $0.2505\pm0.0107$ and
-$0.1854\pm0.0015$ m: the angle teacher has lower validation error.
+Relative to the angle-free distilled student, the angle student improves all
+three KITTI seeds, with mean difference $-0.0074$ m and paired interval
+$[-0.0239,0.0092]$ m. The drive-and-seed bootstrap interval is
+$[-0.0150,-0.0019]$ m. On the 995 Scene18 validation crops,
+$T_{\varnothing}$ and $T_\alpha$ have MAEs $0.3024\pm0.0133$ and
+$0.2805\pm0.0326$ m: the angle teacher has lower mean validation error.
 
 \input{tables/weak-main.tex}
 
@@ -559,8 +563,8 @@ $[-0.0007,0.0046]$ m. Reprojected real adaptation gives 0.4103 m, a$-0.0043$ m
 difference from the angle student with seed-paired interval $[-0.0103,0.0017]$ m.
 Absolute MAE rises from 2.272 to 2.394 m, and mean-depth MAE also rises: internal
 shape and total error at sparse references must be evaluated separately.
-The angle-minus-angle-free student differences are $-0.0011,0.0028,0.0092$ m,
-mean $0.0036$ m, with paired interval $[-0.0093,0.0165]$ m.
+The angle-minus-angle-free student mean difference is $0.0036$ m,
+with paired interval $[-0.0093,0.0165]$ m.
 The corresponding Scene18 teachers score $0.2800\pm0.0168$ and
 $0.2896\pm0.0410$ m: angle conditioning offers no mean teacher advantage here.
 
@@ -575,7 +579,7 @@ the full mask; tabulated mean-depth MAE uses measured reference positions.
 Table~\ref{tab:mask-source} fixes vehicles and references while comparing GT and
 predicted-mask inputs. Predicted masks and their boxes increase shape error;
 the mean direction of angle-versus-direct differences agrees across both mask
-sources. Under predicted masks, ResNet-18 direct/angle scores are 0.3072/0.2974 m,
+sources. Under predicted masks, ResNet-18 direct/angle scores are 0.3181/0.3105 m,
 and DA scores are 0.3270/0.3302 m. DA entries are seen-scene diagnostics;
 KITTI supplies the primary real-road comparison.
 \input{tables/mask-source.tex}
@@ -584,9 +588,11 @@ Table~\ref{tab:aux-controls} adds matched controls: a road-only view head,
 extra road relative shapes, raw scans, joint reprojection, and removal of all
 angle-label supervision while retaining reprojected data. Auxiliary batch size,
 update count and fusion weight 0.25 are shared. ResNet-18 raw scans and joint
-reprojection give 0.3471/0.3426 m, with paired difference interval
-$[-0.0081,-0.0008]$ m. The angle-label-removal arm gives 0.3467 m; the full-angle
-arm minus this control has interval $[-0.0083,0.0001]$ m. DA's angle-label-removal
+reprojection give 0.3768/0.3751 m, with paired difference interval
+$[-0.0046,0.0010]$ m. Extra road shapes give 0.3770 m; joint reprojection minus
+this control has interval $[-0.0030,-0.0008]$ m. The angle-label-removal arm
+gives 0.3827 m; the full-angle arm minus this control has interval
+$[-0.0240,0.0088]$ m. DA's angle-label-removal
 arm reaches 0.4089 m, below the full-angle mean 0.4103 m. Real-data adaptation and
 angle-supervision effects therefore require separate interpretation.
 \input{tables/aux-controls.tex}
@@ -618,13 +624,14 @@ direction in the object frame could include elevation; full relative rotation
 could instead use unit quaternions or local Lie-algebra coordinates\cite{sola2018micro},
 with corresponding three-dimensional pose supervision.
 
-Angle distillation has a lower mean shape error with ResNet-18, but its standalone
-gain is smaller than seed variation. DA does not show the same mean benefit,
-and its angle-label-removal real-data control is lower. A strong prior may already
-encode richer viewpoint cues. The two routes also use direct-shape versus residual
-outputs: future work should match parameterizations and focus teacher knowledge
-on poorly predicted parts. DA's opposing shape and absolute-error changes also
-motivate joint instance-distance and shape optimization.
+Both prior routes use the same residual parameterization. ResNet-18's standalone
+angle gain is 0.29\% on average, smaller than seed variation; DA shows no mean
+gain, and its angle-label-removal real-data control is lower. The weak-prior angle
+teacher has lower mean validation error, whereas the DA teacher has no such
+advantage. A strong prior may already encode richer viewpoint cues. Future work
+should strengthen teacher geometry and focus its knowledge on poorly predicted
+parts. DA's opposing shape and absolute-error changes also motivate joint
+instance-distance and shape optimization.
 
 The original objective covered arbitrary object categories. Joint availability
 of multiview images, depth, instance masks and consistent heading labels led us
@@ -640,12 +647,12 @@ predicted-mask source for both evaluations, KITTI provides real-road evaluation
 and Scene20 provides dense shape and mask-source comparisons.
 
 Across three seeds, ResNet-18 angle distillation reduces mean shape MAE
-from 0.3515 to 0.3472 m, with an interval covering zero for its standalone gain.
-Reprojected-real adaptation further reaches 0.3426 m, with a negative seed-paired
+from 0.3787 to 0.3776 m, a 0.29\% average reduction.
+Reprojected-real adaptation further reaches 0.3751 m, with a negative seed-paired
 interval relative to its angle student. DA angle distillation does not improve
 the mean; its angle-label-removal auxiliary control reaches 0.4089 m. These results
 support separating angle supervision, real-data adaptation and distance error,
-and expressing gains together with seed variation and paired intervals.
+and reporting the modest angle gain together with seed variation and paired intervals.
 
 \begin{thebibliography}{99}
 \bibitem{cabon2020vkitti2}
@@ -679,5 +686,10 @@ in \emph{ICCV}, 2021.
 \bibitem{liu2019structured}
 Y. Liu, K. Chen, C. Liu, et al., Structured Knowledge Distillation for Semantic
 Segmentation, in \emph{CVPR}, 2019.
+\bibitem{applearkit}
+Apple Inc., ARKit: ARFrame and ARCamera.transform,
+Apple Developer Documentation, accessed Dec. 2, 2026.
+\url{https://developer.apple.com/documentation/arkit/arframe};
+\url{https://developer.apple.com/documentation/arkit/arcamera/transform}.
 \end{thebibliography}
 \end{document}

@@ -1,0 +1,6 @@
+{
+  "kind": "aux_vkitti",
+  "seed": 42,
+  "epochs": 15,
+  "best_validation_shape_mae_m": 0.24059767681899383
+}

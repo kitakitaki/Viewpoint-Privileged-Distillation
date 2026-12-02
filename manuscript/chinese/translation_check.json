@@ -1,8 +1,8 @@
 {
   "source": "../paper.tex",
   "translation": "paper_zh.tex",
-  "source_sha256": "51c6e7029eb20ab1375476f10d37d8cf837881b5963ce598150e1d87b7769de8",
-  "translation_sha256": "6316adbd7cc703e433ad3af9d548376295748130e089b58035991e0f6d242646",
+  "source_sha256": "64206ac1faab75b6530b298a5a47f4d918eb4f4d75d5f1497951af1f49cd370b",
+  "translation_sha256": "bd4e7f2dbaa61271d3aa1f0f1737b2dd5971976fac6545e770c3fa058c9b2abe",
   "equations_identical": 16,
   "display_equations_identical": 7,
   "structure_counts": {
@@ -23,18 +23,18 @@
       5
     ],
     "references": [
-      10,
-      10
+      11,
+      11
     ]
   },
   "decimal_multisets_identical": true,
-  "decimal_occurrences": 234,
+  "decimal_occurrences": 235,
   "official_class_unchanged": true,
   "comments_ignored": true,
   "table_numeric_cells_identical": 110,
   "tables_match_experiment_records": true,
-  "experiment_record_sha256": "b43d527eeb436f286529a9141a99eedc2267ef5deacc462c3fec3b5dc5e38240",
-  "bibliography_entries_identical": 10,
+  "experiment_record_sha256": "5ca803e853dd104bca6436b57441883e13a96a85e20c929fcd2efd88d338abf5",
+  "bibliography_entries_identical": 11,
   "figure_correspondence": {
     "fig:architecture": "architecture_overview.pdf",
     "fig:observation-angle": "observation_angle.tex",

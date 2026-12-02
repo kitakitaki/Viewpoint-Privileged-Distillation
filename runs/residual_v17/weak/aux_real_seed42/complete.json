@@ -1,0 +1,6 @@
+{
+  "kind": "aux_real",
+  "seed": 42,
+  "epochs": 15,
+  "best_validation_shape_mae_m": 0.23191875718796073
+}

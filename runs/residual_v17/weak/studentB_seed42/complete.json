@@ -1,0 +1,6 @@
+{
+  "kind": "studentB",
+  "seed": 42,
+  "epochs": 15,
+  "best_validation_shape_mae_m": 0.2409462582001734
+}

@@ -35,6 +35,8 @@ STAGES = {
     "weak-evaluate": [("scripts/consolidate_paper_experiments.py", "all")],
     "tables": [("scripts/collect_concise_paper_tables.py",)],
     "revision": [("revision/run.py",)],
+    "residual": [("-m", "revision.residual"), ("-m", "revision.residual_evidence"),
+                 ("-m", "revision.qualitative")],
 }
 
 
@@ -84,7 +86,9 @@ def tables(source, output, revision=False):
 
 
 def revised_tables(source, output):
-    current = Path(source) / "runs/review_v16/paper_tables.json"
+    current = Path(source) / "runs/residual_v17/paper_tables.json"
+    if not current.exists():
+        current = Path(source) / "runs/review_v16/paper_tables.json"
     data = read(current if current.exists() else Path(source) / "runs/revision_v15/paper_tables.json")
     labels = {"base": "Prior", "direct": "Direct", "student0": "Angle-free teacher KD",
               "angle": "Angle teacher KD", "real": "Angle + real"}

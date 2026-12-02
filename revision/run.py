@@ -8,7 +8,7 @@ sys.path.insert(0, str(Path.cwd()))
 
 def main():
     import torch
-    from revision import audit, prepare, train, evaluate, summarize, tables, qualitative, review
+    from revision import audit, prepare, train, evaluate, summarize, tables, review
     torch.set_num_threads(4)
     torch.backends.cudnn.allow_tf32 = False
     audit.main()
@@ -28,7 +28,6 @@ def main():
     review.evidence()
     review.summarize()
     tables.main()
-    qualitative.main()
 
 
 if __name__ == "__main__":

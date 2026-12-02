@@ -1,0 +1,9 @@
+{
+  "runs/residual_v17/weak/aux_no_angle_seed7/best.pt": "3c1ce792bdf00b2314716555172e9711026057cff34fc6a6a9ad3772a21e9c4e",
+  "runs/residual_v17/weak/aux_none_seed7/best.pt": "cca455b13da4949eefa83b63bf1af5e1e5d6f94e8d672812792663f65da518df",
+  "runs/residual_v17/weak/studentB_seed7/best.pt": "d713e4d7b748f499a29d6330e0ca59506b6cdee0780752e132a5de4fafab3a98",
+  "runs/residual_v17/weak/aux_raw_seed7/best.pt": "227c9fcf67e09b7fb61365a0ca476bbf8ad3bd8497c805cba488181b0fc5d8da",
+  "runs/residual_v17/weak/aux_real_seed7/best.pt": "c951a307f6c1f9728e864f85cab250afdaa4c92d5d7d1e7cab5760c2ba11841d",
+  "runs/residual_v17/weak/studentD_seed7/best.pt": "76dc6a83778829a082bded7b8725984acbcd8766665dc8217f7f85cf11f48b29",
+  "runs/residual_v17/weak/aux_vkitti_seed7/best.pt": "562e5cb5146a746a6f204e5a2c9d7b80237897742e45d92891c8ab0b88018aef"
+}

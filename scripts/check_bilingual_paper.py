@@ -73,7 +73,9 @@ def main():
     # Compare each table in place, so a swapped number cannot pass a global count.
     tables = [table_values(t) for t in texts]
     assert tables[0] == tables[1], "Table values or row order differ"
-    records_path = Path("runs/review_v16/paper_tables.json")
+    records_path = Path("runs/residual_v17/paper_tables.json")
+    if not records_path.exists():
+        records_path = Path("runs/review_v16/paper_tables.json")
     if not records_path.exists():
         records_path = Path("runs/revision_v15/paper_tables.json")
     records = json.loads(records_path.read_text(encoding="utf-8"))

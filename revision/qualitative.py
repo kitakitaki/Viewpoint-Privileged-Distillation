@@ -1,5 +1,6 @@
 """Make paired illustrations from a deterministic, audited KITTI example."""
 
+import argparse
 from collections import defaultdict
 from pathlib import Path
 import subprocess
@@ -15,19 +16,19 @@ from matplotlib.patches import Rectangle, FancyArrowPatch
 from revision.common import RUN, DATA, read, write, sha256
 
 
-def selection():
+def selection(output_root):
     grouped = defaultdict(list)
     for row in read(RUN / "kitti/vehicles.json"):
         grouped[row["frame"]].append(row)
     frame = next(k for k in sorted(grouped) if len(grouped[k]) >= 2 and max(r["mask_pixels"] for r in grouped[k]) >= 10000)
     row = max(grouped[frame], key=lambda r: r["mask_pixels"])
-    write(RUN / "qualitative/selection.json", dict(frame=frame, target_object_id=row["object_id"],
+    write(output_root / "qualitative/selection.json", dict(frame=frame, target_object_id=row["object_id"],
         target_mask_pixels=row["mask_pixels"], selection="first numerical frame with at least2 eligible cars and largest predicted mask>=10000; no depth metric used"))
     return row
 
 
-def plot(row, prior, language):
-    directory = RUN / "qualitative" / prior
+def plot(row, prior, language, output_root):
+    directory = output_root / "qualitative" / prior
     metadata = read(directory / "inference.json")
     rgb = np.array(Image.open(metadata["image"]).convert("RGB"))
     before, after = [np.load(directory / name) for name in ("prior_depth_m.npy", "final_depth_m.npy")]
@@ -88,21 +89,28 @@ def plot(row, prior, language):
 
 
 def main():
-    row = selection()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--run-root", type=Path, default=Path("runs/residual_v17"))
+    parser.add_argument("--refiner-root", type=Path)
+    args = parser.parse_args()
+    row = selection(args.run_root)
     image = (DATA / f"kitti/training/image_2/{row['frame']}.png").resolve()
     figures = []
     for prior in ("weak", "da"):
-        directory = RUN / "qualitative" / prior
+        directory = args.run_root / "qualitative" / prior
         if not (directory / "inference.json").exists():
-            subprocess.run([sys.executable, "-m", "reproduction.predict", "--prior",
+            command = [sys.executable, "-m", "reproduction.predict", "--prior",
                 "resnet18" if prior == "weak" else "da", "--image", str(image),
-                "--output", str(directory.resolve())], check=True)
+                "--output", str(directory.resolve())]
+            if prior == "weak" and args.refiner_root is not None:
+                command += ["--refiner-root", str(args.refiner_root)]
+            subprocess.run(command, check=True)
         metadata = read(directory / "inference.json")
         metadata["image"] = image.relative_to(Path.cwd()).as_posix()
         write(directory / "inference.json", metadata)
         for language in ("en", "zh"):
-            figures.append(plot(row, prior, language))
-    write(RUN / "qualitative/figures.json", dict(figures=figures, source_sha256=sha256(__file__)))
+            figures.append(plot(row, prior, language, args.run_root))
+    write(args.run_root / "qualitative/figures.json", dict(figures=figures, source_sha256=sha256(__file__)))
 
 
 if __name__ == "__main__":

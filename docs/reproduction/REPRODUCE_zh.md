@@ -1,6 +1,7 @@
 # 复现说明
 
-当前论文使用审计后的新版协议：见[AUDITED_REVISION.md](AUDITED_REVISION.md)。
+当前论文两条先验路线采用相同的残差细化器，训练见[MATCHED_RESIDUAL.md](MATCHED_RESIDUAL.md)，
+固定评价协议见[AUDITED_REVISION.md](AUDITED_REVISION.md)。
 环境及Virtual KITTI/3DRealCar准备沿用下文，训练主命令改为run current，表格回放追加--revision。
 下文原627个KITTI观测的协议保留作历史记录，不再是正文主结果。
 
