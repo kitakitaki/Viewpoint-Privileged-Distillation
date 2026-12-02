@@ -163,6 +163,8 @@ def main():
     inference.add_argument("--output", type=Path, default=Path("artifacts/inference"))
     inference.add_argument("--seed", type=int, choices=[42, 7, 123], default=42)
     inference.add_argument("--device", default="cuda", choices=["cpu", "cuda"])
+    inference.add_argument("--fusion-weight", type=float, default=.25,
+                           help="Weight of the real-adapted student")
     args = parser.parse_args()
     if args.command == "doctor":
         doctor()
@@ -184,7 +186,7 @@ def main():
         command = [sys.executable, str(REPO / "reproduction/predict.py"),
                    "--prior", args.prior, "--image", str(args.image.resolve()),
                    "--output", str(args.output.resolve()), "--seed", str(args.seed),
-                   "--device", args.device]
+                   "--device", args.device, "--fusion-weight", str(args.fusion_weight)]
         subprocess.run(command, cwd=args.workspace.resolve(), check=True)
     else:
         import os

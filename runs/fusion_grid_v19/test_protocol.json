@@ -1,0 +1,26 @@
+{
+  "selection_sha256": "e2890eab2d1b6e2aadcc602a03d98cdf5fcc4dd5e35659b26fa5831ccbc655cb",
+  "selection_split": "Scene18",
+  "test_split": "fixed KITTI cohort",
+  "test_used_for_selection": false,
+  "checkpoints": {
+    "runs\\angle_distill_v5\\student_warpD_f0.5_l0.1_seed42_initB_flip\\best.pt": "747f3d314b2ec0bfa40e508a0765a603a448fb4e73d4f63d94e1de530b083119",
+    "runs\\reprojected_real_v12\\rays_real_l0.1_base0.0003_seed42_kdD_norays_initB_view0.05\\best.pt": "93fc9d1fda7115839a52ac5af979d33c68062c533716cc1f54bfd904c859c28e",
+    "runs\\angle_distill_v5\\student_warpD_f0.5_l0.1_seed7_initB_flip\\best.pt": "0514cdf304e02b8e13bdc33a2719cf117e326e951101c799b03f4081ff53dd57",
+    "runs\\reprojected_real_v12\\rays_real_l0.1_base0.0003_seed7_kdD_norays_initB_view0.05\\best.pt": "b708d4132f0c32b6e75fab3618bb3430487b6085aa2138c1d2403c8392c18baa",
+    "runs\\angle_distill_v5\\student_warpD_f0.5_l0.1_seed123_initB_flip\\best.pt": "dcc427711b219e08b7ddbb99fd3e6c1e9e2e8125a60bb487d56fd8c001f6156e",
+    "runs\\reprojected_real_v12\\rays_real_l0.1_base0.0003_seed123_kdD_norays_initB_view0.05\\best.pt": "b6d715419539803ab2d20a94509630e218014418a11a2c35236a09cc6f719f6b",
+    "runs\\direct_v18\\da\\student_warpD_f0.5_l0.1_seed42_initB_flip\\best.pt": "e04bbee3bb7b1c3104bc304bb0d09f3aca84d532de9e61b440ace18b549cab22",
+    "runs\\direct_v18\\da\\auxiliary\\real\\rays_real_l0.1_base0.0003_seed42_kdD_norays_initB_view0.05\\best.pt": "b3e3680f20f98e738ac9898e3b6ce152403e9d2941d99d7ecb27ae6c2ff33081",
+    "runs\\direct_v18\\da\\student_warpD_f0.5_l0.1_seed7_initB_flip\\best.pt": "dab5a71693546244bd9e6c807f06a436b969a10df7922430598f5ddb1fe00a59",
+    "runs\\direct_v18\\da\\auxiliary\\real\\rays_real_l0.1_base0.0003_seed7_kdD_norays_initB_view0.05\\best.pt": "0df322608bf5450b720ad1dd5bdf92b49c919b316eb35d70a57c086288317497",
+    "runs\\direct_v18\\da\\student_warpD_f0.5_l0.1_seed123_initB_flip\\best.pt": "6719796c86d48aae2c75b27bbbc0fd83fe78a0c2020b886af5ec819797346e2d",
+    "runs\\direct_v18\\da\\auxiliary\\real\\rays_real_l0.1_base0.0003_seed123_kdD_norays_initB_view0.05\\best.pt": "b01115cdef0ea4c4a5fc43e17ab5cc5591cc6b5f9167497b30c2e5788ba9bde8"
+  },
+  "cohort_sha256": "392aa5c2487f7e9e82c03ec0831980e7bc372c7b4a216c8860c6408241637610",
+  "source_hashes": {
+    "revision/fusion_grid_test.py": "3bddcc091012e816eefb8062f5da8ab77a74f4d6abac78c535305690b9cedf44",
+    "revision/evaluate.py": "5598db9153d67f2d704728f80ba7b944ec17187f9ac253a89b0daacd679a09ec"
+  },
+  "evaluation_cudnn_tf32": false
+}

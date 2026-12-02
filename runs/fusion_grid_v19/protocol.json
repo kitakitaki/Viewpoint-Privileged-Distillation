@@ -1,0 +1,26 @@
+{
+  "created_utc": "2026-12-02T14:28:32.053891+00:00",
+  "split": "Scene18 validation only",
+  "seeds": [
+    42,
+    7,
+    123
+  ],
+  "grid_start": 0,
+  "grid_end": 1,
+  "grid_step": 0.01,
+  "candidates": 101,
+  "selection_metric": "equal-vehicle mean centered shape MAE, then mean over seeds",
+  "checkpoint_selection": "existing frozen best.pt; no retraining or reselection",
+  "evaluation_cudnn_tf32": false,
+  "study_root": "runs\\direct_v18",
+  "source_hashes": {
+    "revision/fusion_grid.py": "66d01d3efae15f6368a7f302dfc03c47ef5488b2342b9b0d51d002360b6fc5de",
+    "revision/direct.py": "4d3ab32cb5f6ef84c22b6edc8e743c62b436994f13db6ecdf7c6c1cc4c8c52a8",
+    "revision/direct_aux.py": "d4fb72534650650fb57a5963f05abf9c79f4433a015131edcc07bc6b49a4e781",
+    "scripts/predict_angle_student_v5.py": "ba46db64f31fa7787bcb9b549a4a2c571a13ce239008ee633f6ed51b0b302eb1",
+    "scripts/train_shape_refiner_v2.py": "4dddede21bade79df63033090bab11deb9e46ecfd34815b2f7eeb4dbccd44eb8",
+    "scripts/train_two_dataset_v3.py": "d3be16a27d603874630cc4dad3a5d12f4585c148e4b6d76270fdb80ecd08ca2c"
+  },
+  "manifest_sha256": "98b0a4e07c96fe4ab2c9d8aa2904917e4d454b1de7561560596012e0d7fad468"
+}

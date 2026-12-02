@@ -1,0 +1,10 @@
+{
+  "grid_candidates_per_prior": 101,
+  "grid_rows": 202,
+  "training_performed": false,
+  "source_snapshots_verified": true,
+  "frozen_checkpoint_hashes_unchanged": true,
+  "direct_vs_cached_error_max_difference_m": 4.76837158203125e-07,
+  "selection_sha256": "e2890eab2d1b6e2aadcc602a03d98cdf5fcc4dd5e35659b26fa5831ccbc655cb",
+  "grid_sha256": "6c44887da193d6af575773c6a2a79cfb29a4dbcf92bf519dd50a023c502cff8c"
+}

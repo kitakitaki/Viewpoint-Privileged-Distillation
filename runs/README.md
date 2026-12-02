@@ -9,6 +9,10 @@ revision_v15保留固定评价集与原始统计记录，paper_consolidation保�
 
 各阶段的原始 JSON/JSONL 保持原路径和原字节，便于从总表追溯。
 
+输出融合系数的101点验证扫描见[fusion_grid_v19](fusion_grid_v19/README_中文.md)：
+ResNet-18与DA的真实适配学生权重分别选为0.37和0.44，另报告固定权重后的KITTI结果。
+该记录独立保存，复现与显式推理参数见[FUSION_GRID.md](../docs/reproduction/FUSION_GRID.md)。
+
 | 目录 | 内容与当前用途 |
 |---|---|
 | `direct_v18` | 两条先验共用直接形状训练方案；DA 30次训练、当前指标、教师验证、配对区间和示例 |

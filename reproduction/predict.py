@@ -66,7 +66,11 @@ def main():
                         help="Directory containing the selected residual student checkpoints")
     parser.add_argument("--study-root", type=Path,
                         help="Directory containing the direct-shape study and auxiliary index")
+    parser.add_argument("--fusion-weight", type=float, default=.25,
+                        help="Weight of the real-adapted student in output fusion")
     args = parser.parse_args()
+    if not 0 <= args.fusion_weight <= 1:
+        parser.error("--fusion-weight must be between 0 and 1")
     study = args.study_root or Path("runs/direct_v18")
     direct_shape = args.study_root is not None or (
         args.refiner_root is None and (study / "paper_tables.json").exists())
@@ -126,7 +130,7 @@ def main():
                             crop(mask.astype("uint8"), box, True)[None].astype("float32")), 0)
         tensor = torch.from_numpy(x)[None].to(args.device)
         s0, sr = base(tensor), real(tensor)
-        shape = .75 * s0 + .25 * sr
+        shape = (1-args.fusion_weight) * s0 + args.fusion_weight * sr
         residual = (shape - centre(tensor[:, 3] * 80, tensor[:, 4]))[0].cpu().numpy()
         l, t, r, b = box
         patch = np.asarray(Image.fromarray(residual).resize(
@@ -155,7 +159,7 @@ def main():
         mean_mode="preserve_mean", shared_distance_module=False,
         angle_input=False, angle_network=False, ground_truth_read=False,
         parameterization="centered(raw shape)" if direct_shape else "centered(prior)+centered(raw residual)",
-        background_unchanged=True, coefficient=.25,
+        background_unchanged=True, coefficient=args.fusion_weight,
         checkpoints={str(p): hashlib.sha256(p.read_bytes()).hexdigest() for p in checkpoints},
     ))
     import matplotlib

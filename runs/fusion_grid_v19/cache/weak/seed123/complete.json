@@ -1,0 +1,9 @@
+{
+  "checkpoints": {
+    "runs\\angle_distill_v5\\student_warpD_f0.5_l0.1_seed123_initB_flip\\best.pt": "dcc427711b219e08b7ddbb99fd3e6c1e9e2e8125a60bb487d56fd8c001f6156e",
+    "runs\\reprojected_real_v12\\rays_real_l0.1_base0.0003_seed123_kdD_norays_initB_view0.05\\best.pt": "b6d715419539803ab2d20a94509630e218014418a11a2c35236a09cc6f719f6b"
+  },
+  "observations": 995,
+  "valid_pixels": 4732955,
+  "direct_vs_cached_error_max_difference_m": 2.682209014892578e-07
+}
