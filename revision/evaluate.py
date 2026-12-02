@@ -150,7 +150,7 @@ def metrics(prediction, truth):
 
 @torch.no_grad()
 def score(prior, split, source, methods, output_root=None,
-          checkpoint_provider=None, model_loader=None):
+          checkpoint_provider=None, model_loader=None, fusion_weight=.25):
     rows = read(RUN / split / "vehicles.json")
     output = (Path(output_root) if output_root else RUN) / f"evaluation/{prior}/{split}_{source}"
     output.mkdir(parents=True, exist_ok=True)
@@ -178,7 +178,7 @@ def score(prior, split, source, methods, output_root=None,
                 shape = shapes[name]
                 if name in ("real", "aux_none", "aux_road", "raw", "real_no_angle"):
                     base = "student0" if name == "real_no_angle" else "angle"
-                    shape = .75 * shapes[base] + .25 * shape
+                    shape = (1-fusion_weight) * shapes[base] + fusion_weight * shape
                 residuals = (shape - coarse).cpu().numpy()
                 for row, one, residual in zip(current_rows, batch, residuals):
                     l, t, r, b = one["box"]

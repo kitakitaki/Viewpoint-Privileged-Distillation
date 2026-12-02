@@ -4,6 +4,7 @@
 当前论文的评价、掩码对照、辅助消融与配对统计在revision目录，运行run current，读取tables --revision。
 revision/review.py汇总教师验证与几何证据，并接入保留显式教师模式的DA去角辅助对照。
 当前统一直接形状训练入口为revision/direct.py与revision/direct_aux.py；revision/direct_report.py导出教师验证、逐种子CSV及中文报告。
+融合验证扫描由revision/fusion_grid.py完成，revision/selected_fusion.py将选定系数用于全部辅助组与Scene20掩码对照。论文曲线来源及英文版本由prepare_fusion_paper_figures.py维护。
 下列版本号对应原始实现和历史实验，不需要逐一运行所有探索方案。公共流程只调度最终方案。
 
 命令从项目根目录运行，研究环境为 `D:\Ananconda\envs\sdc-depth\python.exe`。

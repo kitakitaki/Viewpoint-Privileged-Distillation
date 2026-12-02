@@ -4,8 +4,8 @@
     {
       "source": "results\\network_architecture\\architecture_overview_en.drawio",
       "target": "manuscript\\figures\\architecture_overview_en.pdf",
-      "source_sha256": "96df031eb77b95b00d4cd7e2d384392ef2c4ea4b08037c6ad577b2570aeb32b0",
-      "pdf_sha256": "7632e0ab7c175aefadb0d1bf524bbc742e3a6344a0c490a1f8078f247a45d221",
+      "source_sha256": "e002b9021328ddf91109370b8e8d14c3ba6cfe0f150d0fe1303abb9e05651673",
+      "pdf_sha256": "bfd60c5db69dfd7415841d7027716b231b6a889df16bba15db9c37c11bd46ea2",
       "width_mm": 180.0,
       "height_mm": 120.0,
       "scale": 1.0
@@ -22,8 +22,8 @@
     {
       "source": "results\\network_architecture\\architecture_overview_zh.drawio",
       "target": "manuscript\\chinese\\figures\\architecture_overview_zh.pdf",
-      "source_sha256": "8ba859d4ad9c9d9982ba9a438e6034b54e5f2f298998deeea14be9e52aa6dafa",
-      "pdf_sha256": "edd47dc8768593dbd5797df6c58b2af7815e72482360c4e46bd38aec93f12091",
+      "source_sha256": "ad086d7fbf06bacab4155fb4988fb72b59dbf50fa376f973f1f18d87ca05ee98",
+      "pdf_sha256": "e28985d5a85a42d938c6924426731adc0e3bcae6f36b63bf68a54f4bd8538fc5",
       "width_mm": 180.0,
       "height_mm": 120.0,
       "scale": 1.0

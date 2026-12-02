@@ -24,13 +24,16 @@ def table(caption, label, header, rows, columns):
 
 
 def main():
-    current = Path("runs/direct_v18/paper_tables.json")
+    current = Path("runs/selected_fusion_v20/paper_tables.json")
+    if not current.exists():
+        current = Path("runs/direct_v18/paper_tables.json")
     if not current.exists():
         current = Path("runs/residual_v17/paper_tables.json")
     if not current.exists():
         current = Path("runs/review_v16/paper_tables.json")
     record = read(current if current.exists() else RUN / "paper_tables.json")
     results = record["results"]
+    weights = record.get("fusion_weights_real", dict(weak=.25, da=.25))
     metadata = {}
     for language in ("en", "zh"):
         zh = language == "zh"
@@ -63,8 +66,8 @@ def main():
                  [r"$S_D$", "+ road view head", "+ extra road shapes", "+ raw scans", "No angle labels + real", "+ joint reprojection"])
         rows = [[name, cell(results["weak"]["kitti_pred"][kind], "shape_mae_m", 4),
                  cell(results["da"]["kitti_pred"][kind], "shape_mae_m", 4)] for kind, name in zip(controls, names)]
-        caption = ("KITTI辅助训练消融（形状MAE，米，均值$\\pm$样本标准差）。辅助分支统一按0.25与对应学生融合；去角标签组使用无角度学生，其他组使用$S_D$。" if zh else
-                   "KITTI auxiliary ablations (shape MAE/m, mean$\\pm$sample SD). Auxiliary weight is 0.25; the no-angle arm fuses with $S_{\\varnothing}$, and other arms with $S_D$.")
+        caption = (f"KITTI辅助训练消融（形状MAE，米，均值$\\pm$样本标准差）。R18与DA的辅助权重分别为{weights['weak']:.2f}和{weights['da']:.2f}；同一先验各组共用权重，去角标签组使用无角度学生，其他组使用$S_D$。" if zh else
+                   f"KITTI auxiliary ablations (shape MAE/m, mean$\\pm$sample SD). Auxiliary weights are {weights['weak']:.2f}/{weights['da']:.2f} for R18/DA, shared within each prior. The no-angle arm fuses with $S_{{\\varnothing}}$, and others with $S_D$.")
         text = table(caption, "tab:aux-controls", ["训练设置", "ResNet-18", "DA Base"] if zh else
                      ["Training setting", "ResNet-18", "DA Base"], rows, "lrr")
         (folder / "aux-controls.tex").write_text(text, encoding="utf-8")

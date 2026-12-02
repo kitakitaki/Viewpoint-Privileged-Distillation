@@ -43,6 +43,11 @@ STAGES = {
                ("-m", "revision.direct_report"), ("-m", "revision.tables"),
                ("-m", "revision.qualitative", "--run-root", "runs/direct_v18",
                 "--study-root", "runs/direct_v18")],
+    "selected-fusion": [("-m", "revision.fusion_grid", "--run-root", "runs/fusion_grid_v19"),
+                        ("-m", "revision.fusion_grid_test", "--run-root", "runs/fusion_grid_v19"),
+                        ("-m", "revision.selected_fusion"), ("-m", "revision.tables"),
+                        ("-m", "revision.qualitative", "--run-root", "runs/selected_fusion_v20",
+                         "--study-root", "runs/direct_v18", "--fusion-selection", "runs/fusion_grid_v19/selection.json")],
 }
 
 
@@ -92,7 +97,9 @@ def tables(source, output, revision=False):
 
 
 def revised_tables(source, output):
-    current = Path(source) / "runs/direct_v18/paper_tables.json"
+    current = Path(source) / "runs/selected_fusion_v20/paper_tables.json"
+    if not current.exists():
+        current = Path(source) / "runs/direct_v18/paper_tables.json"
     if not current.exists():
         current = Path(source) / "runs/residual_v17/paper_tables.json"
     if not current.exists():
@@ -163,8 +170,8 @@ def main():
     inference.add_argument("--output", type=Path, default=Path("artifacts/inference"))
     inference.add_argument("--seed", type=int, choices=[42, 7, 123], default=42)
     inference.add_argument("--device", default="cuda", choices=["cpu", "cuda"])
-    inference.add_argument("--fusion-weight", type=float, default=.25,
-                           help="Weight of the real-adapted student")
+    inference.add_argument("--fusion-weight", type=float,
+                           help="Real-adapted student weight; default: current paper setting")
     args = parser.parse_args()
     if args.command == "doctor":
         doctor()
@@ -178,7 +185,7 @@ def main():
         if stages == ["current"]:
             stages = ["weak-prior", "weak-teachers", "weak-students", "real-cache",
                       "real-reproject-weak", "weak-real", "da-setup", "da-cache",
-                      "real-reproject-da", "direct-prepare", "direct"]
+                      "real-reproject-da", "direct-prepare", "direct", "selected-fusion"]
         run(stages, args.workspace, args.dry_run)
     elif args.command == "tables":
         tables(args.workspace.resolve() if args.workspace else REPO, args.output, args.revision)
@@ -186,7 +193,9 @@ def main():
         command = [sys.executable, str(REPO / "reproduction/predict.py"),
                    "--prior", args.prior, "--image", str(args.image.resolve()),
                    "--output", str(args.output.resolve()), "--seed", str(args.seed),
-                   "--device", args.device, "--fusion-weight", str(args.fusion_weight)]
+                   "--device", args.device]
+        if args.fusion_weight is not None:
+            command += ["--fusion-weight", str(args.fusion_weight)]
         subprocess.run(command, cwd=args.workspace.resolve(), check=True)
     else:
         import os

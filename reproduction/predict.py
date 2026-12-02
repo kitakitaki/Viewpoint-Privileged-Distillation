@@ -66,9 +66,17 @@ def main():
                         help="Directory containing the selected residual student checkpoints")
     parser.add_argument("--study-root", type=Path,
                         help="Directory containing the direct-shape study and auxiliary index")
-    parser.add_argument("--fusion-weight", type=float, default=.25,
-                        help="Weight of the real-adapted student in output fusion")
+    parser.add_argument("--fusion-weight", type=float,
+                        help="Real-adapted student weight; default: current paper setting")
     args = parser.parse_args()
+    if args.fusion_weight is None:
+        current = Path("runs/selected_fusion_v20/paper_tables.json")
+        if current.exists() and args.refiner_root is None:
+            import json
+            settings = json.loads(current.read_text(encoding="utf-8"))
+            args.fusion_weight = settings["fusion_weights_real"]["weak" if args.prior == "resnet18" else "da"]
+        else:
+            args.fusion_weight = .25
     if not 0 <= args.fusion_weight <= 1:
         parser.error("--fusion-weight must be between 0 and 1")
     study = args.study_root or Path("runs/direct_v18")

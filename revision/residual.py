@@ -156,7 +156,7 @@ def score(root, methods):
                 shutil.copyfile(original, target)
 
 
-def report(root, phase, *, parameterization=None, title="残差参数化", description=None):
+def report(root, phase, *, parameterization=None, title="残差参数化", description=None, fusion=.25):
     methods = CORE if phase == "core" else evaluate.ALL
     mapping = {r["frame"]: r["drive"] for r in read(REFERENCE / "kitti_mapping_audit.json")["new_rows"]}
     results, comparisons, sources, records = {}, {}, {}, {}
@@ -199,7 +199,7 @@ def report(root, phase, *, parameterization=None, title="残差参数化", descr
                     pairs += [(m, "real") for m in ("aux_none", "aux_road", "raw", "real_no_angle")]
             comparisons[prior][condition] = {a+"_to_"+b: paired(records[prior, condition][a], records[prior, condition][b], groups) for a,b in pairs}
     payload = dict(schema_version=3, results=results, comparisons=comparisons, sources=sources,
-                   seeds=list(SEEDS), metrics=list(METRICS), fusion=.25, shared_distance=False,
+                   seeds=list(SEEDS), metrics=list(METRICS), fusion=fusion, shared_distance=False,
                    parameterization=parameterization or "centered(prior)+centered(raw residual) for both priors",
                    protocol_sha256=sha256(root / "protocol.json"), phase=phase)
     write(root / ("core_report.json" if phase == "core" else "paper_tables.json"), payload)

@@ -102,16 +102,19 @@ Models and losses are reused from the original implementations:
 | da-cache | Same road ROIs → native DA priors and DA-input ROIs |
 | real-reproject-da | Same RGB-D placements → auxiliary ROIs with DA prior |
 | direct-prepare | Fixed KITTI data, masks, priors and raw-scan inputs → evaluation cache and weak auxiliary controls |
-| direct | DA road/auxiliary ROIs → matched teachers/students, native-pixel metrics, four paper tables and illustrations |
+| direct | DA road/auxiliary ROIs → matched teachers/students and model index |
+| selected-fusion | Fixed student outputs → validation grid, selected weights, complete native metrics, four paper tables and illustrations |
 
 The original full-image depth prior trains for 12 epochs. Teacher, student and
 adaptation branches use the recorded 15-epoch recipes and seeds 42, 7 and 123.
 Teacher B/D in historical filenames mean the angle-free/angle teacher. Final students do not receive
-angles at inference. Student and real-adapted outputs fuse at 0.75/0.25.
+angles at inference. Fusion uses `(1-eta) * main_shape + eta * real_shape`. A Scene18 validation
+grid (0 to 1, step 0.01) selects eta=0.37 for ResNet-18 and eta=0.44 for DA;
+each prior uses the same value for all auxiliary controls.
 
 Continue from a selected unfinished stage:
 
-    python reproduce.py run direct-prepare direct --workspace workspaces/paper
+    python reproduce.py run direct-prepare direct selected-fusion --workspace workspaces/paper
 
 Repeating a weak training stage starts that training again. Direct-shape DA branches skip
 completion markers produced in this new workspace. Use a new workspace for a
@@ -130,7 +133,7 @@ After evaluating new models:
 
     python reproduce.py tables --revision --workspace workspaces/paper --output artifacts/new-tables
 
-Detailed results are in the workspace's runs/direct_v18 directory.
+Detailed results are in the workspace's runs/selected_fusion_v20 directory.
 All three metrics average reference pixels within each vehicle, then weight vehicles
 equally. Absolute MAE compares depths; shape MAE centers prediction and reference
 separately over their evaluation positions. Tables average three training runs,

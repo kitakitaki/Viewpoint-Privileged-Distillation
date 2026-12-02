@@ -31,7 +31,7 @@ follow the pipeline below.
 | Direct supervision | 0.3515 ± 0.0083 | 0.4031 ± 0.0031 |
 | Angle-free teacher distillation | 0.3512 ± 0.0058 | 0.4091 ± 0.0055 |
 | Angle teacher distillation | 0.3472 ± 0.0050 | 0.4008 ± 0.0042 |
-| Angle + reprojected 3DRealCar | 0.3426 ± 0.0037 | 0.3961 ± 0.0054 |
+| Angle + reprojected 3DRealCar | 0.3413 ± 0.0032 | 0.3936 ± 0.0064 |
 
 These are native-image, vehicle-equal means ± sample SD over three refiner seeds
 on the same **540 observations / 228 images** from a fixed 400-image evaluation set.
@@ -42,9 +42,9 @@ Standalone angle distillation lowers mean shape error by 1.21% for ResNet-18
 and 0.57% for DA. Both angle students improve over their angle-free distilled
 controls in all three seeds. Reprojected real data and removal of angle labels
 are compared separately in the complete study. Absolute and mean-depth errors
-are also reported. See [the full report](runs/direct_v18/README_中文.md),
-[metrics and paired intervals](runs/direct_v18/paper_tables.json),
-[per-seed CSV](runs/direct_v18/per_seed_metrics.csv) and
+are also reported. See [the full report](runs/selected_fusion_v20/README_中文.md),
+[metrics and paired intervals](runs/selected_fusion_v20/paper_tables.json),
+[per-seed CSV](runs/selected_fusion_v20/per_seed_metrics.csv) and
 [matched training details](docs/reproduction/DIRECT_SHAPE.md).
 
 ## Install
@@ -91,6 +91,9 @@ Run the fixed recipe:
 The pipeline prepares both priors, trains paired teachers and matched students,
 reprojects real RGB-D, runs the new auxiliary controls and mask-source comparisons,
 evaluates the audited cohort and generates all four paper tables.
+A 101-point Scene18 validation grid selects the real-student fusion weights:
+0.37 for ResNet-18 and 0.44 for DA, shared by all auxiliary controls within each
+prior. No retraining is needed for the weight scan.
 Seeds are 42, 7 and 123. The original full-image depth prior trains for 12 epochs;
 teacher/student/adaptation stages use the recorded 15-epoch recipes.
 For individual stages and resume behavior, see the full guide.
@@ -120,7 +123,9 @@ Refiner weights are produced by the training stages and are not included as Git 
 | runs/ | Recorded metrics, derived geometry annotations, protocols and frozen sources |
 | runs/paper_consolidation/ | Archived pre-audit tables and original per-vehicle weak-prior results |
 | runs/revision_v15/ | Revised main tables, 540-car cohort, mask controls and per-seed records |
-| runs/direct_v18/ | Current direct-shape models, metrics, teacher evidence, protocols and paired comparisons |
+| runs/selected_fusion_v20/ | Current validation-selected fusion metrics, per-seed results and paired comparisons |
+| runs/fusion_grid_v19/ | 101-point validation grid and selected coefficients |
+| runs/direct_v18/ | Direct-shape training, teacher evidence, protocols and model index |
 | runs/residual_v17/ | Archived residual study with original results and frozen sources |
 | third_party/depth_anything_v2/ | Pinned official metric-depth implementation and upstream license |
 | tests/ | Lightweight packaging and selection checks |

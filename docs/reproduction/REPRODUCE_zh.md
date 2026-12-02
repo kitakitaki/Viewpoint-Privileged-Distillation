@@ -56,19 +56,20 @@ KITTI可从官方公开S3镜像只读取选定ZIP成员：
     python reproduce.py tables --revision --workspace workspaces/paper --output artifacts/new-tables
 
 流程依次执行：弱深度基线、教师、学生、真实数据缓存及重投影、弱基线适配、
-DA先验与缓存、固定KITTI准备、DA直接形状训练、两类原图评价、四张主表汇总和示例图。
+DA先验与缓存、固定KITTI准备、DA直接形状训练、101点融合验证扫描、各辅助组和两种掩码的原图评价、四张主表汇总和示例图。
 模型、损失与指标复用原实验代码。种子为42、7、123，最初整图基线训练12轮，
 教师、学生与适配分支采用保存的15轮方案。原文件名B/D对应论文无角度／角度教师。
 
 可以选择阶段继续运行：
 
-    python reproduce.py run direct-prepare direct --workspace workspaces/paper
+    python reproduce.py run direct-prepare direct selected-fusion --workspace workspaces/paper
 
 弱训练阶段重复运行会重新训练，应从下一个未完成阶段继续。
 强分支会跳过新目录中已实际完成的训练。源码在工作目录中固定，新实验使用新目录。
 
 训练实现还会生成匹配辅助对照，主表只取保持均值（a=0）的
-四类学生与原基线。融合比例0.75/0.25。
+四类学生与原基线。融合为(1−η)×主学生+η×真实适配学生；以0.01间隔在Scene18验证集扫描0至1，
+三个种子平均形状MAE选择ResNet-18的η=0.37、DA的η=0.44。同一先验各辅助组共用该值。
 DA源码固定到a561b849ebae10a6f5ef49e26c83cbbcd36c71bf，官方权重检查SHA256。
 DA官方米制训练包含Scene18/Scene20，虚拟结果用于域内诊断，KITTI用于真实道路比较。
 
@@ -76,7 +77,7 @@ DA官方米制训练包含Scene18/Scene20，虚拟结果用于域内诊断，KIT
 
     python reproduce.py tables --revision --output artifacts/reported-tables
 
-不需数据集、GPU或PyTorch，输出论文已报告的三类KITTI指标与CSV。完整四张表的数据记录在runs/direct_v18。
+不需数据集、GPU或PyTorch，输出论文已报告的三类KITTI指标与CSV。完整四张表的数据记录在runs/selected_fusion_v20。
 这用于查看保存的结果，完整训练复现使用前述流程。
 三类MAE先在每车有效参考位置上计算，再对实例等权平均，最后对三次训练求均值并报告样本标准差。
 形状MAE在评分前分别对预测和真值去均值。

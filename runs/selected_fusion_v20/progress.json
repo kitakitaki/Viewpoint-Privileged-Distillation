@@ -1,0 +1,5 @@
+{
+  "prior": "da",
+  "split": "scene20",
+  "masks": "gt"
+}

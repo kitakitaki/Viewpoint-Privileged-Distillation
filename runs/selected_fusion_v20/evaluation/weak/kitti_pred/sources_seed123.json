@@ -1,0 +1,8 @@
+{
+  "runs\\angle_distill_v5\\student_warpB_f0.5_l0.1_seed123_initB_flip\\best.pt": "1e8771453d25cfe72e1f5d5e014a0fe780a70fa4ca63b0f613231472e87995e3",
+  "runs\\revision_v15\\weak\\no_angle\\rays_real_l0.1_base0.0003_seed123_kdB_norays_initB\\best.pt": "6e13c72486ff7f00fb88327c653da3746bb6bd26b400232216e1703012dcf4d2",
+  "runs\\angle_distill_v5\\student_warpD_f0.5_l0.1_seed123_initB_flip\\best.pt": "dcc427711b219e08b7ddbb99fd3e6c1e9e2e8125a60bb487d56fd8c001f6156e",
+  "runs\\reprojected_real_v12\\rays_none_l0.1_base0.0003_seed123_kdD_norays_initB_view0.05\\best.pt": "74b2a2f9702bf960e16c33f536df3b92a8144f20ab5deaa0a0b20298262e7079",
+  "runs\\revision_v15\\weak\\raw\\rays_real_l0.1_base0.0003_seed123_kdD_norays_initB_view0.05\\best.pt": "1f656514c4fc5a797fcb543b9a8c2967b59be9c1b7a4cf3901c1066f74c22b16",
+  "runs\\reprojected_real_v12\\rays_vkitti_l0.1_base0.0003_seed123_kdD_norays_initB_view0.05\\best.pt": "6570dafaed4e68d587e82dc4c8855143c2275ef353ef112c551c9f6f860644ff"
+}

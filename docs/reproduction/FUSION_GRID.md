@@ -32,6 +32,18 @@ Use the explicit inference parameter after training:
     python reproduce.py infer --workspace workspaces/paper --prior resnet18 --image /path/to/image.png --fusion-weight 0.37 --output artifacts/weak-grid
     python reproduce.py infer --workspace workspaces/paper --prior da --image /path/to/image.png --fusion-weight 0.44 --output artifacts/da-grid
 
-The CLI's default remains the archived paper setting of 0.25. Its inference
-metadata records the requested coefficient. No archived result or existing
-manuscript is rewritten by these commands.
+Complete the matched native-image evaluation with:
+
+    python -m revision.selected_fusion --grid-root runs/fusion_grid_v19 --run-root runs/selected_fusion_v20
+    python -m revision.tables
+
+This stage reuses unchanged core scores and evaluates every auxiliary control
+with the selected coefficient for its prior, including the paired Scene20 masks.
+The current paper tables, per-seed metrics and paired intervals are in
+`runs/selected_fusion_v20`; the trained checkpoints remain indexed by
+`runs/direct_v18`.
+
+When the completed current-paper record is present, the inference CLI reads
+0.37/0.44 from it by default. `--fusion-weight` overrides that value explicitly,
+and inference metadata records the actual coefficient. Historical residual
+models or workspaces without the selected-fusion record retain the 0.25 fallback.

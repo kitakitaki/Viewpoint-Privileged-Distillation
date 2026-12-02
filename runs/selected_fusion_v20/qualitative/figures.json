@@ -1,0 +1,69 @@
+{
+  "figures": [
+    {
+      "prior": "weak",
+      "language": "en",
+      "frame": "000107",
+      "object_id": 1,
+      "depth_color_range_m": [
+        8.497087421417236,
+        14.357869606018031
+      ],
+      "target_mask_pixels": 13432,
+      "source_checkpoint_hashes": {
+        "runs\\depth_baseline_v1\\best.pt": "a14b7db6c1274e19fa51a6267f54ade073c18128de41f8ef09abc4be5b937944",
+        "runs\\angle_distill_v5\\student_warpD_f0.5_l0.1_seed42_initB_flip\\best.pt": "747f3d314b2ec0bfa40e508a0765a603a448fb4e73d4f63d94e1de530b083119",
+        "runs\\reprojected_real_v12\\rays_real_l0.1_base0.0003_seed42_kdD_norays_initB_view0.05\\best.pt": "93fc9d1fda7115839a52ac5af979d33c68062c533716cc1f54bfd904c859c28e"
+      }
+    },
+    {
+      "prior": "weak",
+      "language": "zh",
+      "frame": "000107",
+      "object_id": 1,
+      "depth_color_range_m": [
+        8.497087421417236,
+        14.357869606018031
+      ],
+      "target_mask_pixels": 13432,
+      "source_checkpoint_hashes": {
+        "runs\\depth_baseline_v1\\best.pt": "a14b7db6c1274e19fa51a6267f54ade073c18128de41f8ef09abc4be5b937944",
+        "runs\\angle_distill_v5\\student_warpD_f0.5_l0.1_seed42_initB_flip\\best.pt": "747f3d314b2ec0bfa40e508a0765a603a448fb4e73d4f63d94e1de530b083119",
+        "runs\\reprojected_real_v12\\rays_real_l0.1_base0.0003_seed42_kdD_norays_initB_view0.05\\best.pt": "93fc9d1fda7115839a52ac5af979d33c68062c533716cc1f54bfd904c859c28e"
+      }
+    },
+    {
+      "prior": "da",
+      "language": "en",
+      "frame": "000107",
+      "object_id": 1,
+      "depth_color_range_m": [
+        8.79599494934082,
+        13.140553092956539
+      ],
+      "target_mask_pixels": 13432,
+      "source_checkpoint_hashes": {
+        "data\\pretrained\\depth_anything_v2\\depth_anything_v2_metric_vkitti_vitb.pth": "4dad67a7cc10b462bca48e6b8569c762b8eb3c1adada170a3851a6d3ba37bb3e",
+        "runs\\direct_v18\\da\\student_warpD_f0.5_l0.1_seed42_initB_flip\\best.pt": "e04bbee3bb7b1c3104bc304bb0d09f3aca84d532de9e61b440ace18b549cab22",
+        "runs\\direct_v18\\da\\auxiliary\\real\\rays_real_l0.1_base0.0003_seed42_kdD_norays_initB_view0.05\\best.pt": "b3e3680f20f98e738ac9898e3b6ce152403e9d2941d99d7ecb27ae6c2ff33081"
+      }
+    },
+    {
+      "prior": "da",
+      "language": "zh",
+      "frame": "000107",
+      "object_id": 1,
+      "depth_color_range_m": [
+        8.79599494934082,
+        13.140553092956539
+      ],
+      "target_mask_pixels": 13432,
+      "source_checkpoint_hashes": {
+        "data\\pretrained\\depth_anything_v2\\depth_anything_v2_metric_vkitti_vitb.pth": "4dad67a7cc10b462bca48e6b8569c762b8eb3c1adada170a3851a6d3ba37bb3e",
+        "runs\\direct_v18\\da\\student_warpD_f0.5_l0.1_seed42_initB_flip\\best.pt": "e04bbee3bb7b1c3104bc304bb0d09f3aca84d532de9e61b440ace18b549cab22",
+        "runs\\direct_v18\\da\\auxiliary\\real\\rays_real_l0.1_base0.0003_seed42_kdD_norays_initB_view0.05\\best.pt": "b3e3680f20f98e738ac9898e3b6ce152403e9d2941d99d7ecb27ae6c2ff33081"
+      }
+    }
+  ],
+  "source_sha256": "e6fb000d5f009b34e40ac2ff456685555805f74382666de8f441ed7ea42d7a61"
+}

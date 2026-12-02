@@ -23,7 +23,7 @@
 \maketitle
 \raggedbottom
 \begin{abstract}
-Instance depth refinement isolates object regions to improve visible-surface depth structure. We use observation angle as training-only privileged information, transferring teacher depth shapes and spatial feature affinities to angle-free students, and introduce 3DRealCar through length-normalized shapes and joint RGB-D reprojection. We compare an ImageNet-pretrained ResNet-18 depth network and Depth Anything V2 metric Base with the same refiner architecture, training recipe and frozen Mask R-CNN masks. A custom evaluation subset of 400 labeled KITTI Object training images provides 540 eligible vehicle observations. Across three refiner runs, ResNet-18 shape MAE is $0.3515\pm0.0083$ m for direct supervision and $0.3472\pm0.0050$ m for angle distillation; DA gives $0.4031\pm0.0031$ and $0.4008\pm0.0042$ m, with mean gains of 1.21\% and 0.57\%, respectively. Reprojected real-data adaptation gives $0.3426\pm0.0037$ and $0.3961\pm0.0054$ m. Both angle students improve over their angle-free distilled controls in all three seeds. We separately report absolute, internal-shape and mean-depth errors. Deployment requires only RGB, prior depth and instance masks.
+Instance depth refinement isolates object regions to improve visible-surface depth structure. We use observation angle as training-only privileged information, transferring teacher depth shapes and spatial feature affinities to angle-free students, and introduce 3DRealCar through length-normalized shapes and joint RGB-D reprojection. We compare an ImageNet-pretrained ResNet-18 depth network and Depth Anything V2 metric Base with the same refiner architecture, training recipe and frozen Mask R-CNN masks. A custom evaluation subset of 400 labeled KITTI Object training images provides 540 eligible vehicle observations. Across three refiner runs, ResNet-18 shape MAE is $0.3515\pm0.0083$ m for direct supervision and $0.3472\pm0.0050$ m for angle distillation; DA gives $0.4031\pm0.0031$ and $0.4008\pm0.0042$ m, with mean gains of 1.21\% and 0.57\%, respectively. Reprojected real-data adaptation gives $0.3413\pm0.0032$ and $0.3936\pm0.0064$ m. Both angle students improve over their angle-free distilled controls in all three seeds. We separately report absolute, internal-shape and mean-depth errors. Deployment requires only RGB, prior depth and instance masks.
 \end{abstract}
 \keywords{Monocular depth, local depth refinement, vehicle shape, privileged information, knowledge distillation}
 
@@ -154,30 +154,24 @@ The predicted shape is
 \[
 s_i=C_{M_i}(q_i).
 \]
-Both depth-prior routes train against the same centered road target $s_i^*$.
-Prior depth remains an input cue and supplies the instance mean during composition.
+Both priors use centered target $s_i^*$; prior depth is an input and supplies
+the instance mean during composition.
 
 \section{Viewpoint-Privileged Depth Refinement}
 \subsection{Overall Framework}
-At inference, the RGB image enters a monocular depth network and a vehicle
-instance segmenter in parallel, producing prior depth $D_0$ and a mask $M_i$ for
-each vehicle. The refiner then reads each vehicle's RGB crop, corresponding prior
-depth and mask, and predicts a centered depth shape. The angle-distilled student
-$S_D$ outputs $s_0$, while the real-data-adapted student $S_R$ outputs $s_R$;
-they are fused with weights 0.75 and 0.25 in Eq.~\eqref{eq:shape-fusion}. The
-crop prior shape is subtracted from the fused shape to obtain the pixelwise
-residual used for composition, leaving $D_0$ outside the mask. An optional
-shared distance offset $a_i$ adjusts the vehicle's
-mean depth.
+At inference, parallel depth and segmentation networks produce prior $D_0$
+and vehicle masks $M_i$. Each refiner takes RGB, prior-depth and mask crops.
+The angle-distilled student $S_D$ predicts centered shape $s_0$; the real-adapted
+student $S_R$ predicts $s_R$. Equation~\eqref{eq:shape-fusion} fuses them with
+coefficient $\eta$. Subtracting the crop's prior shape gives a pixelwise
+composition residual; pixels outside the mask retain $D_0$. Optional offset
+$a_i$ adjusts the vehicle mean.
 
-During training, the angle-conditioned teacher $T_{\alpha}$ receives the ground-truth observation
-angle and transfers shape and spatial-relation supervision to angle-free student
-$S_D$. The angle-free control teacher $T_{\varnothing}$ is the matched comparison. $S_R$ is
-adapted using joint RGB-D reprojection samples from 3DRealCar. Angle labels, camera poses and
-training auxiliary heads are used only during training. At deployment, both
-students use only RGB, prior depth and vehicle masks. Figure~\ref{fig:architecture}
-shows the training and inference paths, and Figure~\ref{fig:refiner} details
-the shared refiner architecture.
+During training, $T_\alpha$ receives true observation angles and transfers shape
+and spatial relations to angle-free $S_D$; $T_{\varnothing}$ provides the matched
+angle-free control. Jointly reprojected 3DRealCar RGB-D trains $S_R$. Angle
+labels, camera poses and auxiliary heads are training-only. Figures~\ref{fig:architecture}
+and~\ref{fig:refiner} show the overall paths and shared refiner.
 
 A U-shaped encoder--decoder outputs raw depth $q_i$ as defined in
 Section~\ref{sec:problem}; inference centers it using the instance mask.
@@ -286,7 +280,7 @@ angle-input channels gives identical five-channel deployment architectures.
 
 \subsection{Real-Shape Transfer Protocol}
 \label{sec:real-transfer}
-We use vehicle-length-normalized relative depth shapes for 3DRealCar.
+To reduce variations in capture distance and vehicle scale, we use vehicle-length-normalized relative depth shapes for 3DRealCar.
 Depth PNG values are divided by 1000 to obtain metres and aligned to RGB with
 nearest-neighbor sampling; valid confidence-2 scan pixels inside frozen
 predicted masks provide supervision~\cite{du2025realcar}. Intrinsics and poses
@@ -413,17 +407,17 @@ fuses with its corresponding $T_{\varnothing}$ student.
 
 The new branch $s_R$ and frozen earlier student $s_0$ are combined by
 \begin{equation}
-s_{\mathrm{fused}}=0.75s_0+0.25s_R.
+s_{\mathrm{fused}}=(1-\eta)s_0+\eta s_R.
 \label{eq:shape-fusion}
 \end{equation}
+Here $\eta\in[0,1]$ is the validation-selected real-adaptation weight.
 Both outputs are centered in the instance mask, so their weighted sum is also
 centered. The composition residual is
 $\delta_i=s_{\rm fused}-C_{M_i}(d_{0,i})$, with native-image output
 \[
 \hat D_i=D_0+C_{M_i}(\mathcal U_i\delta_i)+a_iM_i.
 \]
-The same coefficient applies
-to all auxiliary controls and is fixed before confirmation seeds 7 and 123.
+All auxiliary controls within one depth-prior route share its validation-selected coefficient.
 Deployment physically removes both training heads and unused input channels.
 It evaluates two five-input shape networks using RGB, prior depth and mask;
 camera pose, angle labels and the renderer are used during training only.
@@ -441,7 +435,7 @@ To test refinement from a stronger metric-depth estimate, we freeze the outdoor 
 \begin{equation}
 s_k=C_M(q_k).
 \end{equation}
-A new teacher starts with a zero output layer. The angle-free control teacher $T_{\varnothing}$ receives zero angle channels; the angle-conditioned teacher $T_{\alpha}$ receives true angles. Students share the visual initialization of $T_{\varnothing}$, comparing direct supervision with distillation from both teachers. Three seeds train for 15 epochs; checkpoints are selected by vehicle-shape error on Scene18. Teachers and main students select from epochs 1--15; auxiliary students also include epoch zero. Relative-shape and view tasks, loss weights and the 0.25 fusion coefficient follow the preceding recipe. Updates within each vehicle mask are:
+A new teacher starts with a zero output layer. The angle-free control teacher $T_{\varnothing}$ receives zero angle channels; the angle-conditioned teacher $T_{\alpha}$ receives true angles. Students share the visual initialization of $T_{\varnothing}$, comparing direct supervision with distillation from both teachers. Three seeds train for 15 epochs; checkpoints are selected by vehicle-shape error on Scene18. Teachers and main students select from epochs 1--15; auxiliary students also include epoch zero. Relative-shape and view tasks and loss weights follow the preceding recipe; fusion uses the same validation-selection rule. Updates within each vehicle mask are:
 \begin{equation}
 D_{{\rm final},i}=D_{\rm DA}+C_{M_i}(\mathcal U_i\delta_i)+a_iM_i.
 \end{equation}
@@ -460,63 +454,70 @@ are fixed before KITTI evaluation.
 \section{Experiments}
 \subsection{Datasets and Experimental Setup}
 \label{sec:data}
-Virtual KITTI 2 road training uses Scene01/02/06, Scene18 validates refiners,
-and the Scene20 clone left camera supplies dense evaluation. These road
-splits contain 3382/995/3942 vehicle crops, with $128\times 128$ training inputs.
-Neither the ResNet-18 road prior nor its refiners train on Scene20. The released
-DA metric training list, however, contains 772 of the 837 selected Scene20
-frames and 314 of the 339 selected Scene18 frames. DA's Scene20 results are
-therefore seen-scene diagnostics. Scene18 is held out from refiner training,
-but DA checkpoint selection there is conditional on a prior that has seen the scene.
+Virtual KITTI 2 uses Scene01/02/06 for road training, Scene18 for refiner
+validation and Scene20 clone's left camera for dense evaluation:
+3382/995/3942 vehicle crops, with $128\times128$ training inputs. Neither
+ResNet-18 nor its refiners train on Scene20. DA's released metric-training list
+contains 772/837 selected Scene20 frames and 314/339 Scene18 frames. Thus DA's
+Scene20 evaluation is a seen-scene diagnostic; Scene18 is held out for refiners,
+but its DA prior has seen the scene.
 
-Full 3DRealCar contains 2500 cars and about 200 views per car\cite{du2025realcar}.
-We fix 761 complete captures from 28 cars in the HQ 200 release. Crop and geometry
-screening retains 18/3/2 disjoint car identities and 466/83/60 views for auxiliary
-training, scan validation and scan testing. Only the 18 training cars supply
-auxiliary updates. The 16 angle bins contain 23--42 samples each; findings concern
-this fixed subset. The other five cars have only 1, 4, 6, 6 and 6 usable
-captures, below the eight-capture geometry threshold.
+Full 3DRealCar has 2500 cars and about 200 views per car\cite{du2025realcar}.
+We select 761 complete captures from 28 HQ200 cars. Crop/geometry screening
+retains disjoint 18/3/2 cars and 466/83/60 views for auxiliary training,
+scan validation/testing. Only the 18 training cars provide updates; 16 angle
+bins contain 23--42 samples each. Findings concern this fixed subset.
+The other five cars have 1, 4, 6, 6 and 6 usable captures, below the
+eight-capture geometry threshold.
 
-Real-road evaluation uses the labeled object-training partition of KITTI\cite{geiger2012kitti}. DA uses the official outdoor metric Base checkpoint
-\path{depth_anything_v2_metric_vkitti_vitb.pth}; source is pinned to
-commit \texttt{a561b849}, with full download URL and SHA256 released in the code.
-Its training program uses a KITTI validation list. Our evaluation set contains
-400 images selected with seed 20261129, with no raw-drive overlap with the 28
-drives in that list. The official devkit's \path{train_rand.txt} and
-\path{train_mapping.txt} map object-benchmark image IDs to raw drives and frames.
-The selection covers 74 raw drives; 27 drives contain the 540 eligible vehicle
-observations in 228 images, with 253947 laser references. All frame IDs, raw-drive
-mappings and complete selection rules are released with the code.
+Real-road evaluation uses labeled KITTI Object training data\cite{geiger2012kitti}.
+DA uses official outdoor metric Base weights
+\path{depth_anything_v2_metric_vkitti_vitb.pth} and source commit
+\texttt{a561b849}; download URL and SHA256 are released. Its training program
+uses KITTI validation data. Our 400-image subset, selected with seed 20261129,
+excludes all 28 raw drives in that validation list. Devkit files
+\path{train_rand.txt}/\path{train_mapping.txt} map object IDs to raw frames.
+The selection spans 74 drives; 540 eligible observations in 228 images come
+from 27 drives, with 253947 laser references. Frame IDs, mappings and full
+selection rules are released.
 
-Both road evaluations use the same frozen COCO Mask R-CNN input masks, with score
-threshold 0.5 and mask area at least 1000 pixels. Scene20 uses one-to-one mask
-IoU matching at least 0.5, retaining 3287 observations with mean matched IoU 0.9032;
-dense references are valid depths in the predicted/GT-mask intersection. KITTI retains Car labels with truncation at most 0.5, occlusion at most 2 and
-box height at least 40 pixels, then matches predicted and labeled boxes at IoU at least 0.5, then retains at least 30
-unique visible, near-ground-filtered laser pixels within the predicted mask and
-labeled 3D box. Evaluation labels do not enter networks. The mask-source control
-fixes the same 3287 Scene20 observations and reference positions, changing only
-input masks and their associated boxes; both box sources use the same 1.25-times
-square expansion.
+Both evaluations use frozen COCO Mask R-CNN masks: score at least 0.5 and area
+at least 1000 pixels. Scene20's one-to-one mask matching at IoU at least 0.5
+retains 3287 observations (mean matched IoU 0.9032). Dense references use valid
+depths in the predicted/GT-mask intersection. KITTI retains Car labels with
+truncation at most 0.5, occlusion at most 2 and box height at least 40 pixels;
+box matches require IoU at least 0.5. Each observation has at least 30 unique,
+visible, near-ground-filtered laser pixels inside both the predicted mask and
+labeled 3D box. Evaluation labels never enter networks. Scene20's mask-source
+control fixes these 3287 observations and reference positions, changing only
+input masks/boxes; both use 1.25-times square box expansion.
 
-Core training and standard auxiliary arms enable cuDNN TF32; raw-scan and
-angle-label-removal controls disable it. Native-image evaluation disables it
-for every method.
+CuDNN TF32 is enabled for core/standard auxiliary training, disabled for raw-scan
+and angle-label-removal controls, and disabled in all native-image evaluation.
 
-Each prior is one fixed checkpoint. Refiners use seeds 42/7/123 for 15 epochs,
-Scene18 checkpoint selection and fusion weight 0.25, without tuning on KITTI
-scores. Tables show refiner means and sample SDs (denominator 2); the prior has
-one checkpoint. Key comparisons give 95\% paired $t$ intervals over the three seed
-differences. Sensitivity checks use 10000 paired seed-and-sequence bootstrap draws:
-KITTI clusters 27 raw drives, while Scene20 uses 20-frame temporal blocks. All seed
-values and intervals are released. Seed 42 served for recipe development;
-0.25 was selected on Scene18 from the six-point grid
-$\{0.0,0.1,0.25,0.5,0.75,1.0\}$ in the seed-42 auxiliary-development run,
-then fixed before seeds 7/123 and retained for DA. The intervals summarize
-three training runs (paired $t$: two degrees of freedom), including the development
-seed. Bootstrap resamples seeds and raw-drive clusters with replacement, applies
-the same draws to each method, and recomputes vehicle-weighted paired differences;
-10000 draws quantify resampling variation, not additional trained models.
+Each prior has one fixed checkpoint. Refiners train for 15 epochs with seeds
+42/7/123 and Scene18 checkpoint selection; KITTI selects no settings. Tables
+report three-run means and sample SDs (denominator 2). Paired seed differences
+give 95\% $t$ intervals (2 degrees of freedom), supplemented by 10000 paired
+seed-and-sequence bootstrap draws: 27 KITTI drives and 20-frame Scene20 blocks.
+Intervals include recipe-development seed 42. Both methods share draws and
+recompute vehicle-weighted differences; all seed values and intervals are released.
+
+\subsection{Fusion-Weight Selection}
+With checkpoints fixed, we scan $\eta$ in Eq.~\eqref{eq:shape-fusion} from 0 to 1
+in steps of 0.01 (101 candidates). Vehicle-equal shape MAE on 995 Scene18 crops,
+averaged over three seeds, selects one coefficient per prior.
+Figure~\ref{fig:fusion-weight} shows minima of 0.162755 and 0.156694 m at
+$\eta=0.37$ for ResNet-18 and $\eta=0.44$ for DA. Cached outputs avoid retraining.
+Each prior's auxiliary controls share its selected weight before native-image evaluation.
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=0.48\textwidth]{figures/fusion_weight_resnet_en.png}\hfill
+\includegraphics[width=0.48\textwidth]{figures/fusion_weight_da_en.png}
+\caption{Fusion weight and Scene18 validation shape MAE. Left: ResNet-18; right: DA. Curves average three seeds; red diamonds mark the grid minima at $\eta=0.37$ and $\eta=0.44$, respectively.}
+\label{fig:fusion-weight}
+\end{figure*}
 
 \subsection{Metrics and ResNet-18 Results}
 Absolute and centered shape MAEs use the same valid reference positions $V_i$
@@ -543,10 +544,11 @@ all main experiments set $a_i=0$.
 In Table~\ref{tab:weak-main}, angle distillation reduces shape MAE from 0.3515
 to 0.3472 m relative to direct supervision, a 1.21\% mean reduction. Its paired
 three-seed 95\% interval is $[-0.0185,0.0101]$ m, with two improved seeds.
-Reprojected real data reaches 0.3426 m: a $-0.0046$ m difference from the angle
-student, interval $[-0.0078,-0.0014]$ m, and all three seeds improve. Refinement
+Reprojected real data reaches 0.3413 m: a $-0.0060$ m difference from the angle
+student, interval $[-0.0106,-0.0013]$ m, and all three seeds improve. Refinement
 mainly lowers shape error; mean-depth error at the laser positions does not fall
 alongside it.
+
 Relative to the angle-free distilled student, the angle student improves all
 three KITTI seeds, with mean difference $-0.0040$ m and paired interval
 $[-0.0062,-0.0018]$ m. The drive-and-seed bootstrap interval is
@@ -560,9 +562,9 @@ $0.1854\pm0.0015$ m: the angle teacher has lower mean validation error.
 In Table~\ref{tab:strong-main}, direct supervision reduces prior shape MAE
 from 1.3207 to 0.4031 m. Angle distillation gives 0.4008 m, a 0.57\% lower mean,
 with all three seeds improved; the paired difference interval is
-$[-0.0061,0.0016]$ m. Reprojected real adaptation gives 0.3961 m,
-a $-0.0047$ m difference from the angle student with seed-paired
-interval $[-0.0088,-0.0005]$ m. Absolute MAE rises from 2.272 to 2.402 m,
+$[-0.0061,0.0016]$ m. Reprojected real adaptation gives 0.3936 m,
+a $-0.0071$ m difference from the angle student with seed-paired
+interval $[-0.0149,0.0006]$ m. Absolute MAE rises from 2.272 to 2.403 m,
 and mean-depth MAE also rises: internal shape and total error at sparse references
 must be evaluated separately. The angle-minus-angle-free student mean difference
 is $-0.0084$ m, with paired interval $[-0.0172,0.0004]$ m. The corresponding
@@ -572,8 +574,8 @@ teacher has lower mean validation error.
 \input{tables/strong-main.tex}
 
 For the final fused models, maximum absolute full-mask mean change before clipping
-does not exceed $3.6\times10^{-7}$ m; ResNet-18 has no saturated outputs. DA's maximum
-change after clipping is about 0.00427 m, from boundary saturation. Centering
+does not exceed $4.9\times10^{-7}$ m; ResNet-18 has no saturated outputs. DA's maximum
+change after clipping is about 0.00431 m, from boundary saturation. Centering
 constrains the full mask; tabulated mean-depth MAE uses measured reference positions.
 
 \subsection{Mask Sources and Auxiliary Ablations}
@@ -585,29 +587,27 @@ and DA scores are 0.3294/0.3262 m. DA entries are seen-scene diagnostics;
 KITTI supplies the primary real-road comparison.
 \input{tables/mask-source.tex}
 
-Table~\ref{tab:aux-controls} adds matched controls: a road-only view head,
-extra road relative shapes, raw scans, joint reprojection, and removal of all
-angle-label supervision while retaining reprojected data. Auxiliary batch size,
-update count and fusion weight 0.25 are shared. ResNet-18 raw scans and joint
-reprojection give 0.3471/0.3426 m, with paired difference interval
-$[-0.0081,-0.0008]$ m. Extra road shapes give 0.3457 m; joint
-reprojection minus this control has interval $[-0.0080,0.0019]$ m.
-The angle-label-removal arm gives 0.3467 m; the full-angle arm minus this
-control has interval $[-0.0083,0.0001]$ m. DA's angle-label-removal
-and full-angle arms give 0.4028 and 0.3961 m, with difference interval
-$[-0.0138,0.0002]$ m. These controls separately examine additional
-shape data, joint reprojection and angle supervision.
+Table~\ref{tab:aux-controls} compares a road-only view head, extra road shapes,
+raw scans, joint reprojection and angle-label removal with reprojected data.
+Batch size/update count are matched; fusion weights are 0.37 for ResNet-18 and
+0.44 for DA. ResNet-18 raw scans/reprojection score 0.3482/0.3413 m
+(paired interval $[-0.0125,-0.0014]$ m). Extra road shapes score 0.3455 m;
+reprojection minus this control has interval $[-0.0112,0.0028]$ m.
+Removing angle labels gives 0.3453 m; the full-minus-no-angle interval is
+$[-0.0088,0.0007]$ m. DA's no-angle/full-angle scores are 0.3993/0.3936 m
+(interval $[-0.0122,0.0008]$ m). These isolate extra shape data, reprojection
+and angle supervision.
 
 \input{tables/aux-controls.tex}
 
 \subsection{KITTI Inference Examples}
-Figures~\ref{fig:qualitative-weak} and~\ref{fig:qualitative-strong} show the same
-KITTI frame 000107, vehicle and predicted mask, using seed 42's reprojected-real
-fusion models. The illustration is the first numerical frame with at least two
-eligible cars and a largest predicted mask of at least 10000 pixels, independent
-of depth errors. RGB, prior and refined depth appear above paired vehicle zooms
-with identical before/after color scales. Boxes and arrows locate the zooms;
-pixels outside vehicle masks retain the prior.
+Figures~\ref{fig:qualitative-weak} and~\ref{fig:qualitative-strong} use seed 42's
+reprojected-real fusion on KITTI frame 000107, with identical vehicle/mask.
+The first numbered frame with two eligible cars and a largest mask of at least
+10000 pixels is chosen independently of errors. RGB/prior/refined views sit
+above vehicle zooms, linked by boxes/arrows with matched before/after color
+scales. Background pixels retain the prior.
+
 \begin{figure}[H]
 \centering
 \includegraphics[width=\columnwidth]{figures/qualitative_resnet18_en.pdf}
@@ -627,16 +627,13 @@ direction in the object frame could include elevation; full relative rotation
 could instead use unit quaternions or local Lie-algebra coordinates\cite{sola2018micro},
 with corresponding three-dimensional pose supervision.
 
-With the same refiner architecture and training recipe, standalone angle
-distillation yields mean gains of 1.21\% for ResNet-18 and 0.57\% for DA. Both
-angle teachers have lower mean validation error, and both angle students improve
-over their angle-free distilled controls in all three seeds. The gain relative
-to direct supervision is smaller for DA. One possible explanation is that a
-strong prior already captures richer viewpoint and shape cues. Future work can
-target teacher knowledge to poorly predicted vehicle parts and increase the
-number of independent runs to narrow the gain estimates. DA's opposing shape
-and absolute-error changes also motivate joint instance-distance and shape
-optimization.
+With matched refiners and training, standalone angle distillation improves mean
+shape error by 1.21\% for ResNet-18 and 0.57\% for DA. Both angle teachers lower
+mean validation error; their students beat angle-free distillation in all seeds.
+DA's smaller gain over direct supervision may reflect richer viewpoint/shape
+cues in its prior. Future work can target poorly predicted parts and use more
+independent runs to narrow gain estimates. DA's opposing shape/absolute-error
+changes motivate joint distance/shape optimization.
 
 The original objective covered arbitrary object categories. Joint availability
 of multiview images, depth, instance masks and consistent heading labels led us
@@ -646,19 +643,17 @@ cross-object applicability; symmetric objects and categories without a shared
 front require suitable direction definitions.
 
 \section{Conclusion}
-We study observation-angle-privileged instance depth-shape refinement with
-length-normalized, jointly reprojected real RGB-D supervision. With the same
-predicted-mask source for both evaluations, KITTI provides real-road evaluation
-and Scene20 provides dense shape and mask-source comparisons.
+We study viewpoint-privileged instance depth-shape refinement with
+length-normalized, jointly reprojected RGB-D supervision. With matching
+predicted-mask sources, KITTI evaluates real-road transfer; Scene20 tests
+dense shape and mask sources.
 
-Across three seeds, ResNet-18 angle distillation reduces mean shape MAE
-from 0.3515 to 0.3472 m, a 1.21\% average reduction; DA improves from 0.4031
-to 0.4008 m, a 0.57\% reduction. Both routes lower error relative to angle-free
-teacher distillation in all three seeds. Reprojected-real adaptation gives
-shape MAEs of 0.3426 and 0.3961 m, respectively. Observation-angle-privileged
-distillation gives a larger mean gain with the weaker prior; joint training with
-real multiview shapes and road supervision further extends this instance
-refinement framework.
+Across three seeds, angle distillation reduces ResNet-18 shape MAE from
+0.3515 to 0.3472 m (1.21\%); DA improves from 0.4031 to 0.4008 m (0.57\%).
+Both beat angle-free teacher distillation in every seed. Reprojected-real
+adaptation gives 0.3413/0.3936 m. The weaker prior gains more from
+angle-privileged distillation; joint multiview/road supervision further
+extends the instance-refinement framework.
 
 \begin{thebibliography}{99}
 \bibitem{cabon2020vkitti2}

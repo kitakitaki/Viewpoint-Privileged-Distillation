@@ -1,0 +1,26 @@
+{
+  "source_data": "runs/fusion_grid_v19/grid.csv",
+  "source_data_sha256": "6c44887da193d6af575773c6a2a79cfb29a4dbcf92bf519dd50a023c502cff8c",
+  "figures": [
+    {
+      "prior": "weak",
+      "source": "results/fusion_weight_curves/fusion_weight_resnet.png",
+      "source_sha256": "08aadb97dc95992b1b30b972836730a4d3b7e659e013c48f08af3623d95cbb2a",
+      "chinese": "manuscript/chinese/figures/fusion_weight_resnet_zh.png",
+      "english": "manuscript/figures/fusion_weight_resnet_en.png",
+      "minimum_weight": 0.37,
+      "minimum_mae_m": 0.16275454798909886
+    },
+    {
+      "prior": "da",
+      "source": "results/fusion_weight_curves/fusion_weight_DA.png",
+      "source_sha256": "55f34abfa1c29075ea72f92f8920abf4198382c09ff6f5e8d61906357e1df73b",
+      "chinese": "manuscript/chinese/figures/fusion_weight_da_zh.png",
+      "english": "manuscript/figures/fusion_weight_da_en.png",
+      "minimum_weight": 0.44,
+      "minimum_mae_m": 0.15669383087399816
+    }
+  ],
+  "chinese_source": "user-supplied MATLAB PNG, copied without pixel changes",
+  "english_source": "same 101-point CSV, English labels; no SD band or legend"
+}

@@ -93,16 +93,19 @@ def main():
     parser.add_argument("--run-root", type=Path, default=Path("runs/residual_v17"))
     parser.add_argument("--refiner-root", type=Path)
     parser.add_argument("--study-root", type=Path)
+    parser.add_argument("--fusion-selection", type=Path)
     args = parser.parse_args()
     row = selection(args.run_root)
     image = (DATA / f"kitti/training/image_2/{row['frame']}.png").resolve()
     figures = []
+    weights = ({p:v["selected"]["weight_real"] for p,v in
+                read(args.fusion_selection)["results"].items()} if args.fusion_selection else dict(weak=.25, da=.25))
     for prior in ("weak", "da"):
         directory = args.run_root / "qualitative" / prior
         if not (directory / "inference.json").exists():
             command = [sys.executable, "-m", "reproduction.predict", "--prior",
                 "resnet18" if prior == "weak" else "da", "--image", str(image),
-                "--output", str(directory.resolve())]
+                "--output", str(directory.resolve()), "--fusion-weight", str(weights[prior])]
             if args.refiner_root is not None:
                 refiner = args.refiner_root if prior == "weak" else Path("runs/depth_anything_v14/strong_prior")
                 command += ["--refiner-root", str(refiner)]

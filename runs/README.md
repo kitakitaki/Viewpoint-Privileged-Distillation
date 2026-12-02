@@ -1,8 +1,8 @@
 # 实验结果索引
 
-当前正文主结果、掩码与辅助消融位于[direct_v18/paper_tables.json](direct_v18/paper_tables.json)，
-教师统计见[direct_v18/teacher_evidence.json](direct_v18/teacher_evidence.json)，
-完整说明见[统一直接形状实验报告](direct_v18/README_中文.md)。
+当前正文主结果、掩码与辅助消融位于[selected_fusion_v20/paper_tables.json](selected_fusion_v20/paper_tables.json)，
+教师统计见[selected_fusion_v20/teacher_evidence.json](selected_fusion_v20/teacher_evidence.json)，
+完整说明见[当前融合实验报告](selected_fusion_v20/README_中文.md)。
 几何核对和DA去角辅助对照的来源见[审查处理说明](../docs/review/审查意见处理说明.md)。
 revision_v15保留固定评价集与原始统计记录，paper_consolidation保留早期结果。
 使用根目录reproduce.py tables --revision查看当前表格，或在独立工作目录中运行run current重新训练与评价。
@@ -15,7 +15,9 @@ ResNet-18与DA的真实适配学生权重分别选为0.37和0.44，另报告固�
 
 | 目录 | 内容与当前用途 |
 |---|---|
-| `direct_v18` | 两条先验共用直接形状训练方案；DA 30次训练、当前指标、教师验证、配对区间和示例 |
+| `selected_fusion_v20` | 当前正文指标；验证选定权重后的全部辅助组、两种Scene20掩码、配对区间及示例 |
+| `fusion_grid_v19` | 101点Scene18验证扫描与固定选择后的KITTI评价 |
+| `direct_v18` | 两条先验共用直接形状训练方案；DA 30次训练、教师验证、模型索引与原始固定权重记录 |
 | `residual_v17` | 历史统一残差实验；原始训练、指标和源码快照保持不变 |
 | `depth_baseline_v1` | ImageNet 初始化的 ResNet-18 整图深度基线及 `best.pt` |
 | `mean_offset_v1` | 弱主干共享整车距离修正模型 |
@@ -38,8 +40,8 @@ ResNet-18与DA的真实适配学生权重分别选为0.37和0.44，另报告固�
 
 最终推理权重：
 
-- 弱主干：`angle_distill_v5/student_warpD_f0.5_l0.1_seed{42,7,123}_initB_flip/best.pt`，以及`reprojected_real_v12`中对应种子的真实辅助学生；固定融合比例为0.75/0.25，加载时保留五个部署输入通道。
-- 强主干：`direct_v18/da/student_warpD_f0.5_l0.1_seed{42,7,123}_initB_flip/best.pt`，真实辅助学生的完整路径见`direct_v18/auxiliary_index.json`中的`real`项；融合比例同上。
+- 弱主干：`angle_distill_v5/student_warpD_f0.5_l0.1_seed{42,7,123}_initB_flip/best.pt`，以及`reprojected_real_v12`中对应种子的真实辅助学生；验证选择的融合比例为0.63/0.37，加载时保留五个部署输入通道。
+- 强主干：`direct_v18/da/student_warpD_f0.5_l0.1_seed{42,7,123}_initB_flip/best.pt`，真实辅助学生的完整路径见`direct_v18/auxiliary_index.json`中的`real`项；验证选择的融合比例为0.56/0.44。
 - 主实验与推理默认关闭共享距离修正。权重由训练生成，不作为Git对象提供。
 
 其他早期目录保留指标、逐轮历史及数据来源记录。未采用的旧权重、重复整批预测数组、旧论文截图已清理，详细清单见 `../docs/cleanup/`。历史 JSON 中记载的旧绝对路径与文件哈希代表当时的运行记录，未批量改写。

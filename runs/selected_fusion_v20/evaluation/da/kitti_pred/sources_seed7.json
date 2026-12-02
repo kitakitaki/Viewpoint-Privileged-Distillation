@@ -1,0 +1,8 @@
+{
+  "runs\\direct_v18\\da\\student_warpB_f0.5_l0.1_seed7_initB_flip\\best.pt": "a124b4659f09ef5b165edce933c370c681cf8009ad8ded64ed61dd46dce1ffd0",
+  "runs\\direct_v18\\da\\auxiliary\\real_no_angle\\rays_real_l0.1_base0.0003_seed7_kdB_norays_initB\\best.pt": "4a434e4fa6fdd9771e47dbef8cd04523b0ca4094de144eb11f06dffa874e4d47",
+  "runs\\direct_v18\\da\\student_warpD_f0.5_l0.1_seed7_initB_flip\\best.pt": "dab5a71693546244bd9e6c807f06a436b969a10df7922430598f5ddb1fe00a59",
+  "runs\\direct_v18\\da\\auxiliary\\aux_none\\rays_none_l0.1_base0.0003_seed7_kdD_norays_initB_view0.05\\best.pt": "c931e9f57943a3105cbf1bbe1746e61012e688a476b023c25694392ef4ea4b5f",
+  "runs\\direct_v18\\da\\auxiliary\\raw\\rays_real_l0.1_base0.0003_seed7_kdD_norays_initB_view0.05\\best.pt": "80a2f4adbf3cf72aba459b3eab42f5b35b58fb20021104d88d69cbd44fce66e9",
+  "runs\\direct_v18\\da\\auxiliary\\aux_road\\rays_vkitti_l0.1_base0.0003_seed7_kdD_norays_initB_view0.05\\best.pt": "d95683f6416ebc2006438ad515d9fefcc4f83dfa0fd10893855dbe4327aea183"
+}

@@ -1,0 +1,60 @@
+{
+  "image": "data/revision_v15/kitti/training/image_2/000107.png",
+  "prior": "da",
+  "seed": 42,
+  "vehicles": [
+    {
+      "id": 1,
+      "score": 0.9969678521156311,
+      "box": [
+        709,
+        137,
+        930,
+        357
+      ]
+    },
+    {
+      "id": 2,
+      "score": 0.9951016306877136,
+      "box": [
+        769,
+        30,
+        1280,
+        541
+      ]
+    },
+    {
+      "id": 3,
+      "score": 0.9830422401428223,
+      "box": [
+        679,
+        165,
+        781,
+        268
+      ]
+    },
+    {
+      "id": 4,
+      "score": 0.978179931640625,
+      "box": [
+        462,
+        163,
+        552,
+        253
+      ]
+    }
+  ],
+  "mean_mode": "preserve_mean",
+  "shared_distance_module": false,
+  "angle_input": false,
+  "angle_network": false,
+  "ground_truth_read": false,
+  "parameterization": "centered(raw shape)",
+  "background_unchanged": true,
+  "coefficient": 0.44,
+  "checkpoints": {
+    "data\\pretrained\\depth_anything_v2\\depth_anything_v2_metric_vkitti_vitb.pth": "4dad67a7cc10b462bca48e6b8569c762b8eb3c1adada170a3851a6d3ba37bb3e",
+    "runs\\direct_v18\\da\\student_warpD_f0.5_l0.1_seed42_initB_flip\\best.pt": "e04bbee3bb7b1c3104bc304bb0d09f3aca84d532de9e61b440ace18b549cab22",
+    "runs\\direct_v18\\da\\auxiliary\\real\\rays_real_l0.1_base0.0003_seed42_kdD_norays_initB_view0.05\\best.pt": "b3e3680f20f98e738ac9898e3b6ce152403e9d2941d99d7ecb27ae6c2ff33081"
+  }
+}

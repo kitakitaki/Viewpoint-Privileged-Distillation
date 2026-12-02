@@ -1,6 +1,32 @@
 # Reproduction and audited-experiment validation
 
-## Current direct-shape study: 2026-12-02
+## Current validation-selected fusion: 2026-12-03
+
+- Fixed trained students were combined over 101 coefficients (0 to 1, step 0.01).
+  Scene18's 995 vehicle crops, averaged equally over vehicles and three seeds,
+  select auxiliary weights 0.37 for ResNet-18 and 0.44 for DA. KITTI does not
+  select the weight. All auxiliary controls share the selected value per prior.
+- Completed native KITTI auxiliary controls and both paired Scene20 mask
+  evaluations. The current record contains 102 verified metric-file hashes,
+  48 unchanged checkpoint hashes and four frozen evaluation-source snapshots.
+  Original direct-shape/grid records remain byte-identical.
+- Recomputed three-seed means, sample SDs, paired seed and sequence intervals,
+  and all four tables. Current results are under `runs/selected_fusion_v20`;
+  the scan remains under `runs/fusion_grid_v19`.
+- Both RGB-only example branches were regenerated. The public inference CLI's
+  defaults read 0.37/0.44 from the current record and reproduce the explicitly
+  weighted example depths with maximum pixel difference 0.0. Backgrounds are
+  unchanged and no angle/ground-truth input is read.
+- Chinese plot assets are exact copies of the supplied MATLAB PNGs. English
+  panels use the same saved 101-point CSV without SD bands or legends. Figure
+  provenance and minima are recorded in `fusion_weight_sources.json`.
+- Bilingual checks match sixteen numbered equations, seven unnumbered displays,
+  110 numerical table cells, six figures and eleven references. Both papers
+  compile without warnings and are rendered for visual review.
+- Five lightweight tests, table replay, independent workspace initialization and
+  the complete current-recipe dry run pass without machine-learning packages.
+
+## Direct-shape training study: 2026-12-02
 
 - Completed thirty DA refiner runs: paired teachers, directly supervised and two
   distilled students, plus five auxiliary settings, each with three seeds and

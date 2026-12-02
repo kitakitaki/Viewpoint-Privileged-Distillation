@@ -66,7 +66,7 @@ class ReproductionTest(unittest.TestCase):
             self.assertEqual(len(rows), 30)
             values = {(row["prior"], row["method"]): float(row["mean_m"])
                       for row in rows if row["metric"] == "shape_mae_m"}
-            self.assertAlmostEqual(values["weak", "real"], .34263238503471866)
+            self.assertAlmostEqual(values["weak", "real"], .3412728520429882)
             self.assertAlmostEqual(values["da", "angle"], .40076346950017155)
             self.assertTrue(all(row["sample_sd_m"] for row in rows if row["method"] != "base"))
 

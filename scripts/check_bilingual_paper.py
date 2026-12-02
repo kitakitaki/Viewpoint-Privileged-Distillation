@@ -73,7 +73,9 @@ def main():
     # Compare each table in place, so a swapped number cannot pass a global count.
     tables = [table_values(t) for t in texts]
     assert tables[0] == tables[1], "Table values or row order differ"
-    records_path = Path("runs/direct_v18/paper_tables.json")
+    records_path = Path("runs/selected_fusion_v20/paper_tables.json")
+    if not records_path.exists():
+        records_path = Path("runs/direct_v18/paper_tables.json")
     if not records_path.exists():
         records_path = Path("runs/residual_v17/paper_tables.json")
     if not records_path.exists():
@@ -127,8 +129,9 @@ def main():
         items = {}
         for block in re.findall(r"\\begin\{figure\*?\}.*?\\end\{figure\*?\}", text, re.S):
             label = re.search(r"\\label\{([^}]+)\}", block)[1]
-            path = re.search(r"\\(?:includegraphics(?:\[[^]]*\])?|input)\{([^}]+)\}", block)[1]
-            items[label] = re.sub(r"_(en|zh)(?=\.)", "", Path(path).name)
+            paths = re.findall(r"\\(?:includegraphics(?:\[[^]]*\])?|input)\{([^}]+)\}", block)
+            names = [re.sub(r"_(en|zh)(?=\.)", "", Path(path).name) for path in paths]
+            items[label] = names[0] if len(names) == 1 else names
         figures.append(items)
         keywords = re.search(r"\\keywords\{([^}]+)\}", text)[1]
         keyword_counts.append(len(re.split(r"[,，]", keywords)))
