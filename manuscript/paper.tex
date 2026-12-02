@@ -511,13 +511,13 @@ Figure~\ref{fig:fusion-weight} shows minima of 0.162755 and 0.156694 m at
 $\eta=0.37$ for ResNet-18 and $\eta=0.44$ for DA. Cached outputs avoid retraining.
 Each prior's auxiliary controls share its selected weight before native-image evaluation.
 
-\begin{figure*}[!t]
+\begin{figure}[H]
 \centering
-\includegraphics[width=0.48\textwidth]{figures/fusion_weight_resnet_en.png}\hfill
-\includegraphics[width=0.48\textwidth]{figures/fusion_weight_da_en.png}
+\includegraphics[width=0.48\columnwidth]{figures/fusion_weight_resnet_en.png}\hfill
+\includegraphics[width=0.48\columnwidth]{figures/fusion_weight_da_en.png}
 \caption{Fusion weight and Scene18 validation shape MAE. Left: ResNet-18; right: DA. Curves average three seeds; red diamonds mark the grid minima at $\eta=0.37$ and $\eta=0.44$, respectively.}
 \label{fig:fusion-weight}
-\end{figure*}
+\end{figure}
 
 \subsection{Metrics and ResNet-18 Results}
 Absolute and centered shape MAEs use the same valid reference positions $V_i$

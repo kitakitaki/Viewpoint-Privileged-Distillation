@@ -271,13 +271,13 @@ Virtual KITTI 2道路训练使用Scene01、02、06，Scene18用于细化器验�
 \subsection{融合权重选择}
 在固定训练检查点后，将式\eqref{eq:shape-fusion}的$\eta$在0至1之间按0.01间隔扫描，共101个候选。以Scene18的995个验证车辆图块为依据，先对车辆等权平均，再最小化三个种子的平均形状MAE；每条先验选择一个统一系数。图\ref{fig:fusion-weight}显示ResNet-18和DA分别在$\eta=0.37$和$\eta=0.44$取得最低值，为0.162755和0.156694米。两支模型的预测缓存后直接组合，无需重新训练。系数确定后，同一先验的全部辅助对照使用相同权重，再进行原图评价。
 
-\begin{figure*}[!t]
+\begin{figure}[H]
 \centering
-\includegraphics[width=0.48\textwidth]{figures/fusion_weight_resnet_zh.png}\hfill
-\includegraphics[width=0.48\textwidth]{figures/fusion_weight_da_zh.png}
+\includegraphics[width=0.48\columnwidth]{figures/fusion_weight_resnet_zh.png}\hfill
+\includegraphics[width=0.48\columnwidth]{figures/fusion_weight_da_zh.png}
 \caption{融合权重与Scene18验证形状MAE。左为ResNet-18，右为DA；曲线为三个种子的平均值，红色菱形标出网格最低点，分别对应$\eta=0.37$和$\eta=0.44$。}
 \label{fig:fusion-weight}
-\end{figure*}
+\end{figure}
 
 \subsection{评价指标与ResNet-18结果}
 在每辆车相同的有效参考位置$V_i$计算绝对MAE与去均值形状MAE，再在实例间等权平均。另定义均深度MAE：
