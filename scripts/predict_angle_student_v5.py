@@ -31,6 +31,9 @@ class DeployedStudent(GlobalShapeNet):
     def forward(self, x):
         return super().forward(x, x[:, 4]) + centre(x[:, 3] * 80, x[:, 4])
 
+    def shape_forward(self, x):
+        return self.forward(x)
+
 
 @torch.no_grad()
 def export(folder):

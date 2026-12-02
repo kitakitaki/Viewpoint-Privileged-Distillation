@@ -170,6 +170,8 @@ def train(
     initialize="student",
     angle_strength=0,
     teacher_mode="D",
+    initial_checkpoint=None,
+    teacher_root=None,
 ):
     tag = f"rays_{source}_l{strength:g}_base{base_rate:g}_seed{seed}" + (
         "_shared" if shared else ""
@@ -214,6 +216,8 @@ def train(
     )
     if initialize == "B":
         initial = Path(f"runs/angle_distill_v5/teacher_B_seed{seed}/best.pt")
+    if initial_checkpoint is not None:
+        initial = Path(initial_checkpoint)
     model.load_state_dict(
         torch.load(initial, map_location="cpu", weights_only=False)["model"]
     )
@@ -226,7 +230,7 @@ def train(
         lambda module, args, result: features.update(decoder=result)
     )
     if distill:
-        teacher, _ = load_teacher(teacher_mode, seed)
+        teacher, _ = load_teacher(teacher_mode, seed, root=teacher_root)
         teacher.requires_grad_(False)
         teacher_features, student_features = capture(teacher), capture(model)
         alphas = torch.tensor([float(r["alpha_rad"]) for r in road.rows], device="cuda")

@@ -1,12 +1,10 @@
 # Reproduce the paper
 
-The current manuscript uses matched residual refiners on both frozen priors.
+The current manuscript uses the same direct-shape refiner on both frozen priors.
 Follow [AUDITED_REVISION.md](AUDITED_REVISION.md) for the fixed evaluation protocol
-and [MATCHED_RESIDUAL.md](MATCHED_RESIDUAL.md) for residual training after the shared
+and [DIRECT_SHAPE.md](DIRECT_SHAPE.md) for training after the shared
 environment and raw Virtual KITTI/3DRealCar preparation below.
 Use run current and tables --revision.
-The earlier 627-observation protocol documented here remains available as an
-archive; its KITTI numbers are superseded in the manuscript.
 
 Run commands from the repository root. Use Python 3.10 and the pinned environment
 in environment.yml or requirements.txt. Training uses CUDA. The reference
@@ -69,16 +67,16 @@ not required.
 
 Either supply the four official object benchmark archives:
 
-    python reproduce.py prepare-kitti --workspace workspaces/paper --archives /path/to/kitti-archives
+    python reproduce.py prepare-kitti --workspace workspaces/paper --revision --archives /path/to/kitti-archives
 
 or fetch only the selected ZIP members from the public official S3 mirror:
 
-    python reproduce.py prepare-kitti --workspace workspaces/paper
+    python reproduce.py prepare-kitti --workspace workspaces/paper --revision
 
 The filenames are data_object_image_2.zip, data_object_velodyne.zip,
 data_object_calib.zip and data_object_label_2.zip. ZIP members are CRC checked.
-The committed protocol fixes all 400 frame IDs; the original reference-point
-rules retain 627 vehicle observations in 264 images and 279410 laser points.
+The committed protocol fixes all 400 frame IDs, excludes DA's released validation
+drives and retains 540 vehicle observations in 228 images and 253947 laser points.
 These frames do not train the refiners.
 
 Allow roughly 50 GB of workspace storage, plus any full raw archives retained.
@@ -86,8 +84,8 @@ Archive directories can be outside the checkout.
 
 ## 3. Run the training recipe
 
-    python reproduce.py run all --workspace workspaces/paper --dry-run
-    python reproduce.py run all --workspace workspaces/paper
+    python reproduce.py run current --workspace workspaces/paper --dry-run
+    python reproduce.py run current --workspace workspaces/paper
 
 Each command uses the workspace as cwd and the current Python interpreter.
 Models and losses are reused from the original implementations:
@@ -95,36 +93,31 @@ Models and losses are reused from the original implementations:
 | Stage | Inputs → outputs |
 |---|---|
 | weak-prior | Road RGB/depth → ResNet-18 depth prior and ROI arrays |
-| weak-teachers | Road ROIs/GT angles → paired T₀/Tα teachers, seeds 42/7/123 |
-| weak-students | Common initialization → direct/T₀/Tα students |
+| weak-teachers | Road ROIs/GT angles → paired angle-free/angle teachers, seeds 42/7/123 |
+| weak-students | Common initialization → direct/angle-free/angle students |
 | real-cache | Selected RGB-D → scan ROIs and fixed body-frame arrays |
 | real-reproject-weak | Scan RGB-D and train road placements → aligned auxiliary ROIs |
-| weak-real | Road and auxiliary ROIs → real-adapted weak-prior branch |
-| kitti | Fixed raw KITTI frames → masks and reference-point ROIs |
+| weak-real | Road and auxiliary ROIs → main real-adapted branch and road controls |
 | da-setup | Pinned official source/checkpoints → DA metric Base/Small |
 | da-cache | Same road ROIs → native DA priors and DA-input ROIs |
 | real-reproject-da | Same RGB-D placements → auxiliary ROIs with DA prior |
-| da-train | DA road/auxiliary ROIs → matched strong-prior branches |
-| kitti-priors | Fixed RGB → both native priors and DA baseline scores |
-| da-evaluate | Strong branches → KITTI/dense native-pixel metrics |
-| weak-evaluate | Weak branches → metrics at the same native pixels |
-| tables | Per-vehicle results → two paper tables |
+| direct-prepare | Fixed KITTI data, masks, priors and raw-scan inputs → evaluation cache and weak auxiliary controls |
+| direct | DA road/auxiliary ROIs → matched teachers/students, native-pixel metrics, four paper tables and illustrations |
 
 The original full-image depth prior trains for 12 epochs. Teacher, student and
 adaptation branches use the recorded 15-epoch recipes and seeds 42, 7 and 123.
-Teacher B/D in historical filenames mean T₀/Tα. Final students do not receive
+Teacher B/D in historical filenames mean the angle-free/angle teacher. Final students do not receive
 angles at inference. Student and real-adapted outputs fuse at 0.75/0.25.
 
 Continue from a selected unfinished stage:
 
-    python reproduce.py run da-cache real-reproject-da da-train --workspace workspaces/paper
+    python reproduce.py run direct-prepare direct --workspace workspaces/paper
 
-Repeating a weak training stage starts that training again. Strong branches skip
+Repeating a weak training stage starts that training again. Direct-shape DA branches skip
 completion markers produced in this new workspace. Use a new workspace for a
 separate full run rather than overwriting archived results.
 
-The strong implementation also computes matching auxiliary controls and the
-historical shared-distance extension. Main tables use preserve_mean (a=0),
+The implementation also computes matching auxiliary controls. Main tables set a=0,
 reporting four student settings plus the prior.
 
 DA source is pinned to a561b849ebae10a6f5ef49e26c83cbbcd36c71bf and official
@@ -135,20 +128,21 @@ ImageNet and COCO Mask R-CNN weights.
 
 After evaluating new models:
 
-    python reproduce.py tables --workspace workspaces/paper --output artifacts/new-tables
+    python reproduce.py tables --revision --workspace workspaces/paper --output artifacts/new-tables
 
-Detailed results are in the workspace's runs/paper_consolidation directory.
-Both metrics average reference pixels within each vehicle, then weight vehicles
+Detailed results are in the workspace's runs/direct_v18 directory.
+All three metrics average reference pixels within each vehicle, then weight vehicles
 equally. Absolute MAE compares depths; shape MAE centers prediction and reference
 separately over their evaluation positions. Tables average three training runs,
 not three model predictions.
 
 To inspect the already reported results without datasets or PyTorch:
 
-    python reproduce.py tables --output artifacts/reported-tables
+    python reproduce.py tables --revision --output artifacts/reported-tables
 
-Virtual scores use GT instance masks; KITTI uses fixed predicted masks and laser
-reference points. The official DA metric training list includes Scene18/Scene20:
+Both evaluations use fixed predicted masks; Scene20 additionally compares GT and
+predicted masks at paired reference positions. KITTI uses laser references.
+The official DA metric training list includes Scene18/Scene20:
 virtual results are in-domain diagnostics and KITTI supplies the real-road comparison.
 
 ## 5. RGB-only inference
@@ -167,6 +161,9 @@ Use --device cpu for CPU inference; training needs CUDA.
 Refiner weights are produced by training and are not distributed as Git objects.
 The old predict_fusion_v12.py is retained for historical runs. The unified command
 uses the current paper's mean-preserving composition for both priors.
+The inference CLI selects a completed direct-shape study automatically. It loads
+the original weak-prior students and the new matched DA students; both predict
+centered shape, then subtract the crop prior shape to form the pasted correction.
 
 ## 6. Checks and source layout
 

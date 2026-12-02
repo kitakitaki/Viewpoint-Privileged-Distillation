@@ -21,6 +21,7 @@ METADATA = (
     "runs/revision_v15/audit_sources/train_mapping.txt",
     "runs/revision_v15/audit_sources/train_rand.txt",
     "runs/revision_v15/audit_sources/readme.txt",
+    "runs/direct_v18/reference_validation.json",
 )
 
 

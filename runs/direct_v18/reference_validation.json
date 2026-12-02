@@ -1,0 +1,59 @@
+{
+  "split": "Scene18",
+  "rows": [
+    {
+      "seed": 42,
+      "method": "direct",
+      "reference_shape_mae_m": 0.19362229615749427,
+      "reference_checkpoint_sha256": "2281e24e4259b2bfb374dc8d7d97ff9391ce6f23432308a5ebe200929f1a203e"
+    },
+    {
+      "seed": 42,
+      "method": "student0",
+      "reference_shape_mae_m": 0.20121296611263526,
+      "reference_checkpoint_sha256": "7f35a97b7ace85bb5a71867ef2d99066b97884c3a775a925a322dcc8c97a0ca0"
+    },
+    {
+      "seed": 42,
+      "method": "angle",
+      "reference_shape_mae_m": 0.1953567513718677,
+      "reference_checkpoint_sha256": "0ab1334b83919949358166f9018a79830bbce2fff0b20f918f0a3ff6ac925670"
+    },
+    {
+      "seed": 7,
+      "method": "direct",
+      "reference_shape_mae_m": 0.186439648278095,
+      "reference_checkpoint_sha256": "e3cf8026d1813562de5a04016399f3ad02208ba6c596f74c9e2d9b3e20fc614b"
+    },
+    {
+      "seed": 7,
+      "method": "student0",
+      "reference_shape_mae_m": 0.19217607597984263,
+      "reference_checkpoint_sha256": "009b178161d4c3e8e5090f236527731711ed5711805513c84a00a61d5b14644d"
+    },
+    {
+      "seed": 7,
+      "method": "angle",
+      "reference_shape_mae_m": 0.18765168268626659,
+      "reference_checkpoint_sha256": "37aefce258654182c9b09eac7cb735aba50cbb538ce2ee81df48e3eb52e6229a"
+    },
+    {
+      "seed": 123,
+      "method": "direct",
+      "reference_shape_mae_m": 0.180370134804117,
+      "reference_checkpoint_sha256": "374f284905f6dc90c20890e90641ab0ab6893c4606326d1050a27ff14e087ead"
+    },
+    {
+      "seed": 123,
+      "method": "student0",
+      "reference_shape_mae_m": 0.1862215248034827,
+      "reference_checkpoint_sha256": "0291502678e8f443adaab8d925a02a6b04f4a6b687efaac54f0a236788b59b24"
+    },
+    {
+      "seed": 123,
+      "method": "angle",
+      "reference_shape_mae_m": 0.18918185067086962,
+      "reference_checkpoint_sha256": "c7e13b4abbee118c22575ae2205d2bab4bb4a7882f3d6a3df4ca0635ecd95ba2"
+    }
+  ]
+}

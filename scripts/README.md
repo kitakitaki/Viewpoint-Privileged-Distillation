@@ -3,7 +3,7 @@
 公共复现入口为根目录reproduce.py，完整流程见[复现说明](../docs/reproduction/REPRODUCE_zh.md)。
 当前论文的评价、掩码对照、辅助消融与配对统计在revision目录，运行run current，读取tables --revision。
 revision/review.py汇总教师验证与几何证据，并接入保留显式教师模式的DA去角辅助对照。
-当前统一残差训练入口为revision/residual.py；revision/residual_evidence.py导出教师验证、逐种子CSV及中文报告。
+当前统一直接形状训练入口为revision/direct.py与revision/direct_aux.py；revision/direct_report.py导出教师验证、逐种子CSV及中文报告。
 下列版本号对应原始实现和历史实验，不需要逐一运行所有探索方案。公共流程只调度最终方案。
 
 命令从项目根目录运行，研究环境为 `D:\Ananconda\envs\sdc-depth\python.exe`。
@@ -11,11 +11,11 @@ revision/review.py汇总教师验证与几何证据，并接入保留显式教�
 
 | 用途 | 入口 |
 |---|---|
-| 两条先验共用的残差教师、学生及辅助训练 | 根目录 `revision/residual.py`，复用 `train_strong_prior_v14.py` |
+| 两条先验共用的形状教师、学生及辅助训练 | 根目录 `revision/direct.py`、`revision/direct_aux.py`，复用 `angle_distill_v5.py`、`train_feature_distill_v5.py`、`ray_shape_v8.py` |
 | 英文或中文论文编译 | 使用标准 LaTeX 工具，见 `../docs/reproduction/LOCAL_WORKSPACE_zh.md` |
 | 核对中英文稿结构 | `check_bilingual_paper.py` |
 | ImageNet 路线：整图深度基线 | `train_depth_baseline.py` |
-| 历史 ImageNet 路线：B/D 教师、直接监督学生 | `angle_distill_v5.py` |
+| 两条路线：B/D 教师、直接监督学生 | `angle_distill_v5.py`，DA输入适配见 `revision/direct.py` |
 | ImageNet 路线：空间亲和关系蒸馏 | `train_feature_distill_v5.py` |
 | 三种子蒸馏确认及分析 | `confirm_angle_distill_v5.py`、`analyze_angle_distill_v5.py` |
 | 3DRealCar 相机几何、朝向与相对形状 | `audit_canonical_geometry_v9.py`、`derive_realcar_angles_v8.py`、`prepare_ray_shape_v8.py` |
@@ -24,7 +24,7 @@ revision/review.py汇总教师验证与几何证据，并接入保留显式教�
 | 弱主干最终整图推理 | 根目录 `reproduce.py infer --prior resnet18`，旧入口 `predict_fusion_v12.py` 仅供历史记录 |
 | KITTI 固定评价样本及确认 | `kitti_confirmation_v13.py` |
 | Depth Anything 官方模型与缓存 | `depth_anything_v14.py`、`prepare_depth_anything_v14.py` |
-| 强主干网络及训练 | `strong_prior_network_v14.py`、`train_strong_prior_v14.py` |
+| 历史强主干残差网络及训练 | `strong_prior_network_v14.py`、`train_strong_prior_v14.py` |
 | 强主干评价、真实数据与角度对照 | `evaluate_strong_prior_v14.py`、`evaluate_dense_strong_v14.py` |
 | 强主干最终整图推理 | 根目录 `reproduce.py infer --prior da` |
 | 总表数据提取 | `collect_experiment_master.py` |

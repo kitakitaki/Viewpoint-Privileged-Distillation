@@ -1,9 +1,8 @@
 # 复现说明
 
-当前论文两条先验路线采用相同的残差细化器，训练见[MATCHED_RESIDUAL.md](MATCHED_RESIDUAL.md)，
+当前论文两条先验路线采用相同的直接形状细化器，训练见[DIRECT_SHAPE.md](DIRECT_SHAPE.md)，
 固定评价协议见[AUDITED_REVISION.md](AUDITED_REVISION.md)。
 环境及Virtual KITTI/3DRealCar准备沿用下文，训练主命令改为run current，表格回放追加--revision。
-下文原627个KITTI观测的协议保留作历史记录，不再是正文主结果。
 
 公共入口为根目录的reproduce.py，命令统一在仓库根目录运行。
 完整阶段与输入输出见[英文说明](REPRODUCE.md)。
@@ -44,42 +43,42 @@ Virtual KITTI 2使用官方2.0.3版RGB、depth、instanceSegmentation和textgt�
 
 KITTI可从官方公开S3镜像只读取选定ZIP成员：
 
-    python reproduce.py prepare-kitti --workspace workspaces/paper
+    python reproduce.py prepare-kitti --workspace workspaces/paper --revision
 
 已有四个官方object归档时，追加--archives /path/to/kitti-archives。
-协议固定400帧，评价保留627个车辆观测、264张有效图像和279410个激光点。
+协议固定400帧，排除DA官方米制验证序列，评价保留540个车辆观测、228张有效图像和253947个激光点。
 建议为工作目录预留约50 GB，完整原始归档另计。
 
 ## 训练、评价与汇总
 
-    python reproduce.py run all --workspace workspaces/paper --dry-run
-    python reproduce.py run all --workspace workspaces/paper
-    python reproduce.py tables --workspace workspaces/paper --output artifacts/new-tables
+    python reproduce.py run current --workspace workspaces/paper --dry-run
+    python reproduce.py run current --workspace workspaces/paper
+    python reproduce.py tables --revision --workspace workspaces/paper --output artifacts/new-tables
 
 流程依次执行：弱深度基线、教师、学生、真实数据缓存及重投影、弱基线适配、
-KITTI准备、DA先验与缓存、强基线训练、两类原图评价和主表汇总。
+DA先验与缓存、固定KITTI准备、DA直接形状训练、两类原图评价、四张主表汇总和示例图。
 模型、损失与指标复用原实验代码。种子为42、7、123，最初整图基线训练12轮，
-教师、学生与适配分支采用保存的15轮方案。原文件名B/D对应论文T₀/Tα。
+教师、学生与适配分支采用保存的15轮方案。原文件名B/D对应论文无角度／角度教师。
 
 可以选择阶段继续运行：
 
-    python reproduce.py run da-cache real-reproject-da da-train --workspace workspaces/paper
+    python reproduce.py run direct-prepare direct --workspace workspaces/paper
 
 弱训练阶段重复运行会重新训练，应从下一个未完成阶段继续。
 强分支会跳过新目录中已实际完成的训练。源码在工作目录中固定，新实验使用新目录。
 
-强训练实现还会生成匹配辅助对照与共享距离扩展，主表只取保持均值（a=0）的
+训练实现还会生成匹配辅助对照，主表只取保持均值（a=0）的
 四类学生与原基线。融合比例0.75/0.25。
 DA源码固定到a561b849ebae10a6f5ef49e26c83cbbcd36c71bf，官方权重检查SHA256。
 DA官方米制训练包含Scene18/Scene20，虚拟结果用于域内诊断，KITTI用于真实道路比较。
 
 ## 查看归档结果
 
-    python reproduce.py tables --output artifacts/reported-tables
+    python reproduce.py tables --revision --output artifacts/reported-tables
 
-不需数据集、GPU或PyTorch，输出论文已报告的两张表与CSV。
+不需数据集、GPU或PyTorch，输出论文已报告的三类KITTI指标与CSV。完整四张表的数据记录在runs/direct_v18。
 这用于查看保存的结果，完整训练复现使用前述流程。
-两项MAE先在每车有效参考位置上平均，再对实例等权平均，最后对三次训练求均值。
+三类MAE先在每车有效参考位置上计算，再对实例等权平均，最后对三次训练求均值并报告样本标准差。
 形状MAE在评分前分别对预测和真值去均值。
 
 ## RGB推理与检查
@@ -89,6 +88,7 @@ DA官方米制训练包含Scene18/Scene20，虚拟结果用于域内诊断，KIT
 
 输入只需RGB，输出比较图、整图先验与最终深度、车辆掩码、子网络中间结果和检查点哈希。
 默认关闭共享距离，残差在原图掩码内去均值，背景保留先验。可加--device cpu。
+两个学生直接预测去均值形状，以融合形状减去先验形状得到回填残差。
 推理不读取真值深度、角度或标定，不运行角度预测器和重投影器。
 自训练权重由训练命令生成，不作为Git对象提交。
 

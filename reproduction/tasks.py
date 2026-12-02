@@ -113,9 +113,16 @@ def weak_real():
           read("runs/height_aligned_v11/level/geometric_angles.json"))
     recipe.RUN, recipe.RoadData, recipe.RealData = root, height.RoadData, ReprojectedData
     for seed in SEEDS:
-        recipe.train(seed=seed, source="real", strength=.1, epochs=15,
-                     base_rate=.0003, distill=True, rays=False,
-                     initialize="B", angle_strength=.05)
+        for source in ("none", "vkitti", "real"):
+            current = (Path("runs/height_aligned_v11/level")
+                       if seed == 42 and source in ("none", "vkitti") else root)
+            current.mkdir(parents=True, exist_ok=True)
+            write(current / "geometric_angles.json",
+                  read("runs/height_aligned_v11/level/geometric_angles.json"))
+            recipe.RUN = current
+            recipe.train(seed=seed, source=source, strength=.1, epochs=15,
+                         base_rate=.0003, distill=True, rays=False,
+                         initialize="B", angle_strength=.05)
 
 
 def prepare_kitti():

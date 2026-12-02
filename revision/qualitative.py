@@ -92,6 +92,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--run-root", type=Path, default=Path("runs/residual_v17"))
     parser.add_argument("--refiner-root", type=Path)
+    parser.add_argument("--study-root", type=Path)
     args = parser.parse_args()
     row = selection(args.run_root)
     image = (DATA / f"kitti/training/image_2/{row['frame']}.png").resolve()
@@ -102,8 +103,11 @@ def main():
             command = [sys.executable, "-m", "reproduction.predict", "--prior",
                 "resnet18" if prior == "weak" else "da", "--image", str(image),
                 "--output", str(directory.resolve())]
-            if prior == "weak" and args.refiner_root is not None:
-                command += ["--refiner-root", str(args.refiner_root)]
+            if args.refiner_root is not None:
+                refiner = args.refiner_root if prior == "weak" else Path("runs/depth_anything_v14/strong_prior")
+                command += ["--refiner-root", str(refiner)]
+            if args.study_root is not None:
+                command += ["--study-root", str(args.study_root)]
             subprocess.run(command, check=True)
         metadata = read(directory / "inference.json")
         metadata["image"] = image.relative_to(Path.cwd()).as_posix()

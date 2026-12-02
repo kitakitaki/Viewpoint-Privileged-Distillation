@@ -1,0 +1,34 @@
+{
+  "parameterization": "centered(raw shape)",
+  "seeds": [
+    42,
+    7,
+    123
+  ],
+  "epochs": 15,
+  "initialization": "new direct-shape angle-free DA teacher",
+  "batch": 16,
+  "auxiliary_batch": 8,
+  "optimizer": "AdamW",
+  "primary_lr": 0.0003,
+  "auxiliary_lr": 0.0001,
+  "scheduler": "15-epoch cosine",
+  "distillation_geometry": 0.1,
+  "feature_affinity": 0.5,
+  "relative_shape": 0.1,
+  "angle_loss": 0.05,
+  "fusion": 0.25,
+  "selection": "Scene18 minimum including epoch0",
+  "shared_distance": false,
+  "source_hashes": {
+    "revision/direct_aux.py": "d4fb72534650650fb57a5963f05abf9c79f4433a015131edcc07bc6b49a4e781",
+    "scripts/ray_shape_v8.py": "cea98fae6b8fd9aae3aa8b0b2720f9c9f9d560ad36808c70436de9d16390e4b8",
+    "revision/train.py": "69801da190419c22e4e3651f3ca4a20a2aa0084111517920a5ed717e46bb3f5e",
+    "scripts/height_aligned_real_v11.py": "3abc4e4342330cb90927dc1e05a1ba9a8e535193867a96467a65165b72ff262d",
+    "scripts/angle_distill_v5.py": "a1b5e43daebcc0739ab2ee395110d80aabf1f527b1b8f9c56114bf1f582005bc",
+    "scripts/train_feature_distill_v5.py": "59fbf8cce1c024d660cc035d9cdf8f6e94841d0fe00780b2869d36bf4614a35d",
+    "scripts/train_shape_refiner_v2.py": "4dddede21bade79df63033090bab11deb9e46ecfd34815b2f7eeb4dbccd44eb8"
+  },
+  "training_cudnn_tf32": "True for original main auxiliary arms; False for raw/no-angle, matching reused weak controls",
+  "evaluation_cudnn_tf32": false
+}

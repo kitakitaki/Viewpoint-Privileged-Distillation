@@ -1,0 +1,24 @@
+{
+  "seed": 7,
+  "source": "real",
+  "strength": 0.1,
+  "epochs": 15,
+  "initial": "workspaces\\direct_v18\\runs\\direct_v18\\da\\teacher_B_seed7\\best.pt",
+  "primary_observations": 3382,
+  "auxiliary_observations": 466,
+  "validation_observations": 995,
+  "base_rate": 0.0003,
+  "ray_rate": 0.0001,
+  "shared": false,
+  "distill": true,
+  "rays": false,
+  "initialize": "B",
+  "angle_strength": 0,
+  "distillation_teacher": "B",
+  "checkpoint_selection": "lowest Scene18 validation shape MAE, including epoch 0",
+  "sealed": "Scene20 test and 15-deg-right until selection",
+  "baseline": {
+    "shape_mae_m": 0.24557124019867213,
+    "gradient_loss_m": 0.03112758636947662
+  }
+}

@@ -33,7 +33,7 @@ BODY_PT = 9  # Chinese 小五号; 12 CSS pixels at 96 dpi.
 TITLE_PT = BODY_PT
 LATIN = "Times New Roman"
 CHINESE = "SimSun"
-SYMBOL = re.compile(r"C_M|T_D|S_D|S_R|r_i|s_i|a_i|D0")
+SYMBOL = re.compile(r"C_M|T_D|S_D|S_R|q_i|r_i|s_i|a_i|D0")
 CJK = re.compile(r"([\u2e80-\ua4cf\uf900-\ufaff\uff00-\uffef]+)")
 COLORS = dict(text="#202d3c", line="#647488", frame="#d8e1e8", panel="#f7f9fb",
               frozen="#40799d", student="#2c8479", train="#be783f", loss="#816c9e",
@@ -138,7 +138,7 @@ def assets():
                 instances=Image.fromarray(np.rint(overlay).astype("uint8")),
                 crop=Image.fromarray(sample["rgb"]), mask=Image.fromarray(np.uint8(mask)*255),
                 crop_prior=heatmap(sample["prior_depth_m"],masked=True),
-                residual=heatmap(sample["shape_residual_m"],signed=True,masked=True))
+                residual=heatmap(sample["student_shape_m"],signed=True,masked=True))
 
 
 class Diagram:
@@ -364,7 +364,7 @@ def detail(language,images):
     d.image("residual",images["residual"],159,24,16,16)
     d.arrow([(150,31),(159,31)],"student",source="feature8",target="residual")
     d.text(155,27,"1 × 1")
-    d.text(167,45,"C_M(r_i)")
+    d.text(167,45,"C_M(q_i)")
     d.highlight(82.8,45.8,9.6,8.4)
     d.highlight(97.8,39.8,9.6,10.4)
     d.text(40,61,"affinity")

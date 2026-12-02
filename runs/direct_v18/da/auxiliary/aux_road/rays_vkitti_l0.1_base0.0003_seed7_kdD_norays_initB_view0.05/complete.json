@@ -1,0 +1,7 @@
+{
+  "tag": "rays_vkitti_l0.1_base0.0003_seed7_kdD_norays_initB_view0.05",
+  "seed": 7,
+  "source": "vkitti",
+  "initial_shape_mae_m": 0.24556568877106935,
+  "best_shape_mae_m": 0.1650660129947279
+}

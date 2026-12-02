@@ -12,7 +12,7 @@ We refine visible vehicle depth within instance masks. Observation angles guide
 teachers during training; deployed students use RGB, a depth prior and vehicle
 masks. We study an ImageNet-initialized ResNet-18 depth baseline and the official
 Depth Anything V2 outdoor metric Base prior, with optional 3DRealCar RGB-D transfer.
-Both prior routes use the same additive residual shape parameterization.
+Both prior routes directly predict centered vehicle depth shape with the same refiner and core training recipe.
 
 ## Quick start: inspect the reported results
 
@@ -28,23 +28,24 @@ follow the pipeline below.
 | Method | ResNet-18 KITTI shape MAE/m | DA-V2 Base KITTI shape MAE/m |
 |---|---:|---:|
 | Prior only | 1.4161 | 1.3207 |
-| Direct supervision | 0.3787 ± 0.0067 | 0.4126 ± 0.0092 |
-| Angle-free teacher distillation | 0.3850 ± 0.0114 | 0.4110 ± 0.0052 |
-| Angle teacher distillation | 0.3776 ± 0.0076 | 0.4146 ± 0.0101 |
-| Angle + reprojected 3DRealCar | 0.3751 ± 0.0075 | 0.4103 ± 0.0080 |
+| Direct supervision | 0.3515 ± 0.0083 | 0.4031 ± 0.0031 |
+| Angle-free teacher distillation | 0.3512 ± 0.0058 | 0.4091 ± 0.0055 |
+| Angle teacher distillation | 0.3472 ± 0.0050 | 0.4008 ± 0.0042 |
+| Angle + reprojected 3DRealCar | 0.3426 ± 0.0037 | 0.3961 ± 0.0054 |
 
 These are native-image, vehicle-equal means ± sample SD over three refiner seeds
 on the same **540 observations / 228 images** from a fixed 400-image evaluation set.
 All released DA metric-validation drives are excluded. Both datasets use the
 same frozen Mask R-CNN input source;
 Scene20 additionally compares GT/predicted masks on paired observations.
-The ResNet-18 angle-only mean gain is 0.29%; its paired seed interval includes zero.
-Reprojected real data improves all three weak-prior seeds. The DA no-angle-label real-data
-control reaches 0.4089 ± 0.0046 m. Absolute and mean-depth errors are reported
-separately. See [the complete residual study](runs/residual_v17/README_中文.md),
-[metrics and intervals](runs/residual_v17/paper_tables.json),
-[per-seed CSV](runs/residual_v17/per_seed_metrics.csv) and
-[matched training details](docs/reproduction/MATCHED_RESIDUAL.md).
+Standalone angle distillation lowers mean shape error by 1.21% for ResNet-18
+and 0.57% for DA. Both angle students improve over their angle-free distilled
+controls in all three seeds. Reprojected real data and removal of angle labels
+are compared separately in the complete study. Absolute and mean-depth errors
+are also reported. See [the full report](runs/direct_v18/README_中文.md),
+[metrics and paired intervals](runs/direct_v18/paper_tables.json),
+[per-seed CSV](runs/direct_v18/per_seed_metrics.csv) and
+[matched training details](docs/reproduction/DIRECT_SHAPE.md).
 
 ## Install
 
@@ -76,7 +77,7 @@ Obtain the official datasets and prepare their fixed selections:
 Dataset links, archive names, storage and stage inputs/outputs are documented in
 the [reproduction guide](docs/reproduction/REPRODUCE.md).
 The 3DRealCar command uses the HQ200 archive downloaded through the authors' portal.
-The revision stage fetches the audited KITTI cohort automatically. To reuse local
+The direct-prepare stage fetches the fixed KITTI cohort automatically. To reuse local
 object archives, prepare it first with:
 
     python reproduce.py prepare-kitti --workspace workspaces/paper --revision --archives /path/to/kitti-archives
@@ -93,8 +94,8 @@ evaluates the audited cohort and generates all four paper tables.
 Seeds are 42, 7 and 123. The original full-image depth prior trains for 12 epochs;
 teacher/student/adaptation stages use the recorded 15-epoch recipes.
 For individual stages and resume behavior, see the full guide.
-The run-all recipe and table replay without --revision retain the earlier protocol
-for provenance. The current recipe skips its superseded KITTI evaluations.
+Use run current for the paper recipe. Individual historical stages and table
+replay without --revision remain available for provenance.
 
 ## Inference
 
@@ -119,7 +120,8 @@ Refiner weights are produced by the training stages and are not included as Git 
 | runs/ | Recorded metrics, derived geometry annotations, protocols and frozen sources |
 | runs/paper_consolidation/ | Archived pre-audit tables and original per-vehicle weak-prior results |
 | runs/revision_v15/ | Revised main tables, 540-car cohort, mask controls and per-seed records |
-| runs/residual_v17/ | Current matched-residual models, metrics, teacher evidence and paired comparisons |
+| runs/direct_v18/ | Current direct-shape models, metrics, teacher evidence, protocols and paired comparisons |
+| runs/residual_v17/ | Archived residual study with original results and frozen sources |
 | third_party/depth_anything_v2/ | Pinned official metric-depth implementation and upstream license |
 | tests/ | Lightweight packaging and selection checks |
 | manuscript/ | English and Chinese sources, figures and reading copies |

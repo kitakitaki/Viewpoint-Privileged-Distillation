@@ -60,14 +60,15 @@ class ReproductionTest(unittest.TestCase):
     def test_table_replay_uses_recorded_native_scores(self):
         with tempfile.TemporaryDirectory() as directory:
             with contextlib.redirect_stdout(io.StringIO()):
-                tables(REPO, directory)
-            with (Path(directory) / "paper_tables.csv").open(newline="", encoding="utf-8") as stream:
+                tables(REPO, directory, revision=True)
+            with (Path(directory) / "audited_kitti_tables.csv").open(newline="", encoding="utf-8") as stream:
                 rows = list(csv.DictReader(stream))
-            self.assertEqual(len(rows), 10)
-            values = {row["prior"]: float(row["KITTI_shape_m"])
-                      for row in rows if row["method"] == "Talpha + 3DRealCar"}
-            self.assertAlmostEqual(values["resnet18"], .32562853657514806)
-            self.assertAlmostEqual(values["da"], .3961637363198825)
+            self.assertEqual(len(rows), 30)
+            values = {(row["prior"], row["method"]): float(row["mean_m"])
+                      for row in rows if row["metric"] == "shape_mae_m"}
+            self.assertAlmostEqual(values["weak", "real"], .34263238503471866)
+            self.assertAlmostEqual(values["da", "angle"], .40076346950017155)
+            self.assertTrue(all(row["sample_sd_m"] for row in rows if row["method"] != "base"))
 
 
 if __name__ == "__main__":

@@ -17,6 +17,7 @@ from torchvision.models.detection import maskrcnn_resnet50_fpn, MaskRCNN_ResNet5
 from cache_v3_priors import crop, square
 from depth_anything_v14 import load_depth
 from strong_prior_network_v14 import DeployedResidualShapeNet
+from predict_angle_student_v5 import DeployedStudent
 from train_depth_baseline import DepthNet
 from train_two_dataset_v3 import centre
 from reproduction.workspace import write
@@ -36,6 +37,23 @@ def residual_student(kind, seed, device, root=None):
     return model.to(device).eval(), checkpoint
 
 
+def shape_student(prior, kind, seed, device, study):
+    if prior == "resnet18":
+        checkpoint = (Path(f"runs/angle_distill_v5/student_warpD_f0.5_l0.1_seed{seed}_initB_flip/best.pt")
+            if kind == "studentD" else Path(f"runs/reprojected_real_v12/rays_real_l0.1_base0.0003_seed{seed}_kdD_norays_initB_view0.05/best.pt"))
+    elif kind == "studentD":
+        checkpoint = study / f"da/student_warpD_f0.5_l0.1_seed{seed}_initB_flip/best.pt"
+    else:
+        import json
+        index = json.loads((study / "auxiliary_index.json").read_text(encoding="utf-8"))
+        checkpoint = Path(index[str(seed)]["real"])
+    state = dict(torch.load(checkpoint, map_location="cpu", weights_only=False)["model"])
+    state["e0.0.weight"] = state["e0.0.weight"][:, :5].contiguous()
+    model = DeployedStudent()
+    model.load_state_dict(state)
+    return model.to(device).eval(), checkpoint
+
+
 @torch.no_grad()
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
@@ -46,7 +64,12 @@ def main():
     parser.add_argument("--device", default="cuda", choices=["cuda", "cpu"])
     parser.add_argument("--refiner-root", type=Path,
                         help="Directory containing the selected residual student checkpoints")
+    parser.add_argument("--study-root", type=Path,
+                        help="Directory containing the direct-shape study and auxiliary index")
     args = parser.parse_args()
+    study = args.study_root or Path("runs/direct_v18")
+    direct_shape = args.study_root is not None or (
+        args.refiner_root is None and (study / "paper_tables.json").exists())
     torch.set_num_threads(4)
     torch.backends.cudnn.allow_tf32 = False
     rgb = np.asarray(Image.open(args.image).convert("RGB"))
@@ -59,9 +82,13 @@ def main():
         prior = F.interpolate(depth(F.interpolate(image[None], size=(192, 640),
                     mode="bilinear", align_corners=False)), size=rgb.shape[:2],
                     mode="bilinear", align_corners=False)[0, 0].cpu().numpy()
-        refiner_root = args.refiner_root or Path("runs/residual_v17/weak")
-        base_model, base_path = residual_student("studentD", args.seed, args.device, refiner_root)
-        real_model, real_path = residual_student("aux_real", args.seed, args.device, refiner_root)
+        if direct_shape:
+            base_model, base_path = shape_student(args.prior, "studentD", args.seed, args.device, study)
+            real_model, real_path = shape_student(args.prior, "aux_real", args.seed, args.device, study)
+        else:
+            refiner_root = args.refiner_root or Path("runs/residual_v17/weak")
+            base_model, base_path = residual_student("studentD", args.seed, args.device, refiner_root)
+            real_model, real_path = residual_student("aux_real", args.seed, args.device, refiner_root)
         base, real = base_model.shape_forward, real_model.shape_forward
         checkpoints += [checkpoint, base_path, real_path]
     else:
@@ -70,8 +97,12 @@ def main():
         predicted = depth(tensor.to(args.device))
         prior = F.interpolate(predicted[:, None], shape, mode="bilinear",
                               align_corners=True)[0, 0].cpu().numpy()
-        base_model, base_path = residual_student("studentD", args.seed, args.device, args.refiner_root)
-        real_model, real_path = residual_student("aux_real", args.seed, args.device, args.refiner_root)
+        if direct_shape:
+            base_model, base_path = shape_student(args.prior, "studentD", args.seed, args.device, study)
+            real_model, real_path = shape_student(args.prior, "aux_real", args.seed, args.device, study)
+        else:
+            base_model, base_path = residual_student("studentD", args.seed, args.device, args.refiner_root)
+            real_model, real_path = residual_student("aux_real", args.seed, args.device, args.refiner_root)
         base, real = base_model.shape_forward, real_model.shape_forward
         checkpoints += [Path("data/pretrained/depth_anything_v2/depth_anything_v2_metric_vkitti_vitb.pth"),
                         base_path, real_path]
@@ -123,7 +154,7 @@ def main():
         image=str(args.image), prior=args.prior, seed=args.seed, vehicles=vehicles,
         mean_mode="preserve_mean", shared_distance_module=False,
         angle_input=False, angle_network=False, ground_truth_read=False,
-        parameterization="centered(prior)+centered(raw residual)",
+        parameterization="centered(raw shape)" if direct_shape else "centered(prior)+centered(raw residual)",
         background_unchanged=True, coefficient=.25,
         checkpoints={str(p): hashlib.sha256(p.read_bytes()).hexdigest() for p in checkpoints},
     ))

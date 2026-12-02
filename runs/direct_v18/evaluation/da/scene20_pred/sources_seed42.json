@@ -1,0 +1,4 @@
+{
+  "runs/direct_v18/da/auxiliary/real/rays_real_l0.1_base0.0003_seed42_kdD_norays_initB_view0.05/best.pt": "b3e3680f20f98e738ac9898e3b6ce152403e9d2941d99d7ecb27ae6c2ff33081",
+  "runs/direct_v18/da/student_warpD_f0.5_l0.1_seed42_initB_flip/best.pt": "e04bbee3bb7b1c3104bc304bb0d09f3aca84d532de9e61b440ace18b549cab22"
+}

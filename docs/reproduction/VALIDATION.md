@@ -1,6 +1,38 @@
 # Reproduction and audited-experiment validation
 
-## Matched residual study: 2026-12-02
+## Current direct-shape study: 2026-12-02
+
+- Completed thirty DA refiner runs: paired teachers, directly supervised and two
+  distilled students, plus five auxiliary settings, each with three seeds and
+  fifteen epochs. The weak-prior route reuses its original direct-shape models.
+  Both routes use the same original core recipe and centered-shape output.
+- Adoption was determined on Scene18 before new KITTI scores were opened. The
+  nine DA student validation scores all decreased; their macro mean changed
+  from 0.190248 to 0.160017 m. Core learning rate is constant; auxiliary branches
+  retain their recorded cosine schedule and arithmetic settings.
+- Native KITTI evaluation and both paired Scene20 mask conditions are complete.
+  All 102 raw metric-file hashes survive export from the Git index. Fifteen
+  frozen training-source snapshots, four fixed annotations, the twenty-four
+  reused weak checkpoints and thirty new DA checkpoints were checked locally.
+- The clean staged checkout passes all five packaging tests, current-table
+  replay, independent workspace initialization and the full current-recipe dry
+  run in a standard-library-only environment. No model weights are Git objects.
+- Synthetic forward/backward checks pass in that clean workspace. Five-channel
+  deployment matches angle-free seven-channel inference after a nonzero output
+  update; historical residual inference remains compatible.
+- Refreshed DA inference on KITTI frame 000107 preserves the background exactly.
+  The matching weak illustration reuses verified source weights. Both examples
+  use the same frame, instance and masks, with fixed before/after color scales.
+- Bilingual checks match sixteen numbered equations, seven unnumbered displays,
+  110 numeric table cells, five figures and eleven references. Both eight-page
+  PDFs compile without warnings, match their current source hashes and were
+  rendered for visual inspection. Chinese Fig. 4 is at the lower left of page 7,
+  with Fig. 5 at the upper right.
+- Results, paired uncertainty, per-seed CSV, teacher evidence, checkpoint hashes,
+  source snapshots and the Chinese report are under `runs/direct_v18`.
+  Training and inference instructions are in `DIRECT_SHAPE.md`.
+
+## Archived matched residual study: 2026-12-02
 
 - Completed thirty new ResNet-18-prior refiner runs: paired teachers, direct and
   two distilled students, plus five auxiliary settings, each with three seeds

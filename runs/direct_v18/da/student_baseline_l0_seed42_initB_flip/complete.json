@@ -1,0 +1,10 @@
+{
+  "tag": "student_baseline_l0_seed42_initB_flip",
+  "kind": "baseline",
+  "strength": 0.0,
+  "seed": 42,
+  "warm_start": false,
+  "initialize": "B",
+  "augment": true,
+  "best_validation_shape_mae_m": 0.16068162866049077
+}

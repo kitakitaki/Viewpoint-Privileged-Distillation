@@ -1,0 +1,6 @@
+{
+  "frame": "000107",
+  "target_object_id": 1,
+  "target_mask_pixels": 13432,
+  "selection": "first numerical frame with at least2 eligible cars and largest predicted mask>=10000; no depth metric used"
+}

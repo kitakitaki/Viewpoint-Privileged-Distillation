@@ -1,0 +1,13 @@
+{
+  "parameterization": "centered(raw shape)",
+  "sources": {
+    "scripts/predict_angle_student_v5.py": "ba46db64f31fa7787bcb9b549a4a2c571a13ce239008ee633f6ed51b0b302eb1",
+    "revision/evaluate.py": "5598db9153d67f2d704728f80ba7b944ec17187f9ac253a89b0daacd679a09ec",
+    "revision/direct_score.py": "ba899f1e06fb6ec012e0f6d1ec7d333e6f1bbe392f2f271fe6c22bb871d38b48",
+    "revision/direct_report.py": "d872c027d9896ae793be4bfe1afbe461aa1268f8af2596055392892127665cd6"
+  },
+  "native_reference_pixels_unchanged": true,
+  "cudnn_tf32": false,
+  "deployment_input_channels": 5,
+  "ground_truth_used_as_model_input": false
+}

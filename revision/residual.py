@@ -156,7 +156,7 @@ def score(root, methods):
                 shutil.copyfile(original, target)
 
 
-def report(root, phase):
+def report(root, phase, *, parameterization=None, title="残差参数化", description=None):
     methods = CORE if phase == "core" else evaluate.ALL
     mapping = {r["frame"]: r["drive"] for r in read(REFERENCE / "kitti_mapping_audit.json")["new_rows"]}
     results, comparisons, sources, records = {}, {}, {}, {}
@@ -200,11 +200,11 @@ def report(root, phase):
             comparisons[prior][condition] = {a+"_to_"+b: paired(records[prior, condition][a], records[prior, condition][b], groups) for a,b in pairs}
     payload = dict(schema_version=3, results=results, comparisons=comparisons, sources=sources,
                    seeds=list(SEEDS), metrics=list(METRICS), fusion=.25, shared_distance=False,
-                   parameterization="centered(prior)+centered(raw residual) for both priors",
+                   parameterization=parameterization or "centered(prior)+centered(raw residual) for both priors",
                    protocol_sha256=sha256(root / "protocol.json"), phase=phase)
     write(root / ("core_report.json" if phase == "core" else "paper_tables.json"), payload)
-    lines = ["# 残差参数化："+("核心配对结果" if phase == "core" else "完整结果"), "",
-             "两条路线均输出残差；固定基础深度、掩码、参考像素、融合比例及Scene18检查点选择。", "",
+    lines = ["# "+title+"："+("核心配对结果" if phase == "core" else "完整结果"), "",
+             description or "两条路线均输出残差；固定基础深度、掩码、参考像素、融合比例及Scene18检查点选择。", "",
              "| 方法 | ResNet-18形状MAE/m | DA形状MAE/m |", "|---|---:|---:|"]
     for method in methods:
         cells = []

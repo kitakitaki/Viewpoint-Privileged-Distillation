@@ -1,0 +1,61 @@
+{
+  "image": "data/revision_v15/kitti/training/image_2/000107.png",
+  "prior": "resnet18",
+  "seed": 42,
+  "vehicles": [
+    {
+      "id": 1,
+      "score": 0.9969678521156311,
+      "box": [
+        709,
+        137,
+        930,
+        357
+      ]
+    },
+    {
+      "id": 2,
+      "score": 0.9951016306877136,
+      "box": [
+        769,
+        30,
+        1280,
+        541
+      ]
+    },
+    {
+      "id": 3,
+      "score": 0.9830422401428223,
+      "box": [
+        679,
+        165,
+        781,
+        268
+      ]
+    },
+    {
+      "id": 4,
+      "score": 0.978179931640625,
+      "box": [
+        462,
+        163,
+        552,
+        253
+      ]
+    }
+  ],
+  "mean_mode": "preserve_mean",
+  "shared_distance_module": false,
+  "angle_input": false,
+  "angle_network": false,
+  "ground_truth_read": false,
+  "background_unchanged": true,
+  "coefficient": 0.25,
+  "checkpoints": {
+    "runs/depth_baseline_v1/best.pt": "a14b7db6c1274e19fa51a6267f54ade073c18128de41f8ef09abc4be5b937944",
+    "runs/angle_distill_v5/student_warpD_f0.5_l0.1_seed42_initB_flip/best.pt": "747f3d314b2ec0bfa40e508a0765a603a448fb4e73d4f63d94e1de530b083119",
+    "runs/reprojected_real_v12/rays_real_l0.1_base0.0003_seed42_kdD_norays_initB_view0.05/best.pt": "93fc9d1fda7115839a52ac5af979d33c68062c533716cc1f54bfd904c859c28e"
+  },
+  "parameterization": "centered(raw shape)",
+  "reused_inference_source_sha256": "d9d4dd4d8e601b863304dd3ce9bc4d240788e1a3783ae940618f8700ba953215"
+}

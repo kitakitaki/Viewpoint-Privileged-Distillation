@@ -1,0 +1,6 @@
+{
+  "shared_rgb_masks_angles_and_reference_shapes": true,
+  "maximum_centered_target_difference_m": 3.814697265625e-06,
+  "train_crops": 3382,
+  "validation_crops": 995
+}

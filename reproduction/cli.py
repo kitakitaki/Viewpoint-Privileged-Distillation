@@ -36,7 +36,13 @@ STAGES = {
     "tables": [("scripts/collect_concise_paper_tables.py",)],
     "revision": [("revision/run.py",)],
     "residual": [("-m", "revision.residual"), ("-m", "revision.residual_evidence"),
-                 ("-m", "revision.qualitative")],
+                 ("-m", "revision.qualitative", "--refiner-root", "runs/residual_v17/weak")],
+    "direct-prepare": [("-m", "revision.direct_prepare")],
+    "direct": [("-m", "revision.direct", "--stage", "core"),
+               ("-m", "revision.direct_aux"), ("-m", "revision.direct_score"),
+               ("-m", "revision.direct_report"), ("-m", "revision.tables"),
+               ("-m", "revision.qualitative", "--run-root", "runs/direct_v18",
+                "--study-root", "runs/direct_v18")],
 }
 
 
@@ -86,7 +92,9 @@ def tables(source, output, revision=False):
 
 
 def revised_tables(source, output):
-    current = Path(source) / "runs/residual_v17/paper_tables.json"
+    current = Path(source) / "runs/direct_v18/paper_tables.json"
+    if not current.exists():
+        current = Path(source) / "runs/residual_v17/paper_tables.json"
     if not current.exists():
         current = Path(source) / "runs/review_v16/paper_tables.json"
     data = read(current if current.exists() else Path(source) / "runs/revision_v15/paper_tables.json")
@@ -166,8 +174,9 @@ def main():
     elif args.command == "run":
         stages = list(STAGES) if args.stages == ["all"] else args.stages
         if stages == ["current"]:
-            legacy_evaluation = {"kitti", "kitti-priors", "da-evaluate", "weak-evaluate", "tables"}
-            stages = [stage for stage in STAGES if stage not in legacy_evaluation]
+            stages = ["weak-prior", "weak-teachers", "weak-students", "real-cache",
+                      "real-reproject-weak", "weak-real", "da-setup", "da-cache",
+                      "real-reproject-da", "direct-prepare", "direct"]
         run(stages, args.workspace, args.dry_run)
     elif args.command == "tables":
         tables(args.workspace.resolve() if args.workspace else REPO, args.output, args.revision)

@@ -24,7 +24,9 @@ def table(caption, label, header, rows, columns):
 
 
 def main():
-    current = Path("runs/residual_v17/paper_tables.json")
+    current = Path("runs/direct_v18/paper_tables.json")
+    if not current.exists():
+        current = Path("runs/residual_v17/paper_tables.json")
     if not current.exists():
         current = Path("runs/review_v16/paper_tables.json")
     record = read(current if current.exists() else RUN / "paper_tables.json")

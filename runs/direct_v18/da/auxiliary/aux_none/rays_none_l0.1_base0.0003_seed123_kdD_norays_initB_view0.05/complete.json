@@ -1,0 +1,7 @@
+{
+  "tag": "rays_none_l0.1_base0.0003_seed123_kdD_norays_initB_view0.05",
+  "seed": 123,
+  "source": "none",
+  "initial_shape_mae_m": 0.24157132723897545,
+  "best_shape_mae_m": 0.16018074576803787
+}

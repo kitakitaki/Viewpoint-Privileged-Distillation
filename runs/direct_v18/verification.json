@@ -1,0 +1,7 @@
+{
+  "frozen_training_snapshots_verified": 15,
+  "fixed_annotation_hashes_verified": 4,
+  "frozen_weak_checkpoints_verified": 24,
+  "completed_da_models": 30,
+  "scored_da_checkpoint_hashes_verified": true
+}
