@@ -666,10 +666,9 @@ masks support KITTI real-road evaluation and Scene20 dense shape/mask comparison
 Angle distillation reduces ResNet-18 shape MAE from
 0.3515 to 0.3472 m (1.21\%); DA improves from 0.4031 to 0.4008 m (0.57\%).
 Both lower shape MAE versus angle-free distillation in every seed. Reprojected-real
-adaptation gives 0.3413/0.3936 m. These results show that viewpoint-privileged
-distillation improves instance depth shape, with greater gains on the weaker
-prior. Joint multiview/road supervision also improves instance depth-shape
-prediction.
+adaptation gives 0.3413/0.3936 m. Under the evaluated settings, viewpoint-privileged distillation lowers
+mean instance depth-shape error, with larger average gains on the weaker prior.
+Joint multiview/road supervision further lowers mean shape error.
 
 \begin{thebibliography}{99}
 \bibitem{eigen2014depth}

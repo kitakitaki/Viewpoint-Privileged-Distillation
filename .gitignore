@@ -120,3 +120,11 @@ token.json
 /runs/paper_consolidation/qualitative/
 /runs/paper_consolidation/experiments_*.tex
 /runs/paper_consolidation/revise_manuscripts.py
+
+# Reference downloads and author-only writing templates (retained locally).
+/references/*.pdf
+/references/vkitti2_examples/*.jpg
+/references/vkitti2_examples/*.png
+!/references/vkitti2_examples/angle_distribution_visible.png
+/templates/
+/weights/

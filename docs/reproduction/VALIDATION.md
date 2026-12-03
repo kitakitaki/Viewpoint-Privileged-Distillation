@@ -1,5 +1,25 @@
 # Reproduction and audited-experiment validation
 
+## Final inference-weight release: 2026-12-03
+
+- Exported the paper's six S_D/S_R pairs (two priors, three seeds) plus the
+  trained ResNet-18 prior. All 13 files contain model tensors only and load with
+  `weights_only=True`. Five-channel deployment and seven-channel angle-free
+  training outputs agree exactly on the export check (maximum difference 0.0).
+- The extracted ZIP bundles run through `reproduce.py infer --weights` in a clean
+  inference tree without training runs or datasets. On RGB frame 000107, both
+  routes exactly match the existing pipeline's prior/final arrays and masks
+  (maximum pixel difference 0.0), with eta=0.37/0.44 and unchanged background.
+- Eight standard-library packaging/release tests pass, including bundle selection,
+  wrong-prior rejection and damaged-download detection. All source and export
+  checksums are in `docs/releases/v1.0.0.json` and each bundle's manifest.
+- Binary checkpoints are distributed through GitHub Releases, not Git history.
+  The original code uses MIT; trained parameters have a separate noncommercial
+  license. Third-party components retain their licenses. Reference downloads and
+  obsolete writing templates are excluded from the current source tree; local
+  copies remain available.
+
+
 ## Vehicle and full-image metrics: 2026-12-03
 
 - Rescored all eight refiners/controls and the fixed prior for both routes on

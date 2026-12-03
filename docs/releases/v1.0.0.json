@@ -1,0 +1,225 @@
+{
+  "tag": "v1.0.0",
+  "release_url": "https://github.com/kitakitaki/Viewpoint-Privileged-Distillation/releases/tag/v1.0.0",
+  "created_on": "2026-12-03",
+  "assets": [
+    {
+      "name": "vpd-resnet18-v1.0.0.zip",
+      "bytes": 79157501,
+      "sha256": "9df0a024b5b22067b6f84c4453712f5801a0d49bfe09e0a19b6fa209e2058ea5",
+      "manifest": {
+        "schema_version": 1,
+        "release_tag": "v1.0.0",
+        "prior": "resnet18",
+        "seeds": [
+          42,
+          7,
+          123
+        ],
+        "fusion_weight_real": 0.37,
+        "input_channels": [
+          "R",
+          "G",
+          "B",
+          "prior_depth_m/80",
+          "vehicle_mask"
+        ],
+        "parameterization": "centered(raw shape)",
+        "shared_distance": false,
+        "paper_record_sha256": "f9041e81001981e7b1e03fe42c374a3fbdc0ce299a87de59f2c7d29c427a4f8a",
+        "weights_license": "CC-BY-NC-SA-3.0",
+        "models": {
+          "42": {
+            "student": "student_seed42.pt",
+            "real": "real_seed42.pt"
+          },
+          "7": {
+            "student": "student_seed7.pt",
+            "real": "real_seed7.pt"
+          },
+          "123": {
+            "student": "student_seed123.pt",
+            "real": "real_seed123.pt"
+          }
+        },
+        "files": {
+          "student_seed42.pt": {
+            "sha256": "9a0abdb556689d6f1c75b87afdaa7e6bc4ae5f95c96d5c0a2b8fe9c2f66af100",
+            "bytes": 4671652,
+            "original_checkpoint": "runs/angle_distill_v5/student_warpD_f0.5_l0.1_seed42_initB_flip/best.pt",
+            "original_sha256": "747f3d314b2ec0bfa40e508a0765a603a448fb4e73d4f63d94e1de530b083119",
+            "input_channels": 5,
+            "export_max_difference_m": 0.0
+          },
+          "real_seed42.pt": {
+            "sha256": "a96ed39d2a8bd7246b850964c1c2693b248aff5e4bd945b1172064bae7304a55",
+            "bytes": 4671588,
+            "original_checkpoint": "runs/reprojected_real_v12/rays_real_l0.1_base0.0003_seed42_kdD_norays_initB_view0.05/best.pt",
+            "original_sha256": "93fc9d1fda7115839a52ac5af979d33c68062c533716cc1f54bfd904c859c28e",
+            "input_channels": 5,
+            "export_max_difference_m": 0.0
+          },
+          "student_seed7.pt": {
+            "sha256": "16fa9899bd55fc93c5e84a22d8da2064616ee32d798e3eacb6d9905c4cc9b365",
+            "bytes": 4671652,
+            "original_checkpoint": "runs/angle_distill_v5/student_warpD_f0.5_l0.1_seed7_initB_flip/best.pt",
+            "original_sha256": "0514cdf304e02b8e13bdc33a2719cf117e326e951101c799b03f4081ff53dd57",
+            "input_channels": 5,
+            "export_max_difference_m": 0.0
+          },
+          "real_seed7.pt": {
+            "sha256": "b1fe3a38ed8735d8580275f7943f8fdbdd02ff3683dd07927474f6e39f89f160",
+            "bytes": 4671588,
+            "original_checkpoint": "runs/reprojected_real_v12/rays_real_l0.1_base0.0003_seed7_kdD_norays_initB_view0.05/best.pt",
+            "original_sha256": "b708d4132f0c32b6e75fab3618bb3430487b6085aa2138c1d2403c8392c18baa",
+            "input_channels": 5,
+            "export_max_difference_m": 0.0
+          },
+          "student_seed123.pt": {
+            "sha256": "ca8d4ea92d1c2f95e8cd529c1857413698de0f655990e5659f36349338dbd01f",
+            "bytes": 4671652,
+            "original_checkpoint": "runs/angle_distill_v5/student_warpD_f0.5_l0.1_seed123_initB_flip/best.pt",
+            "original_sha256": "dcc427711b219e08b7ddbb99fd3e6c1e9e2e8125a60bb487d56fd8c001f6156e",
+            "input_channels": 5,
+            "export_max_difference_m": 0.0
+          },
+          "real_seed123.pt": {
+            "sha256": "655dff1f397538a601ae8127ae65d2520f6ea4234d5b43be9006a72e0d8799a8",
+            "bytes": 4671588,
+            "original_checkpoint": "runs/reprojected_real_v12/rays_real_l0.1_base0.0003_seed123_kdD_norays_initB_view0.05/best.pt",
+            "original_sha256": "b6d715419539803ab2d20a94509630e218014418a11a2c35236a09cc6f719f6b",
+            "input_channels": 5,
+            "export_max_difference_m": 0.0
+          },
+          "depth_prior.pt": {
+            "sha256": "76d3473f9d17bafd39311532b039ad2c5ca8b67030b7d7b99ac3b880bb3066a1",
+            "bytes": 57380954,
+            "original_checkpoint": "runs/depth_baseline_v1/best.pt",
+            "original_sha256": "a14b7db6c1274e19fa51a6267f54ade073c18128de41f8ef09abc4be5b937944",
+            "input_channels": 3,
+            "export_max_difference_m": 0.0
+          }
+        },
+        "depth_prior": "depth_prior.pt"
+      }
+    },
+    {
+      "name": "vpd-da-v1.0.0.zip",
+      "bytes": 25975747,
+      "sha256": "e042598815f363e0bcf54a5020bddbbe7ccc3aeab2a8c1e8e397f24c7fd1e035",
+      "manifest": {
+        "schema_version": 1,
+        "release_tag": "v1.0.0",
+        "prior": "da",
+        "seeds": [
+          42,
+          7,
+          123
+        ],
+        "fusion_weight_real": 0.44,
+        "input_channels": [
+          "R",
+          "G",
+          "B",
+          "prior_depth_m/80",
+          "vehicle_mask"
+        ],
+        "parameterization": "centered(raw shape)",
+        "shared_distance": false,
+        "paper_record_sha256": "f9041e81001981e7b1e03fe42c374a3fbdc0ce299a87de59f2c7d29c427a4f8a",
+        "weights_license": "CC-BY-NC-SA-3.0",
+        "models": {
+          "42": {
+            "student": "student_seed42.pt",
+            "real": "real_seed42.pt"
+          },
+          "7": {
+            "student": "student_seed7.pt",
+            "real": "real_seed7.pt"
+          },
+          "123": {
+            "student": "student_seed123.pt",
+            "real": "real_seed123.pt"
+          }
+        },
+        "files": {
+          "student_seed42.pt": {
+            "sha256": "9bf5e1b76d430e75afe5fcfb0ff1525b3ecee19e7c5f647416e677da9102a31c",
+            "bytes": 4671652,
+            "original_checkpoint": "runs/direct_v18/da/student_warpD_f0.5_l0.1_seed42_initB_flip/best.pt",
+            "original_sha256": "e04bbee3bb7b1c3104bc304bb0d09f3aca84d532de9e61b440ace18b549cab22",
+            "input_channels": 5,
+            "export_max_difference_m": 0.0
+          },
+          "real_seed42.pt": {
+            "sha256": "205eab60c23cc240020d207f3cf3e33c0da12fd5499f48e25fba6597860740f5",
+            "bytes": 4671588,
+            "original_checkpoint": "runs/direct_v18/da/auxiliary/real/rays_real_l0.1_base0.0003_seed42_kdD_norays_initB_view0.05/best.pt",
+            "original_sha256": "b3e3680f20f98e738ac9898e3b6ce152403e9d2941d99d7ecb27ae6c2ff33081",
+            "input_channels": 5,
+            "export_max_difference_m": 0.0
+          },
+          "student_seed7.pt": {
+            "sha256": "9d79ff89515ef3b62a7ced21493b853604eba3183f719a66ea7259211eb68b16",
+            "bytes": 4671652,
+            "original_checkpoint": "runs/direct_v18/da/student_warpD_f0.5_l0.1_seed7_initB_flip/best.pt",
+            "original_sha256": "dab5a71693546244bd9e6c807f06a436b969a10df7922430598f5ddb1fe00a59",
+            "input_channels": 5,
+            "export_max_difference_m": 0.0
+          },
+          "real_seed7.pt": {
+            "sha256": "f330cd89df375fd8d6a61cb199c64b2c9f2583f3b53a9d33a93c7e066252e735",
+            "bytes": 4671588,
+            "original_checkpoint": "runs/direct_v18/da/auxiliary/real/rays_real_l0.1_base0.0003_seed7_kdD_norays_initB_view0.05/best.pt",
+            "original_sha256": "0df322608bf5450b720ad1dd5bdf92b49c919b316eb35d70a57c086288317497",
+            "input_channels": 5,
+            "export_max_difference_m": 0.0
+          },
+          "student_seed123.pt": {
+            "sha256": "d6a37a74eb232d3fd2d6156d7d33f1f342caa630fd96206019579075023a36a9",
+            "bytes": 4671652,
+            "original_checkpoint": "runs/direct_v18/da/student_warpD_f0.5_l0.1_seed123_initB_flip/best.pt",
+            "original_sha256": "6719796c86d48aae2c75b27bbbc0fd83fe78a0c2020b886af5ec819797346e2d",
+            "input_channels": 5,
+            "export_max_difference_m": 0.0
+          },
+          "real_seed123.pt": {
+            "sha256": "e083b5736ea83017f01585245f90601c96ec9ac877ecb00fde367d8ade18b3a7",
+            "bytes": 4671588,
+            "original_checkpoint": "runs/direct_v18/da/auxiliary/real/rays_real_l0.1_base0.0003_seed123_kdD_norays_initB_view0.05/best.pt",
+            "original_sha256": "b01115cdef0ea4c4a5fc43e17ab5cc5591cc6b5f9167497b30c2e5788ba9bde8",
+            "input_channels": 5,
+            "export_max_difference_m": 0.0
+          }
+        },
+        "external_prior": {
+          "name": "Depth Anything V2 Metric VKITTI Base",
+          "url": "https://huggingface.co/depth-anything/Depth-Anything-V2-Metric-VKITTI-Base/resolve/main/depth_anything_v2_metric_vkitti_vitb.pth",
+          "sha256": "4dad67a7cc10b462bca48e6b8569c762b8eb3c1adada170a3851a6d3ba37bb3e"
+        }
+      }
+    }
+  ],
+  "inference_verification": {
+    "resnet18": {
+      "max_differences": {
+        "prior_depth_m.npy": 0.0,
+        "final_depth_m.npy": 0.0,
+        "vehicle_mask.npy": 0.0
+      },
+      "vehicles": 4,
+      "fusion_weight": 0.37,
+      "clean_tree_has_no_training_runs": true
+    },
+    "da": {
+      "max_differences": {
+        "prior_depth_m.npy": 0.0,
+        "final_depth_m.npy": 0.0,
+        "vehicle_mask.npy": 0.0
+      },
+      "vehicles": 4,
+      "fusion_weight": 0.44,
+      "clean_tree_has_no_training_runs": true
+    }
+  }
+}

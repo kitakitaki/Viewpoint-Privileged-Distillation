@@ -84,6 +84,19 @@ DA官方米制训练包含Scene18/Scene20，虚拟结果用于域内诊断，KIT
 
 ## RGB推理与检查
 
+无需训练时，可从[Release v1.0.0](https://github.com/kitakitaki/Viewpoint-Privileged-Distillation/releases/tag/v1.0.0)
+下载权重并解压到weights目录。每条路线提供42、7、123三个种子，默认使用42；
+ResNet-18包还包含整图深度主干。以下命令不需要训练工作区和数据集：
+
+    python reproduce.py infer --prior resnet18 --weights weights/vpd-resnet18-v1.0.0 --image /path/to/image.png --output artifacts/weak-demo
+    python reproduce.py infer --prior da --weights weights/vpd-da-v1.0.0 --image /path/to/image.png --output artifacts/da-demo
+
+入口会核对权重SHA256，首次使用时从官方来源下载Mask R-CNN与DA Base权重。
+使用其他种子时添加--seed 7或--seed 123；详见[模型说明](../releases/MODEL_CARD.md)。
+原创代码采用MIT许可，发布权重采用CC BY-NC-SA 3.0许可。
+
+使用自行训练的模型时，沿用工作区入口：
+
     python reproduce.py infer --workspace workspaces/paper --prior resnet18 --image /path/to/image.png --output artifacts/weak-demo
     python reproduce.py infer --workspace workspaces/paper --prior da --image /path/to/image.png --output artifacts/da-demo
 
@@ -91,7 +104,7 @@ DA官方米制训练包含Scene18/Scene20，虚拟结果用于域内诊断，KIT
 默认关闭共享距离，残差在原图掩码内去均值，背景保留先验。可加--device cpu。
 两个学生直接预测去均值形状，以融合形状减去先验形状得到回填残差。
 推理不读取真值深度、角度或标定，不运行角度预测器和重投影器。
-自训练权重由训练命令生成，不作为Git对象提交。
+自训练权重由训练命令生成；发布权重通过Release分发，不作为Git对象提交。
 
     python -m unittest discover -s tests -v
     python reproduction/smoke.py --workspace workspaces/paper

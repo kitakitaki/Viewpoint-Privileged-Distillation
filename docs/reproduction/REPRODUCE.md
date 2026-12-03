@@ -6,6 +6,12 @@ and [DIRECT_SHAPE.md](DIRECT_SHAPE.md) for training after the shared
 environment and raw Virtual KITTI/3DRealCar preparation below.
 Use run current and tables --revision.
 
+For inference without training, download the three-seed final bundles from
+[Release v1.0.0](https://github.com/kitakitaki/Viewpoint-Privileged-Distillation/releases/tag/v1.0.0)
+and follow the [model card](../releases/MODEL_CARD.md). The `--weights` inference
+option loads the extracted bundle directly, with checksum verification; it does
+not require any datasets or an initialized training workspace.
+
 Run commands from the repository root. Use Python 3.10 and the pinned environment
 in environment.yml or requirements.txt. Training uses CUDA. The reference
 environment was PyTorch 2.5.1, CUDA 12.1 and an NVIDIA RTX 4060 Laptop GPU.
@@ -162,7 +168,8 @@ Residuals are recentered in the native instance mask and only vehicle pixels
 change. Inference reads no GT depth, angle or calibration and runs no renderer.
 Use --device cpu for CPU inference; training needs CUDA.
 
-Refiner weights are produced by training and are not distributed as Git objects.
+Refiner weights are downloadable from Releases or produced by training; binary
+weights are not distributed as Git objects.
 The old predict_fusion_v12.py is retained for historical runs. The unified command
 uses the current paper's mean-preserving composition for both priors.
 The inference CLI selects a completed direct-shape study automatically. It loads

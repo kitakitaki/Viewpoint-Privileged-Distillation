@@ -1,0 +1,17 @@
+Final trained model parameters
+Copyright (c) 2026 Siyu Long
+
+The model parameters in these Release bundles are licensed under Creative
+Commons Attribution-NonCommercial-ShareAlike 3.0 Unported (CC BY-NC-SA 3.0):
+https://creativecommons.org/licenses/by-nc-sa/3.0/legalcode
+
+This grant covers the released parameters, not third-party datasets or models.
+The original source code is separately licensed under MIT (root LICENSE).
+Dataset images and third-party pretrained checkpoints are not in these bundles.
+Virtual KITTI 2 is provided by NAVER under CC BY-NC-SA 3.0; obtain 3DRealCar,
+KITTI and external pretrained models from their authors under their own terms.
+
+When sharing or adapting the released parameters, credit Siyu Long and
+"Instance Depth Refinement via Viewpoint-Privileged Distillation: A Case Study
+on Vehicles", link to this license, indicate modifications and use the same
+license for adaptations. Commercial use is not granted by this weight license.

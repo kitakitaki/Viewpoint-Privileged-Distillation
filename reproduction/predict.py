@@ -21,6 +21,7 @@ from predict_angle_student_v5 import DeployedStudent
 from train_depth_baseline import DepthNet
 from train_two_dataset_v3 import centre
 from reproduction.workspace import write
+from reproduction.weights import release_weights, sha256
 
 
 def residual_student(kind, seed, device, root=None):
@@ -37,8 +38,11 @@ def residual_student(kind, seed, device, root=None):
     return model.to(device).eval(), checkpoint
 
 
-def shape_student(prior, kind, seed, device, study):
-    if prior == "resnet18":
+def shape_student(prior, kind, seed, device, study, checkpoint=None):
+    released = checkpoint is not None
+    if released:
+        checkpoint = Path(checkpoint)
+    elif prior == "resnet18":
         checkpoint = (Path(f"runs/angle_distill_v5/student_warpD_f0.5_l0.1_seed{seed}_initB_flip/best.pt")
             if kind == "studentD" else Path(f"runs/reprojected_real_v12/rays_real_l0.1_base0.0003_seed{seed}_kdD_norays_initB_view0.05/best.pt"))
     elif kind == "studentD":
@@ -47,7 +51,7 @@ def shape_student(prior, kind, seed, device, study):
         import json
         index = json.loads((study / "auxiliary_index.json").read_text(encoding="utf-8"))
         checkpoint = Path(index[str(seed)]["real"])
-    state = dict(torch.load(checkpoint, map_location="cpu", weights_only=False)["model"])
+    state = dict(torch.load(checkpoint, map_location="cpu", weights_only=released)["model"])
     state["e0.0.weight"] = state["e0.0.weight"][:, :5].contiguous()
     model = DeployedStudent()
     model.load_state_dict(state)
@@ -62,6 +66,8 @@ def main():
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--seed", type=int, default=42)
     parser.add_argument("--device", default="cuda", choices=["cuda", "cpu"])
+    parser.add_argument("--weights", type=Path,
+                        help="Extracted Release bundle containing manifest.json")
     parser.add_argument("--refiner-root", type=Path,
                         help="Directory containing the selected residual student checkpoints")
     parser.add_argument("--study-root", type=Path,
@@ -69,9 +75,12 @@ def main():
     parser.add_argument("--fusion-weight", type=float,
                         help="Real-adapted student weight; default: current paper setting")
     args = parser.parse_args()
+    bundle, released = release_weights(args.weights, args.prior, args.seed) if args.weights else (None, {})
     if args.fusion_weight is None:
         current = Path("runs/selected_fusion_v20/paper_tables.json")
-        if current.exists() and args.refiner_root is None:
+        if bundle:
+            args.fusion_weight = bundle["fusion_weight_real"]
+        elif current.exists() and args.refiner_root is None:
             import json
             settings = json.loads(current.read_text(encoding="utf-8"))
             args.fusion_weight = settings["fusion_weights_real"]["weak" if args.prior == "resnet18" else "da"]
@@ -80,7 +89,7 @@ def main():
     if not 0 <= args.fusion_weight <= 1:
         parser.error("--fusion-weight must be between 0 and 1")
     study = args.study_root or Path("runs/direct_v18")
-    direct_shape = args.study_root is not None or (
+    direct_shape = args.weights is not None or args.study_root is not None or (
         args.refiner_root is None and (study / "paper_tables.json").exists())
     torch.set_num_threads(4)
     torch.backends.cudnn.allow_tf32 = False
@@ -88,15 +97,15 @@ def main():
     image = torch.from_numpy(rgb.transpose(2, 0, 1).astype("float32") / 255).to(args.device)
     checkpoints = []
     if args.prior == "resnet18":
-        checkpoint = Path("runs/depth_baseline_v1/best.pt")
+        checkpoint = released.get("depth_prior", Path("runs/depth_baseline_v1/best.pt"))
         depth = DepthNet(pretrained=False).to(args.device).eval()
-        depth.load_state_dict(torch.load(checkpoint, map_location="cpu", weights_only=False)["model"])
+        depth.load_state_dict(torch.load(checkpoint, map_location="cpu", weights_only=bool(bundle))["model"])
         prior = F.interpolate(depth(F.interpolate(image[None], size=(192, 640),
                     mode="bilinear", align_corners=False)), size=rgb.shape[:2],
                     mode="bilinear", align_corners=False)[0, 0].cpu().numpy()
         if direct_shape:
-            base_model, base_path = shape_student(args.prior, "studentD", args.seed, args.device, study)
-            real_model, real_path = shape_student(args.prior, "aux_real", args.seed, args.device, study)
+            base_model, base_path = shape_student(args.prior, "studentD", args.seed, args.device, study, released.get("student"))
+            real_model, real_path = shape_student(args.prior, "aux_real", args.seed, args.device, study, released.get("real"))
         else:
             refiner_root = args.refiner_root or Path("runs/residual_v17/weak")
             base_model, base_path = residual_student("studentD", args.seed, args.device, refiner_root)
@@ -104,14 +113,20 @@ def main():
         base, real = base_model.shape_forward, real_model.shape_forward
         checkpoints += [checkpoint, base_path, real_path]
     else:
+        if bundle:
+            from setup_depth_anything_v14 import download, CHECKSUMS, WEIGHTS
+            official = WEIGHTS / "depth_anything_v2_metric_vkitti_vitb.pth"
+            download(bundle["external_prior"]["url"], official)
+            if sha256(official) != CHECKSUMS["vitb"]:
+                raise ValueError(f"Official DA checkpoint checksum mismatch: {official}")
         depth = load_depth("vitb", device=args.device)
         tensor, shape = depth.image2tensor(np.ascontiguousarray(rgb[:, :, ::-1]), 518)
         predicted = depth(tensor.to(args.device))
         prior = F.interpolate(predicted[:, None], shape, mode="bilinear",
                               align_corners=True)[0, 0].cpu().numpy()
         if direct_shape:
-            base_model, base_path = shape_student(args.prior, "studentD", args.seed, args.device, study)
-            real_model, real_path = shape_student(args.prior, "aux_real", args.seed, args.device, study)
+            base_model, base_path = shape_student(args.prior, "studentD", args.seed, args.device, study, released.get("student"))
+            real_model, real_path = shape_student(args.prior, "aux_real", args.seed, args.device, study, released.get("real"))
         else:
             base_model, base_path = residual_student("studentD", args.seed, args.device, args.refiner_root)
             real_model, real_path = residual_student("aux_real", args.seed, args.device, args.refiner_root)

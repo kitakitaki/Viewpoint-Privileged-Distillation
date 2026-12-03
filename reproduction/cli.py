@@ -182,7 +182,9 @@ def main():
     replay.add_argument("--output", type=Path, default=Path("artifacts/tables"))
     replay.add_argument("--revision", action="store_true", help="Export the audited, revised paper tables")
     inference = sub.add_parser("infer")
-    inference.add_argument("--workspace", required=True, type=Path)
+    inference.add_argument("--workspace", type=Path, default=REPO)
+    inference.add_argument("--weights", type=Path,
+                           help="Extracted Release bundle; no training workspace is needed")
     inference.add_argument("--prior", choices=["resnet18", "da"], required=True)
     inference.add_argument("--image", type=Path, required=True)
     inference.add_argument("--output", type=Path, default=Path("artifacts/inference"))
@@ -214,6 +216,8 @@ def main():
                    "--device", args.device]
         if args.fusion_weight is not None:
             command += ["--fusion-weight", str(args.fusion_weight)]
+        if args.weights is not None:
+            command += ["--weights", str(args.weights.resolve())]
         subprocess.run(command, cwd=args.workspace.resolve(), check=True)
     else:
         import os

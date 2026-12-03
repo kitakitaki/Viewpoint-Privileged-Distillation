@@ -14,6 +14,20 @@ masks. We study an ImageNet-initialized ResNet-18 depth baseline and the officia
 Depth Anything V2 outdoor metric Base prior, with optional 3DRealCar RGB-D transfer.
 Both prior routes directly predict centered vehicle depth shape with the same refiner and core training recipe.
 
+Final inference weights for all three seeds are available in
+[Release v1.0.0](https://github.com/kitakitaki/Viewpoint-Privileged-Distillation/releases/tag/v1.0.0).
+The [model card](docs/releases/MODEL_CARD.md) describes their contents and checksums.
+
+Download and extract the desired bundle into `weights/`, install the dependencies
+below, then run without training or dataset preparation:
+
+    python reproduce.py infer --prior resnet18 --weights weights/vpd-resnet18-v1.0.0 --image /path/to/image.png --output artifacts/resnet-demo
+    python reproduce.py infer --prior da --weights weights/vpd-da-v1.0.0 --image /path/to/image.png --output artifacts/da-demo
+
+Seed 42 is the default; `--seed 7` and `--seed 123` select the other released runs.
+Mask R-CNN and the official DA Base prior download from their original sources
+on first use. The ResNet-18 depth prior is included in its bundle.
+
 ## Quick start: inspect the reported results
 
 Only standard Python is required for this command:
@@ -93,7 +107,7 @@ Run the fixed recipe:
 
 The pipeline prepares both priors, trains paired teachers and matched students,
 reprojects real RGB-D, runs the new auxiliary controls and mask-source comparisons,
-evaluates the audited cohort and generates all four paper tables.
+evaluates the audited cohort and generates all five paper tables.
 A 101-point Scene18 validation grid selects the real-student fusion weights:
 0.37 for ResNet-18 and 0.44 for DA, shared by all auxiliary controls within each
 prior. No retraining is needed for the weight scan.
@@ -115,7 +129,8 @@ After training the respective branches:
 Outputs include a comparison image, prior/final depth arrays, vehicle masks,
 per-vehicle intermediate predictions and checkpoint hashes. Add --device cpu for
 CPU inference. No angle predictor, renderer, GT depth or calibration is used.
-Refiner weights are produced by the training stages and are not included as Git objects.
+Refiner weights can be downloaded from Releases or produced by the training
+stages; binary weights are not stored as Git objects.
 
 ## Code and records
 
@@ -164,6 +179,12 @@ Upstream data and models retain their respective licenses. DA source is pinned
 and official checkpoint SHA256 values are verified. The official DA metric
 training list includes Scene18 and Scene20, so virtual scores are in-domain
 diagnostics; KITTI is the real-road comparison.
+
+## License
+
+Original code: [MIT](LICENSE). Released trained weights: [CC BY-NC-SA 3.0](docs/releases/WEIGHTS_LICENSE.txt).
+Third-party components and dataset-derived material retain their upstream terms;
+see [license scope and notices](NOTICE.md).
 
 For local Chinese manuscript editing and editor setup, see
 [the manuscript editing guide](docs/reproduction/LOCAL_WORKSPACE_zh.md).

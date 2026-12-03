@@ -13,4 +13,4 @@ jobs:
       - name: Check portable workspace and table replay
         run: python -m unittest discover -s tests -v
       - name: Export recorded tables without ML dependencies
-        run: python reproduce.py tables --output artifacts/tables
+        run: python reproduce.py tables --revision --output artifacts/tables
