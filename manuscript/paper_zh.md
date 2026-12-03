@@ -293,9 +293,9 @@ Virtual KITTI 2道路训练使用Scene01、02、06，Scene18用于细化器验�
 
 
 
-![图4（左）：融合权重与Scene18验证形状MAE。左为ResNet-18，右为DA；曲线为三个种子的平均值，红色菱形标出网格最低点，分别对应$\eta=0.37$和$\eta=0.44$。](chinese/figures/fusion_weight_resnet_zh.png)
+![图4（上）：融合权重扫描（三种子均值）。上：ResNet-18；下：DA。红色菱形标出最低点。](chinese/figures/fusion_weight_resnet_zh.png)
 
-![图4（右）：融合权重与Scene18验证形状MAE。左为ResNet-18，右为DA；曲线为三个种子的平均值，红色菱形标出网格最低点，分别对应$\eta=0.37$和$\eta=0.44$。](chinese/figures/fusion_weight_da_zh.png)
+![图4（下）：融合权重扫描（三种子均值）。上：ResNet-18；下：DA。红色菱形标出最低点。](chinese/figures/fusion_weight_da_zh.png)
 
 
 

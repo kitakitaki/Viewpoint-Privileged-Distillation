@@ -4,8 +4,8 @@
   "figures": [
     {
       "prior": "weak",
-      "source": "results/fusion_weight_curves/fusion_weight_resnet.png",
-      "source_sha256": "08aadb97dc95992b1b30b972836730a4d3b7e659e013c48f08af3623d95cbb2a",
+      "source": "results/fusion_weight_curves/RN.png",
+      "source_sha256": "bf1f436fed18ea9ab71042a25277d5423a8a83a90f3a052511c1ca442a7e2ca9",
       "chinese": "manuscript/chinese/figures/fusion_weight_resnet_zh.png",
       "english": "manuscript/figures/fusion_weight_resnet_en.png",
       "minimum_weight": 0.37,
@@ -13,8 +13,8 @@
     },
     {
       "prior": "da",
-      "source": "results/fusion_weight_curves/fusion_weight_DA.png",
-      "source_sha256": "55f34abfa1c29075ea72f92f8920abf4198382c09ff6f5e8d61906357e1df73b",
+      "source": "results/fusion_weight_curves/DA.png",
+      "source_sha256": "adbfbbe6b6902be5a498ea1fb504e4e919f2e70f4a26983169a6c117e14445d3",
       "chinese": "manuscript/chinese/figures/fusion_weight_da_zh.png",
       "english": "manuscript/figures/fusion_weight_da_en.png",
       "minimum_weight": 0.44,

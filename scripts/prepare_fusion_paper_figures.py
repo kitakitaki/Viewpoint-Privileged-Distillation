@@ -22,8 +22,8 @@ def main():
         rows = list(csv.DictReader(stream))
     figures = []
     for prior, stem, original, name in (
-        ("weak", "resnet", "fusion_weight_resnet.png", "ResNet-18"),
-        ("da", "da", "fusion_weight_DA.png", "Depth Anything V2 Base")):
+        ("weak", "resnet", "RN.png", "ResNet-18"),
+        ("da", "da", "DA.png", "Depth Anything V2 Base")):
         supplied = source/original
         destination = ROOT/f"manuscript/chinese/figures/fusion_weight_{stem}_zh.png"
         shutil.copyfile(supplied, destination)
@@ -39,7 +39,7 @@ def main():
         ax.plot(x,y,color="#2F6B91",linewidth=1.5)
         span=float(y.max()-y.min()); lo=float(y.min()-.15*span)
         ax.set(xlim=(0,1),ylim=(lo,float(y.max()+.15*span)),
-            xlabel="Real-adapted student weight η",ylabel="Validation shape MAE (m)")
+            xlabel="Fusion weight η",ylabel="Validation shape MAE (m)")
         ax.set_xticks(np.arange(0,1.01,.2))
         ax.plot([x[best],x[best]],[lo,y[best]],"--",color="#B8473D",linewidth=.9)
         ax.plot(x[best],y[best],"d",color="#B8473D",markeredgecolor="white",markersize=7)

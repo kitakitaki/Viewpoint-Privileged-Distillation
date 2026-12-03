@@ -1,5 +1,13 @@
 # MAE与融合权重曲线
 
+## 当前论文图
+
+当前中文论文使用用户更新的[RN.png](RN.png)与[DA.png](DA.png)，横轴为“融合权重 η”，不含标准差带或图例。英文对应横轴为“Fusion weight η”。两图在第4.2节按ResNet-18、DA的顺序上下排列。
+
+在项目根目录运行 `python scripts/prepare_fusion_paper_figures.py`，将这两张中文原图原样复制到论文，并从同一101点CSV生成英文图。输入路径与哈希见 `manuscript/figures/fusion_weight_sources.json`。
+
+## 历史Python绘图版本
+
 ResNet-18在η=0.37处取得最低平均验证形状MAE，数值为0.162755米；Depth Anything V2 Base在η=0.44处最低，为0.156694米。
 
 ![ResNet-18融合权重扫描](fusion_weight_resnet18.png)

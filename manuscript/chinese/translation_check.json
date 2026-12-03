@@ -1,8 +1,8 @@
 {
   "source": "../paper.tex",
   "translation": "paper_zh.tex",
-  "source_sha256": "bcb2992ca163d74b1f16dd78d934dd96ff7c72cf0d22ad67a141fc083338f437",
-  "translation_sha256": "05803cabdc308d69875e92c919d935a5d9b4fbf51544e4d2dcade5da9822e0fe",
+  "source_sha256": "76f21a7c5112278491684e734f97c0c42acf202232de609babc01db47d210a13",
+  "translation_sha256": "6f4373b8b5becc293b4b0c71f8d6db1c0bc7a04b98c7c13ce0650fe2e60092ee",
   "equations_identical": 16,
   "display_equations_identical": 7,
   "structure_counts": {
@@ -28,7 +28,7 @@
     ]
   },
   "decimal_multisets_identical": true,
-  "decimal_occurrences": 236,
+  "decimal_occurrences": 234,
   "official_class_unchanged": true,
   "comments_ignored": true,
   "table_numeric_cells_identical": 110,
