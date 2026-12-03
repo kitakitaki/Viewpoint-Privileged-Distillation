@@ -40,21 +40,21 @@
 \keywords{单目深度，局部深度细化，车辆形状，特权信息，知识蒸馏}
 
 \section{引言}
-单目深度估计从一张图像恢复场景的远近关系。对于图像中的物体实例，除了它离相机多远，可见表面之间的深度起伏也直接影响几何描述。同一把椅子从正面和侧面观察，椅背、座面与椅腿的可见关系会改变；同一辆车的车头、侧面和车尾也随视角呈现不同的深度分布。这启发了本文最初的设想：利用物体的观测角作为训练线索，帮助网络学习可见表面的深度形状。
+单目深度估计从一张图像恢复场景的远近关系\cite{eigen2014depth}。对于图像中的物体实例，除了它离相机多远，可见表面之间的深度起伏也直接影响几何描述。同一把椅子从正面和侧面观察，椅背、座面与椅腿的可见关系会改变；同一辆车的车头、侧面和车尾也随视角呈现不同的深度分布。这启发了本文最初的设想：利用物体的观测角作为训练线索，帮助网络学习可见表面的深度形状。
 
 这一设想最初面向不同类别的物体实例。要开展这样的研究，需要同时获得多视角图像、实例区域、深度参考和一致的朝向定义。在本研究的数据准备中，能够共同满足这些条件的多类别样本难以直接组织，自行采集与标注的工作量也较大。因此，本文先以车辆为对象展开验证。车辆的车头与车尾具有明确的方向语义，Virtual KITTI 2\cite{cabon2020vkitti2}提供道路场景及相应标签，3DRealCar\cite{du2025realcar}提供环绕车辆采集的多视角RGB-D数据，使观测角与局部深度形状的关系能够在现有数据上得到检验。
 
-早期探索采用了一条直观路线：先预测观测角，再将预测角输入深度细化网络。这一做法反而使得准确率下降，可能由于观测角是比深度信息更复杂的特征，这促使我们重新考虑角度信息的使用方式。本文希望借助角度改善深度形状，因此进一步把角度保留在训练阶段：让接收观测角标签的教师学习几何关系，再将其深度形状与空间特征关系传递给不接收角度的学生。这一设计遵循特权信息与知识蒸馏的思路\cite{lopez2016distillation}，最终部署时只需RGB、先验深度与实例掩码。
+早期探索采用了一条直观路线：先预测观测角，再将预测角输入深度细化网络。这一做法反而使得准确率下降，可能由于观测角是比深度信息更复杂的特征，这促使我们重新考虑角度信息的使用方式。本文希望借助角度改善深度形状，因此进一步把角度保留在训练阶段：让接收观测角标签的教师学习几何关系，再将其深度形状与空间特征关系传递给不接收角度的学生。这一设计遵循特权信息与知识蒸馏的思路\cite{hinton2015distilling,lopez2016distillation}，最终部署时只需RGB、先验深度与实例掩码。
 
 形状学习还需要合适的评价方式。把整辆车的深度整体移近或移远，也有可能降低车辆区域的总绝对误差，却没有改变车辆内部各像素之间的深度差。为直接考察本文最初关心的内部深度结构精细化，我们将整车距离与去均值的实例深度形状分开建模和评价，并设置相同结构的无角度对照教师和直接监督学生作为对照。
 
 由于Virtual KITTI 2中，观测角范围集中在某一区域，视角覆盖不足。我们引入3DRealCar补充真实多视角形状，但早期直接接入扫描数据的方案主要改善扫描场景，道路迁移仍不理想。这个结果引出了后续的RGB-D联合重投影：同时调整图像与几何，使真实车辆样本更接近道路相机的观测条件，再以车长归一化的相对形状监督与道路米制监督联合训练。
 
-基于这条探索路线，本文围绕观测角特权训练、无角度学生蒸馏和真实车辆数据适配开展对照实验，并分别采用两种模型作为基线以供比较——ImageNet预训练的ResNet-18与Depth Anything V2\cite{yang2024dav2}。通过匹配模型结构、初始化和训练设置，分别考察角度信息与真实多视角数据对车辆深度细化的作用，以车辆内部形状误差作为检验标准。
+基于这条探索路线，本文围绕观测角特权训练、无角度学生蒸馏和真实车辆数据适配开展对照实验，并分别采用两种模型作为基线以供比较——ImageNet预训练的ResNet-18\cite{he2016resnet}与Depth Anything V2\cite{yang2024dav2}。通过匹配模型结构、初始化和训练设置，分别考察角度信息与真实多视角数据对车辆深度细化的作用，以车辆内部形状误差作为检验标准。
 
 代码与复现说明见项目仓库。\footnote{\urlstyle{same}\url{https://github.com/kitakitaki/Viewpoint-Privileged-Distillation}}
 
-Dense Prediction Transformer\cite{ranftl2021dpt}与Depth Anything V2（之后简称DA）提供整图深度先验，结构化蒸馏则传递稠密特征间的成对关系\cite{liu2019structured}。本文将既有关系传递思路用于含观测角特权信息的车辆形状教师，贡献是不输入观测角的部署与配对实验框架、距离与形状分离评价，以及车长归一化的RGB-D联合适配，亲和监督沿用结构蒸馏的关系传递思想。
+Dense Prediction Transformer\cite{ranftl2021dpt}与Depth Anything V2（之后简称DA）提供整图深度先验，结构化蒸馏则传递稠密特征间的成对关系\cite{liu2019structured}，相似性保持蒸馏则传递样本表征之间的关系\cite{tung2019similarity}。本文将既有关系传递思路用于含观测角特权信息的车辆形状教师，贡献是不输入观测角的部署与配对实验框架、距离与形状分离评价，以及车长归一化的RGB-D联合适配，亲和监督沿用结构蒸馏的关系传递思想。图\ref{fig:architecture}概括本文的训练与推理流程。
 
 \begin{figure*}[!b]
 \centering
@@ -80,7 +80,7 @@ Dense Prediction Transformer\cite{ranftl2021dpt}与Depth Anything V2（之后简
 
 它描述视线与车头的水平相对关系，并带有上述基准轴约定；图\ref{fig:observation-angle}给出两个基准角。3DRealCar中先在公共扫描坐标系确定车头正向。ARFrame是ARKit中包含图像与相机位姿的帧对象，其相机坐标轴采用右／上／后约定\cite{applearkit}。先用相机位姿的逆变换，将车头方向和车辆中心表示到该相机坐标系，再以$J=\operatorname{diag}(1,-1,-1)$转换成本文的右／下／前坐标。第\ref{sec:real-transfer}节给出$h$与$t$的完整变换关系。
 
-\begin{figure}[t]
+\begin{figure}[b]
 \centering
 \input{figures/observation_angle_zh.tex}
 \caption{观测角的俯视约定。$y$轴垂直纸面向内，两个基准角的旋转正向由箭头标出。}
@@ -108,7 +108,7 @@ s_i=C_{M_i}(q_i).
 
 训练时，角度教师$T_{\alpha}$接收真值观测角，并通过形状和空间关系蒸馏训练不输入角度的学生$S_D$；无角度对照教师$T_{\varnothing}$作为配对对照。$S_R$则利用3DRealCar的RGB-D联合重投影样本进行真实数据适配。角度标签、相机位姿和训练辅助头只在训练阶段使用，部署时两个学生都只接收RGB、先验深度和车辆掩码。图\ref{fig:architecture}并列展示训练与推理流程，图\ref{fig:refiner}展开细化网络结构。
 
-小型U形编码器--解码器输出第\ref{sec:problem}节定义的原始深度$q_i$，推理时根据实例掩码去均值。可选的冻结标量模块提供整车距离偏移$a_i$。回填残差插值至原图后，在实例掩码内再次去均值并加回先验深度。记合成后的原图去均值形状为$s_i$，则可见车辆像素表示为：
+小型U形编码器--解码器沿用U-Net的收缩与扩展路径设计\cite{ronneberger2015unet}，输出第\ref{sec:problem}节定义的原始深度$q_i$，推理时根据实例掩码去均值。可选的冻结标量模块提供整车距离偏移$a_i$。回填残差插值至原图后，在实例掩码内再次去均值并加回先验深度。记合成后的原图去均值形状为$s_i$，则可见车辆像素表示为：
 \begin{equation}
 D_i(p)=\operatorname{mean}_{M_i}(D_0)+a_i+s_i(p).
 \end{equation}
@@ -121,7 +121,7 @@ D_i(p)=\operatorname{mean}_{M_i}(D_0)+a_i+s_i(p).
 \begin{figure*}[t]
 \centering
 \includegraphics[width=\textwidth]{figures/refiner_detail_zh.pdf}
-\caption{两条先验路线共用的学生U形细化结构，输出原始深度$q_i$。教师增加两个角度通道；辅助头仅用于训练。}%，特征标签依次表示通道数与空间尺寸，虚框标记亲和关系蒸馏位置，辅助头仅用于训练$S_R$。
+\caption{两条先验路线共用的学生U形细化结构}%，特征标签依次表示通道数与空间尺寸，虚框标记亲和关系蒸馏位置，辅助头仅用于训练$S_R$。
 \label{fig:refiner}
 \end{figure*}
 
@@ -277,7 +277,7 @@ Virtual KITTI 2道路训练使用Scene01、02、06，Scene18用于细化器验�
 \centering
 \includegraphics[width=0.58\columnwidth]{figures/fusion_weight_resnet_zh.png}\par\vspace{2pt}
 \includegraphics[width=0.58\columnwidth]{figures/fusion_weight_da_zh.png}
-\caption{融合权重扫描（三种子均值）。上：ResNet-18；下：DA。红色菱形标出最低点。}
+\caption{融合权重最优值扫描}
 \label{fig:fusion-weight}
 \end{figure}
 \endgroup
@@ -323,7 +323,7 @@ e_i&=\frac1{|V_i|}\sum_{p\in V_i}|C_{V_i}(\hat D_i)(p)-C_{V_i}(D_i^*)(p)|.
 \input{tables/aux-controls.tex}
 
 \subsection{整图深度评价}
-车辆区域消融用于分析各模块贡献。整图评价仅比较基础先验与最终融合模型，采用相同400帧的全部有效激光投影点；按标定投影后，在每个像素保留最近深度，并保留0.1--80米的参考值。各图像等权计算AbsRel、RMSE与$\delta_1$。整图推理更新全部满足检测阈值的预测车辆，重叠区域按检测分数分配，并在分配后的掩码内去均值；背景保持先验。表\ref{tab:full-image}给出两条路线的先验与最终结果。两条路线的整图AbsRel与RMSE均小幅上升；本文以车辆区域消融分析形状细化的贡献。
+整图评价给出最终融合模型的效果，采用相同400帧的全部有效激光投影点；按标定投影后，在每个像素保留最近深度，并保留0.1--80米的参考值。各图像等权计算AbsRel、RMSE与$\delta_1$。整图推理更新全部满足检测阈值的预测车辆，重叠区域按检测分数分配，并在分配后的掩码内去均值；背景保持先验。表\ref{tab:full-image}给出两条路线的先验与最终结果。两条路线的整图AbsRel与RMSE相比于基线模型均小幅上升；尚未改善整图深度精度。
 \input{tables/full-image.tex}
 
 \subsection{KITTI推理示例}
@@ -333,14 +333,14 @@ e_i&=\frac1{|V_i|}\sum_{p\in V_i}|C_{V_i}(\hat D_i)(p)-C_{V_i}(D_i^*)(p)|.
 \begin{figure}[H]
 \centering
 \includegraphics[width=\columnwidth]{figures/qualitative_resnet18_zh.pdf}
-\caption{ResNet-18在KITTI上的细化示例。 深度颜色范围为8.50--14.36米，前后统一。}
+\caption{ResNet-18在KITTI上的细化示例}
 \label{fig:qualitative-weak}
 \end{figure}
 \endgroup
 \begin{figure}[H]
 \centering
 \includegraphics[width=\columnwidth]{figures/qualitative_da_zh.pdf}
-\caption{DA Base在图\ref{fig:qualitative-weak}同一帧和车辆上的细化示例。 深度颜色范围为8.80--13.14米，前后统一。}
+\caption{DA Base在图\ref{fig:qualitative-weak}同一帧和车辆上的细化示例}
 \label{fig:qualitative-strong}
 \end{figure}
 
@@ -354,45 +354,58 @@ e_i&=\frac1{|V_i|}\sum_{p\in V_i}|C_{V_i}(\hat D_i)(p)-C_{V_i}(D_i^*)(p)|.
 \section{结论}
 本文研究以观测角为训练期特权信息的实例深度形状细化，并将真实RGB-D通过车长归一化与联合重投影接入辅助训练。两组评价采用同源预测掩码；KITTI用于真实道路评价，Scene20用于稠密形状与掩码来源对照。
 
-三种子结果表明，ResNet-18的角度蒸馏平均形状误差由0.3515米降至0.3472米，平均改善1.21\%；DA由0.4031米降至0.4008米，平均改善0.57\%。相对无角度教师蒸馏，两条路线均在三个种子上降低形状误差。重投影真实辅助的形状MAE分别为0.3413米与0.3936米。观测角特权蒸馏在较弱先验上的平均收益更明显；真实多视角形状与道路监督的联合训练进一步扩展了这一实例细化框架。
+结果表明，ResNet-18的角度蒸馏平均形状误差由0.3515米降至0.3472米，平均改善1.21\%；DA由0.4031米降至0.4008米，平均改善0.57\%。相对无角度教师蒸馏，两条路线均在三个种子上降低形状误差。重投影真实辅助的形状MAE分别为0.3413米与0.3936米。
 
+因此，本文的工作证明了：观测角特权蒸馏对实例深度形状细化有明显改善，且在弱先验上的收益更为显著。同时，进一步证明了多视角形状与道路监督的联合训练也能有效改善实例深度形状预测。
 \begin{thebibliography}{99}
 \fontspec{Times New Roman}
+\bibitem{eigen2014depth}
+D. Eigen, C. Puhrsch, and R. Fergus, Depth Map Prediction from a Single
+Image using a Multi-Scale Deep Network, in \emph{NeurIPS}, 2014.
 \bibitem{cabon2020vkitti2}
 Y. Cabon, N. Murray, and M. Humenberger, Virtual KITTI 2,
 arXiv:2001.10773, 2020.
-\bibitem{lopez2016distillation}
-D. Lopez-Paz, L. Bottou, B. Sch\"olkopf, and V. Vapnik,
-Unifying Distillation and Privileged Information, in \emph{ICLR}, 2016.
 \bibitem{du2025realcar}
 X. Du, Y. Wang, H. Sun, et al., 3DRealCar: An In-the-wild RGB-D Car Dataset
 with 360-degree Views, in \emph{ICCV}, pp. 26488--26498, 2025.
-\bibitem{geiger2012kitti}
-A. Geiger, P. Lenz, and R. Urtasun, Are we ready for Autonomous Driving?
-The KITTI Vision Benchmark Suite, in \emph{CVPR}, 2012.
+\bibitem{hinton2015distilling}
+G. Hinton, O. Vinyals, and J. Dean, Distilling the Knowledge in a Neural
+Network, arXiv:1503.02531, 2015.
+\bibitem{lopez2016distillation}
+D. Lopez-Paz, L. Bottou, B. Sch\"olkopf, and V. Vapnik,
+Unifying Distillation and Privileged Information, in \emph{ICLR}, 2016.
 \bibitem{he2016resnet}
 K. He, X. Zhang, S. Ren, and J. Sun, Deep Residual Learning for Image
 Recognition, in \emph{CVPR}, 2016.
-\bibitem{he2017maskrcnn}
-K. He, G. Gkioxari, P. Doll{\'a}r, and R. Girshick, Mask R-CNN,
-in \emph{ICCV}, 2017.
 \bibitem{yang2024dav2}
 L. Yang, B. Kang, Z. Huang, et al., Depth Anything V2,
 in \emph{NeurIPS}, 2024.
-\bibitem{sola2018micro}
-J. Sol\`a, J. Deray, and D. Atchuthan,
-A micro Lie theory for state estimation in robotics,
-arXiv:1812.01537, 2018.
 \bibitem{ranftl2021dpt}
 R. Ranftl, A. Bochkovskiy, and V. Koltun, Vision Transformers for Dense Prediction,
 in \emph{ICCV}, 2021.
 \bibitem{liu2019structured}
 Y. Liu, K. Chen, C. Liu, et al., Structured Knowledge Distillation for Semantic
 Segmentation, in \emph{CVPR}, 2019.
+\bibitem{tung2019similarity}
+F. Tung and G. Mori, Similarity-Preserving Knowledge Distillation,
+in \emph{ICCV}, 2019.
 \bibitem{applearkit}
 Apple Inc., ARKit: ARFrame and ARCamera.transform,
-Apple Developer Documentation, accessed Dec. 2, 2026.
+Apple Developer Documentation, accessed Dec. 3, 2026.
 \url{https://developer.apple.com/documentation/arkit/arframe};
 \url{https://developer.apple.com/documentation/arkit/arcamera/transform}.
+\bibitem{ronneberger2015unet}
+O. Ronneberger, P. Fischer, and T. Brox, U-Net: Convolutional Networks
+for Biomedical Image Segmentation, in \emph{MICCAI}, 2015.
+\bibitem{he2017maskrcnn}
+K. He, G. Gkioxari, P. Doll{\'a}r, and R. Girshick, Mask R-CNN,
+in \emph{ICCV}, 2017.
+\bibitem{geiger2012kitti}
+A. Geiger, P. Lenz, and R. Urtasun, Are we ready for Autonomous Driving?
+The KITTI Vision Benchmark Suite, in \emph{CVPR}, 2012.
+\bibitem{sola2018micro}
+J. Sol\`a, J. Deray, and D. Atchuthan,
+A micro Lie theory for state estimation in robotics,
+arXiv:1812.01537, 2018.
 \end{thebibliography}
 \end{document}

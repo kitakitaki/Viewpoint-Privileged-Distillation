@@ -1,8 +1,8 @@
 {
   "source": "../paper.tex",
   "translation": "paper_zh.tex",
-  "source_sha256": "4e575f6c9e182574767ccc2c49f9d72d99645ac538d4964c8cc26a16a607a76f",
-  "translation_sha256": "7f3d4cc048f6a786e6434ea8329c8ab780c8b47ed7d445767c909e8ba38a51e4",
+  "source_sha256": "cfd1cda4cecadb04d825b714701c79d6c1fae7060177a7716dbcb08e99a50396",
+  "translation_sha256": "a54e16ec70507e4bf0ec80c6fc103739e3bf4771b312bcfe83d337f97415d685",
   "equations_identical": 16,
   "display_equations_identical": 7,
   "structure_counts": {
@@ -23,18 +23,52 @@
       6
     ],
     "references": [
-      11,
-      11
+      15,
+      15
     ]
   },
   "decimal_multisets_identical": true,
-  "decimal_occurrences": 358,
+  "decimal_occurrences": 353,
   "official_class_unchanged": true,
   "comments_ignored": true,
   "table_numeric_cells_identical": 218,
   "tables_match_experiment_records": true,
   "experiment_record_sha256": "f9041e81001981e7b1e03fe42c374a3fbdc0ce299a87de59f2c7d29c427a4f8a",
-  "bibliography_entries_identical": 11,
+  "bibliography_entries_identical": 15,
+  "bibliography_first_citation_order": [
+    "eigen2014depth",
+    "cabon2020vkitti2",
+    "du2025realcar",
+    "hinton2015distilling",
+    "lopez2016distillation",
+    "he2016resnet",
+    "yang2024dav2",
+    "ranftl2021dpt",
+    "liu2019structured",
+    "tung2019similarity",
+    "applearkit",
+    "ronneberger2015unet",
+    "he2017maskrcnn",
+    "geiger2012kitti",
+    "sola2018micro"
+  ],
+  "figure_table_first_mention_order": {
+    "figure": [
+      "fig:architecture",
+      "fig:observation-angle",
+      "fig:refiner",
+      "fig:fusion-weight",
+      "fig:qualitative-weak",
+      "fig:qualitative-strong"
+    ],
+    "table": [
+      "tab:weak-main",
+      "tab:strong-main",
+      "tab:mask-source",
+      "tab:aux-controls",
+      "tab:full-image"
+    ]
+  },
   "figure_correspondence": {
     "fig:architecture": "architecture_overview.pdf",
     "fig:observation-angle": "observation_angle.tex",

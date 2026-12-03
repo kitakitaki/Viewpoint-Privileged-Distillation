@@ -36,6 +36,32 @@ def bibliography(text):
     return {key: re.sub(r"\s+", "", body) for key, body in entries}
 
 
+def first_citations(text):
+    return list(dict.fromkeys(
+        key.strip()
+        for group in re.findall(r"\\cite\{([^}]+)\}", text)
+        for key in group.split(",")
+    ))
+
+
+def first_float_references(text, kind):
+    """Check body mentions, excluding captions and other float contents."""
+    blocks = re.findall(
+        r"\\begin\{" + kind + r"\*?\}.*?\\end\{" + kind + r"\*?\}",
+        text, re.S,
+    )
+    declared = [re.search(r"\\label\{([^}]+)\}", block)[1] for block in blocks]
+    body = re.sub(
+        r"\\begin\{(?:figure|table)\*?\}.*?\\end\{(?:figure|table)\*?\}",
+        "", text, flags=re.S,
+    )
+    mentioned = list(dict.fromkeys(
+        key for key in re.findall(r"\\ref\{([^}]+)\}", body) if key in declared
+    ))
+    assert mentioned == declared, (kind, "First body mentions out of order", mentioned, declared)
+    return mentioned
+
+
 def main():
     root = Path("manuscript")
     english, chinese = root / "paper.tex", root / "chinese/paper_zh.tex"
@@ -129,6 +155,13 @@ def main():
 
     references = [bibliography(t) for t in texts]
     assert references[0] == references[1], "Bibliography entries differ"
+    citation_orders = [first_citations(t) for t in texts]
+    assert citation_orders[0] == citation_orders[1], "First citation order differs between languages"
+    for entries, order in zip(references, citation_orders):
+        assert list(entries) == order, "Bibliography is not ordered by first citation"
+    float_orders = [{kind: first_float_references(t, kind) for kind in ("figure", "table")}
+                    for t in texts]
+    assert float_orders[0] == float_orders[1], "First figure/table mentions differ between languages"
     figures = []
     keyword_counts = []
     for text in texts:
@@ -180,6 +213,8 @@ def main():
         tables_match_experiment_records=True,
         experiment_record_sha256=digest(records_path),
         bibliography_entries_identical=len(references[0]),
+        bibliography_first_citation_order=citation_orders[0],
+        figure_table_first_mention_order=float_orders[0],
         figure_correspondence=figures[0],
         keyword_counts=keyword_counts,
         labels_and_citations_resolved=True,

@@ -28,7 +28,7 @@ Instance depth refinement isolates object regions to improve visible-surface dep
 \keywords{Monocular depth, local depth refinement, vehicle shape, privileged information, knowledge distillation}
 
 \section{Introduction}
-Monocular depth estimation recovers scene depth from a single image. For an
+Monocular depth estimation recovers scene depth from a single image~\cite{eigen2014depth}. For an
 object instance, its geometric description depends on both its distance from
 the camera and the depth variation across its visible surfaces. A chair viewed
 from the front or the side presents different arrangements of its backrest,
@@ -56,7 +56,7 @@ To let angle annotations guide shape learning, we instead retain them during
 training: an angle-conditioned teacher learns geometric relationships and
 transfers its depth shape and spatial feature relations to a student without
 angle input. Following the privileged-information and distillation
-framework~\cite{lopez2016distillation}, deployment needs only RGB, prior depth
+framework~\cite{hinton2015distilling,lopez2016distillation}, deployment needs only RGB, prior depth
 and instance masks.
 
 Shape learning also requires an appropriate evaluation. Moving all predicted
@@ -77,18 +77,21 @@ combine length-normalized shape supervision with metric road-depth supervision.
 Following this exploration, we conduct controlled experiments on
 viewpoint-privileged training, angle-free student distillation and real-vehicle
 data adaptation, using both a depth baseline built with an ImageNet-pretrained
-ResNet-18 and the outdoor metric Base model of Depth Anything
+ResNet-18~\cite{he2016resnet} and the outdoor metric Base model of Depth Anything
 V2~\cite{yang2024dav2}. Matched architectures, initialization and training
 settings separate the effects of angle information and real multiview data
 on vehicle depth refinement. Within-vehicle shape
 error provides a direct test of the original research idea.
 Dense predictors such as DPT~\cite{ranftl2021dpt} and DA provide scene-wide
 priors, while structured distillation transfers pairwise relations between dense
-features~\cite{liu2019structured}. We apply this established relation-transfer
+features~\cite{liu2019structured}, and similarity-preserving distillation
+transfers relations between sample representations~\cite{tung2019similarity}.
+We apply this established relation-transfer
 idea to masked vehicle shape with angle-privileged teachers. Our contributions
 are the controlled angle-free deployment framework, the distance/shape evaluation,
 and length-normalized joint RGB-D adaptation. Affinity supervision follows
 the relational-transfer principle of structured distillation.
+Figure~\ref{fig:architecture} summarizes the training and inference pipeline.
 Code and reproduction instructions are available online.\footnote{\urlstyle{same}\url{https://github.com/kitakitaki/Viewpoint-Privileged-Distillation}}
 
 \begin{figure*}[!b]
@@ -131,7 +134,7 @@ the axis and vehicle center in that camera frame, then
 $J=\operatorname{diag}(1,-1,-1)$ changes the axes to right/down/forward.
 Section~\ref{sec:real-transfer} gives the complete transformations for $h$ and $t$.
 
-\begin{figure}[t]
+\begin{figure}[b]
 \centering
 \input{figures/observation_angle_en.tex}
 \caption{Top-view observation-angle convention. Axis $y$ points into the page; arrows show the positive directions of both reference angles.}
@@ -173,7 +176,8 @@ angle-free control. Jointly reprojected 3DRealCar RGB-D trains $S_R$. Angle
 labels, camera poses and auxiliary heads are training-only. Figures~\ref{fig:architecture}
 and~\ref{fig:refiner} show the overall paths and shared refiner.
 
-A U-shaped encoder--decoder outputs raw depth $q_i$ as defined in
+A U-shaped encoder--decoder, following the contracting/expanding design
+of U-Net~\cite{ronneberger2015unet}, outputs raw depth $q_i$ as defined in
 Section~\ref{sec:problem}; inference centers it using the instance mask.
 An optional frozen scalar module predicts vehicle-distance offset $a_i$.
 The composition residual is interpolated to the native image, recentered in
@@ -209,7 +213,7 @@ epochs when training teachers and main students.
 \begin{figure*}[t]
 \centering
 \includegraphics[width=\textwidth]{figures/refiner_detail_en.pdf}
-\caption{Student U-shaped refiner shared by both prior routes, predicting raw depth $q_i$. Teachers add two angle channels; auxiliary heads are training-only.}
+\caption{Student U-shaped refiner shared by both prior routes}
 \label{fig:refiner}
 \end{figure*}
 
@@ -523,7 +527,7 @@ Each prior's auxiliary controls share its selected weight before native-image ev
 \centering
 \includegraphics[width=0.58\columnwidth]{figures/fusion_weight_resnet_en.png}\par\vspace{2pt}
 \includegraphics[width=0.58\columnwidth]{figures/fusion_weight_da_en.png}
-\caption{Fusion-weight scan (three-seed mean). Top: ResNet-18; bottom: DA. Red diamonds mark the minima.}
+\caption{Fusion-weight selection}
 \label{fig:fusion-weight}
 \end{figure}
 \endgroup
@@ -606,13 +610,13 @@ and angle supervision.
 \input{tables/aux-controls.tex}
 
 \subsection{Full-Image Depth Evaluation}
-Vehicle ablations identify module effects. Full-image evaluation compares only
-priors/final models on all valid laser projections in the same 400 frames,
+Full-image evaluation reports final fusion performance against the priors
+on all valid laser projections in the same 400 frames,
 using calibration, native pixels, nearest-depth deduplication and 0.1--80 m
 references. AbsRel/RMSE/$\delta_1$ weight images equally. All cars passing
 detector thresholds are refined, with score-ordered overlaps and assigned-mask
 centering; background retains the prior. Table~\ref{tab:full-image} shows small
-AbsRel/RMSE increases for both priors. Vehicle ablations assess shape contributions.
+AbsRel/RMSE increases over both priors; full-image depth accuracy does not improve.
 \input{tables/full-image.tex}
 
 \subsection{KITTI Inference Examples}
@@ -626,13 +630,13 @@ scales. Background pixels retain the prior.
 \begin{figure}[H]
 \centering
 \includegraphics[width=\columnwidth]{figures/qualitative_resnet18_en.pdf}
-\caption{ResNet-18 refinement on KITTI. Color range: 8.50--14.36 m, identical before/after.}
+\caption{ResNet-18 refinement on KITTI}
 \label{fig:qualitative-weak}
 \end{figure}
 \begin{figure}[H]
 \centering
 \includegraphics[width=\columnwidth]{figures/qualitative_da_en.pdf}
-\caption{DA Base on the same frame and vehicle as Fig.~\ref{fig:qualitative-weak}. Color range: 8.80--13.14 m, identical before/after.}
+\caption{DA Base on the same frame and vehicle as Fig.~\ref{fig:qualitative-weak}}
 \label{fig:qualitative-strong}
 \end{figure}
 
@@ -659,49 +663,62 @@ We study viewpoint-privileged instance depth-shape refinement using
 length-normalized, jointly reprojected RGB-D supervision. Matched predicted
 masks support KITTI real-road evaluation and Scene20 dense shape/mask comparisons.
 
-Across three seeds, angle distillation reduces ResNet-18 shape MAE from
+Angle distillation reduces ResNet-18 shape MAE from
 0.3515 to 0.3472 m (1.21\%); DA improves from 0.4031 to 0.4008 m (0.57\%).
 Both lower shape MAE versus angle-free distillation in every seed. Reprojected-real
-adaptation gives 0.3413/0.3936 m. The weaker prior gains more from
-angle-privileged distillation; joint multiview/road supervision further
-extends the instance-refinement framework.
+adaptation gives 0.3413/0.3936 m. These results show that viewpoint-privileged
+distillation improves instance depth shape, with greater gains on the weaker
+prior. Joint multiview/road supervision also improves instance depth-shape
+prediction.
 
 \begin{thebibliography}{99}
+\bibitem{eigen2014depth}
+D. Eigen, C. Puhrsch, and R. Fergus, Depth Map Prediction from a Single
+Image using a Multi-Scale Deep Network, in \emph{NeurIPS}, 2014.
 \bibitem{cabon2020vkitti2}
 Y. Cabon, N. Murray, and M. Humenberger, Virtual KITTI 2,
 arXiv:2001.10773, 2020.
-\bibitem{lopez2016distillation}
-D. Lopez-Paz, L. Bottou, B. Sch\"olkopf, and V. Vapnik,
-Unifying Distillation and Privileged Information, in \emph{ICLR}, 2016.
 \bibitem{du2025realcar}
 X. Du, Y. Wang, H. Sun, et al., 3DRealCar: An In-the-wild RGB-D Car Dataset
 with 360-degree Views, in \emph{ICCV}, pp. 26488--26498, 2025.
-\bibitem{geiger2012kitti}
-A. Geiger, P. Lenz, and R. Urtasun, Are we ready for Autonomous Driving?
-The KITTI Vision Benchmark Suite, in \emph{CVPR}, 2012.
+\bibitem{hinton2015distilling}
+G. Hinton, O. Vinyals, and J. Dean, Distilling the Knowledge in a Neural
+Network, arXiv:1503.02531, 2015.
+\bibitem{lopez2016distillation}
+D. Lopez-Paz, L. Bottou, B. Sch\"olkopf, and V. Vapnik,
+Unifying Distillation and Privileged Information, in \emph{ICLR}, 2016.
 \bibitem{he2016resnet}
 K. He, X. Zhang, S. Ren, and J. Sun, Deep Residual Learning for Image
 Recognition, in \emph{CVPR}, 2016.
-\bibitem{he2017maskrcnn}
-K. He, G. Gkioxari, P. Doll{\'a}r, and R. Girshick, Mask R-CNN,
-in \emph{ICCV}, 2017.
 \bibitem{yang2024dav2}
 L. Yang, B. Kang, Z. Huang, et al., Depth Anything V2,
 in \emph{NeurIPS}, 2024.
-\bibitem{sola2018micro}
-J. Sol\`a, J. Deray, and D. Atchuthan,
-A micro Lie theory for state estimation in robotics,
-arXiv:1812.01537, 2018.
 \bibitem{ranftl2021dpt}
 R. Ranftl, A. Bochkovskiy, and V. Koltun, Vision Transformers for Dense Prediction,
 in \emph{ICCV}, 2021.
 \bibitem{liu2019structured}
 Y. Liu, K. Chen, C. Liu, et al., Structured Knowledge Distillation for Semantic
 Segmentation, in \emph{CVPR}, 2019.
+\bibitem{tung2019similarity}
+F. Tung and G. Mori, Similarity-Preserving Knowledge Distillation,
+in \emph{ICCV}, 2019.
 \bibitem{applearkit}
 Apple Inc., ARKit: ARFrame and ARCamera.transform,
-Apple Developer Documentation, accessed Dec. 2, 2026.
+Apple Developer Documentation, accessed Dec. 3, 2026.
 \url{https://developer.apple.com/documentation/arkit/arframe};
 \url{https://developer.apple.com/documentation/arkit/arcamera/transform}.
+\bibitem{ronneberger2015unet}
+O. Ronneberger, P. Fischer, and T. Brox, U-Net: Convolutional Networks
+for Biomedical Image Segmentation, in \emph{MICCAI}, 2015.
+\bibitem{he2017maskrcnn}
+K. He, G. Gkioxari, P. Doll{\'a}r, and R. Girshick, Mask R-CNN,
+in \emph{ICCV}, 2017.
+\bibitem{geiger2012kitti}
+A. Geiger, P. Lenz, and R. Urtasun, Are we ready for Autonomous Driving?
+The KITTI Vision Benchmark Suite, in \emph{CVPR}, 2012.
+\bibitem{sola2018micro}
+J. Sol\`a, J. Deray, and D. Atchuthan,
+A micro Lie theory for state estimation in robotics,
+arXiv:1812.01537, 2018.
 \end{thebibliography}
 \end{document}
