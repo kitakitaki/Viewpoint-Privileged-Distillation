@@ -128,3 +128,13 @@ token.json
 !/references/vkitti2_examples/angle_distribution_visible.png
 /templates/
 /weights/
+
+# Manuscripts and author-only writing tools stay local.
+/manuscript/
+/paper_en.pdf
+/runs/kitti_confirmation_v13/paper_before_v13/**/*.tex
+/runs/kitti_confirmation_v13/paper_before_v13/**/*.pdf
+/runs/kitti_confirmation_v13/paper_before_v13/**/*.md
+/docs/reproduction/LOCAL_WORKSPACE_zh.md
+/scripts/check_bilingual_paper.py
+/论文审查意见与必须修改清单.md

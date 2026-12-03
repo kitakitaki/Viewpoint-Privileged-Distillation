@@ -196,8 +196,7 @@ scripts/archive contains earlier research implementations and is not invoked by
 this pipeline. Author-specific editor settings, launchers and paper-rewriting
 tools are excluded from Git. Original metrics and protocols remain under runs.
 
-Use normal LaTeX tools to build the English paper: run latexmk -pdf inside
-manuscript. Chinese editing is described in
-[LOCAL_WORKSPACE_zh.md](LOCAL_WORKSPACE_zh.md) and is not a training dependency.
+Manuscript sources, paper PDFs and author-only writing tools are maintained
+locally and are not distributed with this code repository.
 
 Current metric scopes and final-stage commands: [STANDARD_METRICS.md](STANDARD_METRICS.md).

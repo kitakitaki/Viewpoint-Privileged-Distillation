@@ -13,8 +13,6 @@ revision/review.py汇总教师验证与几何证据，并接入保留显式教�
 | 用途 | 入口 |
 |---|---|
 | 两条先验共用的形状教师、学生及辅助训练 | 根目录 `revision/direct.py`、`revision/direct_aux.py`，复用 `angle_distill_v5.py`、`train_feature_distill_v5.py`、`ray_shape_v8.py` |
-| 英文或中文论文编译 | 使用标准 LaTeX 工具，见 `../docs/reproduction/LOCAL_WORKSPACE_zh.md` |
-| 核对中英文稿结构 | `check_bilingual_paper.py` |
 | ImageNet 路线：整图深度基线 | `train_depth_baseline.py` |
 | 两条路线：B/D 教师、直接监督学生 | `angle_distill_v5.py`，DA输入适配见 `revision/direct.py` |
 | ImageNet 路线：空间亲和关系蒸馏 | `train_feature_distill_v5.py` |
@@ -41,7 +39,7 @@ revision/review.py汇总教师验证与几何证据，并接入保留显式教�
 
 整理时删除了旧实验的批量预测缓存。若某个绘图或旧评价入口需要 `shape_*.npy`，先用对应评价脚本重新生成；原有模型分数和训练日志保留。
 
-中文 TeX 是人工编辑主稿。中文阅读副本与英文稿应随主稿同步维护。
+论文源码、PDF、中英文核对工具及写作工作区仅在作者本地维护，不纳入代码仓库。
 
 架构图保存在 `results/network_architecture/`，只保留四个 `.drawio` 文件。中文为小五号宋体（SimSun，9 pt），英文和数字为 Times New Roman，标题同字号加粗。draw.io 画布按 96 dpi 设置，样式中的 12 px 对应实际 9 pt；HTML 文字同时显式指定 9 pt。图像已嵌入文件，模块和连线可单独编辑。
 

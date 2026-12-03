@@ -5,10 +5,10 @@ Distillation: A Case Study on Vehicles**.
 
 Authors: Siyu Long, Zitao Du, and Sen Zhang (corresponding author).
 
-[English paper](paper_en.pdf) ·
-[Chinese paper](manuscript/论文中文版.pdf) ·
 [Full reproduction guide](docs/reproduction/REPRODUCE.md) ·
 [中文复现说明](docs/reproduction/REPRODUCE_zh.md)
+
+Manuscript sources and paper PDFs are maintained separately from this code repository.
 
 We refine visible vehicle depth within instance masks. Observation angles guide
 teachers during training; deployed students use RGB, a depth prior and vehicle
