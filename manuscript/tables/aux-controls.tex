@@ -1,19 +1,25 @@
 \begin{table}[H]
 \centering
-\caption{KITTI auxiliary ablations (shape MAE/m, mean$\pm$sample SD). Auxiliary weights are 0.37/0.44 for R18/DA, shared within each prior. The no-angle arm fuses with $S_{\varnothing}$, and others with $S_D$.}
+\caption{Vehicle auxiliary ablations: means above, $\pm$sample SD below. Weights 0.37/0.44 for R18/DA; the no-angle arm uses $S_{\varnothing}$, others $S_D$.}
 \label{tab:aux-controls}
 \footnotesize
 \setlength{\tabcolsep}{2pt}
-\begin{tabular}{lrr}
+\begin{tabular}{lrrrr}
 \hline
-Training setting & ResNet-18 & DA Base \\
+Prior/setting & AbsRel$\downarrow$ & RMSE/m$\downarrow$ & $\delta_1\uparrow$ & Shape MAE/m$\downarrow$ \\
 \hline
-$S_D$ & $0.3472\pm0.0050$ & $0.4008\pm0.0042$ \\
-+ road view head & $0.3465\pm0.0068$ & $0.3987\pm0.0037$ \\
-+ extra road shapes & $0.3455\pm0.0060$ & $0.3991\pm0.0038$ \\
-+ raw scans & $0.3482\pm0.0049$ & $0.3978\pm0.0059$ \\
-No angle labels + real & $0.3453\pm0.0050$ & $0.3993\pm0.0053$ \\
-+ joint reprojection & $0.3413\pm0.0032$ & $0.3936\pm0.0064$ \\
+\shortstack{R18\\$S_D$} & \shortstack{$0.1735$\\$\pm0.0002$} & \shortstack{$3.262$\\$\pm0.001$} & \shortstack{$0.7376$\\$\pm0.0010$} & \shortstack{$0.3472$\\$\pm0.0050$} \\
+\shortstack{R18\\+ road view head} & \shortstack{$0.1736$\\$\pm0.0000$} & \shortstack{$3.263$\\$\pm0.002$} & \shortstack{$0.7369$\\$\pm0.0002$} & \shortstack{$0.3465$\\$\pm0.0068$} \\
+\shortstack{R18\\+ extra road shapes} & \shortstack{$0.1736$\\$\pm0.0001$} & \shortstack{$3.262$\\$\pm0.002$} & \shortstack{$0.7372$\\$\pm0.0006$} & \shortstack{$0.3455$\\$\pm0.0060$} \\
+\shortstack{R18\\+ raw scans} & \shortstack{$0.1736$\\$\pm0.0002$} & \shortstack{$3.263$\\$\pm0.000$} & \shortstack{$0.7371$\\$\pm0.0007$} & \shortstack{$0.3482$\\$\pm0.0049$} \\
+\shortstack{R18\\No angle labels + real} & \shortstack{$0.1734$\\$\pm0.0000$} & \shortstack{$3.260$\\$\pm0.002$} & \shortstack{$0.7373$\\$\pm0.0007$} & \shortstack{$0.3453$\\$\pm0.0050$} \\
+\shortstack{R18\\+ joint reprojection} & \shortstack{$0.1735$\\$\pm0.0002$} & \shortstack{$3.260$\\$\pm0.001$} & \shortstack{$0.7376$\\$\pm0.0009$} & \shortstack{$0.3413$\\$\pm0.0032$} \\
+\shortstack{DA\\$S_D$} & \shortstack{$0.1463$\\$\pm0.0002$} & \shortstack{$2.563$\\$\pm0.002$} & \shortstack{$0.8626$\\$\pm0.0004$} & \shortstack{$0.4008$\\$\pm0.0042$} \\
+\shortstack{DA\\+ road view head} & \shortstack{$0.1463$\\$\pm0.0001$} & \shortstack{$2.563$\\$\pm0.001$} & \shortstack{$0.8628$\\$\pm0.0007$} & \shortstack{$0.3987$\\$\pm0.0037$} \\
+\shortstack{DA\\+ extra road shapes} & \shortstack{$0.1462$\\$\pm0.0002$} & \shortstack{$2.563$\\$\pm0.001$} & \shortstack{$0.8631$\\$\pm0.0006$} & \shortstack{$0.3991$\\$\pm0.0038$} \\
+\shortstack{DA\\+ raw scans} & \shortstack{$0.1465$\\$\pm0.0002$} & \shortstack{$2.563$\\$\pm0.002$} & \shortstack{$0.8620$\\$\pm0.0009$} & \shortstack{$0.3978$\\$\pm0.0059$} \\
+\shortstack{DA\\No angle labels + real} & \shortstack{$0.1463$\\$\pm0.0005$} & \shortstack{$2.562$\\$\pm0.005$} & \shortstack{$0.8618$\\$\pm0.0015$} & \shortstack{$0.3993$\\$\pm0.0053$} \\
+\shortstack{DA\\+ joint reprojection} & \shortstack{$0.1464$\\$\pm0.0002$} & \shortstack{$2.563$\\$\pm0.002$} & \shortstack{$0.8626$\\$\pm0.0013$} & \shortstack{$0.3936$\\$\pm0.0064$} \\
 \hline
 \end{tabular}
 \end{table}

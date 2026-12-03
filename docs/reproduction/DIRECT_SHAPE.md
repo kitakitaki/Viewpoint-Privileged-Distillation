@@ -44,7 +44,7 @@ After workspace creation and official dataset preparation, run:
 
 For prepared inputs and weak-prior models, the final stages alone are:
 
-    python reproduce.py run direct-prepare direct selected-fusion --workspace workspaces/paper
+    python reproduce.py run direct-prepare direct selected-fusion standard-metrics --workspace workspaces/paper
 
 For the author's existing cache checkout, use a separate output directory:
 
@@ -59,7 +59,8 @@ not choose learning rates, checkpoints or fusion coefficients.
 
 ## Records and inference
 
-`runs/selected_fusion_v20` contains the current reports, per-seed CSV, teacher
+`runs/standard_metrics_v21` contains the current four-metric vehicle and full-image reports;
+`runs/selected_fusion_v20` retains fusion records, per-seed CSV, teacher
 validation and fixed-weight native evaluations. `runs/fusion_grid_v19` records the
 validation scan. `runs/direct_v18` preserves training protocols, frozen source
 snapshots and the model index. The cohort and reference
@@ -76,3 +77,5 @@ Git objects.
 Runtime settings retain the recorded weak-prior recipe: cuDNN TF32 is enabled
 for core and original auxiliary arms, disabled for raw/no-angle controls and
 native evaluation. Training logs and original result bytes remain archived.
+
+Current metric scopes and final-stage commands: [STANDARD_METRICS.md](STANDARD_METRICS.md).

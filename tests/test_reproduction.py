@@ -69,6 +69,19 @@ class ReproductionTest(unittest.TestCase):
             self.assertAlmostEqual(values["weak", "real"], .3412728520429882)
             self.assertAlmostEqual(values["da", "angle"], .40076346950017155)
             self.assertTrue(all(row["sample_sd_m"] for row in rows if row["method"] != "base"))
+            with (Path(directory) / "vehicle_metrics.csv").open(newline="",encoding="utf-8") as stream:
+                vehicle = list(csv.DictReader(stream))
+            with (Path(directory) / "full_image_metrics.csv").open(newline="",encoding="utf-8") as stream:
+                full = list(csv.DictReader(stream))
+            local = next(r for r in vehicle if (r["prior"],r["method"],r["metric"])==("weak","real","rmse_m"))
+            global_score = next(r for r in full if (r["prior"],r["method"],r["metric"])==("weak","real","rmse_m"))
+            self.assertLess(float(local["mean"]),4.)
+            self.assertGreater(float(global_score["mean"]),6.)
+            self.assertEqual(local["unit"],"m")
+            for row in vehicle + full:
+                if row["metric"] == "delta1":
+                    self.assertEqual(row["unit"],"1")
+                    self.assertTrue(0 <= float(row["mean"]) <= 1)
 
 
 if __name__ == "__main__":

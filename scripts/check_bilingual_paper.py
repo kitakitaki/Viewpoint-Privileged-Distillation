@@ -14,9 +14,10 @@ def active_text(text):
 
 def table_values(text):
     tables = {}
-    for block in re.findall(r"\\begin\{table\}.*?\\end\{table\}", text, re.S):
+    for block in re.findall(r"\\begin\{table\*?\}.*?\\end\{table\*?\}", text, re.S):
         label = re.search(r"\\label\{([^}]+)\}", block)[1]
         body = re.search(r"\\begin\{tabular\}\{[^}]+\}(.*?)\\end\{tabular\}", block, re.S)[1]
+        body = re.sub(r"\\shortstack\{([^}]+)\}", lambda m:m[1].replace(r"\\", " "), body)
         rows = []
         for line in body.split(r"\\"):
             cells = [cell.strip() for cell in line.replace(r"\hline", "").split("&")]
@@ -59,7 +60,7 @@ def main():
     patterns = dict(
         sections=r"\\section\{",
         subsections=r"\\subsection\{",
-        tables=r"\\begin\{table\}",
+        tables=r"\\begin\{table\*?\}",
         figures=r"\\begin\{figure\*?\}",
         references=r"\\bibitem\{",
     )
@@ -73,7 +74,9 @@ def main():
     # Compare each table in place, so a swapped number cannot pass a global count.
     tables = [table_values(t) for t in texts]
     assert tables[0] == tables[1], "Table values or row order differ"
-    records_path = Path("runs/selected_fusion_v20/paper_tables.json")
+    records_path = Path("runs/standard_metrics_v21/paper_tables.json")
+    if not records_path.exists():
+        records_path = Path("runs/selected_fusion_v20/paper_tables.json")
     if not records_path.exists():
         records_path = Path("runs/direct_v18/paper_tables.json")
     if not records_path.exists():
@@ -83,6 +86,9 @@ def main():
     if not records_path.exists():
         records_path = Path("runs/revision_v15/paper_tables.json")
     records = json.loads(records_path.read_text(encoding="utf-8"))
+    standard = "full_image" in records
+    columns = (("abs_rel", 4), ("rmse_m", 3), ("delta1", 4), ("shape_mae_m", 4)) if standard else (
+        ("absolute_mae_m", 3), ("shape_mae_m", 4), ("mean_depth_mae_m", 3))
     main_methods = ("base", "direct", "student0", "angle", "real")
     def formatted(value, digits):
         numbers = [f'{value["mean"]:.{digits}f}']
@@ -94,7 +100,7 @@ def main():
         for kind in main_methods:
             row = []
             scores = records["results"][base]["kitti_pred"][kind]
-            for metric, digits in (("absolute_mae_m", 3), ("shape_mae_m", 4), ("mean_depth_mae_m", 3)):
+            for metric, digits in columns:
                 row += formatted(scores[metric], digits)
             expected.append(row)
         assert tables[0][label] == expected, f"Table differs from experiment record: {label}"
@@ -107,12 +113,19 @@ def main():
             expected.append(row)
     assert tables[0]["tab:mask-source"] == expected
     expected = []
-    for kind in ("angle", "aux_none", "aux_road", "raw", "real_no_angle", "real"):
-        row = []
+    controls = ("angle", "aux_none", "aux_road", "raw", "real_no_angle", "real")
+    if standard:
         for base in ("weak", "da"):
-            row += formatted(records["results"][base]["kitti_pred"][kind]["shape_mae_m"], 4)
-        expected.append(row)
+            for kind in controls:
+                expected.append([n for metric,digits in columns for n in formatted(records["results"][base]["kitti_pred"][kind][metric],digits)])
+    else:
+        for kind in controls:
+            expected.append([n for base in ("weak", "da") for n in formatted(records["results"][base]["kitti_pred"][kind]["shape_mae_m"],4)])
     assert tables[0]["tab:aux-controls"] == expected
+    if standard:
+        expected = [[n for metric,digits in columns[:3] for n in formatted(records["full_image"][base][kind][metric],digits)]
+                    for base in ("weak","da") for kind in ("base","real")]
+        assert tables[0]["tab:full-image"] == expected
 
     references = [bibliography(t) for t in texts]
     assert references[0] == references[1], "Bibliography entries differ"

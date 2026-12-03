@@ -1,0 +1,10 @@
+{
+  "runs\\revision_v15\\weak\\raw\\rays_real_l0.1_base0.0003_seed42_kdD_norays_initB_view0.05\\best.pt": "63d1888c01dd29e6f6078e5282094b756494e8e78478c4581dae362f632a74b4",
+  "runs\\height_aligned_v11\\level\\rays_vkitti_l0.1_base0.0003_seed42_kdD_norays_initB_view0.05\\best.pt": "33506bcf96bda8cc24fe56241c5ed6e7a99b3c28cd9fe9d0260e416510227707",
+  "runs\\angle_distill_v5\\student_warpD_f0.5_l0.1_seed42_initB_flip\\best.pt": "747f3d314b2ec0bfa40e508a0765a603a448fb4e73d4f63d94e1de530b083119",
+  "runs\\revision_v15\\weak\\no_angle\\rays_real_l0.1_base0.0003_seed42_kdB_norays_initB\\best.pt": "7deb55a0ca8be0c3d23f08b1868ca3187ee9b2f1ef827ea0d95a8023b057ded7",
+  "runs\\angle_distill_v5\\student_baseline_l0_seed42_initB_flip\\best.pt": "de96905ad824d17192efd42327319d81c2b7b092f1dbbcda49ac970b866e7ef1",
+  "runs\\height_aligned_v11\\level\\rays_none_l0.1_base0.0003_seed42_kdD_norays_initB_view0.05\\best.pt": "dfa677f96b8d587f219d1a9eb3d5c8b0e36f3a3094dcf181648b94af56ec31fe",
+  "runs\\reprojected_real_v12\\rays_real_l0.1_base0.0003_seed42_kdD_norays_initB_view0.05\\best.pt": "93fc9d1fda7115839a52ac5af979d33c68062c533716cc1f54bfd904c859c28e",
+  "runs\\angle_distill_v5\\student_warpB_f0.5_l0.1_seed42_initB_flip\\best.pt": "217a32f5f187477a35b979722f36cc1f6c9d487de274a04ace95664508b0b88a"
+}

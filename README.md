@@ -41,10 +41,13 @@ Scene20 additionally compares GT/predicted masks on paired observations.
 Standalone angle distillation lowers mean shape error by 1.21% for ResNet-18
 and 0.57% for DA. Both angle students improve over their angle-free distilled
 controls in all three seeds. Reprojected real data and removal of angle labels
-are compared separately in the complete study. Absolute and mean-depth errors
-are also reported. See [the full report](runs/selected_fusion_v20/README_中文.md),
-[metrics and paired intervals](runs/selected_fusion_v20/paper_tables.json),
-[per-seed CSV](runs/selected_fusion_v20/per_seed_metrics.csv) and
+are compared separately in the complete study. Paper tables report vehicle-region AbsRel, RMSE, delta1 and Shape MAE for all
+module ablations. Full-image evaluation compares each prior and its final
+model on the same 400 frames. Absolute and mean-depth errors remain available
+as diagnostics. Full-image AbsRel/RMSE increase slightly for both priors; shape
+gains and overall depth accuracy are reported separately. See [the full report](runs/standard_metrics_v21/README_中文.md),
+[metrics and paired intervals](runs/standard_metrics_v21/paper_tables.json),
+[per-seed CSV](runs/standard_metrics_v21/per_seed_metrics.csv) and
 [matched training details](docs/reproduction/DIRECT_SHAPE.md).
 
 ## Install
@@ -96,6 +99,8 @@ A 101-point Scene18 validation grid selects the real-student fusion weights:
 prior. No retraining is needed for the weight scan.
 Seeds are 42, 7 and 123. The original full-image depth prior trains for 12 epochs;
 teacher/student/adaptation stages use the recorded 15-epoch recipes.
+The final `standard-metrics` stage adds local depth metrics and full-image
+prior/final evaluation with fixed weights. See [metric scopes](docs/reproduction/STANDARD_METRICS.md).
 For individual stages and resume behavior, see the full guide.
 Use run current for the paper recipe. Individual historical stages and table
 replay without --revision remain available for provenance.
@@ -123,7 +128,8 @@ Refiner weights are produced by the training stages and are not included as Git 
 | runs/ | Recorded metrics, derived geometry annotations, protocols and frozen sources |
 | runs/paper_consolidation/ | Archived pre-audit tables and original per-vehicle weak-prior results |
 | runs/revision_v15/ | Revised main tables, 540-car cohort, mask controls and per-seed records |
-| runs/selected_fusion_v20/ | Current validation-selected fusion metrics, per-seed results and paired comparisons |
+| runs/standard_metrics_v21/ | Current four-metric vehicle ablations, final-only full-image evaluation and per-seed scores |
+| runs/selected_fusion_v20/ | Validation-selected fusion records and paired comparisons |
 | runs/fusion_grid_v19/ | 101-point validation grid and selected coefficients |
 | runs/direct_v18/ | Direct-shape training, teacher evidence, protocols and model index |
 | runs/residual_v17/ | Archived residual study with original results and frozen sources |

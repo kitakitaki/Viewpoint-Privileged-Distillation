@@ -1,18 +1,18 @@
 \begin{table}[H]
 \centering
-\caption{ResNet-18 on KITTI (metres, mean$\pm$sample SD over three refiner runs).}
+\caption{ResNet-18: KITTI vehicle ablations (vehicle-equal). Three-seed means above, $\pm$sample SD below; the prior is fixed.}
 \label{tab:weak-main}
 \footnotesize
 \setlength{\tabcolsep}{2pt}
-\begin{tabular}{lrrr}
+\begin{tabular}{lrrrr}
 \hline
-Method & Abs. MAE & Shape MAE & Mean-depth \\
+Method & AbsRel$\downarrow$ & RMSE/m$\downarrow$ & $\delta_1\uparrow$ & Shape MAE/m$\downarrow$ \\
 \hline
-Prior & $3.307$ & $1.4161$ & $3.048$ \\
-Direct & $3.186\pm0.001$ & $0.3515\pm0.0083$ & $3.146\pm0.002$ \\
-$T_{\varnothing}$ KD & $3.185\pm0.001$ & $0.3512\pm0.0058$ & $3.145\pm0.001$ \\
-$T_\alpha$ KD & $3.187\pm0.002$ & $0.3472\pm0.0050$ & $3.148\pm0.002$ \\
-Angle + real & $3.187\pm0.002$ & $0.3413\pm0.0032$ & $3.149\pm0.002$ \\
+Prior & $0.1791$ & $3.876$ & $0.7338$ & $1.4161$ \\
+Direct & \shortstack{$0.1734$\\$\pm0.0002$} & \shortstack{$3.263$\\$\pm0.002$} & \shortstack{$0.7374$\\$\pm0.0022$} & \shortstack{$0.3515$\\$\pm0.0083$} \\
+$T_{\varnothing}$ KD & \shortstack{$0.1733$\\$\pm0.0000$} & \shortstack{$3.261$\\$\pm0.003$} & \shortstack{$0.7379$\\$\pm0.0008$} & \shortstack{$0.3512$\\$\pm0.0058$} \\
+$T_\alpha$ KD & \shortstack{$0.1735$\\$\pm0.0002$} & \shortstack{$3.262$\\$\pm0.001$} & \shortstack{$0.7376$\\$\pm0.0010$} & \shortstack{$0.3472$\\$\pm0.0050$} \\
+Angle + real & \shortstack{$0.1735$\\$\pm0.0002$} & \shortstack{$3.260$\\$\pm0.001$} & \shortstack{$0.7376$\\$\pm0.0009$} & \shortstack{$0.3413$\\$\pm0.0032$} \\
 \hline
 \end{tabular}
 \end{table}

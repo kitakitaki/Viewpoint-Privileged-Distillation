@@ -150,7 +150,9 @@ def metrics(prediction, truth):
 
 @torch.no_grad()
 def score(prior, split, source, methods, output_root=None,
-          checkpoint_provider=None, model_loader=None, fusion_weight=.25):
+          checkpoint_provider=None, model_loader=None, fusion_weight=.25,
+          metric_function=None):
+    measure = metric_function or metrics
     rows = read(RUN / split / "vehicles.json")
     output = (Path(output_root) if output_root else RUN) / f"evaluation/{prior}/{split}_{source}"
     output.mkdir(parents=True, exist_ok=True)
@@ -192,14 +194,14 @@ def score(prior, split, source, methods, output_root=None,
                     mask_values = one["mask_prior"] + patch[native]
                     clipped = np.clip(mask_values, .1, 80)
                     records[name].append(dict(frame=row["frame"], object_id=row["object_id"],
-                        reference_pixels=len(one["truth"]), **metrics(predicted, one["truth"]),
+                        reference_pixels=len(one["truth"]), **measure(predicted, one["truth"]),
                         full_mask_mean_shift_before_clip_m=float(shift),
                         full_mask_mean_shift_after_clip_m=float(np.mean(clipped.astype("float64") - one["mask_prior"])),
                         clipped_mask_pixels=int(np.count_nonzero(mask_values != clipped))))
             if base_needed:
                 for row, one in zip(current_rows, batch):
                     records["base"].append(dict(frame=row["frame"], object_id=row["object_id"],
-                        reference_pixels=len(one["truth"]), **metrics(one["prior"], one["truth"])))
+                        reference_pixels=len(one["truth"]), **measure(one["prior"], one["truth"])))
             if start % 480 == 0:
                 print("EVALUATE", prior, split, source, seed, start, len(rows), names, flush=True)
         for name, values in records.items():

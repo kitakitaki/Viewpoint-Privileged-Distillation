@@ -62,7 +62,7 @@ DA先验与缓存、固定KITTI准备、DA直接形状训练、101点融合验�
 
 可以选择阶段继续运行：
 
-    python reproduce.py run direct-prepare direct selected-fusion --workspace workspaces/paper
+    python reproduce.py run direct-prepare direct selected-fusion standard-metrics --workspace workspaces/paper
 
 弱训练阶段重复运行会重新训练，应从下一个未完成阶段继续。
 强分支会跳过新目录中已实际完成的训练。源码在工作目录中固定，新实验使用新目录。
@@ -77,7 +77,7 @@ DA官方米制训练包含Scene18/Scene20，虚拟结果用于域内诊断，KIT
 
     python reproduce.py tables --revision --output artifacts/reported-tables
 
-不需数据集、GPU或PyTorch，输出论文已报告的三类KITTI指标与CSV。完整四张表的数据记录在runs/selected_fusion_v20。
+不需数据集、GPU或PyTorch，输出论文已报告的三类KITTI指标与CSV。完整五张表的数据记录在runs/standard_metrics_v21。
 这用于查看保存的结果，完整训练复现使用前述流程。
 三类MAE先在每车有效参考位置上计算，再对实例等权平均，最后对三次训练求均值并报告样本标准差。
 形状MAE在评分前分别对预测和真值去均值。
@@ -99,3 +99,5 @@ DA官方米制训练包含Scene18/Scene20，虚拟结果用于域内诊断，KIT
 前者检查公共入口、固定元数据与ZIP提取，只需标准Python。
 后者安装训练依赖后即可做合成输入的模型前向/反向检查，不需数据和预训练权重。
 新训练可能因硬件与后端不同产生数值差异。
+
+最新指标范围与复现入口见[四指标与整图评价说明](STANDARD_METRICS.md)。

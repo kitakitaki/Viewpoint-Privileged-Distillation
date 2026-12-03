@@ -1,19 +1,25 @@
 \begin{table}[H]
 \centering
-\caption{KITTI辅助训练消融（形状MAE，米，均值$\pm$样本标准差）。R18与DA的辅助权重分别为0.37和0.44；同一先验各组共用权重，去角标签组使用无角度学生，其他组使用$S_D$。}
+\caption{车辆区域辅助消融（均值及下行$\pm$样本标准差）。R18/DA分别用权重0.37/0.44；去角组用$S_{\varnothing}$，其余用$S_D$。}
 \label{tab:aux-controls}
 \footnotesize
 \setlength{\tabcolsep}{2pt}
-\begin{tabular}{lrr}
+\begin{tabular}{lrrrr}
 \hline
-训练设置 & ResNet-18 & DA Base \\
+先验/设置 & AbsRel$\downarrow$ & RMSE/m$\downarrow$ & $\delta_1\uparrow$ & 形状MAE/m$\downarrow$ \\
 \hline
-$S_D$ & $0.3472\pm0.0050$ & $0.4008\pm0.0042$ \\
-+主批次朝向头 & $0.3465\pm0.0068$ & $0.3987\pm0.0037$ \\
-+额外道路形状 & $0.3455\pm0.0060$ & $0.3991\pm0.0038$ \\
-+原始扫描 & $0.3482\pm0.0049$ & $0.3978\pm0.0059$ \\
-去角标签+重投影 & $0.3453\pm0.0050$ & $0.3993\pm0.0053$ \\
-+联合重投影 & $0.3413\pm0.0032$ & $0.3936\pm0.0064$ \\
+\shortstack{R18\\$S_D$} & \shortstack{$0.1735$\\$\pm0.0002$} & \shortstack{$3.262$\\$\pm0.001$} & \shortstack{$0.7376$\\$\pm0.0010$} & \shortstack{$0.3472$\\$\pm0.0050$} \\
+\shortstack{R18\\+主批次朝向头} & \shortstack{$0.1736$\\$\pm0.0000$} & \shortstack{$3.263$\\$\pm0.002$} & \shortstack{$0.7369$\\$\pm0.0002$} & \shortstack{$0.3465$\\$\pm0.0068$} \\
+\shortstack{R18\\+额外道路形状} & \shortstack{$0.1736$\\$\pm0.0001$} & \shortstack{$3.262$\\$\pm0.002$} & \shortstack{$0.7372$\\$\pm0.0006$} & \shortstack{$0.3455$\\$\pm0.0060$} \\
+\shortstack{R18\\+原始扫描} & \shortstack{$0.1736$\\$\pm0.0002$} & \shortstack{$3.263$\\$\pm0.000$} & \shortstack{$0.7371$\\$\pm0.0007$} & \shortstack{$0.3482$\\$\pm0.0049$} \\
+\shortstack{R18\\去角标签+重投影} & \shortstack{$0.1734$\\$\pm0.0000$} & \shortstack{$3.260$\\$\pm0.002$} & \shortstack{$0.7373$\\$\pm0.0007$} & \shortstack{$0.3453$\\$\pm0.0050$} \\
+\shortstack{R18\\+联合重投影} & \shortstack{$0.1735$\\$\pm0.0002$} & \shortstack{$3.260$\\$\pm0.001$} & \shortstack{$0.7376$\\$\pm0.0009$} & \shortstack{$0.3413$\\$\pm0.0032$} \\
+\shortstack{DA\\$S_D$} & \shortstack{$0.1463$\\$\pm0.0002$} & \shortstack{$2.563$\\$\pm0.002$} & \shortstack{$0.8626$\\$\pm0.0004$} & \shortstack{$0.4008$\\$\pm0.0042$} \\
+\shortstack{DA\\+主批次朝向头} & \shortstack{$0.1463$\\$\pm0.0001$} & \shortstack{$2.563$\\$\pm0.001$} & \shortstack{$0.8628$\\$\pm0.0007$} & \shortstack{$0.3987$\\$\pm0.0037$} \\
+\shortstack{DA\\+额外道路形状} & \shortstack{$0.1462$\\$\pm0.0002$} & \shortstack{$2.563$\\$\pm0.001$} & \shortstack{$0.8631$\\$\pm0.0006$} & \shortstack{$0.3991$\\$\pm0.0038$} \\
+\shortstack{DA\\+原始扫描} & \shortstack{$0.1465$\\$\pm0.0002$} & \shortstack{$2.563$\\$\pm0.002$} & \shortstack{$0.8620$\\$\pm0.0009$} & \shortstack{$0.3978$\\$\pm0.0059$} \\
+\shortstack{DA\\去角标签+重投影} & \shortstack{$0.1463$\\$\pm0.0005$} & \shortstack{$2.562$\\$\pm0.005$} & \shortstack{$0.8618$\\$\pm0.0015$} & \shortstack{$0.3993$\\$\pm0.0053$} \\
+\shortstack{DA\\+联合重投影} & \shortstack{$0.1464$\\$\pm0.0002$} & \shortstack{$2.563$\\$\pm0.002$} & \shortstack{$0.8626$\\$\pm0.0013$} & \shortstack{$0.3936$\\$\pm0.0064$} \\
 \hline
 \end{tabular}
 \end{table}

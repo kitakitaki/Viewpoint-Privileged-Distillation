@@ -103,7 +103,8 @@ Models and losses are reused from the original implementations:
 | real-reproject-da | Same RGB-D placements → auxiliary ROIs with DA prior |
 | direct-prepare | Fixed KITTI data, masks, priors and raw-scan inputs → evaluation cache and weak auxiliary controls |
 | direct | DA road/auxiliary ROIs → matched teachers/students and model index |
-| selected-fusion | Fixed student outputs → validation grid, selected weights, complete native metrics, four paper tables and illustrations |
+| selected-fusion | Fixed student outputs → validation grid, selected weights and matched native scores |
+| standard-metrics | Same fixed models → four-metric vehicle ablations, final-only 400-frame full-image comparison and five paper tables |
 
 The original full-image depth prior trains for 12 epochs. Teacher, student and
 adaptation branches use the recorded 15-epoch recipes and seeds 42, 7 and 123.
@@ -114,7 +115,7 @@ each prior uses the same value for all auxiliary controls.
 
 Continue from a selected unfinished stage:
 
-    python reproduce.py run direct-prepare direct selected-fusion --workspace workspaces/paper
+    python reproduce.py run direct-prepare direct selected-fusion standard-metrics --workspace workspaces/paper
 
 Repeating a weak training stage starts that training again. Direct-shape DA branches skip
 completion markers produced in this new workspace. Use a new workspace for a
@@ -133,7 +134,7 @@ After evaluating new models:
 
     python reproduce.py tables --revision --workspace workspaces/paper --output artifacts/new-tables
 
-Detailed results are in the workspace's runs/selected_fusion_v20 directory.
+Detailed results are in the workspace's runs/standard_metrics_v21 directory.
 All three metrics average reference pixels within each vehicle, then weight vehicles
 equally. Absolute MAE compares depths; shape MAE centers prediction and reference
 separately over their evaluation positions. Tables average three training runs,
@@ -191,3 +192,5 @@ tools are excluded from Git. Original metrics and protocols remain under runs.
 Use normal LaTeX tools to build the English paper: run latexmk -pdf inside
 manuscript. Chinese editing is described in
 [LOCAL_WORKSPACE_zh.md](LOCAL_WORKSPACE_zh.md) and is not a training dependency.
+
+Current metric scopes and final-stage commands: [STANDARD_METRICS.md](STANDARD_METRICS.md).

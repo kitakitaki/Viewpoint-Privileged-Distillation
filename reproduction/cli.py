@@ -48,6 +48,7 @@ STAGES = {
                         ("-m", "revision.selected_fusion"), ("-m", "revision.tables"),
                         ("-m", "revision.qualitative", "--run-root", "runs/selected_fusion_v20",
                          "--study-root", "runs/direct_v18", "--fusion-selection", "runs/fusion_grid_v19/selection.json")],
+    "standard-metrics": [("-m", "revision.standard_evaluation"), ("-m", "revision.tables")],
 }
 
 
@@ -97,7 +98,9 @@ def tables(source, output, revision=False):
 
 
 def revised_tables(source, output):
-    current = Path(source) / "runs/selected_fusion_v20/paper_tables.json"
+    current = Path(source) / "runs/standard_metrics_v21/paper_tables.json"
+    if not current.exists():
+        current = Path(source) / "runs/selected_fusion_v20/paper_tables.json"
     if not current.exists():
         current = Path(source) / "runs/direct_v18/paper_tables.json"
     if not current.exists():
@@ -111,20 +114,34 @@ def revised_tables(source, output):
     output.mkdir(parents=True, exist_ok=True)
     rows = []
     for prior in ("weak", "da"):
-        print("\n" + prior + " | audited KITTI | mean +/- sample SD (metres)")
+        columns = ("abs_rel", "rmse_m", "delta1", "shape_mae_m") if "full_image" in data else (
+            "absolute_mae_m", "shape_mae_m", "mean_depth_mae_m")
+        print("\n" + prior + " | vehicle-region KITTI | " + " | ".join(columns))
         for method, label in labels.items():
             metrics = data["results"][prior]["kitti_pred"][method]
             cells = []
             for key in ("absolute_mae_m", "shape_mae_m", "mean_depth_mae_m"):
                 value = metrics[key]
+                rows.append([prior, method, key, value["mean"], value["sample_sd"]])
+            for key in columns:
+                value = metrics[key]
                 cells.append(f"{value['mean']:.4f}" +
                              (f" +/- {value['sample_sd']:.4f}" if value["sample_sd"] is not None else ""))
-                rows.append([prior, method, key, value["mean"], value["sample_sd"]])
             print(label + " | " + " | ".join(cells))
     with (output / "audited_kitti_tables.csv").open("w", newline="", encoding="utf-8") as stream:
         writer = csv.writer(stream)
         writer.writerow(["prior", "method", "metric", "mean_m", "sample_sd_m"])
         writer.writerows(rows)
+    if "full_image" in data:
+        import shutil
+        for name in ("vehicle_metrics.csv", "full_image_metrics.csv", "per_seed_metrics.csv"):
+            shutil.copyfile(current.parent / name, output / name)
+        print("\nFull image | prior/final only | abs_rel | rmse_m | delta1")
+        for prior in ("weak", "da"):
+            for method in ("base", "real"):
+                metrics = data["full_image"][prior][method]
+                print(prior + " " + method + " | " + " | ".join(f"{metrics[k]['mean']:.4f}" for k in ("abs_rel","rmse_m","delta1")))
+        print("Current vehicle ablations and final-only full-image metrics exported with explicit units.")
 
 
 def run(stages, workspace, dry_run):
@@ -185,7 +202,7 @@ def main():
         if stages == ["current"]:
             stages = ["weak-prior", "weak-teachers", "weak-students", "real-cache",
                       "real-reproject-weak", "weak-real", "da-setup", "da-cache",
-                      "real-reproject-da", "direct-prepare", "direct", "selected-fusion"]
+                      "real-reproject-da", "direct-prepare", "direct", "selected-fusion", "standard-metrics"]
         run(stages, args.workspace, args.dry_run)
     elif args.command == "tables":
         tables(args.workspace.resolve() if args.workspace else REPO, args.output, args.revision)

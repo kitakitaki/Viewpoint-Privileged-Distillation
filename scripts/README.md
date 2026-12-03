@@ -48,3 +48,5 @@ revision/review.py汇总教师验证与几何证据，并接入保留显式教�
 绘图输入保存在 `data/figure_sources/network_architecture/evidence/`，沿用既有推理结果，不重新训练。运行 `python scripts/draw_paper_architecture.py` 只生成 draw.io；内部校对可加 `--preview-dir <临时目录>`，预览不属于交付文件。
 
 论文中的架构图由 `python scripts/export_architecture_figures.py` 从现有 draw.io 文件直接导出，保留手动编辑。导出使用本机 Chrome 与缓存的 mxGraph 4.2.2，PDF 写入对应中英文稿的 `figures/`；`manuscript/figures/architecture_exports.json` 记录源文件和导出文件哈希。更新图稿后先导出，再编译论文。
+
+当前四指标车辆消融和400帧整图先验/最终对照由revision/standard_evaluation.py调度，revision/full_image.py执行部署合成，revision/depth_metrics.py定义标准指标；见[评价范围](../docs/reproduction/STANDARD_METRICS.md)。

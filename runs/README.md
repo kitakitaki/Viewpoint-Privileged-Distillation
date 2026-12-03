@@ -1,8 +1,8 @@
 # 实验结果索引
 
-当前正文主结果、掩码与辅助消融位于[selected_fusion_v20/paper_tables.json](selected_fusion_v20/paper_tables.json)，
+当前正文四指标车辆消融与整图先验/最终对照位于[standard_metrics_v21/paper_tables.json](standard_metrics_v21/paper_tables.json)，
 教师统计见[selected_fusion_v20/teacher_evidence.json](selected_fusion_v20/teacher_evidence.json)，
-完整说明见[当前融合实验报告](selected_fusion_v20/README_中文.md)。
+完整说明见[当前评价报告](standard_metrics_v21/README_中文.md)。
 几何核对和DA去角辅助对照的来源见[审查处理说明](../docs/review/审查意见处理说明.md)。
 revision_v15保留固定评价集与原始统计记录，paper_consolidation保留早期结果。
 使用根目录reproduce.py tables --revision查看当前表格，或在独立工作目录中运行run current重新训练与评价。
@@ -15,7 +15,8 @@ ResNet-18与DA的真实适配学生权重分别选为0.37和0.44，另报告固�
 
 | 目录 | 内容与当前用途 |
 |---|---|
-| `selected_fusion_v20` | 当前正文指标；验证选定权重后的全部辅助组、两种Scene20掩码、配对区间及示例 |
+| `standard_metrics_v21` | 当前四指标车辆消融；400帧整图先验/最终对照、完整参考与源码哈希 |
+| `selected_fusion_v20` | 验证选定权重后的全部辅助组、两种Scene20掩码、配对区间及示例 |
 | `fusion_grid_v19` | 101点Scene18验证扫描与固定选择后的KITTI评价 |
 | `direct_v18` | 两条先验共用直接形状训练方案；DA 30次训练、教师验证、模型索引与原始固定权重记录 |
 | `residual_v17` | 历史统一残差实验；原始训练、指标和源码快照保持不变 |

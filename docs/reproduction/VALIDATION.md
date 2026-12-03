@@ -1,5 +1,29 @@
 # Reproduction and audited-experiment validation
 
+## Vehicle and full-image metrics: 2026-12-03
+
+- Rescored all eight refiners/controls and the fixed prior for both routes on
+  the identical 540 KITTI observations. AbsRel, SqRel, RMSE, RMSElog and delta1/2/3
+  accompany the three existing MAEs. All 50 per-vehicle metric files match the
+  archived identities, reference counts and old MAE values exactly (max error 0.0).
+- Evaluated prior/final depth on all 400 fixed frames using all unique visible
+  laser projections at 0.1 < z <= 80 m, with equal image weighting. Each final
+  branch has three seeds; priors have one frozen checkpoint. Background values
+  remain unchanged and all detector-qualified cars participate in composition.
+- The new full-image composition matches the public deployment example 000107
+  exactly for both priors: maximum pixel difference 0.0, identical assigned masks.
+- Three metric tests agree with the official pinned DA V2 definitions, check
+  strict delta thresholds, and distinguish shape flattening from distance shifts.
+  Five packaging tests also verify local/global scope separation and unit labels.
+- Verified 160 linked raw score files, seven frozen evaluation-source snapshots
+  and 48 checkpoint hashes. All earlier raw experiment records remain unchanged.
+- Main and auxiliary vehicle tables use AbsRel/RMSE/delta1/Shape MAE; one separate
+  table compares only each prior and its final full-image output. The bilingual
+  checker verifies 218 numeric table cells, sixteen numbered equations, seven
+  unnumbered displays, five tables, six figures and eleven references.
+- Current records and per-seed exports are in `runs/standard_metrics_v21`.
+  Scope definitions and final-stage commands are in `STANDARD_METRICS.md`.
+
 ## Current validation-selected fusion: 2026-12-03
 
 - Fixed trained students were combined over 101 coefficients (0 to 1, step 0.01).

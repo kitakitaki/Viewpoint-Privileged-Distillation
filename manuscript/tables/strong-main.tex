@@ -1,18 +1,18 @@
 \begin{table}[H]
 \centering
-\caption{Depth Anything V2 Base on KITTI (metres, mean$\pm$sample SD over three refiner runs).}
+\caption{DA V2 Base: KITTI vehicle ablations (vehicle-equal). Three-seed means above, $\pm$sample SD below; the prior is fixed.}
 \label{tab:strong-main}
 \footnotesize
 \setlength{\tabcolsep}{2pt}
-\begin{tabular}{lrrr}
+\begin{tabular}{lrrrr}
 \hline
-Method & Abs. MAE & Shape MAE & Mean-depth \\
+Method & AbsRel$\downarrow$ & RMSE/m$\downarrow$ & $\delta_1\uparrow$ & Shape MAE/m$\downarrow$ \\
 \hline
-Prior & $2.272$ & $1.3207$ & $2.142$ \\
-Direct & $2.405\pm0.002$ & $0.4031\pm0.0031$ & $2.356\pm0.001$ \\
-$T_{\varnothing}$ KD & $2.399\pm0.009$ & $0.4091\pm0.0055$ & $2.351\pm0.007$ \\
-$T_\alpha$ KD & $2.401\pm0.002$ & $0.4008\pm0.0042$ & $2.353\pm0.001$ \\
-Angle + real & $2.403\pm0.001$ & $0.3936\pm0.0064$ & $2.355\pm0.000$ \\
+Prior & $0.1377$ & $3.350$ & $0.8774$ & $1.3207$ \\
+Direct & \shortstack{$0.1466$\\$\pm0.0002$} & \shortstack{$2.567$\\$\pm0.002$} & \shortstack{$0.8619$\\$\pm0.0017$} & \shortstack{$0.4031$\\$\pm0.0031$} \\
+$T_{\varnothing}$ KD & \shortstack{$0.1462$\\$\pm0.0008$} & \shortstack{$2.563$\\$\pm0.007$} & \shortstack{$0.8617$\\$\pm0.0017$} & \shortstack{$0.4091$\\$\pm0.0055$} \\
+$T_\alpha$ KD & \shortstack{$0.1463$\\$\pm0.0002$} & \shortstack{$2.563$\\$\pm0.002$} & \shortstack{$0.8626$\\$\pm0.0004$} & \shortstack{$0.4008$\\$\pm0.0042$} \\
+Angle + real & \shortstack{$0.1464$\\$\pm0.0002$} & \shortstack{$2.563$\\$\pm0.002$} & \shortstack{$0.8626$\\$\pm0.0013$} & \shortstack{$0.3936$\\$\pm0.0064$} \\
 \hline
 \end{tabular}
 \end{table}
