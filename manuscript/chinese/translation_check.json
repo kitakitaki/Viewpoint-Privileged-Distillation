@@ -1,8 +1,8 @@
 {
   "source": "../paper.tex",
   "translation": "paper_zh.tex",
-  "source_sha256": "c1bee09903c03ab66091c7c79a361474c6302d212901ef9df9f5b933d7fe685b",
-  "translation_sha256": "260a26c2c9be98b0bdb101c43fe64d6fb989b5d9057c848301d907d2deca4133",
+  "source_sha256": "8b089098327be88046363156138c0fba5b96f2e0d44cb6fbe1d863aaeb54df29",
+  "translation_sha256": "214f0fe89b00aa7c1bfb72a5340466e2dc3cf1123e530d5398b1e8b2c5aca7d3",
   "equations_identical": 16,
   "display_equations_identical": 7,
   "structure_counts": {
