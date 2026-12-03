@@ -125,8 +125,9 @@ def revised_tables(source, output):
                 rows.append([prior, method, key, value["mean"], value["sample_sd"]])
             for key in columns:
                 value = metrics[key]
-                cells.append(f"{value['mean']:.4f}" +
-                             (f" +/- {value['sample_sd']:.4f}" if value["sample_sd"] is not None else ""))
+                digits = 5 if key in ("abs_rel", "delta1") else 4
+                cells.append(f"{value['mean']:.{digits}f}" +
+                             (f" +/- {value['sample_sd']:.{digits}f}" if value["sample_sd"] is not None else ""))
             print(label + " | " + " | ".join(cells))
     with (output / "audited_kitti_tables.csv").open("w", newline="", encoding="utf-8") as stream:
         writer = csv.writer(stream)

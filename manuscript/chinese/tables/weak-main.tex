@@ -3,16 +3,21 @@
 \caption{ResNet-18的KITTI车辆消融（车辆等权）。上行为三种子均值，下行为$\pm$样本标准差；先验固定。}
 \label{tab:weak-main}
 \footnotesize
-\setlength{\tabcolsep}{2pt}
+\setlength{\tabcolsep}{1.5pt}
+\setlength{\arrayrulewidth}{0.25pt}
 \begin{tabular}{lrrrr}
 \hline
-方法 & AbsRel$\downarrow$ & RMSE/m$\downarrow$ & $\delta_1\uparrow$ & 形状MAE/m$\downarrow$ \\
+方法 & AbsRel & RMSE/m & $\delta_1$ & 形状MAE/m \\
 \hline
-先验原始输出 & $0.1791$ & $3.876$ & $0.7338$ & $1.4161$ \\
-直接监督 & \shortstack{$0.1734$\\$\pm0.0002$} & \shortstack{$3.263$\\$\pm0.002$} & \shortstack{$0.7374$\\$\pm0.0022$} & \shortstack{$0.3515$\\$\pm0.0083$} \\
-$T_{\varnothing}$蒸馏 & \shortstack{$0.1733$\\$\pm0.0000$} & \shortstack{$3.261$\\$\pm0.003$} & \shortstack{$0.7379$\\$\pm0.0008$} & \shortstack{$0.3512$\\$\pm0.0058$} \\
-$T_\alpha$蒸馏 & \shortstack{$0.1735$\\$\pm0.0002$} & \shortstack{$3.262$\\$\pm0.001$} & \shortstack{$0.7376$\\$\pm0.0010$} & \shortstack{$0.3472$\\$\pm0.0050$} \\
-角度+真实辅助 & \shortstack{$0.1735$\\$\pm0.0002$} & \shortstack{$3.260$\\$\pm0.001$} & \shortstack{$0.7376$\\$\pm0.0009$} & \shortstack{$0.3413$\\$\pm0.0032$} \\
+先验原始输出 & $0.17905$ & $3.8763$ & $0.73384$ & $1.4161$ \\
+\hline
+直接监督 & \shortstack{$0.17344$\\$\pm0.00023$} & \shortstack{$3.2630$\\$\pm0.0023$} & \shortstack{$0.73735$\\$\pm0.00221$} & \shortstack{$0.3515$\\$\pm0.0083$} \\
+\hline
+$T_{\varnothing}$蒸馏 & \shortstack{$0.17330$\\$\pm0.00003$} & \shortstack{$3.2611$\\$\pm0.0029$} & \shortstack{$0.73790$\\$\pm0.00081$} & \shortstack{$0.3512$\\$\pm0.0058$} \\
+\hline
+$T_\alpha$蒸馏 & \shortstack{$0.17349$\\$\pm0.00016$} & \shortstack{$3.2622$\\$\pm0.0012$} & \shortstack{$0.73762$\\$\pm0.00104$} & \shortstack{$0.3472$\\$\pm0.0050$} \\
+\hline
+角度+真实辅助 & \shortstack{$0.17349$\\$\pm0.00016$} & \shortstack{$3.2605$\\$\pm0.0012$} & \shortstack{$0.73756$\\$\pm0.00094$} & \shortstack{$0.3413$\\$\pm0.0032$} \\
 \hline
 \end{tabular}
 \end{table}

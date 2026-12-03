@@ -20,14 +20,16 @@ def cell(summary, metric, digits, stacked=False):
 def table(caption, label, header, rows, columns, wide=False):
     environment = "table*" if wide else "table"
     lines = [r"\begin{" + environment + ("}[!t]" if wide else "}[H]"), r"\centering", r"\caption{" + caption + "}",
-             r"\label{" + label + "}", r"\footnotesize", r"\setlength{\tabcolsep}{2pt}",
+             r"\label{" + label + "}", r"\footnotesize", r"\setlength{\tabcolsep}{1.5pt}",
+             r"\setlength{\arrayrulewidth}{0.25pt}",
              r"\begin{tabular}{" + columns + "}", r"\hline", " & ".join(header) + r" \\", r"\hline"]
-    lines += [" & ".join(row) + r" \\" for row in rows]
-    lines += [r"\hline", r"\end{tabular}", r"\end{" + environment + "}", ""]
+    for row in rows:
+        lines += [" & ".join(row) + r" \\", r"\hline"]
+    lines += [r"\end{tabular}", r"\end{" + environment + "}", ""]
     return "\n".join(lines)
 
 
-STANDARD_COLUMNS = (("abs_rel", 4), ("rmse_m", 3), ("delta1", 4), ("shape_mae_m", 4))
+STANDARD_COLUMNS = (("abs_rel", 5), ("rmse_m", 4), ("delta1", 5), ("shape_mae_m", 4))
 
 
 def standard_tables(record, current):
@@ -39,7 +41,7 @@ def standard_tables(record, current):
         folder.mkdir(parents=True, exist_ok=True)
         labels = dict(zip(MAIN, ["先验原始输出", "直接监督", r"$T_{\varnothing}$蒸馏", r"$T_\alpha$蒸馏", "角度+真实辅助"] if zh else
                           ["Prior", "Direct", r"$T_{\varnothing}$ KD", r"$T_\alpha$ KD", "Angle + real"]))
-        headers = [r"AbsRel$\downarrow$", r"RMSE/m$\downarrow$", r"$\delta_1\uparrow$", r"形状MAE/m$\downarrow$" if zh else r"Shape MAE/m$\downarrow$"]
+        headers = ["AbsRel", "RMSE/m", r"$\delta_1$", "形状MAE/m" if zh else "Shape MAE/m"]
         for prior,title,label in (("weak","ResNet-18","weak-main"),("da","DA V2 Base","strong-main")):
             rows = [[labels[m],*[cell(results[prior]["kitti_pred"][m], key, digits, stacked=True)
                                for key,digits in STANDARD_COLUMNS]] for m in MAIN]

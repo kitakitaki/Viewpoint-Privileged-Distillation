@@ -87,7 +87,7 @@ def main():
         records_path = Path("runs/revision_v15/paper_tables.json")
     records = json.loads(records_path.read_text(encoding="utf-8"))
     standard = "full_image" in records
-    columns = (("abs_rel", 4), ("rmse_m", 3), ("delta1", 4), ("shape_mae_m", 4)) if standard else (
+    columns = (("abs_rel", 5), ("rmse_m", 4), ("delta1", 5), ("shape_mae_m", 4)) if standard else (
         ("absolute_mae_m", 3), ("shape_mae_m", 4), ("mean_depth_mae_m", 3))
     main_methods = ("base", "direct", "student0", "angle", "real")
     def formatted(value, digits):

@@ -3,15 +3,19 @@
 \caption{400帧KITTI整图对照（图像等权）。仅列先验与最终模型；均值下行为$\pm$样本标准差。}
 \label{tab:full-image}
 \footnotesize
-\setlength{\tabcolsep}{2pt}
+\setlength{\tabcolsep}{1.5pt}
+\setlength{\arrayrulewidth}{0.25pt}
 \begin{tabular}{lrrr}
 \hline
-模型 & AbsRel$\downarrow$ & RMSE/m$\downarrow$ & $\delta_1\uparrow$ \\
+模型 & AbsRel & RMSE/m & $\delta_1$ \\
 \hline
-R18先验 & $0.2198$ & $6.776$ & $0.6808$ \\
-R18最终 & \shortstack{$0.2200$\\$\pm0.0000$} & \shortstack{$6.789$\\$\pm0.000$} & \shortstack{$0.6796$\\$\pm0.0000$} \\
-DA先验 & $0.1630$ & $4.940$ & $0.7926$ \\
-DA最终 & \shortstack{$0.1640$\\$\pm0.0000$} & \shortstack{$4.959$\\$\pm0.000$} & \shortstack{$0.7905$\\$\pm0.0001$} \\
+R18先验 & $0.21977$ & $6.7764$ & $0.68082$ \\
+\hline
+R18最终 & \shortstack{$0.21996$\\$\pm0.00003$} & \shortstack{$6.7888$\\$\pm0.0004$} & \shortstack{$0.67960$\\$\pm0.00004$} \\
+\hline
+DA先验 & $0.16298$ & $4.9404$ & $0.79262$ \\
+\hline
+DA最终 & \shortstack{$0.16397$\\$\pm0.00002$} & \shortstack{$4.9589$\\$\pm0.0001$} & \shortstack{$0.79047$\\$\pm0.00007$} \\
 \hline
 \end{tabular}
 \end{table}

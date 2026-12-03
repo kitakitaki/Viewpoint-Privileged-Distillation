@@ -291,7 +291,7 @@ Virtual KITTI 2道路训练使用Scene01、02、06，Scene18用于细化器验�
 \delta_{1,i}&=\frac1{m_i}\sum_{p\in V_i}\mathbf1\!\left[\max\!\left(\frac{\hat d_p}{d_p},\frac{d_p}{\hat d_p}\right)<1.25\right].
 \end{aligned}
 \end{equation}
-再对车辆等权平均。AbsRel与$\delta_1$无量纲，后者按比例报告；RMSE与形状MAE单位为米。形状误差为
+再对车辆等权平均。AbsRel、RMSE与形状MAE越小越好，$\delta_1$越大越好。AbsRel与$\delta_1$无量纲，后者按比例报告；RMSE与形状MAE单位为米。形状误差为
 \[
 \begin{aligned}
 \mathrm{MAE}_{\rm shape}&=\frac1N\sum_i e_i,\\

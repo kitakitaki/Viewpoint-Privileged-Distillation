@@ -4,6 +4,8 @@ The paper's vehicle tables report AbsRel, RMSE (m), delta1 (a fraction) and
 centered Shape MAE (m). Saved records additionally include SqRel, RMSElog,
 delta2/delta3, absolute MAE and mean-depth MAE. Means and sample SDs cover
 refiner seeds 42, 7 and 123; frozen priors have one checkpoint.
+Paper tables retain five decimals for AbsRel/delta1 and four for RMSE/Shape MAE,
+so small nonzero seed SDs remain visible. CSV/JSON records retain full precision.
 
 ## Evaluation scopes
 

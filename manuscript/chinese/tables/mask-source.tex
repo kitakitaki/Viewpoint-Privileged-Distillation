@@ -3,18 +3,26 @@
 \caption{Scene20配对掩码来源对照（形状MAE，米，均值$\pm$样本标准差）。R18为留出场景，DA为已见场景诊断；输入共用3287个车辆观测及参考像素。}
 \label{tab:mask-source}
 \footnotesize
-\setlength{\tabcolsep}{2pt}
+\setlength{\tabcolsep}{1.5pt}
+\setlength{\arrayrulewidth}{0.25pt}
 \begin{tabular}{llrr}
 \hline
 先验 & 方法 & 真值掩码 & 预测掩码 \\
 \hline
 R18 & 直接监督 & $0.2910\pm0.0111$ & $0.3072\pm0.0093$ \\
+\hline
 R18 & $T_{\varnothing}$蒸馏 & $0.2937\pm0.0136$ & $0.3032\pm0.0064$ \\
+\hline
 R18 & $T_\alpha$蒸馏 & $0.2886\pm0.0182$ & $0.2974\pm0.0108$ \\
+\hline
 R18 & 角度+真实辅助 & $0.2815\pm0.0156$ & $0.2925\pm0.0104$ \\
+\hline
 DA & 直接监督 & $0.3015\pm0.0101$ & $0.3294\pm0.0134$ \\
+\hline
 DA & $T_{\varnothing}$蒸馏 & $0.3093\pm0.0108$ & $0.3296\pm0.0080$ \\
+\hline
 DA & $T_\alpha$蒸馏 & $0.3005\pm0.0105$ & $0.3262\pm0.0154$ \\
+\hline
 DA & 角度+真实辅助 & $0.2933\pm0.0090$ & $0.3195\pm0.0130$ \\
 \hline
 \end{tabular}

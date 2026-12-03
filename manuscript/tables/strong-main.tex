@@ -3,16 +3,21 @@
 \caption{DA V2 Base: KITTI vehicle ablations (vehicle-equal). Three-seed means above, $\pm$sample SD below; the prior is fixed.}
 \label{tab:strong-main}
 \footnotesize
-\setlength{\tabcolsep}{2pt}
+\setlength{\tabcolsep}{1.5pt}
+\setlength{\arrayrulewidth}{0.25pt}
 \begin{tabular}{lrrrr}
 \hline
-Method & AbsRel$\downarrow$ & RMSE/m$\downarrow$ & $\delta_1\uparrow$ & Shape MAE/m$\downarrow$ \\
+Method & AbsRel & RMSE/m & $\delta_1$ & Shape MAE/m \\
 \hline
-Prior & $0.1377$ & $3.350$ & $0.8774$ & $1.3207$ \\
-Direct & \shortstack{$0.1466$\\$\pm0.0002$} & \shortstack{$2.567$\\$\pm0.002$} & \shortstack{$0.8619$\\$\pm0.0017$} & \shortstack{$0.4031$\\$\pm0.0031$} \\
-$T_{\varnothing}$ KD & \shortstack{$0.1462$\\$\pm0.0008$} & \shortstack{$2.563$\\$\pm0.007$} & \shortstack{$0.8617$\\$\pm0.0017$} & \shortstack{$0.4091$\\$\pm0.0055$} \\
-$T_\alpha$ KD & \shortstack{$0.1463$\\$\pm0.0002$} & \shortstack{$2.563$\\$\pm0.002$} & \shortstack{$0.8626$\\$\pm0.0004$} & \shortstack{$0.4008$\\$\pm0.0042$} \\
-Angle + real & \shortstack{$0.1464$\\$\pm0.0002$} & \shortstack{$2.563$\\$\pm0.002$} & \shortstack{$0.8626$\\$\pm0.0013$} & \shortstack{$0.3936$\\$\pm0.0064$} \\
+Prior & $0.13766$ & $3.3504$ & $0.87736$ & $1.3207$ \\
+\hline
+Direct & \shortstack{$0.14659$\\$\pm0.00016$} & \shortstack{$2.5670$\\$\pm0.0019$} & \shortstack{$0.86192$\\$\pm0.00169$} & \shortstack{$0.4031$\\$\pm0.0031$} \\
+\hline
+$T_{\varnothing}$ KD & \shortstack{$0.14621$\\$\pm0.00080$} & \shortstack{$2.5633$\\$\pm0.0075$} & \shortstack{$0.86169$\\$\pm0.00172$} & \shortstack{$0.4091$\\$\pm0.0055$} \\
+\hline
+$T_\alpha$ KD & \shortstack{$0.14627$\\$\pm0.00022$} & \shortstack{$2.5635$\\$\pm0.0016$} & \shortstack{$0.86257$\\$\pm0.00041$} & \shortstack{$0.4008$\\$\pm0.0042$} \\
+\hline
+Angle + real & \shortstack{$0.14641$\\$\pm0.00016$} & \shortstack{$2.5628$\\$\pm0.0017$} & \shortstack{$0.86265$\\$\pm0.00126$} & \shortstack{$0.3936$\\$\pm0.0064$} \\
 \hline
 \end{tabular}
 \end{table}
