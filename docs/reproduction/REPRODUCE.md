@@ -200,3 +200,5 @@ Manuscript sources, paper PDFs and author-only writing tools are maintained
 locally and are not distributed with this code repository.
 
 Current metric scopes and final-stage commands: [STANDARD_METRICS.md](STANDARD_METRICS.md).
+
+For the additional source-drive exclusion and distance-bin comparisons, see the [KITTI subgroup analysis](../../runs/kitti_subgroups/README.md).

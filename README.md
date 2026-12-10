@@ -1,7 +1,4 @@
-# Instance Depth Refinement via Viewpoint-Privileged Distillation
-
-Research code for **Instance Depth Refinement via Viewpoint-Privileged
-Distillation: A Case Study on Vehicles**.
+# Vehicle Instance Depth Refinement with Viewpoint-Privileged Distillation
 
 Authors: Siyu Long, Zitao Du, and Sen Zhang (corresponding author).
 
@@ -44,18 +41,18 @@ follow the pipeline below.
 | Method | ResNet-18 KITTI shape MAE/m | DA-V2 Base KITTI shape MAE/m |
 |---|---:|---:|
 | Prior only | 1.4161 | 1.3207 |
-| Direct supervision | 0.3515 ± 0.0083 | 0.4031 ± 0.0031 |
-| Angle-free teacher distillation | 0.3512 ± 0.0058 | 0.4091 ± 0.0055 |
-| Angle teacher distillation | 0.3472 ± 0.0050 | 0.4008 ± 0.0042 |
-| Angle + reprojected 3DRealCar | 0.3413 ± 0.0032 | 0.3936 ± 0.0064 |
+| Direct supervision | 0.3515 | 0.4031 |
+| Angle-free teacher distillation | 0.3512 | 0.4091 |
+| Angle teacher distillation | 0.3472 | 0.4008 |
+| Angle + reprojected 3DRealCar | 0.3413 | 0.3936 |
 
-These are native-image, vehicle-equal means ± sample SD over three refiner seeds
+These are native-image, vehicle-equal means over three refiner seeds
 on the same **540 observations / 228 images** from a fixed 400-image evaluation set.
 All released DA metric-validation drives are excluded. Both datasets use the
 same frozen Mask R-CNN input source;
 Scene20 additionally compares GT/predicted masks on paired observations.
-Standalone angle distillation lowers mean shape error by 1.21% for ResNet-18
-and 0.57% for DA. Both angle students improve over their angle-free distilled
+Compared with direct supervision, angle distillation lowers mean shape error by 1.21% for ResNet-18
+and 0.57% for DA. The paired seed intervals for these differences include zero. Both angle students improve over their angle-free distilled
 controls in all three seeds. Reprojected real data and removal of angle labels
 are compared separately in the complete study. Paper tables report vehicle-region AbsRel, RMSE, delta1 and Shape MAE for all
 module ablations. Full-image evaluation compares each prior and its final
@@ -65,6 +62,12 @@ gains and overall depth accuracy are reported separately. See [the full report](
 [metrics and paired intervals](runs/standard_metrics_v21/paper_tables.json),
 [per-seed CSV](runs/standard_metrics_v21/per_seed_metrics.csv) and
 [matched training details](docs/reproduction/DIRECT_SHAPE.md).
+
+Relative to the matched angle-free teacher, the angle-conditioned teacher lowers
+student shape MAE by 4.0 mm (ResNet-18) and 8.4 mm (DA). Excluding the five real
+drives used to construct the virtual scenes leaves 520 observations and reductions
+of 3.7 and 8.1 mm. The [subgroup analysis](runs/kitti_subgroups/README.md) includes
+the paired intervals, vehicle distance bins and a command to reproduce them.
 
 ## Install
 
@@ -152,7 +155,7 @@ stages; binary weights are not stored as Git objects.
 | runs/residual_v17/ | Archived residual study with original results and frozen sources |
 | third_party/depth_anything_v2/ | Pinned official metric-depth implementation and upstream license |
 | tests/ | Lightweight packaging and selection checks |
-| manuscript/ | English and Chinese sources, figures and reading copies |
+| runs/kitti_subgroups/ | Paired comparisons after excluding five source drives, and results by vehicle distance |
 
 Historical scripts remain for provenance; their version numbers are experiment
 stages, not a requirement to rerun every exploratory method. The public entry
@@ -187,6 +190,3 @@ diagnostics; KITTI is the real-road comparison.
 Original code: [MIT](LICENSE). Released trained weights: [CC BY-NC-SA 3.0](docs/releases/WEIGHTS_LICENSE.txt).
 Third-party components and dataset-derived material retain their upstream terms;
 see [license scope and notices](NOTICE.md).
-
-For local Chinese manuscript editing and editor setup, see
-[the manuscript editing guide](docs/reproduction/LOCAL_WORKSPACE_zh.md).

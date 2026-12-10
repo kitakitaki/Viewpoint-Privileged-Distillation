@@ -3,7 +3,7 @@
 当前正文四指标车辆消融与整图先验/最终对照位于[standard_metrics_v21/paper_tables.json](standard_metrics_v21/paper_tables.json)，
 教师统计见[selected_fusion_v20/teacher_evidence.json](selected_fusion_v20/teacher_evidence.json)，
 完整说明见[当前评价报告](standard_metrics_v21/README_中文.md)。
-几何核对和DA去角辅助对照的来源见[审查处理说明](../docs/review/审查意见处理说明.md)。
+几何核对和DA去角辅助对照的来源见[归档证据](review_v16/review_evidence.json)。
 revision_v15保留固定评价集与原始统计记录，paper_consolidation保留早期结果。
 使用根目录reproduce.py tables --revision查看当前表格，或在独立工作目录中运行run current重新训练与评价。
 
@@ -15,6 +15,7 @@ ResNet-18与DA的真实适配学生权重分别选为0.37和0.44，另报告固�
 
 | 目录 | 内容与当前用途 |
 |---|---|
+| `kitti_subgroups` | 排除与虚拟场景同源的实车序列后的配对比较及按距离分组的误差；[复算说明](kitti_subgroups/README.md) |
 | `standard_metrics_v21` | 当前四指标车辆消融；400帧整图先验/最终对照、完整参考与源码哈希 |
 | `selected_fusion_v20` | 验证选定权重后的全部辅助组、两种Scene20掩码、配对区间及示例 |
 | `fusion_grid_v19` | 101点Scene18验证扫描与固定选择后的KITTI评价 |

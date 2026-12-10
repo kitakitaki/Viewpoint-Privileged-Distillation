@@ -19,7 +19,6 @@ RTX 4060 Laptop GPU。训练需要CUDA，表格回放只需标准Python，推理
     python reproduce.py list
 
 也可按README从PyTorch CUDA 12.1源安装torch/torchvision，再安装requirements.txt。
-论文辅助依赖另见requirements-paper.txt。
 
 独立目录只复制源码、固定划分和派生几何标签，不复制历史完成标记或旧缓存。
 元数据副本中的Windows相对路径转换为跨平台路径，原始JSON不改写。
@@ -114,3 +113,5 @@ ResNet-18包还包含整图深度主干。以下命令不需要训练工作区�
 新训练可能因硬件与后端不同产生数值差异。
 
 最新指标范围与复现入口见[四指标与整图评价说明](STANDARD_METRICS.md)。
+
+排除与虚拟场景同源的序列及按车辆距离分组的复算方法见[KITTI 分组分析](../../runs/kitti_subgroups/README.md)。

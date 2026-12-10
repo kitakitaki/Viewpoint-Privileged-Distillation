@@ -138,3 +138,26 @@ token.json
 /docs/reproduction/LOCAL_WORKSPACE_zh.md
 /scripts/check_bilingual_paper.py
 /论文审查意见与必须修改清单.md
+
+# Local editorial materials, presentation exports and downloaded inputs
+/.template-seed/
+/docs/review/
+/docs/explanations/
+/runs/kitti_confirmation_v13/paper_before_v13/
+/scripts/export_architecture_figures.py
+/scripts/prepare_fusion_paper_figures.py
+/scripts/draw_architecture_drawio.py
+/scripts/draw_architecture_overview.py
+/scripts/draw_paper_architecture.py
+/scripts/draw_fusion.m
+/results/network_architecture/
+/results/fusion_weight_curves/
+/data/figure_sources/
+/data/kitti_confirmation_v13/training/
+/data/kitti_real_evaluation/training/
+/data/vkitti_2.0.3_rgb.download.json
+/data/vkitti_2.0.3_depth.download.json
+/runs/two_dataset_v3/sample_rgb.jpg
+/requirements-paper.txt
+/JEI_AI审稿人意见.md
+/data/*.download.json

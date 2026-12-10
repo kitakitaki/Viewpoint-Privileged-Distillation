@@ -1,6 +1,6 @@
 # 数据目录
 
-保留论文最终训练与评价使用的原始子集、标签、固定划分、采样点和当前缓存。
+公开仓库提供固定划分、样本清单和派生的几何与评价元数据。下表说明准备数据后的本地目录。逐车激光参考深度摘要见 [kitti_reference_depths.csv](manifests/kitti_reference_depths.csv)。
 
 | 目录 | 用途 |
 |---|---|
@@ -15,6 +15,4 @@
 | `depth_anything_v14` | 强主干固定先验、车辆块和真实辅助数据 |
 | `pretrained/depth_anything_v2` | 官方 Metric Small/Base 权重 |
 
-Virtual KITTI 的四份完整下载归档已删除，选定的 RGB/深度/实例标签均已提取并保留。如以后扩展场景，可通过 `scripts/download_vkitti_archive.py` 重新下载。当前论文训练和评价不需要重新下载这些归档。
-
-架构图素材: `figure_sources/network_architecture/evidence/` 保存现有推理数组、车辆图块和来源记录。
+原始图像、点云、逐帧 KITTI 标签与标定通过官方数据源准备。下载及校验步骤见[复现说明](../docs/reproduction/REPRODUCE_zh.md)。
